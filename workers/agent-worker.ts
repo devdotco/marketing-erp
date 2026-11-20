@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { getRedisConnection } from "@/lib/queue";
 import { getHandler } from "@/lib/agent-handlers/index";
 import { runOutboundChaining } from "@/lib/agent-handlers/chaining";
+import { runVideoChaining } from "@/lib/agent-handlers/video-chaining";
 import { describeRunError } from "@/lib/ai/errors";
 import { checkModelsAvailable } from "@/lib/ai/models";
 import { checkOutput, normalizeOutput, OutputIncompleteError, outputPreview } from "@/lib/agents/integrity";
@@ -76,6 +77,13 @@ const worker = new Worker(
         // sitting in AWAITING_APPROVAL. Strategist never awaits approval, so it always chains here.
         await runOutboundChaining({ ...run, status: "COMPLETED", output: output as object }).catch((err) =>
           console.error(`[worker] run ${runId}: outbound chaining failed:`, err),
+        );
+
+        // Video pipeline chaining (Qualifier -> Scene Planner) — no-ops for every other slug.
+        // The Planner -> Producer hop is NOT here: it happens at approval, which is the whole
+        // point of that gate. See lib/agent-handlers/video-chaining.ts.
+        await runVideoChaining({ ...run, status: "COMPLETED", output: output as object }).catch((err) =>
+          console.error(`[worker] run ${runId}: video chaining failed:`, err),
         );
       } else if (freshRun?.status === "AWAITING_APPROVAL") {
         await prisma.agentRun.update({

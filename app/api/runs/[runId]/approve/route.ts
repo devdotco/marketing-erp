@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { requireWorkspaceAccess } from "@/lib/actions/workspace";
 import { getOnApprove } from "@/lib/agent-handlers/on-approve";
 import { runOutboundChaining } from "@/lib/agent-handlers/chaining";
+import { runVideoChaining, VIDEO_POST_APPROVE_CHAIN } from "@/lib/agent-handlers/video-chaining";
 import { AgentInputError } from "@/lib/ai/errors";
 import { checkOutput } from "@/lib/agents/integrity";
 
@@ -77,6 +78,14 @@ export async function POST(_req: NextRequest, { params }: { params: Promise<{ ru
       // idempotency). A chaining failure must not block the approval itself from having succeeded.
       await runOutboundChaining({ ...run, status: "APPROVED" }).catch((err) =>
         console.error(`[approve] run ${runId}: outbound chaining failed:`, err),
+      );
+    }
+    if (VIDEO_POST_APPROVE_CHAIN.has(run.agentConfig.agentSlug)) {
+      // Approving a scene plan is what starts the render. Nothing external is
+      // touched here either — it only stages the Producer run — so a chaining
+      // failure must not undo an approval that did succeed.
+      await runVideoChaining({ ...run, status: "APPROVED" }).catch((err) =>
+        console.error(`[approve] run ${runId}: video chaining failed:`, err),
       );
     }
     return NextResponse.json(await prisma.agentRun.findUnique({ where: { id: runId } }));

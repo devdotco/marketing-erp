@@ -73,41 +73,47 @@ model User {
 // ─── Workspaces ────────────────────────────────────────────────────────────
 
 model Workspace {
-  id                String             @id @default(cuid())
-  name              String
-  slug              String             @unique
+  id                  String             @id @default(cuid())
+  name                String
+  slug                String             @unique
   /// The app.erp.io organisation this workspace mirrors. Null for workspaces
   /// created here before the shell hand-off existed, and for any created by
   /// local sign-up — they are not wrong, they simply have no counterpart.
-  shellOrgId        String?            @unique
-  plan              WorkspacePlan      @default(FREE)
-  members           WorkspaceMember[]
-  agentConfigs      AgentConfig[]
-  runs              AgentRun[]
-  integrations      Integration[]
-  invitations       Invitation[]
-  businessProfile   BusinessProfile?
-  notifications     Notification[]
-  oauthStates       OAuthState[]
-  outboundPlays     OutboundPlay[]
-  outboundProspects OutboundProspect[]
-  socialAccounts    SocialAccount[]
-  socialPosts       SocialPost[]
-  editorialProfile  EditorialProfile?
-  generatedAssets   GeneratedAsset[]
-  trackedPrompts    TrackedPrompt[]
-  answerCaptures    AnswerCapture[]
-  competitors       Competitor[]
-  observations      Observation[]
-  crawlerDaily      CrawlerDaily[]
-  referralDaily     ReferralDaily[]
+  shellOrgId          String?            @unique
+  plan                WorkspacePlan      @default(FREE)
+  members             WorkspaceMember[]
+  agentConfigs        AgentConfig[]
+  runs                AgentRun[]
+  integrations        Integration[]
+  invitations         Invitation[]
+  businessProfile     BusinessProfile?
+  notifications       Notification[]
+  oauthStates         OAuthState[]
+  outboundPlays       OutboundPlay[]
+  outboundProspects   OutboundProspect[]
+  socialAccounts      SocialAccount[]
+  socialPosts         SocialPost[]
+  editorialProfile    EditorialProfile?
+  generatedAssets     GeneratedAsset[]
+  trackedPrompts      TrackedPrompt[]
+  answerCaptures      AnswerCapture[]
+  competitors         Competitor[]
+  observations        Observation[]
+  crawlerDaily        CrawlerDaily[]
+  referralDaily       ReferralDaily[]
+  videoProjects       VideoProject[]
+  walkthroughRoutes   WalkthroughRoute[]
   /// Whether this workspace may fall back to the platform's own Anthropic key.
   /// Off by default: every tenant brings its own, so model spend lands on the
   /// account that asked for the work. Only a super admin turns this on, and
   /// only for workspaces we operate ourselves.
-  allowPlatformKey  Boolean            @default(false)
-  createdAt         DateTime           @default(now())
-  updatedAt         DateTime           @updatedAt
+  allowPlatformKey    Boolean            @default(false)
+  /// The render-side twin of allowPlatformKey: whether this workspace may
+  /// spend on the platform's own TTS and image vendors. Same reasoning, same
+  /// default, and the same second gate in the environment.
+  allowPlatformRender Boolean            @default(false)
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
 }
 
 enum WorkspacePlan {
@@ -268,6 +274,10 @@ enum IntegrationProvider {
   /// Google's Gemini API text-to-speech — the Podcast agent's alternative
   /// voice provider to Cartesia. AI Studio API key. See lib/voice/google-tts.ts.
   GOOGLE_TTS
+  /// Cloudflare R2, where rendered masters, thumbnails and captions live.
+  /// Always ours, never a tenant's: a tenant reads its own video back
+  /// through an authenticated, workspace-scoped route.
+  CLOUDFLARE_R2
 }
 
 // ─── Invitations ──────────────────────────────────────────────────────────
@@ -467,6 +477,7 @@ model WebhookReceipt {
 enum SocialPlatform {
   LINKEDIN
   TWITTER_X
+  YOUTUBE
 }
 
 enum SocialAccountType {
@@ -818,4 +829,163 @@ model LogBatchReceipt {
   receivedAt  DateTime @default(now())
 
   @@index([receivedAt])
+}
+
+// ─── Video engine ─────────────────────────────────────────────────────────
+
+enum VideoStatus {
+  /// Qualified, waiting for a scene plan.
+  QUALIFIED
+  /// Scene plan written, waiting for a person to read it.
+  PLANNED
+  /// Handed to the render worker.
+  RENDERING
+  /// Rendered and QC'd, waiting for a person to watch it.
+  RENDERED
+  /// Live on at least one channel.
+  PUBLISHED
+  /// Qualifier said no, or a gate rejected it. `skipReason` says why.
+  SKIPPED
+  FAILED
+}
+
+enum VideoFormat {
+  /// Real software on screen, driven by a WalkthroughRoute.
+  WALKTHROUGH
+  /// Screenshots, charts and narration. No browser.
+  FACELESS
+  /// An avatar segment bookending one of the above. Not in v0.
+  AVATAR_HYBRID
+}
+
+enum VideoAssetKind {
+  MASTER
+  THUMBNAIL
+  CAPTIONS
+}
+
+/// One video, from a source article to a published URL.
+model VideoProject {
+  id           String          @id @default(cuid())
+  workspaceId  String
+  workspace    Workspace       @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  /// The article this came from. Unique per workspace so a re-fired CMS
+  /// webhook re-uses the project instead of making a second video.
+  sourceUrl    String
+  sourceTitle  String
+  status       VideoStatus     @default(QUALIFIED)
+  format       VideoFormat     @default(WALKTHROUGH)
+  /// The qualifier's grade (A/B) and its reasoning, kept even when SKIPPED —
+  /// "why did it not make a video" is the question asked most often.
+  grade        String?
+  skipReason   String?
+  /// The scene plan (lib/video/plan.ts). Structured, not prose, so the
+  /// compliance pass can check it in code before anything renders.
+  plan         Json?
+  /// Which WalkthroughRoute version produced the recording. Pinned like
+  /// agentVersionId: a video must record the routine that made it.
+  routeId      String?
+  routeVersion Int?
+  durationSec  Int?
+  assets       VideoAsset[]
+  targets      PublishTarget[]
+  metrics      VideoMetric[]
+  /// The run that last advanced this project. Not a hard foreign key, for the
+  /// same reason GeneratedAsset isn't: a failed run should not delete work.
+  runId        String?
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+
+  @@unique([workspaceId, sourceUrl])
+  @@index([workspaceId, status])
+}
+
+/// A kept artifact. Intermediates never get a row — they live and die in the
+/// render worker's scratch directory and are never uploaded.
+model VideoAsset {
+  id             String         @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject   @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  kind           VideoAssetKind
+  /// Object key in R2. The bytes are never in Postgres: a single master is
+  /// larger than every image GeneratedAsset has ever held.
+  objectKey      String
+  bytes          Int
+  /// sha256, so a re-render that changed nothing is visible as such.
+  checksum       String
+  durationSec    Int?
+  createdAt      DateTime       @default(now())
+
+  @@unique([videoProjectId, kind])
+  @@index([workspaceId])
+}
+
+/// A recorded routine against a module's UI. The definition lives in that
+/// module's repo beside the UI it drives; this is the registry of what exists
+/// and whether it still replays.
+model WalkthroughRoute {
+  id              String    @id @default(cuid())
+  workspaceId     String
+  workspace       Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  /// Matches the route's own `id` in the module repo, e.g. "legal-redline".
+  routeKey        String
+  version         Int
+  module          String
+  title           String
+  entryPath       String
+  /// The steps, as the module repo defines them.
+  steps           Json
+  /// Set by the nightly replay. A route that has not verified recently is not
+  /// safe to record: the failure mode is a polished video of an error page.
+  lastVerifiedAt  DateTime?
+  lastVerifyError String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@unique([workspaceId, routeKey, version])
+}
+
+/// Where a video went, and what it said there.
+model PublishTarget {
+  id             String           @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject     @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  platform       SocialPlatform
+  /// Per-channel copy: title and description for YouTube, post text elsewhere.
+  copy           Json
+  status         SocialPostStatus @default(DRAFT)
+  /// The video id on the platform once it is live.
+  platformPostId String?
+  publishedAt    DateTime?
+  errorMessage   String?
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@unique([videoProjectId, platform])
+  @@index([workspaceId, status])
+}
+
+/// One row per video per channel per day, so a re-pull upserts rather than
+/// duplicating. Collected from day one; analysed much later.
+model VideoMetric {
+  id             String         @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject   @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  platform       SocialPlatform
+  day            DateTime       @db.Date
+  views          Int            @default(0)
+  watchTimeSec   Int            @default(0)
+  /// Average view percentage, 0–100. The first number worth acting on.
+  avgViewPct     Decimal?       @db.Decimal(5, 2)
+  impressions    Int            @default(0)
+  clickThruPct   Decimal?       @db.Decimal(5, 2)
+  /// Clicks on the description link — the only number that reaches the business.
+  linkClicks     Int            @default(0)
+  createdAt      DateTime       @default(now())
+
+  @@unique([videoProjectId, platform, day])
+  @@index([workspaceId, day])
 }

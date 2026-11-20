@@ -514,6 +514,56 @@ export const AGENT_META: Record<string, AgentMeta> = {
     outputs: ["Episode script (Markdown, with speaker cues and segment timing)", "Synthesized audio file (MP3, rendered by Cartesia or Google)", "SEO-optimised show notes with chapter timestamps (HTML)", "Episode cover art (PNG, 1400\u00d71400)", "Transistor episode ID and public episode URL"],
     requirements: ["A text-to-speech provider connected in Integrations: Cartesia, or Google Text-to-Speech (Gemini) \u2014 either one is enough", "Transistor API key and target show ID configured in Integrations", "Business Profile completed in Settings (brand voice, product details, and target audience used for script context)"],
   },
+  "video-qualifier": {
+    overview:
+      "The Video Qualifier decides whether a published article deserves a video at all, and it is deliberately hard to please. It reads the live page, then grades it: A for an article that shows something demonstrable on screen, B for solid explanatory content with nothing to show, skip for a definition, a listicle or a stub. The grade and its reasoning are recorded either way \u2014 a skipped article stays on the list, because the only way to notice the bar has drifted is to be able to read what it refused. It runs on the fast model: this is a classification, not a piece of writing.",
+    steps: [
+      { title: "Read the published page", detail: "The article is fetched over a public-URL check, with size and time caps, and reduced to its visible prose." },
+      { title: "Reject stubs in code", detail: "A page with too little prose to carry a video is skipped before any model call \u2014 finding that out costs nothing here." },
+      { title: "Grade it", detail: "Claude grades the article A, B or skip against whether a viewer would be better served watching than reading, and names what would be on screen." },
+      { title: "Record the verdict", detail: "A promoted article becomes a video project ready for planning; a skipped one is recorded with its reason and goes no further." },
+    ],
+    inputs: [
+      { key: "sourceUrl", label: "Article URL", type: "url", placeholder: "https://dev.co/blog/ai-contract-review", required: true, hint: "The published article to consider. Must resolve publicly \u2014 a page behind a login cannot be qualified." },
+      { key: "minimumGrade", label: "Promote", type: "select", options: ["A only", "A and B"], defaultValue: "A only", hint: "Which grades go on to planning. Start at A only: the failure this agent prevents is not a bad video, it is three hundred mediocre ones." },
+    ],
+    outputs: ["Grade (A / B / skip) with a one-sentence reason", "Suggested format (walkthrough or faceless)", "What could be shown on screen", "Who the video would be for", "A video project, when promoted"],
+    requirements: ["A publicly reachable article URL", "Business Profile completed in Settings, so the grade reflects your audience rather than a generic one"],
+  },
+  "video-scene-planner": {
+    overview:
+      "The Video Scene Planner turns an article and an already-recorded walkthrough into the plan for one video: what is said over each step, what appears on the frame, and the complete YouTube package. It does not choose what happens on screen \u2014 the walkthrough is fixed \u2014 only what is said over it. Every plan is then checked in code against your workspace's own rules before a person ever sees it: figures burned into frames, money figures where a brand forbids them, banned words, a missing disclaimer, a CTA pointing somewhere unapproved, narration past the voice budget. Defects go back for one repair round carrying all of them at once. The plan is held for your approval, because the cheapest place to stop a video is before it renders.",
+    steps: [
+      { title: "Load the walkthrough", detail: "The registered route and its steps are read. A route that has never been verified against the live UI refuses here rather than risking a polished recording of an error page." },
+      { title: "Read the article", detail: "The published page is fetched and reduced to prose, alongside your brand profile and editorial rules." },
+      { title: "Plan the scenes", detail: "Claude writes narration for each step of the recording as speech rather than prose, plus the title, description, tags, thumbnail text and call to action." },
+      { title: "Check it in code", detail: "The plan is validated against the route's own steps and your workspace's rules. Every defect is returned at once, not one per pass." },
+      { title: "Hold for approval", detail: "A compliant plan waits for you to read it. A plan that still breaks the rules after its repair round fails loudly instead of reaching your queue." },
+    ],
+    inputs: [
+      { key: "sourceUrl", label: "Article URL", type: "url", placeholder: "https://dev.co/blog/ai-contract-review", required: true, hint: "The article the video is based on." },
+      { key: "walkthroughRoute", label: "Walkthrough", type: "text", defaultValue: "legal-redline", required: true, hint: "Which recorded routine this video narrates. The route is defined in the module's own repository and registered here." },
+      { key: "approvedCtaHosts", label: "Approved CTA destinations", type: "textarea", placeholder: "erp.io, dev.co", hint: "Hosts a call to action may point at. Anything else is refused \u2014 a wrong link in a video is far harder to correct than one on a page. Defaults to your Business Profile website." },
+      { key: "forbidMoneyFigures", label: "No money figures anywhere", type: "boolean", defaultValue: "false", hint: "For brands that publish no prices. Checked against narration, title, description and thumbnail." },
+      { key: "requiredDisclaimer", label: "Required disclaimer", type: "textarea", placeholder: "Not legal advice.", hint: "Must appear verbatim in the video description. Left empty, none is required." },
+    ],
+    outputs: ["Scene plan: narration and callouts per scene", "YouTube title, description, tags and thumbnail text", "Call to action and destination", "Narration character count against the voice budget", "Any defects found, by code"],
+    requirements: ["A registered walkthrough route that has passed verification", "Editorial profile configured in Settings \u2014 its banned words and voice rules are what the plan is checked against"],
+  },
+  "video-producer": {
+    overview:
+      "The Video Producer hands an approved scene plan to the render worker, which replays the walkthrough in a browser, narrates it, cuts the dead air, composites your brand frame and captions, and writes the master, thumbnail and captions to storage. It spends nothing on models. It is deliberately not a stub that reports success without rendering: if the render worker is not connected, the job simply waits in the queue rather than a video appearing that does not exist.",
+    steps: [
+      { title: "Check the plan is approved", detail: "Only a planned, approved video is rendered. Anything in another state refuses and says which." },
+      { title: "Queue the render", detail: "The job is queued on the render worker, keyed by the video so a re-approval re-uses it rather than rendering twice." },
+      { title: "Hand over", detail: "The worker records, narrates, cuts and composites, then returns the finished video for a person to watch before it is published." },
+    ],
+    inputs: [
+      { key: "sourceUrl", label: "Article URL", type: "url", placeholder: "https://dev.co/blog/ai-contract-review", required: true, hint: "Identifies which planned video to render." },
+    ],
+    outputs: ["The queued render job", "Which walkthrough version is being recorded", "The video's new status"],
+    requirements: ["A scene plan approved by a person", "A render worker connected to the render queue"],
+  },
   "video-script": {
     overview: "The Video Script agent produces camera-ready scripts engineered for viewer retention, not just content quality. Claude AI analyzes the topic, target platform, and audience intent to write a script with a pattern-interrupt opening hook designed to keep viewers engaged past the critical 30-second drop-off point. Each output includes director-style shot notes, inline B-roll prompts keyed to specific lines, and a clear narrative arc with a platform-appropriate CTA \u2014 formatted for direct handoff to a videographer, editor, or teleprompter app.",
     steps: [

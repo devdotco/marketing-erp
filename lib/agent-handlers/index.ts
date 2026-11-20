@@ -48,6 +48,9 @@ import { shortFormHandler } from "./short-form";
 import { socialListeningHandler } from "./social-listening";
 import { technicalAuditHandler } from "./technical-audit";
 import { topicPlannerHandler } from "./topic-planner";
+import { videoProducerHandler } from "./video-producer";
+import { videoQualifierHandler } from "./video-qualifier";
+import { videoScenePlannerHandler } from "./video-scene-planner";
 import { videoScriptHandler } from "./video-script";
 import { weeklyReportHandler } from "./weekly-report";
 import { xEngagerHandler } from "./x-engager";
@@ -110,6 +113,9 @@ const HANDLERS: Record<string, AgentHandler> = {
   "social-listening": socialListeningHandler,
   "technical-audit": technicalAuditHandler,
   "topic-planner": topicPlannerHandler,
+  "video-producer": videoProducerHandler,
+  "video-qualifier": videoQualifierHandler,
+  "video-scene-planner": videoScenePlannerHandler,
   "video-script": videoScriptHandler,
   "weekly-report": weeklyReportHandler,
   "x-engager": xEngagerHandler,

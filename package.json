@@ -22,7 +22,8 @@
     "check:crawler-ranges": "node scripts/check-crawler-ranges.mjs",
     "test:readiness": "esbuild test/readiness.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/readiness.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/readiness.test.mjs",
     "test:brigham": "esbuild test/brigham-assertion.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/brigham-assertion.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/brigham-assertion.test.mjs",
-    "test:errors": "esbuild test/errors.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/errors.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/errors.test.mjs"
+    "test:errors": "esbuild test/errors.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/errors.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/errors.test.mjs",
+    "test:video": "esbuild test/video.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/video.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/video.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.123.0",

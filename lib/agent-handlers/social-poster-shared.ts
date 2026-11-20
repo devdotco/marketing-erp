@@ -72,12 +72,23 @@ export function computeScheduledTimes(opts: {
 
 export type SocialPlatformKey = "LINKEDIN" | "TWITTER_X";
 
+/**
+ * Every platform a SocialAccount row may carry — wider than the poster's own
+ * set. A YouTube channel is stored as a SocialAccount like any other connected
+ * account, but a video publishes through PublishTarget, not SocialPost, so
+ * YOUTUBE is never a value this module is ASKED for. Keeping the request side
+ * narrow and the row side wide is what makes `wrong_platform` below reject a
+ * YouTube account for a LinkedIn post instead of the type system pretending
+ * such a row cannot exist.
+ */
+export type ConnectedPlatform = SocialPlatformKey | "YOUTUBE";
+
 /** The bits of a SocialAccount row this module needs — kept as a plain shape rather than importing
  * the Prisma type so this file stays dependency-free and testable without a client. */
 export type SocialAccountLike = {
   id: string;
   workspaceId: string;
-  platform: SocialPlatformKey;
+  platform: ConnectedPlatform;
   expiresAt: Date;
 };
 
