@@ -33,7 +33,7 @@ estimate. No provider was called.
 4. Real adapters: ElevenLabs (segments with timestamps, stitching, per-segment cache), HeyGen (asset upload, `/v3/videos` with `audio_asset_id`, webhook + polling fallback, engine check before submit), Pexels video (search, pick by duration/orientation/resolution, download, `MediaAsset` license row).
 5. **Live smoke test (needs your go)**, in order, each one gated:
    a. ElevenLabs: one 2-paragraph segment in your PVC voice, with timestamps (~$0.05).
-   b. HeyGen: the same audio → Avatar V **and** Avatar IV, 10 s each (~$2). Answers the custom-audio + Avatar V question and gives a side-by-side.
+   b. ~~HeyGen custom audio on Avatar V~~ **DONE 2026-11-26** ($0.73, 1080p, lip-synced to uploaded WAV). Still to do once ElevenLabs is connected: the same with Nate's PVC audio, and an Avatar IV side-by-side.
    c. One full DEV.co master + 2 shorts, `--no-publish` (~$5).
 6. Provision the render box (Coolify app on a dedicated-CPU Hetzner server, tailnet to Postgres/Redis). Benchmark: wall time, peak RSS, disk per job.
 
@@ -82,6 +82,6 @@ has run clean for a month.
 
 ## Open questions
 
-1. Is it fine to use **Avatar IV** if V can't take ElevenLabs audio, or should the hook drop the avatar entirely in that case? (Default as designed: fail closed and ask.)
+1. ~~Avatar V fallback~~ — moot: Avatar V accepts external audio (smoke test 2026-11-26).
 2. Should the September **WALKTHROUGH** format keep its agents visible in the UI while unused, or be hidden until product recordings exist?
 3. CTA destinations per brand. Default: the source article itself, plus the brand's contact page.

@@ -12,7 +12,7 @@ official page; **3P** = third-party or search snippet only; **?** = unconfirmed.
 | Fact | Status | Source |
 |---|---|---|
 | HeyGen v3 `POST /v3/videos` lip-syncs an avatar to supplied audio (`audio_asset_id` from `POST /v3/assets`, MP3/WAV ≤ 32 MB, or `audio_url`); duration follows the audio | V | developers.heygen.com/audio-to-video |
-| …and that works with `engine: "avatar_v"` specifically | **?** — schema lists audio fields as common to all engines; per-engine support not stated. **Smoke test #1.** | developers.heygen.com/reference/create-video |
+| …and that works with `engine: "avatar_v"` specifically | **V — smoke-tested 2026-11-26**: `POST /v3/assets` (multipart `file`, WAV) → `POST /v3/videos` `{type:"avatar", avatar_id, engine:{type:"avatar_v"}, audio_asset_id, resolution:"1080p", aspect_ratio:"16:9"}` → completed in ~2m45s, duration = audio duration (6.54 s), 1920×1080 H.264/AAC, **$0.73 charged** (~$0.11/s ≈ $6.70/min). Video `be882f3f95895670d7ea804b5b03e8d5`, look `17bdbe40…` | live run |
 | Nate's Digital Twin looks all list `avatar_v` in `supported_api_engines`. **Nate = HeyGen group `636fc8b4d9e5425f833dfa25f2d6023e`, which is mislabelled "Ryan Nead" in HeyGen** (10 looks, consent accepted, all 1280×720 training footage). The group labelled "Nate Nead" (`b73ddd0c90b74654a7413e4c38ccfca5`) is **Dallin Nead** and must never be used for Nate's brands | V — read from the API 2026-11-26; identities confirmed by Nate | `GET /v3/avatars/looks?group_id=` |
 | HeyGen API account is wallet-billed, balance $0.00, auto-reload off. Nothing can render until it is funded | V — `GET /v3/users/me` 2026-11-26 | |
 | Engines are opt-in per look; check `supported_api_engines` on `GET /v3/avatars/looks/{id}`, unsupported = 400 | V | developers.heygen.com/models |
@@ -36,7 +36,7 @@ official page; **3P** = third-party or search snippet only; **?** = unconfirmed.
 | Item | Basis | Per video |
 |---|---|---|
 | Narration | 8 min × ~850 chars/min ≈ 6,800 chars × $0.08/1K. Shorts reuse master narration — no extra TTS | **$0.54** |
-| Avatar | 30 s Avatar V @ $7.20/min (3P) | **$3.60** |
+| Avatar | 30 s Avatar V @ ~$6.70/min (metered 2026-11-26) | **$3.35** |
 | Avatar (fallback) | 30 s Avatar IV @ $4.83/min (3P) | $2.42 |
 | Anthropic | Qualifier (Haiku) ≈ $0.01; planner (Sonnet 5, research + one repair round) ≈ $0.40–0.80 by analogy with Blog Writer's metered $0.60–0.70 | **≈ $0.60** |
 | Pexels | Free | $0 |
