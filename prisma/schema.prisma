@@ -103,6 +103,9 @@ model Workspace {
   referralDaily       ReferralDaily[]
   videoProjects       VideoProject[]
   walkthroughRoutes   WalkthroughRoute[]
+  mediaAssets         MediaAsset[]
+  videoBrandProfile   VideoBrandProfile?
+  apiTokens           ApiToken[]
   /// Whether this workspace may fall back to the platform's own Anthropic key.
   /// Off by default: every tenant brings its own, so model spend lands on the
   /// account that asked for the work. Only a super admin turns this on, and
@@ -270,6 +273,11 @@ enum IntegrationProvider {
   /// Bring-your-own-key image generation for the Blog Writer's AI-generated
   /// image blocks. See lib/images/*.
   OPENAI_IMAGES
+  /// Video pipeline (lib/video/*): narration in the brand's cloned voice, the
+  /// avatar hook, and stock B-roll. Workspace keys, like every billable call.
+  ELEVENLABS
+  HEYGEN
+  PEXELS
   GOOGLE_IMAGES
   /// Google's Gemini API text-to-speech — the Podcast agent's alternative
   /// voice provider to Cartesia. AI Studio API key. See lib/voice/google-tts.ts.
@@ -478,6 +486,9 @@ enum SocialPlatform {
   LINKEDIN
   TWITTER_X
   YOUTUBE
+  INSTAGRAM
+  FACEBOOK
+  TIKTOK
 }
 
 enum SocialAccountType {
@@ -834,15 +845,26 @@ model LogBatchReceipt {
 // ─── Video engine ─────────────────────────────────────────────────────────
 
 enum VideoStatus {
+  /// Found by discovery, not yet graded.
+  DISCOVERED
   /// Qualified, waiting for a scene plan.
   QUALIFIED
-  /// Scene plan written, waiting for a person to read it.
+  /// Scene plan written, waiting for a person to read it (script approval).
   PLANNED
-  /// Handed to the render worker.
+  /// Script approved; the producer has not handed it to the renderer yet.
+  APPROVED
+  /// Refused before spend: over a budget cap or missing an integration.
+  /// `blockedReason` carries the arithmetic or the missing piece.
+  BLOCKED
+  /// Handed to the render worker. `currentStage` says where it is.
   RENDERING
-  /// Rendered and QC'd, waiting for a person to watch it.
+  /// Rendered and QA passed, waiting for a person to watch it (final approval).
   RENDERED
-  /// Live on at least one channel.
+  /// A critical QA check failed. Never publishable as is.
+  QA_FAILED
+  /// Final approval given; publish targets are being worked.
+  PUBLISHING
+  /// Every publish target is live or packaged for posting by hand.
   PUBLISHED
   /// Qualifier said no, or a gate rejected it. `skipReason` says why.
   SKIPPED
@@ -854,60 +876,112 @@ enum VideoFormat {
   WALKTHROUGH
   /// Screenshots, charts and narration. No browser.
   FACELESS
-  /// An avatar segment bookending one of the above. Not in v0.
+  /// A ≤30 s avatar hook, then narration over diagrams, source imagery and B-roll.
   AVATAR_HYBRID
 }
 
 enum VideoAssetKind {
   MASTER
+  SHORT
   THUMBNAIL
   CAPTIONS
+  NARRATION
+  AVATAR_CLIP
+}
+
+/// The render worker's stages, in order. Each one is resumable on its own.
+enum VideoStage {
+  NARRATION
+  AVATAR
+  ASSETS
+  COMPOSE
+  QA
+  SHORTS
+  THUMBNAIL
+}
+
+enum PublishStatus {
+  PENDING
+  UPLOADING
+  /// The provider returned a post id. Never re-published after this.
+  PUBLISHED
+  /// The platform cannot be posted to automatically yet (app review, audit):
+  /// the file and copy are ready for a person to post.
+  READY_TO_POST
+  /// Refused for a reason a person has to fix. `blockedReason` says which.
+  PUBLISH_BLOCKED
+  FAILED
 }
 
 /// One video, from a source article to a published URL.
 model VideoProject {
-  id           String          @id @default(cuid())
-  workspaceId  String
-  workspace    Workspace       @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
-  /// The article this came from. Unique per workspace so a re-fired CMS
-  /// webhook re-uses the project instead of making a second video.
-  sourceUrl    String
-  sourceTitle  String
-  status       VideoStatus     @default(QUALIFIED)
-  format       VideoFormat     @default(WALKTHROUGH)
+  id               String           @id @default(cuid())
+  workspaceId      String
+  workspace        Workspace        @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  /// The article this came from, canonical. Unique per workspace so a re-fired
+  /// CMS webhook re-uses the project instead of making a second video.
+  sourceUrl        String
+  sourceTitle      String
+  /// sha256 of the article's extracted text. A changed article is noticed, but
+  /// only re-made when someone asks for it.
+  sourceHash       String?
+  status           VideoStatus      @default(DISCOVERED)
+  currentStage     VideoStage?
+  format           VideoFormat      @default(AVATAR_HYBRID)
   /// The qualifier's grade (A/B) and its reasoning, kept even when SKIPPED —
   /// "why did it not make a video" is the question asked most often.
-  grade        String?
-  skipReason   String?
-  /// The scene plan (lib/video/plan.ts). Structured, not prose, so the
-  /// compliance pass can check it in code before anything renders.
-  plan         Json?
+  grade            String?
+  skipReason       String?
+  blockedReason    String?
+  /// The scene plan: v1 (lib/video/plan.ts, walkthroughs) or the v2 manifest
+  /// (lib/video/manifest.ts). Versioned inside the JSON, so readers switch on it.
+  plan             Json?
   /// Which WalkthroughRoute version produced the recording. Pinned like
   /// agentVersionId: a video must record the routine that made it.
-  routeId      String?
-  routeVersion Int?
-  durationSec  Int?
-  assets       VideoAsset[]
-  targets      PublishTarget[]
-  metrics      VideoMetric[]
+  routeId          String?
+  routeVersion     Int?
+  durationSec      Int?
+  /// Intended publish date, when a schedule asked for one.
+  scheduledFor     DateTime?
+  /// Written by the producer before any billable call; checked against caps.
+  estimatedCostUsd Decimal?         @db.Decimal(10, 4)
+  /// Sum of METERED and INVOICED VideoCostEntry rows.
+  actualCostUsd    Decimal          @default(0) @db.Decimal(10, 4)
+  avatarSeconds    Decimal?         @db.Decimal(6, 2)
+  scriptApprovedBy String?
+  scriptApprovedAt DateTime?
+  finalApprovedBy  String?
+  finalApprovedAt  DateTime?
+  /// { stage, code, message, hint, retryable } — the same shape run errors use.
+  lastError        Json?
+  assets           VideoAsset[]
+  shorts           VideoShort[]
+  segments         VideoSegment[]
+  stageRuns        VideoStageRun[]
+  costs            VideoCostEntry[]
+  targets          PublishTarget[]
+  metrics          VideoMetric[]
   /// The run that last advanced this project. Not a hard foreign key, for the
   /// same reason GeneratedAsset isn't: a failed run should not delete work.
-  runId        String?
-  createdAt    DateTime        @default(now())
-  updatedAt    DateTime        @updatedAt
+  runId            String?
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
 
   @@unique([workspaceId, sourceUrl])
   @@index([workspaceId, status])
 }
 
-/// A kept artifact. Intermediates never get a row — they live and die in the
-/// render worker's scratch directory and are never uploaded.
+/// A kept artifact: an output (master, short, thumbnail, captions) or a cached
+/// billable intermediate (narration, avatar clip) that a re-render must reuse
+/// rather than pay for again. Throwaway intermediates never get a row.
 model VideoAsset {
   id             String         @id @default(cuid())
   workspaceId    String
   videoProjectId String
   videoProject   VideoProject   @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
   kind           VideoAssetKind
+  /// Set for SHORT (and its captions/thumbnail).
+  videoShortId   String?
   /// Object key in R2. The bytes are never in Postgres: a single master is
   /// larger than every image GeneratedAsset has ever held.
   objectKey      String
@@ -915,9 +989,200 @@ model VideoAsset {
   /// sha256, so a re-render that changed nothing is visible as such.
   checksum       String
   durationSec    Int?
+  width          Int?
+  height         Int?
   createdAt      DateTime       @default(now())
 
-  @@unique([videoProjectId, kind])
+  @@index([videoProjectId, kind])
+  @@index([workspaceId])
+}
+
+/// One narration segment of a manifest — the unit ElevenLabs is billed and
+/// cached by. A script edit after approval re-voices only the segments whose
+/// textHash changed.
+model VideoSegment {
+  id                String       @id @default(cuid())
+  workspaceId       String
+  videoProjectId    String
+  videoProject      VideoProject @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  /// The manifest's own id, e.g. "n03".
+  segmentId         String
+  ordinal           Int
+  text              String
+  /// hash(text, voiceId, modelId, settings).
+  textHash          String
+  audioKey          String?
+  durationMs        Int?
+  characters        Int?
+  /// Character timings from the TTS provider, for captions and scene timing.
+  alignment         Json?
+  providerRequestId String?
+  createdAt         DateTime     @default(now())
+  updatedAt         DateTime     @updatedAt
+
+  @@unique([videoProjectId, segmentId])
+  @@index([workspaceId, textHash])
+}
+
+/// One attempt at one render stage. What makes a crashed or retried render
+/// resume at the first unfinished stage instead of paying for finished ones.
+model VideoStageRun {
+  id             String       @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  stage          VideoStage
+  attempt        Int
+  /// RUNNING | DONE | FAILED
+  status         String
+  /// Hash of the stage's inputs. A DONE row with the same key is reused.
+  cacheKey       String
+  outputKeys     String[]
+  error          Json?
+  wallMs         Int?
+  peakRssMb      Int?
+  startedAt      DateTime     @default(now())
+  finishedAt     DateTime?
+
+  @@unique([videoProjectId, stage, attempt])
+  @@index([workspaceId, cacheKey])
+}
+
+/// A 9:16 cut of one or more manifest segments, recomposed for vertical —
+/// not a crop of the master.
+model VideoShort {
+  id             String          @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject    @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  ordinal        Int
+  segmentIds     String[]
+  hook           String
+  durationSec    Int?
+  objectKey      String?
+  qa             Json?
+  /// Per-platform title, caption and hashtags.
+  copy           Json
+  targets        PublishTarget[]
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  @@unique([videoProjectId, ordinal])
+  @@index([workspaceId])
+}
+
+/// The reusable, licensed input library: stock clips, source-article images,
+/// brand assets. Recorded with their licence so every frame can be accounted for.
+model MediaAsset {
+  id           String    @id @default(cuid())
+  workspaceId  String
+  workspace    Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  /// pexels | source_article | brand
+  provider     String
+  providerId   String?
+  sourceUrl    String
+  objectKey    String
+  mimeType     String
+  width        Int?
+  height       Int?
+  durationMs   Int?
+  license      String
+  licenseUrl   String?
+  attribution  String?
+  useCount     Int       @default(0)
+  downloadedAt DateTime  @default(now())
+
+  @@unique([workspaceId, provider, providerId])
+}
+
+/// The cost ledger. ESTIMATE rows are written before spend and checked against
+/// caps; METERED rows come from provider-reported usage at our configured rate;
+/// INVOICED rows are reconciled against a provider's own figures. Every view of
+/// cost says which kind it is showing.
+model VideoCostEntry {
+  id             String       @id @default(cuid())
+  workspaceId    String
+  videoProjectId String
+  videoProject   VideoProject @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  /// anthropic | elevenlabs | heygen | pexels | render | storage
+  provider       String
+  stage          String
+  units          Decimal      @db.Decimal(14, 4)
+  /// characters | seconds | tokens | renders | gb_month
+  unit           String
+  amountUsd      Decimal      @db.Decimal(10, 4)
+  /// ESTIMATE | METERED | INVOICED
+  kind           String
+  providerRef    String?
+  createdAt      DateTime     @default(now())
+
+  @@index([workspaceId, createdAt])
+  @@index([videoProjectId, kind])
+}
+
+/// How one workspace (one brand) makes videos. Enabling a brand is this row
+/// plus a schedule on its video-discover agent — no code per brand.
+model VideoBrandProfile {
+  workspaceId          String           @id
+  workspace            Workspace        @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  enabled              Boolean          @default(false)
+  /// Hosts discovery may read, and the only hosts a source URL may be on.
+  sourceHosts          String[]
+  sourcePathPrefixes   String[]         @default(["/blog/", "/graphics/"])
+  sitemapUrls          String[]
+  elevenVoiceId        String?
+  elevenModelId        String?
+  voiceSettings        Json?
+  /// The PERSON. A look outside this group is refused at render, so a wrong
+  /// look id fails instead of putting someone else's face on the brand.
+  heygenAvatarGroupId  String?
+  /// The look within that group.
+  heygenAvatarId       String?
+  /// e.g. avatar_v. Never substituted implicitly.
+  heygenEngine         String?
+  /// An explicit fallback engine, or null to fail closed.
+  heygenFallbackEngine String?
+  /// Whose likeness this is, recorded by name by a person — never inferred
+  /// from the provider's own label, which can be wrong.
+  likenessOf           String?
+  likenessConfirmedBy  String?
+  likenessConfirmedAt  DateTime?
+  /// Colours, font and logo object keys, lower-third style.
+  theme                Json             @default("{}")
+  ctaText              String?
+  /// Defaults to the brand's homepage.
+  ctaUrl               String?
+  targetDurationSec    Int              @default(480)
+  maxAvatarSeconds     Int              @default(30)
+  shortsPerVideo       Int              @default(2)
+  perVideoCapUsd       Decimal          @default(20) @db.Decimal(10, 2)
+  monthlyCapUsd        Decimal          @default(400) @db.Decimal(10, 2)
+  autoApproveScript    Boolean          @default(false)
+  autoApproveFinal     Boolean          @default(false)
+  platformsEnabled     SocialPlatform[]
+  youtubeChannelId     String?
+  youtubePlaylistId    String?
+  createdAt            DateTime         @default(now())
+  updatedAt            DateTime         @updatedAt
+}
+
+/// A workspace API token, for driving the app from the CLI or another service.
+/// Only the sha256 is stored; the token is shown once at creation.
+model ApiToken {
+  id          String    @id @default(cuid())
+  workspaceId String
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  name        String
+  /// The first characters, so a person can tell tokens apart in a list.
+  prefix      String
+  hash        String    @unique
+  scopes      String[]
+  createdBy   String
+  lastUsedAt  DateTime?
+  revokedAt   DateTime?
+  expiresAt   DateTime?
+  createdAt   DateTime  @default(now())
+
   @@index([workspaceId])
 }
 
@@ -946,24 +1211,33 @@ model WalkthroughRoute {
   @@unique([workspaceId, routeKey, version])
 }
 
-/// Where a video went, and what it said there.
+/// Where a video (the master, or one short) went, and what it said there.
 model PublishTarget {
-  id             String           @id @default(cuid())
+  id             String         @id @default(cuid())
   workspaceId    String
   videoProjectId String
-  videoProject   VideoProject     @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  videoProject   VideoProject   @relation(fields: [videoProjectId], references: [id], onDelete: Cascade)
+  /// Null for the master.
+  videoShortId   String?
+  videoShort     VideoShort?    @relation(fields: [videoShortId], references: [id], onDelete: Cascade)
   platform       SocialPlatform
   /// Per-channel copy: title and description for YouTube, post text elsewhere.
   copy           Json
-  status         SocialPostStatus @default(DRAFT)
-  /// The video id on the platform once it is live.
+  status         PublishStatus  @default(PENDING)
+  blockedReason  String?
+  /// The id on the platform once it is live. Set ⇒ this target is never
+  /// published again, whatever retries.
   platformPostId String?
+  platformUrl    String?
   publishedAt    DateTime?
   errorMessage   String?
-  createdAt      DateTime         @default(now())
-  updatedAt      DateTime         @updatedAt
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
 
-  @@unique([videoProjectId, platform])
+  /// Uniqueness is two PARTIAL unique indexes in the migration SQL — one for
+  /// the master (videoShortId IS NULL), one per short — because Postgres treats
+  /// NULLs as distinct and a plain unique would let the master be targeted twice.
+  @@index([videoProjectId, platform])
   @@index([workspaceId, status])
 }
 
