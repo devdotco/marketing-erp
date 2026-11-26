@@ -1,0 +1,22 @@
+{
+  "name": "video-render",
+  "private": true,
+  "type": "module",
+  "description": "Render worker for the video pipeline: narration, avatar, B-roll, Remotion compositions. Separate from the app because it needs Chromium and media tooling the app image does not carry.",
+  "scripts": {
+    "studio": "remotion studio remotion/index.ts",
+    "test-run": "node src/local-run.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.543",
+    "@remotion/cli": "4.0.543",
+    "@remotion/renderer": "4.0.543",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}

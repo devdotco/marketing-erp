@@ -1,0 +1,1155 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "source": {
+    "url": "https://erp.io/",
+    "title": "erp.io - AI ERP Software for the Agentic Enterprise",
+    "hash": "erpio-home-2026-11-26"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "erp.io: AI ERP software that runs the work, not just the books"
+    },
+    {
+      "id": "c2",
+      "url": "https://erp.io/pricing",
+      "title": "erp.io pricing: priced by people and modules"
+    }
+  ],
+  "titleOptions": [
+    "What Is ERP.io? AI ERP That Proves Every Number Ties",
+    "ERP.io in Six Minutes: Agents, Controls, and Pricing",
+    "Why Most ERP Projects Miss, and How ERP.io Works Instead"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "citationIds": [],
+      "text": "Most ERP projects don't fail because the software is bad. They fail because a business runs on a dozen tools that never agree with each other, and the ledger ends up being the last place anyone trusts. I'm Nate Nead. In the next few minutes, I'll show you how ERP.io fixes that, and what it costs."
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "Here's the pattern we see over and over. Accounting lives in one system. Sales lives in a CRM. Projects live in a third tool, and payroll, banking, and commerce each have their own. Every month, someone exports all of it into a spreadsheet to find out how the business actually did. By ERP.io's own count, seventy percent of ERP implementations miss their original business case. Usually, it isn't the software. It's everything around it."
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "ERP.io takes a different starting point. Instead of asking you to rip out what you run today, it connects to the systems you already have: QuickBooks, NetSuite, Sage Intacct, Acumatica, Dynamics, Odoo, Xero, even spreadsheets. It reads them into one business graph, puts AI agents to work inside that graph, and proves that every number ties before you ever consider replacing anything."
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "Take a single vendor bill. It lands in an inbox. The Accounts Payable agent reads it, identifies the vendor, codes the expense, and matches it to the purchase order. Then it checks the bill against your policy, before anyone is asked to click. If the bill is inside the rules your controller wrote, it's approved and posted as a balanced journal entry. Inbox to ledger in under a minute, and every step is on the record."
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "In ERP.io, AI proposes, and the ledger is not negotiable. Agents read, reason, and recommend, but they never write to the general ledger directly. Every action passes through a deterministic policy engine first. Anything that engine rejects lands in a human queue, not in your books. And every action is recorded: which agent, which model, which source records, which policy, who approved it, and when."
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "You decide how much each agent is allowed to do, using five authority levels. Level zero is read only: it answers questions from your data. Level one drafts an action for a person to commit. Level two executes automatically, but only inside rules your controller wrote. Level three holds the action at a gate until a named approver signs. And level four is restricted to specific human roles. It's the same model a controller already uses for people, set per agent, per workflow, and per dollar threshold."
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "How do you trust a new system with your books? You don't have to take it on faith. From day one, ERP.io keeps a shadow ledger: a parallel double-entry ledger built from your own source data. Every morning, it reconciles against the books you already keep, per account and per period. ERP.io reports that its shadow ledger has tied to the penny for one hundred eighty-four consecutive days. When you eventually switch, it isn't a migration. You just turn off the write-back."
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "citationIds": [
+        "c1",
+        "c2"
+      ],
+      "text": "Underneath all of this is one business graph: your accounting system, bank, payments, payroll, CRM, and commerce stack, in a single model. On top of that graph sit twelve modules: CRM, Accounting, CFO, Projects, Chat, Client Portal, Marketing, Phony for outbound calling, Sign, PLM, Legal, and Canvas. Each one is a real application with its own data, screens, and agents, sharing one login and one graph with the rest."
+    },
+    {
+      "id": "n09",
+      "role": "apply",
+      "citationIds": [
+        "c2"
+      ],
+      "text": "What does ERP.io actually cost? It's priced on two numbers only: how many people sign in, and how many modules you turn on. Nothing inside a module is held back for a higher tier. Starter is twenty dollars per user per month, with any two modules. Growth is ninety-nine dollars a month, with ten users and five modules. Scale is three hundred ninety-nine dollars a month, with fifty users and ten modules. Enterprise covers unlimited users and every module, priced by quote."
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "citationIds": [
+        "c2"
+      ],
+      "text": "Picking a plan is simple. Under five people and two modules, Starter is the cheaper option. At five or more people, or a third module, Growth costs less than Starter would, and it's where most companies end up. Scale is about needing white labelling, single sign-on, or more than one workspace. And Enterprise is built for portfolios and resellers."
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "citationIds": [
+        "c1"
+      ],
+      "text": "And you don't have to do any of this alone. Most of ERP.io's work starts on someone else's ERP. The team implements NetSuite, Sage Intacct, Acumatica, Dynamics, Odoo, and QuickBooks on a fixed scope, rescues stalled implementations, integrates your stack, and builds custom modules for the things your current system can't do."
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "citationIds": [
+        "c2"
+      ],
+      "text": "Every plan starts with thirty days free, and no card. If you're tired of reconciling a dozen tools at the end of every month, start a trial or book a demo at ERP.io. The link is in the description."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.28,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant working on spreadsheet in office",
+          "woman tired working late at computer office",
+          "person working spreadsheet laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.28,
+      "to": 0.58,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "One business, six systems, one spreadsheet",
+        "nodes": [
+          "Month-end spreadsheet",
+          "Accounting",
+          "CRM",
+          "Projects",
+          "Payroll",
+          "Banking",
+          "Commerce"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.58,
+      "to": 0.72,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting reviewing financial reports",
+          "business people looking at charts on laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of ERP implementations miss their original business case",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Miss the business case",
+            "value": 70,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io"
+      }
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.35,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics dashboard on laptop screen",
+          "finance dashboard computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.35,
+      "to": 0.75,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Start with what you already run",
+        "nodes": [
+          "Your current systems",
+          "One business graph",
+          "AI agents at work",
+          "Every number proven"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "confident businesswoman working on laptop office",
+          "accountant smiling at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "paper invoice on desk close up",
+          "checking email on laptop close up"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 0.62,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One bill, inbox to ledger",
+        "nodes": [
+          "Bill arrives",
+          "Read & coded",
+          "Matched to PO",
+          "Policy check",
+          "Approved",
+          "Posted, balanced"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing documents with calculator",
+          "woman reviewing paperwork office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "abstract data network technology",
+          "digital data flowing technology background"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 0.65,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI proposes. The ledger is not negotiable.",
+        "nodes": [
+          "Agent proposes",
+          "Policy engine",
+          "General ledger"
+        ],
+        "edges": [
+          {
+            "from": "Policy engine",
+            "to": "Human queue",
+            "label": "rejected"
+          }
+        ],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.65,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Every action is recorded",
+        "nodes": [
+          "Which agent",
+          "Which model",
+          "Source records",
+          "Policy applied",
+          "Approver",
+          "Timestamp"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "manager signing document office",
+          "businessman signing contract close up"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.54,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Five authority levels",
+        "nodes": [
+          "0 · Read",
+          "1 · Draft",
+          "2 · Execute within policy",
+          "3 · Approval required",
+          "4 · Restricted"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.54,
+      "to": 0.76,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team meeting conference room",
+          "colleagues discussing in modern office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.76,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The same model a controller already uses for people.",
+        "attribution": "Set per agent, per workflow, per dollar threshold"
+      }
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.27,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant using calculator ledger",
+          "bookkeeping desk calculator notebook"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.27,
+      "to": 0.6,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two ledgers, one answer",
+        "nodes": [
+          "Your books, as filed — Trial balance 0.00",
+          "ERP.io shadow ledger — Trial balance 0.00"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 0.85,
+      "caption": "",
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "consecutive days the shadow ledger tied, to the penny",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Days tied",
+            "value": 184,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io"
+      }
+    },
+    {
+      "id": "s22",
+      "segmentId": "n07",
+      "from": 0.85,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sunrise city office window morning",
+          "morning light modern office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.28,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room blue lights"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.28,
+      "to": 0.58,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "One business graph",
+        "nodes": [
+          "Business graph",
+          "Accounting",
+          "Bank",
+          "Payments",
+          "Payroll",
+          "CRM",
+          "Commerce"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s25",
+      "segmentId": "n08",
+      "from": 0.58,
+      "to": 0.9,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Twelve modules",
+        "nodes": [
+          "CRM",
+          "Accounting",
+          "CFO",
+          "Projects",
+          "Chat",
+          "Client Portal",
+          "Marketing",
+          "Phony",
+          "Sign",
+          "PLM",
+          "Legal",
+          "Canvas"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s26",
+      "segmentId": "n08",
+      "from": 0.9,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team collaborating laptops modern office",
+          "startup team working together"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business owner working on laptop in shop",
+          "entrepreneur working at home office laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.52,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Priced by people and modules",
+        "nodes": [
+          "Starter — $20 / user / month — Any 2 modules",
+          "Growth — $99 / month — 10 users · 5 modules",
+          "Scale — $399 / month — 50 users · 10 modules",
+          "Enterprise — By quote — Unlimited users · every module"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/pricing"
+      }
+    },
+    {
+      "id": "s29",
+      "segmentId": "n09",
+      "from": 0.52,
+      "to": 0.8,
+      "caption": "",
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Modules included",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Starter",
+            "value": 2,
+            "citationId": "c2"
+          },
+          {
+            "label": "Growth",
+            "value": 5,
+            "citationId": "c2"
+          },
+          {
+            "label": "Scale",
+            "value": 10,
+            "citationId": "c2"
+          },
+          {
+            "label": "Enterprise",
+            "value": 12,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/pricing"
+      }
+    },
+    {
+      "id": "s30",
+      "segmentId": "n09",
+      "from": 0.8,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team celebrating success office",
+          "happy team high five office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Which plan fits",
+        "nodes": [
+          "Under 5 people, 2 modules → Starter",
+          "5+ people or a 3rd module → Growth",
+          "White label, SSO, workspaces → Scale",
+          "Portfolios and resellers → Enterprise"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s32",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 0.75,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting whiteboard planning",
+          "team planning strategy whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s33",
+      "segmentId": "n10",
+      "from": 0.75,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake office",
+          "partners shaking hands meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "consultant working with client laptop",
+          "IT professional explaining to client office"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "We do the work, too",
+        "nodes": [
+          "Implement",
+          "Rescue",
+          "Integrate",
+          "Custom modules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.5,
+      "caption": "",
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:erp-boardroom-hero"
+        ],
+        "text": "",
+        "attribution": ""
+      }
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0.5,
+      "to": 1,
+      "caption": "",
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Start a 30-day free trial at erp.io",
+        "attribution": "No card required"
+      }
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "AI proposes. The ledger is not negotiable.",
+      "copy": {
+        "youtubeTitle": "AI Should Never Write Your Ledger Directly",
+        "youtubeDescription": "How ERP.io keeps AI agents out of the general ledger: every action passes a policy engine first. Full intro: erp.io",
+        "instagramCaption": "AI can read, reason and recommend. It should never post to your books on its own. Here's how ERP.io keeps a policy engine between every agent and the ledger. Link in bio.",
+        "tiktokCaption": "Should AI be allowed to post to your general ledger? Here's how ERP.io handles it.",
+        "facebookCaption": "Every action an ERP.io agent takes passes a deterministic policy engine before it reaches the ledger, and anything rejected goes to a person. See how it works at erp.io.",
+        "hashtags": [
+          "#AccountingAI",
+          "#ERP",
+          "#FinanceOps"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "How do you trust a new system with your books?",
+      "copy": {
+        "youtubeTitle": "The Shadow Ledger: Prove a New ERP Before You Switch",
+        "youtubeDescription": "ERP.io keeps a parallel ledger from your own data and reconciles it every morning. Full intro: erp.io",
+        "instagramCaption": "Switching ERPs shouldn't be a leap of faith. ERP.io reconciles a shadow ledger against your books every morning, per account, per period. Link in bio.",
+        "tiktokCaption": "Don't trust a new ERP on faith. Make it prove itself every morning.",
+        "facebookCaption": "Before you switch systems, ERP.io proves it: a parallel ledger reconciled to your books every morning. Learn more at erp.io.",
+        "hashtags": [
+          "#Accounting",
+          "#ERP",
+          "#CFO"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "What does ERP.io actually cost?",
+      "copy": {
+        "youtubeTitle": "ERP.io Pricing in 40 Seconds",
+        "youtubeDescription": "Priced by people and modules, nothing gated inside a module. Plans: erp.io/pricing",
+        "instagramCaption": "ERP pricing usually means a sales call. ERP.io publishes it: priced by people and modules, nothing held back inside a module. Link in bio.",
+        "tiktokCaption": "ERP pricing without the sales call.",
+        "facebookCaption": "ERP.io's plans, start to finish: Starter, Growth, Scale and Enterprise, priced by people and modules. Every plan starts with 30 days free at erp.io/pricing.",
+        "hashtags": [
+          "#ERP",
+          "#SmallBusiness",
+          "#SaaSPricing"
+        ]
+      }
+    }
+  ],
+  "youtube": {
+    "description": "A six-minute introduction to ERP.io: how it connects to the systems you already run, how its AI agents work inside a policy engine that never lets them write the ledger directly, how the shadow ledger proves every number ties, and what each plan costs.\n\nPricing: https://erp.io/pricing\nStart a 30-day free trial: https://erp.io/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP",
+      "AI ERP",
+      "accounting software",
+      "ERP pricing",
+      "NetSuite alternative",
+      "QuickBooks"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n02",
+        "label": "The patchwork problem"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What ERP.io is"
+      },
+      {
+        "segmentId": "n04",
+        "label": "One bill, inbox to ledger"
+      },
+      {
+        "segmentId": "n05",
+        "label": "AI proposes, the ledger decides"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Five authority levels"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The shadow ledger"
+      },
+      {
+        "segmentId": "n08",
+        "label": "One graph, twelve modules"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Plans and pricing"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Implementation help"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Start a trial"
+      }
+    ]
+  },
+  "thumbnailText": "AI ERP that proves every number",
+  "cta": {
+    "text": "Start a 30-day free trial",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true
+}
