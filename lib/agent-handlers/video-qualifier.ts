@@ -5,7 +5,9 @@ import { textFrom, jsonFrom } from "@/lib/ai/extract";
 import { num, resolveInputs, str } from "@/lib/agents/inputs";
 import { resolveAnthropic } from "@/lib/ai/client";
 import { AgentInputError } from "@/lib/ai/errors";
-import { fetchArticle } from "@/lib/video/source";
+import { fetchArticle, hashText } from "@/lib/video/source";
+import { IN_PRODUCTION } from "@/lib/video/state";
+import { upsertProjectByUrl } from "@/lib/video/transition";
 
 /**
  * Should this article become a video at all?
@@ -134,19 +136,22 @@ ${article.text.slice(0, 12000)}`;
   }
 
   // Upsert rather than create: a re-fired CMS webhook must re-use the project,
-  // not make a second video of the same article.
-  await prisma.videoProject.upsert({
+  // not make a second video of the same article. A project already in
+  // production is left exactly as it is — re-grading an article must never
+  // drag a rendered or published video back to the start.
+  const existing = await prisma.videoProject.findUnique({
     where: { workspaceId_sourceUrl: { workspaceId, sourceUrl } },
-    create: {
-      workspaceId,
-      sourceUrl,
-      sourceTitle: article.title,
-      status: "QUALIFIED",
-      format,
-      grade,
-      runId: run.id,
-    },
-    update: { sourceTitle: article.title, status: "QUALIFIED", format, grade, skipReason: null, runId: run.id },
+    select: { status: true },
+  });
+  if (existing && IN_PRODUCTION.has(existing.status)) {
+    return { output: { ...output, promoted: false, note: `Already in production (${existing.status}); left unchanged.` }, costUsd };
+  }
+  await upsertProjectByUrl({
+    workspaceId,
+    sourceUrl,
+    to: "QUALIFIED",
+    create: { sourceTitle: article.title, sourceHash: hashText(article.text), format, grade, runId: run.id },
+    update: { sourceTitle: article.title, sourceHash: hashText(article.text), format, grade, skipReason: null, runId: run.id },
   });
 
   return { output, costUsd };
@@ -162,9 +167,17 @@ async function recordSkip(
   runId: string,
   grade = "skip",
 ): Promise<void> {
-  await prisma.videoProject.upsert({
+  const existing = await prisma.videoProject.findUnique({
     where: { workspaceId_sourceUrl: { workspaceId, sourceUrl } },
-    create: { workspaceId, sourceUrl, sourceTitle, status: "SKIPPED", grade, skipReason: reason, runId },
-    update: { status: "SKIPPED", grade, skipReason: reason, runId },
+    select: { status: true },
+  });
+  // A skip verdict on an article already in production is reported, not applied.
+  if (existing && IN_PRODUCTION.has(existing.status)) return;
+  await upsertProjectByUrl({
+    workspaceId,
+    sourceUrl,
+    to: "SKIPPED",
+    create: { sourceTitle, grade, skipReason: reason, runId },
+    update: { grade, skipReason: reason, runId },
   });
 }

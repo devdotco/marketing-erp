@@ -9,6 +9,7 @@
  *
  * `extractReadableText` is pure, so the parsing half is tested without network.
  */
+import { createHash } from "node:crypto";
 import { assertPublicUrl } from "@/lib/integrations/public-url";
 
 const MAX_BYTES = 2_000_000;
@@ -97,4 +98,10 @@ export async function fetchArticle(url: string): Promise<FetchedArticle> {
   } finally {
     clearTimeout(timer);
   }
+}
+
+/** sha256 of an article's extracted text, whitespace-normalised so a CMS that
+ *  re-renders the same words with different spacing is not "a changed article". */
+export function hashText(text: string): string {
+  return createHash("sha256").update(text.replace(/\s+/g, " ").trim(), "utf8").digest("hex");
 }
