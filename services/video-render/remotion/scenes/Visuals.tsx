@@ -81,8 +81,10 @@ export const Avatar: React.FC<{ file: string; placed: Placed; label: string; ver
   const { fps } = useVideoConfig();
   // Each clip is rendered from exactly its scene's audio, so it starts at 0.
   const offsetSec = 0;
-  const lt = spring({ frame: frame - 15, fps, config: { damping: 20 } });
-  const ltOut = interpolate(frame, [5.5 * fps, 6.2 * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // Vertical: the lower third waits for a short's hook banner to clear the same band.
+  const delay = vertical ? 4 * fps : 0;
+  const lt = spring({ frame: frame - 15 - delay, fps, config: { damping: 20 } });
+  const ltOut = interpolate(frame - delay, [5.5 * fps, 6.2 * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const [name, org] = label.split("·").map((s) => s.trim());
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>

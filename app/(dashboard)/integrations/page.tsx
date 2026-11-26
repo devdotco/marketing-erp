@@ -249,6 +249,7 @@ function serverConfigured(provider: string, kind: string | undefined): boolean {
   }
   if (kind === "microsoft") return Boolean(env.MICROSOFT_CLIENT_ID && env.MICROSOFT_CLIENT_SECRET);
   if (kind === "meta") return Boolean(env.META_APP_ID && env.META_APP_SECRET);
+  if (kind === "tiktok") return Boolean(env.TIKTOK_CLIENT_KEY && env.TIKTOK_CLIENT_SECRET);
   return true;
 }
 

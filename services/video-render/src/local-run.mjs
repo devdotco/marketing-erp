@@ -372,10 +372,10 @@ async function stills() {
     await renderStill({ composition: master, serveUrl, inputProps: props, frame, output: path.join(WORK, "stills", `${id}.jpeg`), imageFormat: "jpeg", jpegQuality: 70, licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
     log(`still ${id} @ frame ${frame}`);
   }
-  const sh = manifest.shorts[0];
+  const sh = manifest.shorts.find((s) => s.id === flag("shorts", "")) ?? manifest.shorts[0];
   for (const platform of ["tiktok"]) {
     const comp = await selectComposition({ serveUrl, id: "Short", inputProps: { ...props, shortId: sh.id, platform } });
-    for (const f of [45, Math.round(comp.durationInFrames * 0.6), comp.durationInFrames - 20]) {
+    for (const f of [45, 150, Math.round(comp.durationInFrames * 0.6), comp.durationInFrames - 20]) {
       await renderStill({ composition: comp, serveUrl, inputProps: { ...props, shortId: sh.id, platform }, frame: f, output: path.join(WORK, "stills", `${sh.id}-${platform}-${f}.jpeg`), imageFormat: "jpeg", jpegQuality: 70, licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
       log(`still ${sh.id} ${platform} @ ${f}`);
     }

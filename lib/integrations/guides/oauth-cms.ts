@@ -413,6 +413,94 @@ export const OAUTH_CMS_SETUP_GUIDES: Partial<Record<string, SetupGuide>> = {
     ],
   },
 
+  YOUTUBE: {
+    provider: "YOUTUBE",
+    summary:
+      "Connects a YouTube channel so the video agent can upload approved videos and Shorts to it as Private drafts. Nothing goes public until you change it in YouTube Studio.",
+    timeMinutes: 4,
+    youWillNeed: [
+      "The Google login that owns the channel, or is a Manager on its Brand Account",
+      "A channel that has verified its phone number (YouTube requires it for videos longer than 15 minutes)",
+    ],
+    steps: [
+      {
+        title: "Check which login owns the channel",
+        body: "Open [YouTube Studio](https://studio.youtube.com), click your avatar, and choose **Switch account**. The channel you want must be listed under the Google login you're about to use.",
+      },
+      {
+        title: "Click Continue with Google",
+        body: "On this page, click **Continue with Google** and sign in with that login. If it owns several channels, Google asks which one — pick the brand's channel.",
+      },
+      {
+        title: "Allow both permissions",
+        body: "Google asks to **manage your YouTube videos** (uploading) and **view your YouTube account** (so this app can show which channel it connected). Leave both ticked.",
+      },
+      {
+        title: "Confirm the channel",
+        body: "Back here, the connected channel's name is shown. If it's the wrong one, disconnect and connect again, choosing the other channel on Google's screen.",
+      },
+    ],
+    verify: [
+      "The Integrations page shows YouTube as connected, labelled with the channel's name",
+      "After a video is approved, it appears in YouTube Studio → Content as Private",
+    ],
+    troubleshooting: [
+      {
+        symptom: "The upload fails with \"The request cannot be completed because you have exceeded your quota\"",
+        fix: "Each upload costs 1,600 of the Google Cloud project's 10,000 daily YouTube API units, so about six uploads a day. Wait until midnight Pacific, or ask the administrator of this app to request a quota increase.",
+      },
+      {
+        symptom: "Videos upload but are locked Private and can't be made public",
+        fix: "Google locks uploads from unverified API projects to Private. The administrator of this app must complete YouTube's API audit for the Google Cloud project.",
+      },
+    ],
+    privacy:
+      "Uploads videos to the channel (youtube.upload) and reads the channel's name (youtube.readonly). It cannot delete videos, read comments or change channel settings. Revoke at myaccount.google.com → Security → Third-party connections, or click Disconnect on the Integrations page, which also revokes the grant at Google.",
+    docs: [
+      { label: "YouTube Studio", url: "https://studio.youtube.com" },
+      { label: "Upload videos via the YouTube Data API", url: "https://developers.google.com/youtube/v3/guides/uploading_a_video" },
+    ],
+  },
+
+  TIKTOK: {
+    provider: "TIKTOK",
+    summary:
+      "Connects a TikTok account so the video agent can send approved short videos to its TikTok inbox as drafts. You add the final touches and post from the TikTok app.",
+    timeMinutes: 3,
+    youWillNeed: ["The TikTok login the brand posts from, on a phone with the TikTok app"],
+    steps: [
+      {
+        title: "Click Continue with TikTok",
+        body: "On this page, click **Continue with TikTok** and sign in with the brand's account (not a personal one).",
+      },
+      {
+        title: "Allow the permissions",
+        body: "TikTok asks to **read your profile info** and **upload content to TikTok** as drafts. Allow both — without upload, nothing can be sent.",
+      },
+      {
+        title: "Finish drafts in the app",
+        body: "When a video is approved, TikTok sends a notification. Open it, paste the caption shown on the video's page in this app, and post.",
+      },
+    ],
+    verify: [
+      "The Integrations page shows TikTok as connected, labelled with the account's display name",
+      "After a short is approved, a TikTok notification says a video is ready to edit",
+    ],
+    troubleshooting: [
+      {
+        symptom: "The draft fails with \"spam_risk_too_many_pending_share\"",
+        fix: "TikTok allows only five unfinished inbox drafts in 24 hours. Post or delete the waiting drafts in the app, then retry from the video's page.",
+      },
+      {
+        symptom: "TikTok says the app is not authorised for this account",
+        fix: "While this app's TikTok integration is in sandbox, only accounts added as target users on developers.tiktok.com can connect. Ask the administrator of this app to add the account.",
+      },
+    ],
+    privacy:
+      "Reads the account's display name (user.info.basic) and uploads videos to its inbox as drafts (video.upload). It cannot post publicly, read messages or see analytics. Revoke in the TikTok app under Settings → Security → Manage app permissions, or click Disconnect on the Integrations page.",
+    docs: [{ label: "TikTok Content Posting API", url: "https://developers.tiktok.com/doc/content-posting-api-get-started" }],
+  },
+
   META: {
     provider: "META",
     summary:

@@ -278,6 +278,8 @@ enum IntegrationProvider {
   ELEVENLABS
   HEYGEN
   PEXELS
+  /// Inbox drafts for the video agent (lib/integrations/tiktok.ts).
+  TIKTOK
   GOOGLE_IMAGES
   /// Google's Gemini API text-to-speech — the Podcast agent's alternative
   /// voice provider to Cartesia. AI Studio API key. See lib/voice/google-tts.ts.
@@ -903,6 +905,9 @@ enum VideoStage {
 enum PublishStatus {
   PENDING
   UPLOADING
+  /// Uploaded as a draft (YouTube private, Facebook Reel draft, TikTok inbox):
+  /// it exists on the platform and a person makes it public there.
+  DRAFTED
   /// The provider returned a post id. Never re-published after this.
   PUBLISHED
   /// The platform cannot be posted to automatically yet (app review, audit):
@@ -1221,6 +1226,9 @@ model PublishTarget {
   videoShortId   String?
   videoShort     VideoShort?    @relation(fields: [videoShortId], references: [id], onDelete: Cascade)
   platform       SocialPlatform
+  /// The file this target uploads. Shorts are rendered once per platform
+  /// (safe zones differ), so it lives here, not on the short.
+  objectKey      String?
   /// Per-channel copy: title and description for YouTube, post text elsewhere.
   copy           Json
   status         PublishStatus  @default(PENDING)

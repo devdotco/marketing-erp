@@ -86,6 +86,23 @@ export const GOOGLE_RESOURCES: Partial<Record<string, GoogleResource>> = {
     apply: (creds, value) => ({ ...creds, property_id: value }),
   },
 
+  YOUTUBE: {
+    // The upload goes to whichever channel the grant was made for (Google asks
+    // when a login owns several), so this is a confirmation, not a free choice:
+    // the token can only ever list that one channel.
+    noun: "YouTube channel",
+    async list(accessToken) {
+      const res = await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", {
+        headers: { Authorization: `Bearer ${accessToken}` },
+      });
+      if (!res.ok) throw new Error(`YouTube Data API ${res.status}: ${(await res.text()).slice(0, 300)}`);
+      const data = (await res.json()) as { items?: Array<{ id: string; snippet?: { title?: string; customUrl?: string } }> };
+      return (data.items ?? []).map((c) => ({ value: c.id, label: c.snippet?.title || c.id, detail: c.snippet?.customUrl }));
+    },
+    selected: (creds) => (typeof creds.channel_id === "string" ? creds.channel_id : null),
+    apply: (creds, value) => ({ ...creds, channel_id: value }),
+  },
+
   GOOGLE_BUSINESS_PROFILE: {
     noun: "Business location",
     async list(accessToken) {

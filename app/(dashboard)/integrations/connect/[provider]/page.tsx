@@ -66,6 +66,10 @@ export default function ConnectProviderPage() {
             <Suspense fallback={null}>
               <MicrosoftConnect provider={provider} name={entry.name} />
             </Suspense>
+          ) : entry.method.kind === "tiktok" ? (
+            <Suspense fallback={null}>
+              <TiktokConnect provider={provider} name={entry.name} />
+            </Suspense>
           ) : (
             <Suspense fallback={null}>
               <MetaConnect provider={provider} name={entry.name} />
@@ -344,6 +348,42 @@ function MicrosoftConnect({ provider, name }: { provider: string; name: string }
           {/* A plain anchor: this is a full-page hop to Microsoft, not a client route. */}
           <a href={startHref} className="btn btn-primary">
             Continue with Microsoft
+          </a>
+          <Link href="/integrations" className="btn btn-ghost">
+            Cancel
+          </Link>
+        </div>
+      </div>
+    </>
+  );
+}
+
+function TiktokConnect({ provider, name }: { provider: string; name: string }) {
+  const justConnected = useSearchParams()?.get("connected") === "1";
+  const startHref = withBase(`/api/integrations/tiktok/start?provider=${provider.toLowerCase()}`);
+
+  if (justConnected) {
+    return (
+      <div style={panel}>
+        <p style={{ fontSize: 13, margin: 0 }}>Connected to {name}. Video drafts will arrive in that account&apos;s TikTok inbox.</p>
+        <Link href="/integrations" className="btn btn-secondary" style={{ alignSelf: "flex-start" }}>
+          Done
+        </Link>
+      </div>
+    );
+  }
+
+  return (
+    <>
+      <p style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 28 }}>
+        Sign in with the TikTok account the brand posts from. Approved videos are sent to its inbox as drafts; you
+        finish and post them in the TikTok app.
+      </p>
+      <div style={panel}>
+        <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
+          {/* A plain anchor: this is a full-page hop to TikTok, not a client route. */}
+          <a href={startHref} className="btn btn-primary">
+            Continue with TikTok
           </a>
           <Link href="/integrations" className="btn btn-ghost">
             Cancel

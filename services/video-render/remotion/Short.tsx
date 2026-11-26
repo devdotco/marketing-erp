@@ -21,13 +21,20 @@ export const SAFE: Record<Platform, { top: number; bottom: number; side: number;
 
 export const END_CARD_SEC = 2.5;
 
-const Hook: React.FC<{ text: string; top: number }> = ({ text, top }) => {
+/**
+ * In a 9:16 crop of the avatar, the face sits in roughly the top 15–55% of the
+ * frame. No text may cover it: while an avatar scene is on screen, overlays move
+ * to the lower band, under the chin and above the captions.
+ */
+const HOOK_SEC = 3.8;
+
+const Hook: React.FC<{ text: string; top?: number; bottom?: number }> = ({ text, top, bottom }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame, fps, config: { damping: 16 } });
-  const out = interpolate(frame, [3.2 * fps, 3.8 * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const out = interpolate(frame, [(HOOK_SEC - 0.6) * fps, HOOK_SEC * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <div style={{ position: "absolute", top, left: 60, right: 60, display: "flex", justifyContent: "center", opacity: s * out, transform: `translateY(${(1 - s) * -30}px)` }}>
+    <div style={{ position: "absolute", top, bottom, left: 60, right: 60, display: "flex", justifyContent: "center", opacity: s * out, transform: `translateY(${(1 - s) * -30}px)` }}>
       <div style={{ background: theme.blue, color: "#fff", fontFamily: theme.font, fontSize: 62, fontWeight: 850, letterSpacing: "-0.02em", lineHeight: 1.1, padding: "26px 34px", borderRadius: 24, textAlign: "center", boxShadow: "0 18px 50px rgba(15,79,224,.35)" }}>{text}</div>
     </div>
   );
@@ -65,7 +72,11 @@ export const Short: React.FC<Props> = (props) => {
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <SceneTrack placed={placed} props={props} vertical />
       <BrandBug placed={placed} vertical top={safe.top - 90} left={safe.side} />
-      <Hook text={short.hook} top={safe.top + 40} />
+      {placed.some((p) => p.scene.visual.type === "avatar" && p.from < HOOK_SEC * FPS) ? (
+        <Hook text={short.hook} bottom={safe.bottom + 190} />
+      ) : (
+        <Hook text={short.hook} top={safe.top + 40} />
+      )}
       <Captions words={words} offsetMs={offsetMs} bottom={safe.bottom} side={safe.side} size={52} maxWords={5} />
       <Sequence from={msToFrames(speechMs)} durationInFrames={Math.round(END_CARD_SEC * FPS)}>
         <EndCard line={safe.endLine} url={props.manifest.cta.url} />

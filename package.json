@@ -23,7 +23,7 @@
     "test:readiness": "esbuild test/readiness.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/readiness.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/readiness.test.mjs",
     "test:brigham": "esbuild test/brigham-assertion.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/brigham-assertion.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/brigham-assertion.test.mjs",
     "test:errors": "esbuild test/errors.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/errors.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/errors.test.mjs",
-    "test:video": "for t in video video-state video-manifest; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done"
+    "test:video": "for t in video video-state video-manifest video-publish; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.123.0",

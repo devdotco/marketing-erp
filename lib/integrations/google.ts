@@ -54,6 +54,8 @@ export type GoogleCredentials = {
   account_id?: string;
   /** Google Business Profile only: the chosen location, digits only — no `locations/` prefix. */
   location_id?: string;
+  /** YouTube only: the channel the grant uploads to (`UC…`). */
+  channel_id?: string;
 };
 
 export function googleRedirectUri(): string {

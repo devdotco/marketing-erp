@@ -1,0 +1,161 @@
+/**
+ * The platform draft adapters and the R2 presigner. No network: every adapter
+ * runs against a scripted fake fetch that records what it was sent. Run with
+ * `npm run test:video`.
+ */
+import { presignUrl } from "@/lib/video/storage";
+import { draftYoutube } from "@/lib/video/publish/youtube";
+import { draftFacebookReel, draftInstagram, publishInstagram } from "@/lib/video/publish/meta";
+import { draftTiktok, tiktokChunks } from "@/lib/video/publish/tiktok";
+import { captionWithTags, PublishError, type StoredFile, type TargetCopy } from "@/lib/video/publish/types";
+
+let failures = 0;
+const check = (name: string, cond: boolean, got?: unknown) => {
+  console.log(`${cond ? "PASS" : "FAIL"}  ${name}${cond ? "" : `  got: ${JSON.stringify(got)}`}`);
+  if (!cond) failures += 1;
+};
+
+type Call = { url: string; method: string; headers: Record<string, string>; body: unknown };
+function fakeFetch(responses: Array<(c: Call) => Response>) {
+  const calls: Call[] = [];
+  let i = 0;
+  const impl = (async (input: string | URL | Request, init?: RequestInit) => {
+    const c: Call = {
+      url: String(input),
+      method: init?.method ?? "GET",
+      headers: Object.fromEntries(new Headers(init?.headers).entries()),
+      body: init?.body,
+    };
+    calls.push(c);
+    const r = responses[Math.min(i++, responses.length - 1)];
+    return r(c);
+  }) as typeof fetch;
+  return { impl, calls };
+}
+const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
+  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", ...headers } });
+
+function memFile(size: number, publicUrl: string | null = "https://r2.example/v.mp4?sig=1"): StoredFile {
+  return { key: "k/v.mp4", size, publicUrl, read: async (s, e) => new Uint8Array(new ArrayBuffer(e - s)) };
+}
+const copy: TargetCopy = { title: "Run your books on one ledger", text: "ERP.io keeps a shadow ledger from day one.", hashtags: ["erp", "#accounting"] };
+const noSleep = async () => {};
+
+async function main() {
+  // ── SigV4 presign: AWS's published example (s3 "Authenticating Requests: Using Query Parameters") ──
+  const url = presignUrl({
+    method: "GET",
+    host: "examplebucket.s3.amazonaws.com",
+    path: "/test.txt",
+    region: "us-east-1",
+    accessKeyId: "AKIAIOSFODNN7EXAMPLE",
+    secretAccessKey: "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+    expiresSec: 86400,
+    now: new Date("2013-05-24T00:00:00Z"),
+  });
+  check(
+    "presign matches AWS's documented signature",
+    url.endsWith("X-Amz-Signature=aeeed9bbccd4d02ee5c0109b86d86835f995330da4c265957d157751f604d404"),
+    url,
+  );
+
+  // ── Captions ──
+  check("hashtags appended once, with #", captionWithTags(copy, 2200).endsWith("#erp #accounting"), captionWithTags(copy, 2200));
+  check("a tag already in the text is not repeated", !captionWithTags({ ...copy, text: "Hello #erp" }, 2200).includes("#erp #"), captionWithTags({ ...copy, text: "Hello #erp" }, 2200));
+  check("caption is cut to the platform limit", captionWithTags({ ...copy, text: "x".repeat(3000) }, 2200).length === 2200);
+
+  // ── YouTube: resumable, private, synthetic disclosed, chunked ──
+  {
+    const size = 70 * 1024 * 1024;
+    const f = fakeFetch([
+      () => new Response(null, { status: 200, headers: { location: "https://upload.example/session" } }),
+      () => new Response(null, { status: 308 }),
+      () => new Response(null, { status: 308 }),
+      () => json({ id: "vid123" }),
+    ]);
+    const r = await draftYoutube(memFile(size), copy, "tok", { short: true }, { fetchImpl: f.impl });
+    const meta = JSON.parse(String(f.calls[0].body));
+    check("youtube: uploads Private", meta.status.privacyStatus === "private", meta.status);
+    check("youtube: discloses synthetic media (AI avatar)", meta.status.containsSyntheticMedia === true);
+    check("youtube: a short is titled #Shorts", meta.snippet.title.endsWith("#Shorts"), meta.snippet.title);
+    check("youtube: three 32 MiB-aligned chunks for 70 MiB", f.calls.length === 4 && f.calls[3].headers["content-range"] === `bytes ${64 * 1024 * 1024}-${size - 1}/${size}`, f.calls.map((c) => c.headers["content-range"]));
+    check("youtube: DRAFTED with a Shorts URL", r.status === "DRAFTED" && "platformUrl" in r && r.platformUrl === "https://youtube.com/shorts/vid123", r);
+  }
+  {
+    const f = fakeFetch([() => json({ error: { message: "Invalid Credentials" } }, 401)]);
+    let err: unknown;
+    await draftYoutube(memFile(1000), copy, "bad", { short: false }, { fetchImpl: f.impl }).catch((e) => (err = e));
+    check("youtube: a 401 is a blocked error (reconnect), not a retryable failure", err instanceof PublishError && err.blocked, String(err));
+  }
+
+  // ── Facebook Reel: start → rupload by URL → finish as DRAFT ──
+  {
+    const creds = { page_access_token: "ptok", page_id: "p1", page_name: "ERP.io" };
+    const f = fakeFetch([() => json({ video_id: "fbv1", upload_url: "x" }), () => json({ success: true }), () => json({ success: true })]);
+    const r = await draftFacebookReel(memFile(5000), copy, creds, { fetchImpl: f.impl });
+    const finish = new URLSearchParams(String(f.calls[2].body));
+    check("facebook: rupload is told the presigned file_url", f.calls[1].headers["file_url"] === "https://r2.example/v.mp4?sig=1", f.calls[1].headers);
+    check("facebook: finished as video_state=DRAFT", finish.get("upload_phase") === "finish" && finish.get("video_state") === "DRAFT", Object.fromEntries(finish));
+    check("facebook: DRAFTED", r.status === "DRAFTED");
+    let err: unknown;
+    await draftFacebookReel(memFile(5000, null), copy, creds, { fetchImpl: f.impl }).catch((e) => (err = e));
+    check("facebook: no storage URL is blocked, not attempted", err instanceof PublishError && err.blocked);
+  }
+
+  // ── Instagram: no drafts; publish only on request ──
+  {
+    const creds = { page_access_token: "ptok", page_id: "p1", page_name: "ERP.io", ig_user_id: "ig1", ig_username: "erp.io" };
+    const d = await draftInstagram(creds);
+    check("instagram: drafting reports READY_TO_POST, posts nothing", d.status === "READY_TO_POST");
+    let err: unknown;
+    await draftInstagram({ ...creds, ig_user_id: undefined }).catch((e) => (err = e));
+    check("instagram: no linked IG account is blocked", err instanceof PublishError && err.blocked);
+
+    const f = fakeFetch([
+      () => json({ id: "cont1" }),
+      () => json({ status_code: "IN_PROGRESS" }),
+      () => json({ status_code: "FINISHED" }),
+      () => json({ id: "media9" }),
+      () => json({ permalink: "https://instagram.com/reel/abc" }),
+    ]);
+    const r = await publishInstagram(memFile(5000), copy, creds, { fetchImpl: f.impl, sleep: noSleep });
+    const create = new URLSearchParams(String(f.calls[0].body));
+    check("instagram: container is a REEL from the presigned URL", create.get("media_type") === "REELS" && create.get("video_url") === "https://r2.example/v.mp4?sig=1");
+    check("instagram: waits for FINISHED before publishing", f.calls[3].url.endsWith("/ig1/media_publish"), f.calls.map((c) => c.url));
+    check("instagram: PUBLISHED with permalink", r.status === "PUBLISHED" && "platformUrl" in r && r.platformUrl === "https://instagram.com/reel/abc", r);
+  }
+
+  // ── TikTok: inbox upload, chunk rules ──
+  check("tiktok: under 5 MB is one chunk", JSON.stringify(tiktokChunks(4_000_000)) === JSON.stringify({ chunkSize: 4_000_000, count: 1 }));
+  check("tiktok: 25 MB is two 10 MB chunks, the last absorbing the rest", JSON.stringify(tiktokChunks(25 * 1024 * 1024)) === JSON.stringify({ chunkSize: 10 * 1024 * 1024, count: 2 }));
+  {
+    const size = 25 * 1024 * 1024;
+    const ok = { error: { code: "ok", message: "" } };
+    const f = fakeFetch([
+      () => json({ data: { publish_id: "pub1", upload_url: "https://up.tiktok/1" }, ...ok }),
+      () => new Response(null, { status: 206 }),
+      () => new Response(null, { status: 201 }),
+      () => json({ data: { status: "PROCESSING_UPLOAD" }, ...ok }),
+      () => json({ data: { status: "SEND_TO_USER_INBOX" }, ...ok }),
+    ]);
+    const r = await draftTiktok(memFile(size), copy, "tt", { fetchImpl: f.impl, sleep: noSleep });
+    const init = JSON.parse(String(f.calls[0].body));
+    check("tiktok: inbox endpoint, FILE_UPLOAD", f.calls[0].url.endsWith("/post/publish/inbox/video/init/") && init.source_info.source === "FILE_UPLOAD", init);
+    check("tiktok: last chunk runs to the end of the file", f.calls[2].headers["content-range"] === `bytes ${10 * 1024 * 1024}-${size - 1}/${size}`, f.calls[2].headers);
+    check("tiktok: DRAFTED once in the inbox", r.status === "DRAFTED" && "platformPostId" in r && r.platformPostId === "pub1");
+  }
+  {
+    const f = fakeFetch([() => json({ data: {}, error: { code: "scope_not_authorized", message: "no video.upload" } })]);
+    let err: unknown;
+    await draftTiktok(memFile(1000), copy, "tt", { fetchImpl: f.impl, sleep: noSleep }).catch((e) => (err = e));
+    check("tiktok: a missing scope is blocked (reconnect)", err instanceof PublishError && err.blocked, String(err));
+  }
+
+  if (failures) {
+    console.error(`\n${failures} failure(s)`);
+    process.exit(1);
+  }
+  console.log("\nall video-publish checks passed");
+}
+
+main();

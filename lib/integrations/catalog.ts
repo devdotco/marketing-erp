@@ -27,7 +27,8 @@ export type ConnectMethod =
   | { kind: "key"; fields: CredentialField[] }
   | { kind: "google"; scopes: string[] }
   | { kind: "microsoft"; scopes: string[] }
-  | { kind: "meta"; scopes: string[] };
+  | { kind: "meta"; scopes: string[] }
+  | { kind: "tiktok"; scopes: string[] };
 
 const apiKey = (hint?: string): CredentialField[] => [
   { key: "apiKey", label: "API key", placeholder: "Paste your API key…", secret: true, hint },
@@ -355,6 +356,22 @@ export const CONNECT_METHODS: Partial<Record<string, { name: string; method: Con
       kind: "microsoft",
       scopes: ["offline_access", "https://graph.microsoft.com/Mail.ReadWrite"],
     },
+  },
+  YOUTUBE: {
+    name: "YouTube",
+    // upload puts the video agent's masters and Shorts on the channel as
+    // Private drafts; readonly lists the channel so the connection is named
+    // after it. Google asks which channel when the login owns several.
+    method: {
+      kind: "google",
+      scopes: ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"],
+    },
+  },
+  TIKTOK: {
+    name: "TikTok",
+    // video.upload only: drafts land in the creator's inbox. See lib/integrations/tiktok.ts
+    // for why not video.publish.
+    method: { kind: "tiktok", scopes: ["user.info.basic", "video.upload"] },
   },
   META: {
     name: "Meta",
