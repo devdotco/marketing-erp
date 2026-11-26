@@ -242,10 +242,11 @@ model VideoBrandProfile {
   elevenVoiceId        String?
   elevenModelId        String?
   voiceSettings        Json?
-  heygenAvatarId       String?
+  heygenAvatarGroupId  String?  // the person; a look outside this group is refused at render
+  heygenAvatarId       String?  // the look
   heygenAvatarModel    String?  // e.g. avatar_v; no implicit fallback
   heygenFallbackModel  String?  // explicit, or null = fail closed
-  likenessConsentBy    String?
+  likenessConsentBy    String?  // whose likeness this is, recorded by name, never inferred from the HeyGen label
   likenessConsentAt    DateTime?
   theme                Json     // colors, font files (R2 keys), logo keys, lower-third style
   ctaText              String?
