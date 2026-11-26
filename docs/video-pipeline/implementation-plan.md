@@ -71,7 +71,7 @@ has run clean for a month.
 | Need | For | When |
 |---|---|---|
 | ElevenLabs Creator+ with your Professional Voice Clone trained; API key; voice id | Narration | Before Phase C smoke test |
-| HeyGen API key (**have it**, 2026-11-26, `~/tools/heygen/`); Nate's twin is HeyGen group `636fc8b4…` (labelled "Ryan Nead" in HeyGen; rename it there) and every look supports `avatar_v` (**confirmed**). Pick the look for the hook; **wallet is $0.00, so fund it** (~$10 covers the smoke test). Optional: re-record twin training footage at 1080p+ (current source is 720p) | Avatar | Before Phase C |
+| HeyGen API key (**have it**, 2026-11-26, `~/tools/heygen/`); Nate's twin is HeyGen group `636fc8b4…` (labelled "Ryan Nead" in HeyGen; the groups cannot be renamed, so always go by ID) and every look supports `avatar_v` (**confirmed**). Pick the look for the hook; **wallet is $0.00, so fund it** (~$10 covers the smoke test). Optional: re-record twin training footage at 1080p+ (current source is 720p) | Avatar | Before Phase C |
 | Pexels API key (ask for the raised limit later) | B-roll | Phase C |
 | Remotion Company License (Automators) | Rendering | Before Phase C step 2 lands on main |
 | Cloudflare R2 bucket + scoped token | Storage | Phase C |
