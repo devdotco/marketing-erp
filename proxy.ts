@@ -36,6 +36,9 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     pathname.startsWith("/api/linkedin") ||
     pathname.startsWith("/api/x") ||
     pathname.startsWith("/api/webhooks") ||
+    // Brigham → Marketing, authenticated by a signed Brigham assertion
+    // (lib/auth/brigham-assertion.ts), never a session. Fails closed on its own.
+    pathname.startsWith("/api/brigham") ||
     // Shell workspace-mirror: authenticated by the shell's signature (events)
     // or the shell service secret (reconcile), never by a browser session.
     pathname.startsWith("/api/shell-mirror") ||
