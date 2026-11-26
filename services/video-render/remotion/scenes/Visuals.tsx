@@ -79,7 +79,8 @@ export const Broll: React.FC<{ clip: BrollClip; placed: Placed }> = ({ clip, pla
 export const Avatar: React.FC<{ file: string; placed: Placed; label: string; vertical: boolean }> = ({ file, placed, label, vertical }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const offsetSec = (placed.startMs - placed.segStartMs) / 1000;
+  // Each clip is rendered from exactly its scene's audio, so it starts at 0.
+  const offsetSec = 0;
   const lt = spring({ frame: frame - 15, fps, config: { damping: 20 } });
   const ltOut = interpolate(frame, [5.5 * fps, 6.2 * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const [name, org] = label.split("·").map((s) => s.trim());
@@ -357,7 +358,7 @@ export const Visual: React.FC<{ placed: Placed; props: Props; vertical: boolean 
     if (clip) return <Broll clip={clip} placed={placed} />;
   }
   if (v.type === "avatar") {
-    const clip = props.avatarClips[placed.scene.segmentId];
+    const clip = props.avatarClips[placed.scene.id];
     if (clip) return <Avatar file={clip.file} placed={placed} label={v.text} vertical={vertical} />;
   }
   const pad = vertical ? "300px 60px 640px" : "90px 140px 170px";

@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { Master } from "./Master";
+import { END_HOLD_MS, Master } from "./Master";
 import { END_CARD_SEC, Short } from "./Short";
 import { FPS } from "./theme";
 import { msToFrames } from "./timing";
@@ -18,7 +18,7 @@ export const Root: React.FC = () => (
       fps={FPS}
       durationInFrames={30}
       defaultProps={empty as unknown as Record<string, unknown>}
-      calculateMetadata={({ props }) => ({ durationInFrames: msToFrames((props as unknown as Props).timeline.durationMs) })}
+      calculateMetadata={({ props }) => ({ durationInFrames: msToFrames((props as unknown as Props).timeline.durationMs + END_HOLD_MS) })}
     />
     <Composition
       id="Short"

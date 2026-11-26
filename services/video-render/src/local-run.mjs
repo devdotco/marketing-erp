@@ -161,19 +161,36 @@ async function narration() {
 }
 
 // ── Stage 2: avatar (lip-synced to the master track's own audio) ───────────
+/**
+ * One HeyGen clip per avatar SCENE, rendered from exactly that scene's slice of
+ * the narration — so a flashback mid-segment pays for its seconds on screen,
+ * not for the whole segment.
+ */
 async function avatar() {
   const timeline = readJson(path.join(WORK, "timeline.json"));
   if (!timeline) throw new Error("run narration first");
-  const avatarScenes = manifest.scenes.filter((s) => s.visual.type === "avatar");
-  const segIds = [...new Set(avatarScenes.map((s) => s.segmentId))];
   const clips = readJson(path.join(WORK, "avatar", "clips.json"), {});
-  for (const segId of segIds) {
-    const seg = manifest.segments.find((s) => s.id === segId);
-    const wavPath = segmentWav(seg);
-    const cacheKey = sha({ wav: sha(readFileSync(wavPath).toString("base64")), look: BRAND.heygenLookId, engine: BRAND.heygenEngine });
-    const out = path.join(WORK, "public", `avatar-${segId}.mp4`);
-    if (clips[segId]?.cacheKey === cacheKey && existsSync(out)) {
-      log(`avatar ${segId} cached`);
+  for (const scene of manifest.scenes.filter((s) => s.visual.type === "avatar")) {
+    const seg = manifest.segments.find((s) => s.id === scene.segmentId);
+    const w = readWav(readFileSync(segmentWav(seg)));
+    const samples = w.pcm.length / 2;
+    const a = Math.round(samples * scene.from) * 2;
+    const b = Math.round(samples * scene.to) * 2;
+    const audio = wav({ rate: w.rate, pcm: w.pcm.subarray(a, b) });
+    const cacheKey = sha({ wav: sha(audio.toString("base64")), look: BRAND.heygenLookId, engine: BRAND.heygenEngine });
+    const out = path.join(WORK, "public", `avatar-${scene.id}.mp4`);
+    if (clips[scene.id]?.cacheKey === cacheKey && existsSync(out)) {
+      log(`avatar ${scene.id} cached`);
+      continue;
+    }
+    // A whole-segment clip rendered before scenes were keyed by id is the same audio: reuse it.
+    const legacy = clips[scene.segmentId];
+    if (scene.from === 0 && scene.to === 1 && legacy && existsSync(path.join(WORK, "public", legacy.file))) {
+      copyFileSync(path.join(WORK, "public", legacy.file), out);
+      clips[scene.id] = { ...legacy, cacheKey, file: path.basename(out) };
+      delete clips[scene.segmentId];
+      writeJson(path.join(WORK, "avatar", "clips.json"), clips);
+      log(`avatar ${scene.id} reused from ${legacy.file}`);
       continue;
     }
     // The person, not just the look: refuse a look outside Nate's group.
@@ -182,17 +199,17 @@ async function avatar() {
     if (!look) throw new Error(`look ${BRAND.heygenLookId} is not in avatar group ${BRAND.heygenAvatarGroupId}; refusing`);
     if (!look.supported_api_engines?.includes(BRAND.heygenEngine)) throw new Error(`look does not support ${BRAND.heygenEngine}; refusing rather than substituting`);
 
-    log(`avatar ${segId}: uploading ${path.basename(wavPath)}`);
+    log(`avatar ${scene.id}: uploading ${((b - a) / 2 / w.rate).toFixed(1)} s of ${seg.id}`);
     const form = new FormData();
-    form.append("file", new Blob([readFileSync(wavPath)], { type: "audio/wav" }), `${segId}.wav`);
+    form.append("file", new Blob([audio], { type: "audio/wav" }), `${scene.id}.wav`);
     const asset = await heygen("POST", "/v3/assets", form, { "Idempotency-Key": `asset-${cacheKey}` });
     const created = await heygen(
       "POST",
       "/v3/videos",
-      { type: "avatar", avatar_id: BRAND.heygenLookId, engine: { type: BRAND.heygenEngine }, audio_asset_id: asset.asset_id, resolution: "1080p", aspect_ratio: "16:9", title: `${NAME} ${segId}` },
+      { type: "avatar", avatar_id: BRAND.heygenLookId, engine: { type: BRAND.heygenEngine }, audio_asset_id: asset.asset_id, resolution: "1080p", aspect_ratio: "16:9", title: `${NAME} ${scene.id}` },
       { "Idempotency-Key": `video-${cacheKey}` },
     );
-    log(`avatar ${segId}: rendering ${created.video_id}`);
+    log(`avatar ${scene.id}: rendering ${created.video_id}`);
     let v;
     for (;;) {
       await sleep(15000);
@@ -201,9 +218,9 @@ async function avatar() {
       if (v.status === "failed") throw new Error(`avatar render failed: ${JSON.stringify(v).slice(0, 300)}`);
     }
     writeFileSync(out, Buffer.from(await (await fetch(v.video_url)).arrayBuffer()));
-    clips[segId] = { cacheKey, videoId: created.video_id, durationSec: v.duration, file: path.basename(out) };
+    clips[scene.id] = { cacheKey, videoId: created.video_id, durationSec: v.duration, file: path.basename(out) };
     writeJson(path.join(WORK, "avatar", "clips.json"), clips);
-    log(`avatar ${segId}: ${v.duration}s saved`);
+    log(`avatar ${scene.id}: ${v.duration}s saved`);
   }
 }
 
@@ -308,7 +325,8 @@ async function render() {
   if (only === "all" || only === "master") jobs.push({ id: "Master", props: baseProps, out: "master-16x9.mp4" });
   if (only === "all" || only === "shorts") {
     const platforms = flag("platforms", "tiktok,instagram,facebook").split(",");
-    for (const sh of manifest.shorts) {
+    const pickShorts = flag("shorts", "");
+    for (const sh of manifest.shorts.filter((x) => !pickShorts || pickShorts.split(",").includes(x.id))) {
       for (const platform of platforms) jobs.push({ id: "Short", props: { ...baseProps, shortId: sh.id, platform }, out: `${sh.id}-${platform}-9x16.mp4` });
     }
   }

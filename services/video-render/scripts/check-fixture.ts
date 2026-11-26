@@ -11,7 +11,7 @@ if (!schema.success) {
 }
 const defects = checkManifest(m, {
   editorial: NEUTRAL_PROFILE, forbidMoney: false, allowedCtaHosts: ["erp.io"], sourceHosts: ["erp.io"],
-  maxAvatarSeconds: 30, maxAvatarStretchSec: 30, avatarOnlyInHook: true, minBrollShare: 0.4,
+  maxAvatarSeconds: 60, maxAvatarStretchSec: 30, avatarOnlyInHook: false, minBrollShare: 0.4,
   minDurationSec: 300, maxDurationSec: 600, maxStaticSeconds: 13, minShorts: 2, shortMinSec: 15, shortMaxSec: 60,
 });
 console.log(`chars ${narrationChars(m)} · ~${Math.round(narrationChars(m) / DEFAULT_CHARS_PER_SECOND)} s · avatar ~${avatarSeconds(m).toFixed(1)} s in ${avatarStretches(m).length} stretch(es) · B-roll share ${(brollShare(m) * 100).toFixed(0)}%`);

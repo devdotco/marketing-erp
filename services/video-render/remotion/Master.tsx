@@ -3,7 +3,7 @@ import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame
 import { Captions } from "./Captions";
 import { LogoTile, Visual } from "./scenes/Visuals";
 import { theme } from "./theme";
-import { placeScenes } from "./timing";
+import { msToFrames, placeScenes } from "./timing";
 import type { Placed, Props } from "./types";
 
 /** Each scene fades in over its first frames, so cuts are soft without overlapping sequences. */
@@ -38,8 +38,13 @@ export const BrandBug: React.FC<{ placed: Placed[]; vertical: boolean; top: numb
   );
 };
 
+/** The end card holds after the last word, so the CTA can be read. */
+export const END_HOLD_MS = 3000;
+
 export const Master: React.FC<Props> = (props) => {
   const placed = placeScenes(props.manifest, props.timeline, props.timeline.segments.map((s) => s.id));
+  const last = placed[placed.length - 1];
+  if (last) last.frames = msToFrames(props.timeline.durationMs + END_HOLD_MS) - last.from;
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <SceneTrack placed={placed} props={props} vertical={false} />
