@@ -13,6 +13,8 @@ official page; **3P** = third-party or search snippet only; **?** = unconfirmed.
 |---|---|---|
 | HeyGen v3 `POST /v3/videos` lip-syncs an avatar to supplied audio (`audio_asset_id` from `POST /v3/assets`, MP3/WAV ≤ 32 MB, or `audio_url`); duration follows the audio | V | developers.heygen.com/audio-to-video |
 | …and that works with `engine: "avatar_v"` specifically | **?** — schema lists audio fields as common to all engines; per-engine support not stated. **Smoke test #1.** | developers.heygen.com/reference/create-video |
+| Nate's Digital Twin looks list `avatar_v` in `supported_api_engines` (group `b73ddd0c90b74654a7413e4c38ccfca5`, looks `3a3d5c2c0e41446e8e9ed4c7b490fb5c` "Nate Nead" and `4b8814470f2e48508fa07afa3dd328ce`; consent accepted; training footage 1280×720) | V — read from the API 2026-11-26 | `GET /v3/avatars/looks?group_id=` |
+| HeyGen API account is wallet-billed, balance $0.00, auto-reload off. Nothing can render until it is funded | V — `GET /v3/users/me` 2026-11-26 | |
 | Engines are opt-in per look; check `supported_api_engines` on `GET /v3/avatars/looks/{id}`, unsupported = 400 | V | developers.heygen.com/models |
 | HeyGen Avatar V ≈ $7.20/min; Avatar IV digital twin ≈ $4.83/min; Avatar III twin ≈ $0.60/min | 3P (pricing page needs login; figures conflict across sources) | videomake.ai, sume.com |
 | HeyGen: 1080p supported; `callback_url` webhooks; 10 concurrent renders on pay-as-you-go | V | developers.heygen.com |
