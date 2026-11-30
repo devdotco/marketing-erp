@@ -202,6 +202,22 @@ const INTEGRATIONS = [
     docsUrl: "#",
   },
   {
+    provider: "YOUTUBE",
+    name: "YouTube",
+    description: "Upload videos and Shorts to your channel as private drafts",
+    agents: ["Video Production"],
+    color: "#FF0000",
+    docsUrl: "#",
+  },
+  {
+    provider: "TIKTOK",
+    name: "TikTok",
+    description: "Send videos to your TikTok inbox to post from the app",
+    agents: ["Video Production"],
+    color: "#000000",
+    docsUrl: "#",
+  },
+  {
     provider: "MAILCHIMP",
     name: "Mailchimp",
     description: "Email campaigns and audience management",
