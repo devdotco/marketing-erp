@@ -447,11 +447,11 @@ export const OAUTH_CMS_SETUP_GUIDES: Partial<Record<string, SetupGuide>> = {
     troubleshooting: [
       {
         symptom: "The upload fails with \"The request cannot be completed because you have exceeded your quota\"",
-        fix: "Each upload costs 1,600 of the Google Cloud project's 10,000 daily YouTube API units, so about six uploads a day. Wait until midnight Pacific, or ask the administrator of this app to request a quota increase.",
+        fix: "Uploads share an allowance of 100 a day across every workspace using this app. It resets at midnight Pacific time; anything that failed can be retried from the video's page after that.",
       },
       {
-        symptom: "Videos upload but are locked Private and can't be made public",
-        fix: "Google locks uploads from unverified API projects to Private. The administrator of this app must complete YouTube's API audit for the Google Cloud project.",
+        symptom: "A video shows \"Locked as private\" in YouTube Studio",
+        fix: "That is a restriction on the channel or the video, not on this app. Use the Appeal option next to it in YouTube Studio.",
       },
     ],
     privacy:
