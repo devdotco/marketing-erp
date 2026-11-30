@@ -77,9 +77,15 @@ export function metaAuthUrl(provider: string, state: string): string {
     client_id: clientConfig().clientId,
     redirect_uri: metaRedirectUri(),
     response_type: "code",
-    scope: scopes.join(","),
     state,
   });
+  // A Business-type app uses Facebook Login for Business, which takes a saved
+  // configuration (permissions + asset types, set in the app dashboard) in
+  // place of `scope`. META_CONFIG_ID names it; without one, fall back to the
+  // classic scope list.
+  const configId = process.env.META_CONFIG_ID;
+  if (configId) params.set("config_id", configId);
+  else params.set("scope", scopes.join(","));
   return `${OAUTH_DIALOG_URL}?${params}`;
 }
 
