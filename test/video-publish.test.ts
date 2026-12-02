@@ -7,6 +7,7 @@ import { presignUrl } from "@/lib/video/storage";
 import { draftYoutube } from "@/lib/video/publish/youtube";
 import { draftFacebookReel, draftInstagram, publishInstagram } from "@/lib/video/publish/meta";
 import { draftTiktok, tiktokChunks } from "@/lib/video/publish/tiktok";
+import { littleText, publishLinkedIn } from "@/lib/video/publish/linkedin";
 import { publishX, X_CHUNK } from "@/lib/video/publish/x";
 import { captionWithTags, PublishError, type StoredFile, type TargetCopy } from "@/lib/video/publish/types";
 
@@ -177,6 +178,31 @@ async function main() {
     let err: unknown;
     await publishX(memFile(1000), copy, "xt", { fetchImpl: f.impl, sleep: noSleep }).catch((e) => (err = e));
     check("x: a 403 is blocked (reconnect)", err instanceof PublishError && err.blocked, String(err));
+  }
+  check("linkedin: little-text reserved characters are escaped", littleText("#ERP (new) @x") === "\\#ERP \\(new\\) \\@x", littleText("#ERP (new) @x"));
+  {
+    const f = fakeFetch([
+      () => json({ value: { video: "urn:li:video:V1", uploadToken: "tok", uploadInstructions: [
+        { uploadUrl: "https://up.li/1", firstByte: 0, lastByte: 99 },
+        { uploadUrl: "https://up.li/2", firstByte: 100, lastByte: 149 },
+      ] } }),
+      () => new Response(null, { status: 200, headers: { etag: "e1" } }),
+      () => new Response(null, { status: 200, headers: { etag: "e2" } }),
+      () => new Response(null, { status: 200 }),
+      () => json({ status: "PROCESSING" }),
+      () => json({ status: "AVAILABLE" }),
+      () => new Response(null, { status: 201, headers: { "x-restli-id": "urn:li:share:S1" } }),
+    ]);
+    const r = await publishLinkedIn(memFile(150), copy, "li", "urn:li:organization:42", { fetchImpl: f.impl, sleep: noSleep });
+    const init = JSON.parse(String(f.calls[0].body));
+    check("linkedin: initializeUpload owned by the Page, with the file size", init.initializeUploadRequest.owner === "urn:li:organization:42" && init.initializeUploadRequest.fileSizeBytes === 150, init);
+    check("linkedin: versioned REST headers", f.calls[0].headers["linkedin-version"] === "202510", f.calls[0].headers);
+    check("linkedin: parts are uploaded at the byte ranges LinkedIn gave", (f.calls[2].body as Uint8Array).byteLength === 50);
+    const fin = JSON.parse(String(f.calls[3].body));
+    check("linkedin: finalize sends the ETags in order", JSON.stringify(fin.finalizeUploadRequest.uploadedPartIds) === '["e1","e2"]', fin);
+    const post = JSON.parse(String(f.calls[6].body));
+    check("linkedin: post by the Page, carrying the video", post.author === "urn:li:organization:42" && post.content.media.id === "urn:li:video:V1" && post.lifecycleState === "PUBLISHED", post);
+    check("linkedin: PUBLISHED with the feed URL", r.status === "PUBLISHED" && "platformUrl" in r && r.platformUrl === "https://www.linkedin.com/feed/update/urn:li:share:S1", r);
   }
 
   if (failures) {

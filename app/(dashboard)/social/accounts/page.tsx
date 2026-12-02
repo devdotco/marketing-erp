@@ -106,7 +106,7 @@ export default async function SocialAccountsPage() {
               Connect LinkedIn (Personal)
             </a>
             <a
-              href={withBase("/api/linkedin/connect?org=1")}
+              href={withBase("/api/linkedin/pages/connect")}
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -123,7 +123,7 @@ export default async function SocialAccountsPage() {
               }}
             >
               <span style={{ fontWeight: 700, fontSize: 11 }}>LI</span>
-              Connect LinkedIn (+ Pages)
+              Connect LinkedIn Page
             </a>
             <a
               href={withBase("/api/x/connect")}

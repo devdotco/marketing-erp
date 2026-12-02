@@ -8,6 +8,8 @@
  *   TIKTOK     sent to the creator's inbox to finish in the app      → DRAFTED
  *   INSTAGRAM  the API has no drafts: the approved package waits in
  *              this app, and "Publish" posts it                      → READY_TO_POST / PUBLISHED
+ *   TWITTER_X  no drafts either; same Publish step                   → READY_TO_POST / PUBLISHED
+ *   LINKEDIN   company Page, no drafts; same Publish step            → READY_TO_POST / PUBLISHED
  *
  * Adapters never touch Prisma, so they run under test with a fake fetch.
  */

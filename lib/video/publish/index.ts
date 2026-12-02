@@ -10,7 +10,7 @@
  * PUBLISHED once nothing is left pending, uploading or failed. A FAILED target
  * keeps the project in PUBLISHING so "retry" is the same call again.
  */
-import type { Integration, IntegrationProvider, PublishStatus, PublishTarget, SocialPlatform } from "@prisma/client";
+import type { Integration, IntegrationProvider, Prisma, PublishStatus, PublishTarget, SocialAccount, SocialPlatform } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { decryptCredentials } from "@/lib/crypto";
 import { googleCredentials } from "@/lib/integrations/google";
@@ -21,8 +21,10 @@ import { transitionProject } from "../transition";
 import { draftFacebookReel, draftInstagram, publishInstagram } from "./meta";
 import { draftTiktok } from "./tiktok";
 import { AdapterDeps, DraftResult, PublishError, TargetCopy } from "./types";
+import { publishLinkedIn } from "./linkedin";
 import { publishX } from "./x";
 import { draftYoutube } from "./youtube";
+import { refreshPagesToken } from "@/lib/social/linkedin-pages";
 import { refreshXToken } from "@/lib/social/x-publish";
 
 const PROVIDER: Record<SocialPlatform, IntegrationProvider | null> = {
@@ -152,7 +154,7 @@ export async function draftVideo(projectId: string, opts: { platforms?: SocialPl
   const out: TargetOutcome[] = [];
   // One at a time: uploads are large, and YouTube's quota is per project, not per call.
   for (const t of targets) {
-    const r = t.platform === "TWITTER_X" ? await readyXTarget(t) : await settleTarget(t, integrations, deps);
+    const r = SOCIAL[t.platform] ? await readySocialTarget(t) : await settleTarget(t, integrations, deps);
     if (r) out.push(r);
   }
   await settleProject(projectId);
@@ -174,27 +176,38 @@ export async function publishInstagramTarget(targetId: string, deps: AdapterDeps
   return r;
 }
 
-/** The workspace's X account, with a live token. X rotates refresh tokens, so the new one is stored. */
-async function xAccessToken(workspaceId: string): Promise<string | null> {
-  const account = await prisma.socialAccount.findFirst({ where: { workspaceId, platform: "TWITTER_X" }, orderBy: { updatedAt: "desc" } });
+/** Platforms posted from a connected SocialAccount (not an Integration), on "Publish" only — neither has drafts. */
+const SOCIAL: Partial<Record<SocialPlatform, { where: Prisma.SocialAccountWhereInput; label: string }>> = {
+  TWITTER_X: { where: { platform: "TWITTER_X" }, label: "X" },
+  LINKEDIN: { where: { platform: "LINKEDIN", accountType: "COMPANY" }, label: "a LinkedIn Page" },
+};
+
+/** The workspace's account for the platform, with a live token. X rotates refresh tokens, so the new one is stored. */
+async function socialAccount(workspaceId: string, platform: SocialPlatform): Promise<SocialAccount | null> {
+  const spec = SOCIAL[platform]!;
+  const account = await prisma.socialAccount.findFirst({ where: { workspaceId, ...spec.where }, orderBy: { updatedAt: "desc" } });
   if (!account) return null;
-  if (!account.scopes?.includes("media.write")) throw new PublishError("Reconnect X on Social → Accounts: the connection predates video posting", true);
-  if (account.expiresAt.getTime() > Date.now() + 5 * 60_000) return account.accessToken;
-  if (!account.refreshToken) throw new PublishError("Reconnect X on Social → Accounts: the token expired", true);
-  const r = await refreshXToken(account.refreshToken).catch(() => {
-    throw new PublishError("Reconnect X on Social → Accounts: the token could not be refreshed", true);
+  const reconnect = (why: string) => new PublishError(`Reconnect ${spec.label} on Social → Accounts: ${why}`, true);
+  if (platform === "TWITTER_X" && !account.scopes?.includes("media.write")) throw reconnect("the connection predates video posting");
+  if (account.expiresAt.getTime() > Date.now() + 5 * 60_000) return account;
+  if (!account.refreshToken) throw reconnect("the token expired");
+  const r = await (platform === "TWITTER_X" ? refreshXToken(account.refreshToken) : refreshPagesToken(account.refreshToken)).catch(() => {
+    throw reconnect("the token could not be refreshed");
   });
-  await prisma.socialAccount.update({ where: { id: account.id }, data: { accessToken: r.accessToken, refreshToken: r.refreshToken, expiresAt: r.expiresAt } });
-  return r.accessToken;
+  return prisma.socialAccount.update({
+    where: { id: account.id },
+    data: { accessToken: r.accessToken, refreshToken: r.refreshToken ?? account.refreshToken, expiresAt: r.expiresAt },
+  });
 }
 
-/** X has no drafts: on approval an X target only becomes READY_TO_POST (or blocked when no account is connected). */
-async function readyXTarget(target: PublishTarget): Promise<TargetOutcome | null> {
+/** On approval an X or LinkedIn target only becomes READY_TO_POST (or blocked when no account is connected). */
+async function readySocialTarget(target: PublishTarget): Promise<TargetOutcome | null> {
+  const spec = SOCIAL[target.platform]!;
   const base = { targetId: target.id, platform: target.platform, short: Boolean(target.videoShortId) };
-  const connected = await prisma.socialAccount.count({ where: { workspaceId: target.workspaceId, platform: "TWITTER_X" } });
+  const connected = await prisma.socialAccount.count({ where: { workspaceId: target.workspaceId, ...spec.where } });
   const [status, note] = connected
-    ? (["READY_TO_POST", "X has no drafts — Publish posts it"] as const)
-    : (["PUBLISH_BLOCKED", "Connect X on Social → Accounts"] as const);
+    ? (["READY_TO_POST", `${spec.label} has no drafts — Publish posts it`] as const)
+    : (["PUBLISH_BLOCKED", `Connect ${spec.label} on Social → Accounts`] as const);
   const { count } = await prisma.publishTarget.updateMany({
     where: { id: target.id, platformPostId: null, status: { in: ["PENDING", "FAILED", "PUBLISH_BLOCKED"] } },
     data: { status, blockedReason: note, errorMessage: null },
@@ -202,10 +215,11 @@ async function readyXTarget(target: PublishTarget): Promise<TargetOutcome | null
   return count ? { ...base, status, note } : null;
 }
 
-/** "Publish" on an approved X target. */
-export async function publishXTarget(targetId: string, deps: AdapterDeps = {}): Promise<TargetOutcome | null> {
+/** "Publish" on an approved X or LinkedIn target. */
+export async function publishSocialTarget(targetId: string, deps: AdapterDeps = {}): Promise<TargetOutcome | null> {
   const target = await prisma.publishTarget.findUniqueOrThrow({ where: { id: targetId } });
-  if (target.platform !== "TWITTER_X") throw new PublishError("Only X targets are published from here");
+  const spec = SOCIAL[target.platform];
+  if (!spec) throw new PublishError(`${target.platform} is not published from here`);
   if (target.status !== "READY_TO_POST" && target.status !== "FAILED") throw new PublishError(`This post is ${target.status}, not ready to post`);
   const base = { targetId: target.id, platform: target.platform, short: Boolean(target.videoShortId) };
   const { count } = await prisma.publishTarget.updateMany({
@@ -215,10 +229,15 @@ export async function publishXTarget(targetId: string, deps: AdapterDeps = {}): 
   if (count === 0) return null;
   try {
     if (!target.objectKey) throw new PublishError("This target has no rendered file yet");
-    const token = await xAccessToken(target.workspaceId);
-    if (!token) throw new PublishError("Connect X on Social → Accounts", true);
-    const r = await publishX(await openStoredFile(target.objectKey, deps.fetchImpl), parseCopy(target.copy), token, deps);
-    if (r.status === "READY_TO_POST") throw new PublishError("X adapter returned no post");
+    const account = await socialAccount(target.workspaceId, target.platform);
+    if (!account) throw new PublishError(`Connect ${spec.label} on Social → Accounts`, true);
+    const file = await openStoredFile(target.objectKey, deps.fetchImpl);
+    const copy = parseCopy(target.copy);
+    const r =
+      target.platform === "TWITTER_X"
+        ? await publishX(file, copy, account.accessToken, deps)
+        : await publishLinkedIn(file, copy, account.accessToken, account.organizationUrn ?? account.platformAccountId, deps);
+    if (r.status === "READY_TO_POST") throw new PublishError("The adapter returned no post");
     await prisma.publishTarget.update({
       where: { id: target.id },
       data: { status: "PUBLISHED", platformPostId: r.platformPostId, platformUrl: r.platformUrl, publishedAt: new Date(), blockedReason: null },
