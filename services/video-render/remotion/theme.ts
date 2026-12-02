@@ -26,7 +26,8 @@ export interface Theme {
   /** Multiplies every corner radius: ERP.io is soft, DEV.co is near-square. */
   radius: number;
   /** The square mark and the wordmark beside it in the corner bug. */
-  mark: { text: string; bg: string; fg: string; font: string; italic: boolean };
+  /** `image` (a file in brands/<theme>/) replaces the text glyph when the brand's mark is a drawing. */
+  mark: { text: string; bg: string; fg: string; font: string; italic: boolean; image?: string };
   wordmark: { bold: string; rest: string; font: string };
   /** Self-hosted faces, copied into the render's public dir from brands/<theme>/. */
   fontFiles: { family: string; file: string; weight: string }[];
@@ -88,7 +89,38 @@ const devco: Theme = {
   ],
 };
 
-export const themes: Record<string, Theme> = { erpio, devco };
+/**
+ * Digital.Marketing, from digital-marketing/src/app/redesign.css (light): warm
+ * near-black on white with one blue CTA, Mona Sans headings over Inter. The
+ * mark is the site's lowercase "dm" logo, white on ink.
+ */
+const digitalmarketing: Theme = {
+  blue: "#1F4BFF",
+  blueHi: "#5A7BFF",
+  blueLo: "#1438D6",
+  blueWash: "#EDF0FF",
+  blueLine: "#C3CEFF",
+  blueRgb: "31, 75, 255",
+  ink: "#0C0C0B",
+  ink2: "#1A1A18",
+  grey1: "#3A3A36",
+  grey2: "#66655F",
+  line: "#E4E4E0",
+  surface: "#F4F4F2",
+  paper: "#FFFFFF",
+  ok: "#15803D",
+  font: '"Mona Sans", Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif',
+  mono: 'ui-monospace, "SF Mono", Menlo, monospace',
+  radius: 0.5,
+  mark: { text: "dm", bg: "#0C0C0B", fg: "#fff", font: "", italic: false, image: "dm-logo-white.png" },
+  wordmark: { bold: "Digital", rest: ".Marketing", font: "" },
+  fontFiles: [
+    { family: "Mona Sans", file: "mona-sans-latin-var.woff2", weight: "200 900" },
+    { family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" },
+  ],
+};
+
+export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing };
 
 /**
  * The active brand's tokens. Components read `theme.x` while rendering, so the

@@ -367,7 +367,9 @@ export const LogoTile: React.FC<{ size: number }> = ({ size }) => {
   // A mark of several glyphs ("</>") sets smaller than a single letter ("E.").
   const k = m.text.length > 2 ? 0.34 : 0.56;
   return (
-    <div style={{ width: size, height: size, borderRadius: size * 0.2 * theme.radius, background: m.bg, color: m.fg, display: "flex", alignItems: "center", justifyContent: "center", fontSize: size * k, fontWeight: 800, fontStyle: m.italic ? "italic" : "normal", letterSpacing: "-0.04em", fontFamily: m.font || theme.font }}>{m.text}</div>
+    <div style={{ width: size, height: size, borderRadius: size * 0.2 * theme.radius, background: m.bg, color: m.fg, display: "flex", alignItems: "center", justifyContent: "center", fontSize: size * k, fontWeight: 800, fontStyle: m.italic ? "italic" : "normal", letterSpacing: "-0.04em", fontFamily: m.font || theme.font }}>
+      {m.image ? <Img src={staticFile(m.image)} style={{ width: size * 0.7, height: "auto" }} /> : m.text}
+    </div>
   );
 };
 

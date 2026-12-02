@@ -1,0 +1,1012 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/graphics/google-organic-ctr-by-position",
+    "title": "Google Organic CTR by Position (2015–2026)",
+    "hash": "digitalmarketing-google-organic-ctr-by-position-2026-11-13"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://app.advancedwebranking.com/playground/ctr-study",
+      "title": "Advanced Web Ranking, Google Organic CTR Study, interactive data, U.S. (via digital.marketing, read Nov 13, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.advancedwebranking.com/ctrstudy",
+      "title": "Advanced Web Ranking, Google Organic CTR Study methodology (via digital.marketing)"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "title": "Pew Research Center, Google users are less likely to click on links when an AI summary appears in the results (July 22, 2025) (via digital.marketing)"
+    },
+    {
+      "id": "c4",
+      "url": "https://backlinko.com/google-ctr-stats",
+      "title": "Backlinko, Google CTR stats (last updated Apr 16, 2025) (via digital.marketing)"
+    },
+    {
+      "id": "c5",
+      "url": "https://sistrix.com/ask-sistrix/data-studies/these-are-the-ctrs-for-various-types-of-google-search-result/",
+      "title": "SISTRIX, Google CTR study (Sep 30, 2020) (via digital.marketing)"
+    },
+    {
+      "id": "c0",
+      "url": "https://digital.marketing/graphics/google-organic-ctr-by-position",
+      "title": "Digital.Marketing, Google Organic CTR by Position (2015–2026), updated Nov 13, 2026"
+    }
+  ],
+  "titleOptions": [
+    "Google's #1 Result Used to Get 30% of Clicks. Now It's 17.81%",
+    "Google Organic CTR by Position in 2026: The AI Effect",
+    "The 30% Shelf Is Gone: Google Click-Through Rates in the Age of AI"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "For a decade, the number one result on Google got about 30 percent of desktop clicks. By September 2026, it was getting 17.81 percent. I'm Nate Nead with Digital.Marketing. Let's look at what happened to Google clicks, and what AI answers have to do with it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the long view. Advanced Web Ranking has tracked Google click-through rate by position since 2015, using anonymized Search Console data for U.S. searches, with a new dataset every month. From 2015 to 2024, the number one result on desktop stayed between 29.17 and 32.06 percent. Our graphic calls that the 30 percent shelf. In 2025, the shelf broke. The yearly average fell to 26.06 percent, the lowest since the data began.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Position still matters a lot. In 2025, the number one result got 26.06 percent of clicks. Number two got 10.29, number three got 6.16, and by position ten it was just 0.79 percent. So the top spot gets about two and a half times the clicks of second place, and 33 times the clicks of tenth. Positions four through ten, added together, earned 13.76 percent, roughly half of what number one earned alone.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "But in 2025, every one of the top ten positions lost click-through rate, and number one lost the most: 3.85 points, from 29.91 percent down to 26.06. In relative terms, second place fell even harder, down 17.5 percent.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "And 2026 got worse. On desktop, the number one result hit a monthly low of 12.86 percent in May, and was 17.81 percent in September. Its average for January through September was 17.01 percent. Now, to be fair, the click data doesn't say why. But the drop lines up with the spread of AI answers on Google's results page. So let's look at a study that measured AI directly.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Pew Research Center tracked the Google searches of 900 U.S. adults in March 2025. When an AI summary appeared, people clicked a traditional search result on 8 percent of visits. With no AI summary, it was 15 percent. And only 1 percent of visits included a click on a link inside the summary itself.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "People were also more likely to just stop searching. Sessions ended on 26 percent of pages with an AI summary, against 16 percent without one. In Pew's study, about 18 percent of searches produced an AI summary. One caution: Pew measured visits, not impressions, so these numbers aren't on the same scale as the click-through rates.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's a twist. Desktop had the higher number one click-through rate every year from 2015 to 2025. But in April 2026, mobile overtook it, 18.63 percent against 13.75. By September, mobile was at 22 percent and desktop at 17.81. Mobile also fell less, and has partly recovered. Desktop hasn't returned to its 2024 level.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Brand searches hold up best. On desktop in September 2026, a number one result got 26.95 percent of clicks on branded searches, and 13.36 percent on non-branded ones. That's about twice as much. On mobile the gap is much smaller, 23.83 percent against 20. But on desktop, a branded result in third place, at 17.22 percent, out-clicks a non-branded result in first. When people search for a brand, they want that brand's site, wherever it ranks.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Clicks also vary a lot by industry. Education searches gave the number one result 31.87 percent, while home and garden got just 8.84. That's a 3.6-fold spread at the same ranking position. And the benchmarks people still quote, like Backlinko's 27.6 percent or SISTRIX's 28.5 for mobile, were measured differently and at other times. The highest is 1.6 times what Advanced Web Ranking measured on desktop in September 2026.",
+      "citationIds": [
+        "c1",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So what should you do with this? First, stop planning on a 30 percent click rate for ranking first. Check your own Search Console click-through rate by query, against the curve for the same device. Split branded and non-branded queries, because they behave very differently. And with AI summaries taking clicks, brand demand matters more than ever. If your clicks fell while your rankings held, it may not be you. The whole curve moved.",
+      "citationIds": [
+        "c1",
+        "c3"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Every chart and source in this video is in the full graphic at Digital.Marketing. And if you want more of your search traffic to survive AI answers, that's what we do. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "google search laptop typing",
+          "person searching internet laptop",
+          "typing search engine computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The 30% Shelf",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=thirty-percent-shelf",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "#1 result's desktop CTR in 2025, the lowest since 2015",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1 result's desktop CTR in 2025, the lowest since 2015",
+            "value": 26.06,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking CTR study, U.S. desktop, via Digital.Marketing, 2025 average"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Organic CTR by Google position, U.S. desktop, 2025",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1",
+            "value": 26.06,
+            "citationId": "c1"
+          },
+          {
+            "label": "#2",
+            "value": 10.29,
+            "citationId": "c1"
+          },
+          {
+            "label": "#3",
+            "value": 6.16,
+            "citationId": "c1"
+          },
+          {
+            "label": "#4",
+            "value": 4.16,
+            "citationId": "c1"
+          },
+          {
+            "label": "#5",
+            "value": 2.94,
+            "citationId": "c1"
+          },
+          {
+            "label": "#10",
+            "value": 0.79,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking CTR study, U.S. desktop, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "#1 gets 2.5× the CTR of #2 and 33× that of #10",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=ctr-by-position",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "website analytics dashboard laptop",
+          "analytics graph laptop screen",
+          "data analytics dashboard screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Every top-10 position lost CTR in 2025",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=change-2024-2025",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "#1 desktop CTR in May 2026, the monthly low",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1 desktop CTR in May 2026, the monthly low",
+            "value": 12.86,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking CTR study, U.S. desktop, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.28,
+      "to": 0.45,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "#1 desktop CTR, September 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1 desktop CTR, September 2026",
+            "value": 17.81,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking CTR study, U.S. desktop, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "browsing internet on laptop",
+          "woman using laptop browser",
+          "man using laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person using smartphone search",
+          "woman scrolling phone",
+          "man browsing smartphone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.25,
+      "to": 0.7,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Visits with a click on a traditional search result",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "No AI summary",
+            "value": 15,
+            "citationId": "c3"
+          },
+          {
+            "label": "With AI summary",
+            "value": 8,
+            "citationId": "c3"
+          },
+          {
+            "label": "Link inside summary",
+            "value": 1,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Pew Research Center, 900 U.S. adults, March 2025, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of visits included a click on a link inside the AI summary",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of visits included a click on a link inside the AI summary",
+            "value": 1,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Pew Research Center, 900 U.S. adults, March 2025, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Sessions that ended on the results page",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "With AI summary",
+            "value": 26,
+            "citationId": "c3"
+          },
+          {
+            "label": "No AI summary",
+            "value": 16,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Pew Research Center, 900 U.S. adults, March 2025, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 0.78,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of searches in Pew's study produced an AI summary (approx.)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of searches in Pew's study produced an AI summary (approx.)",
+            "value": 18,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Pew Research Center, 900 U.S. adults, March 2025, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person reading laptop screen",
+          "office worker reading computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "using smartphone city street",
+          "person holding smartphone scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Mobile overtook desktop at #1 in April 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=desktop-vs-mobile-monthly",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "#1 CTR on branded vs. non-branded searches: 26.95% vs. 13.36%",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1 CTR on branded vs. non-branded searches: 26.95% vs. 13.36%",
+            "value": 2.0,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking CTR study, U.S. desktop, via Digital.Marketing, September 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.32,
+      "to": 0.85,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A branded #3 out-clicks a non-branded #1",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=branded-vs-non-branded",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "shopping online laptop",
+          "online shopping smartphone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Education gives #1 3.6× the CTR of home and garden",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=ctr-by-industry",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 6 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quoted #1 CTR benchmarks run up to 1.6× AWR's latest",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/google-organic-ctr-by-position?theme=light&card=benchmark-spread",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 7 · digital.marketing/graphics/google-organic-ctr-by-position"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team meeting laptop",
+          "people analyzing data laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.25,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before you plan on a click rate",
+        "nodes": [
+          "Retire the 30% assumption for #1",
+          "Check Search Console CTR by query",
+          "Compare against the same device's curve",
+          "Split branded and non-branded queries",
+          "Build brand demand"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing analytics laptop",
+          "business people office computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.87,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.87,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get found in search and AI answers",
+        "attribution": "Every chart and source: digital.marketing/graphics"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06",
+        "n07"
+      ],
+      "hook": "AI summaries nearly halve clicks on results",
+      "copy": {
+        "youtubeTitle": "AI Summaries Nearly Halve Clicks on Google Results",
+        "youtubeDescription": "When Google showed an AI summary, people clicked a regular search result on 8% of visits, against 15% without one, in Pew Research Center's study of 900 U.S. adults.\n\nFull graphic and sources: https://digital.marketing/graphics/google-organic-ctr-by-position\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "When Google showed an AI summary, people clicked a regular search result on 8% of visits, against 15% without one, in Pew Research Center's study of 900 U.S. adults.",
+        "tiktokCaption": "When Google showed an AI summary, people clicked a regular search result on 8% of visits, against 15% without one, in Pew Research Center's study of 900 U.S. adults.",
+        "facebookCaption": "When Google showed an AI summary, people clicked a regular search result on 8% of visits, against 15% without one, in Pew Research Center's study of 900 U.S. adults.",
+        "hashtags": [
+          "#SEO",
+          "#AIOverviews",
+          "#GoogleSearch"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Google's #1 result lost its 30% shelf",
+      "copy": {
+        "youtubeTitle": "Google's #1 Result Just Lost Its 30% Click Shelf",
+        "youtubeDescription": "From 2015 to 2024, Google's #1 organic result held near 30% CTR on U.S. desktop. In 2025 it fell to 26.06%, the lowest since the data began (Advanced Web Ranking).\n\nFull graphic and sources: https://digital.marketing/graphics/google-organic-ctr-by-position\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "From 2015 to 2024, Google's #1 organic result held near 30% CTR on U.S. desktop. In 2025 it fell to 26.06%, the lowest since the data began (Advanced Web Ranking).",
+        "tiktokCaption": "From 2015 to 2024, Google's #1 organic result held near 30% CTR on U.S. desktop. In 2025 it fell to 26.06%, the lowest since the data began (Advanced Web Ranking).",
+        "facebookCaption": "From 2015 to 2024, Google's #1 organic result held near 30% CTR on U.S. desktop. In 2025 it fell to 26.06%, the lowest since the data began (Advanced Web Ranking).",
+        "hashtags": [
+          "#SEO",
+          "#GoogleSearch",
+          "#CTR"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "A branded #3 beats a non-branded #1",
+      "copy": {
+        "youtubeTitle": "Why a Branded #3 Beats a Non-Branded #1 on Google",
+        "youtubeDescription": "In September 2026, a #1 result got 26.95% CTR on branded searches and 13.36% on non-branded ones. A branded result in third place out-clicks a non-branded #1 (Advanced Web Ranking).\n\nFull graphic and sources: https://digital.marketing/graphics/google-organic-ctr-by-position\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In September 2026, a #1 result got 26.95% CTR on branded searches and 13.36% on non-branded ones. A branded result in third place out-clicks a non-branded #1 (Advanced Web Ranking).",
+        "tiktokCaption": "In September 2026, a #1 result got 26.95% CTR on branded searches and 13.36% on non-branded ones. A branded result in third place out-clicks a non-branded #1 (Advanced Web Ranking).",
+        "facebookCaption": "In September 2026, a #1 result got 26.95% CTR on branded searches and 13.36% on non-branded ones. A branded result in third place out-clicks a non-branded #1 (Advanced Web Ranking).",
+        "hashtags": [
+          "#SEO",
+          "#Branding",
+          "#GoogleSearch"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get found in search and AI answers",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "The AI click drop",
+  "youtube": {
+    "description": "For a decade, Google's #1 organic result drew about 30% of U.S. desktop clicks. In 2025 it fell to 26.06%, and by September 2026 it was 17.81%. This video walks through Digital.Marketing's Google Organic CTR by Position graphic, built on Advanced Web Ranking's CTR study, and Pew Research Center's data on how AI summaries change what searchers click.\n\nFull graphic and sources: https://digital.marketing/graphics/google-organic-ctr-by-position\nDigital.Marketing: https://digital.marketing/\n\nChapters\n0:00 Intro\n0:16 The 30% shelf\n0:48 CTR by position\n1:20 Every position lost clicks in 2025\n1:39 2026 and AI answers\n2:06 Pew: AI summaries and clicks\n2:46 Mobile overtakes desktop\n3:11 Branded vs. non-branded\n3:46 Industries and benchmarks\n4:16 What to do about it\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "google ctr by position",
+      "organic click-through rate",
+      "AI Overviews",
+      "SEO",
+      "Google search",
+      "AI search",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The 30% shelf"
+      },
+      {
+        "segmentId": "n03",
+        "label": "CTR by position"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Every position lost clicks in 2025"
+      },
+      {
+        "segmentId": "n05",
+        "label": "2026 and AI answers"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Pew: AI summaries and clicks"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Mobile overtakes desktop"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Branded vs. non-branded"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Industries and benchmarks"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What to do about it"
+      }
+    ]
+  }
+}
