@@ -1263,6 +1263,7 @@ export const AGENT_META: Record<string, AgentMeta> = {
       { title: "Draft and email", detail: "Writes a short DM that references the post and a public comment option, then emails every lead above the score threshold to the team with the post link. Nothing is posted or messaged automatically." },
     ],
     inputs: [
+      { key: "seedUrls", label: "Posts to Check", type: "textarea", placeholder: "https://www.linkedin.com/posts/…", hint: "Optional. Paste LinkedIn or Reddit post URLs you spotted yourself, one per line. They are qualified and drafted the same way as search results, and checked first." },
       { key: "notifyEmails", label: "Email Leads To", type: "textarea", defaultValue: DEFAULT_RECIPIENTS, hint: "Comma-separated addresses. One email per run, only when there are new leads." },
       { key: "brands", label: "Brands and What They Sell", type: "textarea", defaultValue: DEFAULT_BRANDS, hint: "One brand per line: name, URL and what it is the best fit for. The agent routes each lead to one of these and only claims what is written here." },
       { key: "searchQueries", label: "Search Queries", type: "textarea", defaultValue: DEFAULT_QUERIES, hint: "One Google query per line (site:, quotes and OR work). Each query costs $0.001 per run." },

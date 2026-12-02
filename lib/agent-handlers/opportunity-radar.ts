@@ -150,7 +150,11 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
 
   const config = resolveInputs(run);
   const serperKey = process.env.SERPER_API_KEY?.trim();
-  if (!serperKey) {
+  // Posts someone pasted in. Checked even without a search key, and before the
+  // search results, so a hand-spotted post never loses its slot to a search hit.
+  const seedUrls = [...new Set(str(config, "seedUrls").split(/[\s,]+/).map((u) => u.trim()).filter(Boolean))].slice(0, 20);
+  const subjectPrefix = str(config, "emailSubjectPrefix");
+  if (!serperKey && seedUrls.length === 0) {
     throw new AgentInputError(
       "SERPER_API_KEY is not set on this deployment.",
       "Add a serper.dev API key as SERPER_API_KEY in Coolify and redeploy.",
@@ -182,10 +186,17 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
   const searchErrors: string[] = [];
   let queriesRun = 0;
   let rawHits = 0;
-  for (const q of queries) {
+  for (const link of seedUrls) {
+    const ref = parsePostUrl(link);
+    if (!ref || ref.platform === "web" || byKey.has(ref.key)) continue;
+    const own = ownAlias(ref);
+    if (own) aliasTaken.add(own);
+    byKey.set(ref.key, { ref, title: "", snippet: "", query: "(pasted)", postedAt: ref.postedAt });
+  }
+  for (const q of serperKey ? queries : []) {
     let hits: SerperOrganic[];
     try {
-      hits = await serperSearch(serperKey, q, tbs);
+      hits = await serperSearch(serperKey!, q, tbs);
       queriesRun += 1;
     } catch (err) {
       if (err instanceof AgentInputError) throw err;
@@ -382,7 +393,7 @@ Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"sc
         await sgMail.send({
           to: recipients,
           from: { email: process.env.OPPORTUNITY_RADAR_FROM ?? process.env.EMAIL_FROM ?? "noreply@erp.io", name: "Opportunity Radar" },
-          subject: subjectFor(leads),
+          subject: `${subjectPrefix ? `${subjectPrefix} ` : ""}${subjectFor(leads)}`,
           html,
           text,
         });
