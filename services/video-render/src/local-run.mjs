@@ -30,11 +30,33 @@ const ROOT = path.resolve(HERE, "..");
 // The presenter is the same for every brand, so these are not per-manifest.
 const PRESENTER = {
   heygenAvatarGroupId: "636fc8b4d9e5425f833dfa25f2d6023e",
-  heygenLookId: "17bdbe4034844962ae2ccb8390a5f68f",
   heygenEngine: "avatar_v",
   voiceId: "73e24b1a22784b2396d0d218f8ad2756",
   voiceSeed: 7,
 };
+/**
+ * Nate's looks, all in the group above (checked by eye, 2026-12-02). Videos
+ * rotate through them so the same scene isn't on every channel: each new video
+ * gets the setting used least recently, then the look in it used least
+ * recently. `faceCrop` frames head and shoulders in the 1920×1080 clip for
+ * thumbnails (crop=w:h:x:y); a manifest's thumbnails.face.crop overrides it.
+ */
+const LOOKS = [
+  { id: "17bdbe4034844962ae2ccb8390a5f68f", setting: "couch", note: "blue shirt, leaning on the couch", faceCrop: "560:620:690:50" },
+  { id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch" },
+  { id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
+  { id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island" },
+  { id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
+  { id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
+  { id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
+  { id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall" },
+  { id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
+  { id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
+];
+/** The look every video used before rotation; kept for manifests rendered with it. */
+const LEGACY_LOOK = "17bdbe4034844962ae2ccb8390a5f68f";
+/** Which look each video got, newest last. Outside the repo: it is this machine's history. */
+const LOOK_HISTORY = path.join(homedir(), "tools", "heygen", "look-history.json");
 /** The brand a manifest without a `brand` block gets. */
 const ERPIO = {
   name: "ERP.io",
@@ -74,6 +96,39 @@ const BRAND = {
 /** What the compositions are told about the brand. */
 const brandProps = { name: BRAND.name, theme: BRAND.theme };
 const WORK = path.join(ROOT, ".work", NAME);
+
+/**
+ * The video's look. Pinned in the manifest (`presenter.lookId`) the first time
+ * the avatar stage runs, so every re-run, cache key and thumbnail agrees. A
+ * manifest with avatar clips from before rotation keeps the look they used.
+ */
+function presenterLook() {
+  const pinned = manifest.presenter?.lookId;
+  if (pinned) {
+    const look = LOOKS.find((l) => l.id === pinned);
+    if (!look) throw new Error(`presenter.lookId ${pinned} is not one of Nate's looks; refusing`);
+    return look;
+  }
+  const hadClips = Object.keys(readJson(path.join(WORK, "avatar", "clips.json"), {})).length > 0;
+  const history = readJson(LOOK_HISTORY, []);
+  let look;
+  if (hadClips) look = LOOKS.find((l) => l.id === LEGACY_LOOK);
+  else {
+    const lastUse = (pred) => history.reduce((at, h, i) => (pred(h) ? i : at), -1);
+    const settings = [...new Set(LOOKS.map((l) => l.setting))].sort((a, b) =>
+      lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === a) - lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === b));
+    const pool = LOOKS.filter((l) => l.setting === settings[0]);
+    look = pool.sort((a, b) => lastUse((h) => h.lookId === a.id) - lastUse((h) => h.lookId === b.id))[0];
+  }
+  manifest.presenter = { ...(manifest.presenter ?? {}), lookId: look.id };
+  writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
+  if (!history.some((h) => h.manifest === NAME)) {
+    history.push({ manifest: NAME, lookId: look.id, setting: look.setting, at: new Date().toISOString() });
+    writeJson(LOOK_HISTORY, history);
+  }
+  log(`presenter look ${look.id} (${look.setting}: ${look.note}) pinned in the manifest`);
+  return look;
+}
 for (const d of ["", "narration", "avatar", "broll", "out", "public"]) mkdirSync(path.join(WORK, d), { recursive: true });
 
 const COMPOSITOR = path.join(ROOT, `node_modules/@remotion/compositor-${process.platform}-${process.arch}`);
@@ -196,6 +251,7 @@ async function avatar() {
   const timeline = readJson(path.join(WORK, "timeline.json"));
   if (!timeline) throw new Error("run narration first");
   const clips = readJson(path.join(WORK, "avatar", "clips.json"), {});
+  const LOOK = presenterLook();
   for (const scene of manifest.scenes.filter((s) => s.visual.type === "avatar")) {
     const seg = manifest.segments.find((s) => s.id === scene.segmentId);
     const w = readWav(readFileSync(segmentWav(seg)));
@@ -203,7 +259,7 @@ async function avatar() {
     const a = Math.round(samples * scene.from) * 2;
     const b = Math.round(samples * scene.to) * 2;
     const audio = wav({ rate: w.rate, pcm: w.pcm.subarray(a, b) });
-    const cacheKey = sha({ wav: sha(audio.toString("base64")), look: BRAND.heygenLookId, engine: BRAND.heygenEngine });
+    const cacheKey = sha({ wav: sha(audio.toString("base64")), look: LOOK.id, engine: BRAND.heygenEngine });
     const out = path.join(WORK, "public", `avatar-${scene.id}.mp4`);
     if (clips[scene.id]?.cacheKey === cacheKey && existsSync(out)) {
       log(`avatar ${scene.id} cached`);
@@ -221,8 +277,8 @@ async function avatar() {
     }
     // The person, not just the look: refuse a look outside Nate's group.
     const looks = await heygen("GET", `/v3/avatars/looks?group_id=${BRAND.heygenAvatarGroupId}`);
-    const look = (Array.isArray(looks) ? looks : looks.data ?? []).find((l) => l.id === BRAND.heygenLookId);
-    if (!look) throw new Error(`look ${BRAND.heygenLookId} is not in avatar group ${BRAND.heygenAvatarGroupId}; refusing`);
+    const look = (Array.isArray(looks) ? looks : looks.data ?? []).find((l) => l.id === LOOK.id);
+    if (!look) throw new Error(`look ${LOOK.id} is not in avatar group ${BRAND.heygenAvatarGroupId}; refusing`);
     if (!look.supported_api_engines?.includes(BRAND.heygenEngine)) throw new Error(`look does not support ${BRAND.heygenEngine}; refusing rather than substituting`);
 
     log(`avatar ${scene.id}: uploading ${((b - a) / 2 / w.rate).toFixed(1)} s of ${seg.id}`);
@@ -232,7 +288,7 @@ async function avatar() {
     const created = await heygen(
       "POST",
       "/v3/videos",
-      { type: "avatar", avatar_id: BRAND.heygenLookId, engine: { type: BRAND.heygenEngine }, audio_asset_id: asset.asset_id, resolution: "1080p", aspect_ratio: "16:9", title: `${NAME} ${scene.id}` },
+      { type: "avatar", avatar_id: LOOK.id, engine: { type: BRAND.heygenEngine }, audio_asset_id: asset.asset_id, resolution: "1080p", aspect_ratio: "16:9", title: `${NAME} ${scene.id}` },
       { "Idempotency-Key": `video-${cacheKey}` },
     );
     log(`avatar ${scene.id}: rendering ${created.video_id}`);
@@ -493,7 +549,8 @@ async function thumbnails() {
     if (!existsSync(clip)) throw new Error(`run avatar first: ${path.basename(clip)} is missing`);
     face = "thumb-face.png";
     // crop "w:h:x:y" in the 1920×1080 clip: head and shoulders, so the face reads at feed size.
-    const crop = spec.face.crop ? ["-vf", `crop=${spec.face.crop}`] : [];
+    const cropSpec = spec.face.crop ?? presenterLook().faceCrop;
+    const crop = cropSpec ? ["-vf", `crop=${cropSpec}`] : [];
     ff("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.face.atSec ?? 1), "-i", clip, "-frames:v", "1", ...crop, path.join(WORK, "public", face)]);
   }
   copyBrandFiles();

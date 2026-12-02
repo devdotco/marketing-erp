@@ -1103,5 +1103,8 @@
     "text": "Software and AI, built by senior engineers",
     "url": "https://dev.co/"
   },
-  "syntheticMedia": true
+  "syntheticMedia": true,
+  "presenter": {
+    "lookId": "17bdbe4034844962ae2ccb8390a5f68f"
+  }
 }
