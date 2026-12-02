@@ -1,8 +1,11 @@
 /**
  * Local end-to-end run of one manifest: narration → avatar → B-roll → render.
  *
- *   node src/local-run.mjs fixtures/erpio-intro.json [--stage narration|avatar|broll|render|all]
+ *   node src/local-run.mjs fixtures/erpio-intro.json [--stage narration|avatar|broll|images|stills|render|all]
  *                          [--only master|shorts] [--platforms tiktok,instagram,facebook]
+ *
+ * The brand comes from the manifest's optional `brand` block (name, theme,
+ * speak rules, assets); a manifest without one is ERP.io, as before.
  *
  * Every billable stage writes its result into .work/<name>/ and is skipped on a
  * re-run when its inputs have not changed, so a visual fix costs a render, not
@@ -24,16 +27,21 @@ const ROOT = path.resolve(HERE, "..");
 // ── Config for this run ────────────────────────────────────────────────────
 // Nate's identities in HeyGen. The account's own labels are wrong (see memory):
 // group "Ryan Nead" is Nate, the voice "Nate Nead" is not. Go by id only.
-const BRAND = {
-  name: "ERP.io",
+// The presenter is the same for every brand, so these are not per-manifest.
+const PRESENTER = {
   heygenAvatarGroupId: "636fc8b4d9e5425f833dfa25f2d6023e",
   heygenLookId: "17bdbe4034844962ae2ccb8390a5f68f",
   heygenEngine: "avatar_v",
   voiceId: "73e24b1a22784b2396d0d218f8ad2756",
   voiceSeed: 7,
-  /** Display text → what the voice should say. Captions map back. */
-  speak: [[/ERP\.io/g, "ERP dot I O"]],
-  assets: { "erp-boardroom-hero": path.join(homedir(), "Projects/erp-io/public/video/erp-boardroom-hero.v2.mp4") },
+};
+/** The brand a manifest without a `brand` block gets. */
+const ERPIO = {
+  name: "ERP.io",
+  theme: "erpio",
+  /** Display text → what the voice should say. Captions map back to `display`. */
+  speak: [{ match: "ERP\\.io", say: "ERP dot I O", display: "ERP.io" }],
+  assets: { "erp-boardroom-hero": "~/Projects/erp-io/public/video/erp-boardroom-hero.v2.mp4" },
 };
 const GAP_MS = 350; // breath between segments
 const HEYGEN = "https://api.heygen.com";
@@ -55,10 +63,20 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const NAME = path.basename(manifestPath, ".json");
+const brandIn = { ...ERPIO, ...(manifest.brand ?? {}) };
+const BRAND = {
+  ...PRESENTER,
+  name: brandIn.name,
+  theme: brandIn.theme,
+  speak: brandIn.speak.map((r) => ({ re: new RegExp(r.match, "g"), say: r.say, display: r.display })),
+  assets: Object.fromEntries(Object.entries(brandIn.assets ?? {}).map(([k, v]) => [k, v.replace(/^~(?=\/)/, homedir())])),
+};
+/** What the compositions are told about the brand. */
+const brandProps = { name: BRAND.name, theme: BRAND.theme };
 const WORK = path.join(ROOT, ".work", NAME);
 for (const d of ["", "narration", "avatar", "broll", "out", "public"]) mkdirSync(path.join(WORK, d), { recursive: true });
 
-const COMPOSITOR = path.join(ROOT, "node_modules/@remotion/compositor-darwin-x64");
+const COMPOSITOR = path.join(ROOT, `node_modules/@remotion/compositor-${process.platform}-${process.arch}`);
 /** Remotion's bundled ffprobe/ffmpeg only find their dylibs from their own folder. */
 const ff = (bin, argv) => execFileSync(path.join(COMPOSITOR, bin), argv, { cwd: COMPOSITOR, encoding: "utf8", maxBuffer: 64 << 20 });
 
@@ -95,23 +113,31 @@ function wav({ rate, pcm }) {
   return Buffer.concat([h, pcm]);
 }
 
-const spoken = (text) => BRAND.speak.reduce((t, [re, s]) => t.replace(re, s), text);
+const spoken = (text) => BRAND.speak.reduce((t, r) => t.replace(r.re, r.say), text);
 /** The narration cache file for a segment. Shared so every stage finds the same audio. */
 const segmentWav = (seg) =>
   path.join(WORK, "narration", `${seg.id}-${sha({ text: spoken(seg.text), voice: BRAND.voiceId, seed: BRAND.voiceSeed, model: "heygen-voice-1" })}.wav`);
 
-/** Turn the voice's words back into display words: "ERP dot I O's" → "ERP.io's". */
+/**
+ * Turn the voice's words back into display words: "ERP dot I O's" → "ERP.io's",
+ * "Dev dot co." → "DEV.co.". The last spoken word may carry punctuation or a
+ * possessive; whatever follows it is kept.
+ */
 function displayWords(words) {
   const out = [];
-  for (let i = 0; i < words.length; i++) {
-    const w = words[i];
-    if (/^ERP$/i.test(w.text) && /^dot$/i.test(words[i + 1]?.text ?? "") && /^I$/i.test(words[i + 2]?.text ?? "") && /^O/i.test(words[i + 3]?.text ?? "")) {
-      const tail = words[i + 3].text.slice(1);
-      out.push({ text: `ERP.io${tail}`, start: w.start, end: words[i + 3].end });
-      i += 3;
-      continue;
+  outer: for (let i = 0; i < words.length; i++) {
+    for (const r of BRAND.speak) {
+      const said = r.say.split(/\s+/);
+      const n = said.length;
+      const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.toLowerCase());
+      const last = words[i + n - 1]?.text ?? "";
+      if (head && last.toLowerCase().startsWith(said[n - 1].toLowerCase())) {
+        out.push({ text: `${r.display}${last.slice(said[n - 1].length)}`, start: words[i].start, end: words[i + n - 1].end });
+        i += n - 1;
+        continue outer;
+      }
     }
-    out.push(w);
+    out.push(words[i]);
   }
   return out;
 }
@@ -284,7 +310,7 @@ async function broll() {
       const file = `broll-${scene.id}-${name}.mp4`;
       copyFileSync(src, path.join(WORK, "public", file));
       const durationSec = Number(ff("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path.join(WORK, "public", file)]).trim());
-      chosen[scene.id] = { file, durationSec, license: "Brand-owned (erp.io)", attribution: "" };
+      chosen[scene.id] = { file, durationSec, license: `Brand-owned (${BRAND.name})`, attribution: "" };
       continue;
     }
     let pick = null;
@@ -307,7 +333,70 @@ async function broll() {
   log(`broll: ${Object.keys(chosen).length} clips ready`);
 }
 
-// ── Stage 4: render ────────────────────────────────────────────────────────
+// ── Stage 4: source images ─────────────────────────────────────────────────
+/**
+ * Every `source_image` scene's imageUrl (a page or embed on the brand's own
+ * site) screenshotted twice with Remotion's own headless Chrome: at a desktop
+ * width for 16:9 and a phone width for 9:16. The page's own charts, not a
+ * redraw of them. Cached by URL; delete the file to recapture.
+ */
+async function images() {
+  const scenes = manifest.scenes.filter((s) => s.visual.type === "source_image");
+  const todo = scenes.flatMap((s) => [["wide", 1200], ["tall", 480]].map(([k, w]) => ({ s, w, file: path.join(WORK, "public", `img-${s.id}-${k}.png`) })));
+  const missing = todo.filter((t) => !existsSync(t.file));
+  if (!missing.length) return log(`images: ${todo.length} cached`);
+  const { ensureBrowser } = await import("@remotion/renderer");
+  await ensureBrowser();
+  const chrome = path.join(ROOT, "node_modules/.remotion/chrome-headless-shell", `${process.platform === "darwin" ? "mac" : "linux"}-${process.arch}`);
+  const bin = execFileSync("find", [chrome, "-name", "chrome-headless-shell", "-type", "f"], { encoding: "utf8" }).trim().split("\n")[0];
+  const { spawn } = await import("node:child_process");
+  const port = 9333;
+  const proc = spawn(bin, ["--headless", `--remote-debugging-port=${port}`, "--hide-scrollbars", "about:blank"], { stdio: "ignore" });
+  try {
+    let wsUrl;
+    for (let i = 0; i < 60 && !wsUrl; i++) {
+      await sleep(250);
+      wsUrl = await fetch(`http://127.0.0.1:${port}/json/list`).then((r) => r.json()).then((l) => l.find((x) => x.type === "page")?.webSocketDebuggerUrl).catch(() => null);
+    }
+    const ws = new WebSocket(wsUrl);
+    await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });
+    let seq = 0;
+    const waiting = new Map();
+    ws.onmessage = (m) => { const d = JSON.parse(m.data); waiting.get(d.id)?.(d); waiting.delete(d.id); };
+    const cdp = (method, params = {}) => new Promise((r) => { const id = ++seq; waiting.set(id, r); ws.send(JSON.stringify({ id, method, params })); });
+    await cdp("Page.enable");
+    for (const t of missing) {
+      const viewport = (height) => cdp("Emulation.setDeviceMetricsOverride", { width: t.w, height, deviceScaleFactor: 2, mobile: false });
+      await viewport(1000);
+      await cdp("Page.navigate", { url: t.s.visual.imageUrl });
+      await sleep(4500); // charts animate in
+      // The graphic's card is the first element with an id; crop to it.
+      const box = await cdp("Runtime.evaluate", {
+        returnByValue: true,
+        expression: `(() => { const e = document.querySelector('[id^="dg-"]') ?? document.body; const b = e.getBoundingClientRect(); return { x: b.x, y: b.y, w: b.width, h: b.height }; })()`,
+      }).then((d) => d.result.result.value);
+      await viewport(Math.ceil(box.y + box.h + 8));
+      await sleep(600);
+      const shot = await cdp("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: t.w, height: Math.ceil(box.y + box.h + 4), scale: 1 } });
+      writeFileSync(t.file, Buffer.from(shot.result.data, "base64"));
+      log(`image ${path.basename(t.file)} ← ${t.s.visual.imageUrl}`);
+    }
+    ws.close();
+  } finally {
+    proc.kill();
+  }
+}
+
+/** The brand's own files (faces, marks) next to the media, for staticFile(). */
+function copyBrandFiles() {
+  const dir = path.join(ROOT, "brands", BRAND.theme);
+  if (!existsSync(dir)) return;
+  for (const f of execFileSync("ls", [dir], { encoding: "utf8" }).split("\n").filter((f) => /\.(woff2?|png|svg)$/.test(f))) {
+    copyFileSync(path.join(dir, f), path.join(WORK, "public", f));
+  }
+}
+
+// ── Stage 5: render ────────────────────────────────────────────────────────
 async function render() {
   const { bundle } = await import("@remotion/bundler");
   const { renderMedia, selectComposition } = await import("@remotion/renderer");
@@ -317,8 +406,9 @@ async function render() {
   const licenseKey = key("remotion/REMOTION_LICENSE_KEY.txt");
 
   log("bundling compositions");
+  copyBrandFiles();
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
-  const baseProps = { manifest, timeline, broll, avatarClips, brand: { name: BRAND.name } };
+  const baseProps = { manifest, timeline, broll, avatarClips, brand: brandProps };
 
   const only = flag("only", "all");
   const jobs = [];
@@ -358,8 +448,9 @@ async function stills() {
     manifest, timeline,
     broll: readJson(path.join(WORK, "broll", "chosen.json"), {}),
     avatarClips: readJson(path.join(WORK, "avatar", "clips.json"), {}),
-    brand: { name: BRAND.name },
+    brand: brandProps,
   };
+  copyBrandFiles();
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
   mkdirSync(path.join(WORK, "stills"), { recursive: true });
   const ids = (flag("scenes", "") || manifest.scenes.map((s) => s.id).join(",")).split(",");
@@ -372,8 +463,9 @@ async function stills() {
     await renderStill({ composition: master, serveUrl, inputProps: props, frame, output: path.join(WORK, "stills", `${id}.jpeg`), imageFormat: "jpeg", jpegQuality: 70, licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
     log(`still ${id} @ frame ${frame}`);
   }
-  const sh = manifest.shorts.find((s) => s.id === flag("shorts", "")) ?? manifest.shorts[0];
-  for (const platform of ["tiktok"]) {
+  const pick = flag("shorts", "");
+  for (const sh of manifest.shorts.filter((x) => !pick || pick.split(",").includes(x.id)))
+  for (const platform of flag("platforms", "tiktok").split(",")) {
     const comp = await selectComposition({ serveUrl, id: "Short", inputProps: { ...props, shortId: sh.id, platform } });
     for (const f of [45, 150, Math.round(comp.durationInFrames * 0.6), comp.durationInFrames - 20]) {
       await renderStill({ composition: comp, serveUrl, inputProps: { ...props, shortId: sh.id, platform }, frame: f, output: path.join(WORK, "stills", `${sh.id}-${platform}-${f}.jpeg`), imageFormat: "jpeg", jpegQuality: 70, licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
@@ -382,8 +474,8 @@ async function stills() {
   }
 }
 
-const stages = { narration, avatar, broll, render, stills };
-const order = STAGE === "all" ? ["narration", "avatar", "broll", "render"] : [STAGE];
+const stages = { narration, avatar, broll, images, render, stills };
+const order = STAGE === "all" ? ["narration", "avatar", "broll", "images", "render"] : [STAGE];
 for (const s of order) {
   log(`── ${s}`);
   await stages[s]();

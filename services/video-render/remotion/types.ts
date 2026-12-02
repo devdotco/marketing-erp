@@ -27,7 +27,7 @@ export interface Props {
   timeline: Timeline;
   broll: Record<string, BrollClip>;
   avatarClips: Record<string, { file: string; durationSec: number }>;
-  brand: { name: string };
+  brand: { name: string; theme?: string };
   shortId?: string;
   platform?: Platform;
 }

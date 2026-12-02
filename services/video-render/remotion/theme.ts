@@ -1,10 +1,45 @@
-/** ERP.io brand tokens, from erp-io/app/globals.css. Per-brand in production (VideoBrandProfile.theme). */
-export const theme = {
+import { useEffect, useState } from "react";
+import { continueRender, delayRender, staticFile } from "remotion";
+
+/**
+ * Brand tokens. Per-brand in production (VideoBrandProfile.theme); here each
+ * brand is a named theme and the manifest's `brand.theme` picks one.
+ */
+export interface Theme {
+  blue: string;
+  blueHi: string;
+  blueLo: string;
+  blueWash: string;
+  blueLine: string;
+  /** The accent as "r, g, b", for tinted shadows. */
+  blueRgb: string;
+  ink: string;
+  ink2: string;
+  grey1: string;
+  grey2: string;
+  line: string;
+  surface: string;
+  paper: string;
+  ok: string;
+  font: string;
+  mono: string;
+  /** Multiplies every corner radius: ERP.io is soft, DEV.co is near-square. */
+  radius: number;
+  /** The square mark and the wordmark beside it in the corner bug. */
+  mark: { text: string; bg: string; fg: string; font: string; italic: boolean };
+  wordmark: { bold: string; rest: string; font: string };
+  /** Self-hosted faces, copied into the render's public dir from brands/<theme>/. */
+  fontFiles: { family: string; file: string; weight: string }[];
+}
+
+/** ERP.io, from erp-io/app/globals.css. */
+const erpio: Theme = {
   blue: "#0F4FE0",
   blueHi: "#3D76F5",
   blueLo: "#0A3AA8",
   blueWash: "#EEF3FF",
   blueLine: "#C9DAFF",
+  blueRgb: "15, 79, 224",
   ink: "#08090B",
   ink2: "#1A1D22",
   grey1: "#40454D",
@@ -15,6 +50,74 @@ export const theme = {
   ok: "#0F7B4F",
   font: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
   mono: 'ui-monospace, "SF Mono", Menlo, Consolas, monospace',
+  radius: 1,
+  mark: { text: "E.", bg: "#0F4FE0", fg: "#fff", font: "", italic: true },
+  wordmark: { bold: "erp.io", rest: "", font: "" },
+  fontFiles: [],
 };
+
+/**
+ * DEV.co, from dev-co/src/app/tokens.css (light theme) and the homepage's
+ * faces (src/app/fonts): Schibsted Grotesk for text, IBM Plex Mono for the
+ * `</>` mark and figures. Monochrome with one blue; corners of 3–4 px.
+ */
+const devco: Theme = {
+  blue: "#1F5FFF",
+  blueHi: "#4C8DFF",
+  blueLo: "#1442B8",
+  blueWash: "#EDF2FF",
+  blueLine: "#C1D3FF",
+  blueRgb: "31, 95, 255",
+  ink: "#0B0D12",
+  ink2: "#24272D",
+  grey1: "#474B53",
+  grey2: "#656B75",
+  line: "#E3E6EB",
+  surface: "#F7F8FA",
+  paper: "#FFFFFF",
+  ok: "#15803D",
+  font: '"Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif',
+  mono: '"IBM Plex Mono", "SF Mono", ui-monospace, Menlo, monospace',
+  radius: 0.35,
+  mark: { text: "</>", bg: "#0B0D12", fg: "#fff", font: '"IBM Plex Mono", ui-monospace, monospace', italic: false },
+  wordmark: { bold: "DEV", rest: ".co", font: '"IBM Plex Mono", ui-monospace, monospace' },
+  fontFiles: [
+    { family: "Schibsted Grotesk", file: "schibsted-grotesk-latin-var.woff2", weight: "400 900" },
+    { family: "IBM Plex Mono", file: "ibm-plex-mono-latin-400.woff2", weight: "400" },
+    { family: "IBM Plex Mono", file: "ibm-plex-mono-latin-600.woff2", weight: "600" },
+  ],
+};
+
+export const themes: Record<string, Theme> = { erpio, devco };
+
+/**
+ * The active brand's tokens. Components read `theme.x` while rendering, so the
+ * composition selects its brand first (`useBrandTheme`) and everything under
+ * it picks the tokens up. One render is one brand.
+ */
+export const theme: Theme = { ...erpio };
+
+/** A corner radius scaled to the brand. */
+export const r = (px: number) => Math.round(px * theme.radius);
+
+const loaded = new Set<string>();
+
+/** Select the brand's theme and hold the frame until its faces have loaded. */
+export function useBrandTheme(brand: { theme?: string }) {
+  const t = themes[brand.theme ?? "erpio"] ?? erpio;
+  Object.assign(theme, t);
+  const [handle] = useState(() => (t.fontFiles.some((f) => !loaded.has(f.file)) ? delayRender("brand fonts") : null));
+  useEffect(() => {
+    if (handle === null) return;
+    Promise.all(
+      t.fontFiles.map(async (f) => {
+        const face = new FontFace(f.family, `url(${staticFile(f.file)}) format("woff2")`, { weight: f.weight });
+        await face.load();
+        document.fonts.add(face);
+        loaded.add(f.file);
+      }),
+    ).then(() => continueRender(handle), (e) => { console.error(e); continueRender(handle); });
+  }, [handle]);
+}
 
 export const FPS = 30;

@@ -1,0 +1,1107 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/graphics/data-centers-by-state",
+    "title": "Data Centers by State: Operating and Planned (2026)",
+    "hash": "devco-data-centers-by-state-2026-11-18"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/graphics/data-centers-by-state",
+      "title": "DEV.co, Data Centers by State: Operating and Planned (2026), updated Nov 18, 2026"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.pewresearch.org/short-reads/2026/04/13/most-new-data-centers-in-the-us-are-coming-to-rural-areas/",
+      "title": "Pew Research Center, Most new data centers in the U.S. are coming to rural areas (Apr 13, 2026), Data Center Map data as of Feb. 19, 2026 (via dev.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://irei.com/publications/article/where-the-servers-reside-texas-and-virginia-lead-data-center-boom/",
+      "title": "Aterio via Visual Capitalist, Where the servers reside (via dev.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.srgresearch.com/articles/focus-of-us-hyperscale-investment-shifts-dramatically-inland",
+      "title": "Synergy Research Group, U.S. Hyperscale Investment Shifts Decisively Inland (Apr 13, 2026) (via dev.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product",
+      "title": "EPRI, Powering Intelligence (May 2024), Table 2 and Table A1 (via dev.co)"
+    }
+  ],
+  "titleOptions": [
+    "Data Centers by State: Where America's Next Wave Is Being Built",
+    "Which State Has the Most Data Centers? (And Where the Next 1,500 Are Going)",
+    "The U.S. Data Center Map Is Moving South, Inland and Rural"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "There are more than 3,000 data centers running in the U.S. today, and more than 1,500 more in development. But the next wave isn't being built where the last one was. I'm Nate Nead with DEV.co. Let's look at where America's data centers are, and where they're heading.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the leader. Virginia operates 398 data centers, more than any other state, according to Pew Research Center's analysis of Data Center Map, an industry database. Texas is second with 296. California follows with 277, then Ohio with 166, and New York with 148. There's no official count of U.S. data centers, so these figures come from one database, as of February 2026.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "But operating counts are only half the story. Pew also counts every data center under construction, planned or land banked. Add those, and Virginia climbs from 398 to 685, a pipeline of 287 more. Texas adds 170, Georgia 141, and Illinois 123. DEV.co's graphic calls this the Build-Out Gap: each state's pipeline, set against what it runs today. Nationally, Pew counts more than 1,500 data centers in development.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Georgia's data center pipeline is bigger than everything it runs today. Its 141 planned data centers would add 150 percent to the 94 it operates now, the largest jump of any top 15 state. Indiana is the only other top 15 state where the pipeline outruns the base, with 54 planned against 38 operating. Illinois and Arizona would each grow by 88 percent. At the other end, New York has just 6 planned against 148 running.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So the data center map is moving, and it's moving in a clear direction. The pipeline is heading south, and it's heading inland. Here's what that looks like, region by region. The South holds 754 planned data centers, 48.5 percent of the 1,556 in Pew's regional counts. In the South, that pipeline would raise the number of data centers by 62 percent. The Midwest has 419, the West 277, and the Northeast just 106. Together, the South and Midwest hold three-quarters of the U.S. pipeline.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The biggest sites point the same way. Synergy Research Group, which tracks 21 major cloud and internet companies, says Texas and the Midwest held 33 percent of operating U.S. hyperscale capacity at the end of 2025, but account for 53 percent of the capacity in its pipeline. It calls Texas, by a wide margin, the most prominent state in that pipeline, and names Wisconsin, Indiana, Michigan and Missouri as fast risers.",
+      "citationIds": [
+        "c1",
+        "c4"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "And the next wave is going rural. Two-thirds of planned data centers, 67 percent, are in rural areas, compared with just 13 percent of those operating today. Pew also found that 39 percent of planned data centers are in counties that have none at all yet. For a lot of places, the first data center is still on its way.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Data centers use about a quarter of Virginia's electricity. In 2023, that was 25.59 percent, according to EPRI estimates. That's more than six times the national share, which EPRI puts at about 4 percent. Five other states passed 10 percent: North Dakota, Nebraska, Iowa, Oregon and Wyoming.",
+      "citationIds": [
+        "c1",
+        "c5"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Virginia's data centers used about 33.85 terawatt-hours. Texas is second, at 21.81, but on its much bigger grid that's only 4.59 percent of its use. Just 15 states made up about 80 percent of national data center load, EPRI found.",
+      "citationIds": [
+        "c1",
+        "c5"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "So will Texas pass Virginia? It depends on the tracker. In Pew's figures, Virginia leads on both operating sites, 398 to 296, and planned ones, 287 to 170. Aterio, which counts differently, projects Texas reaching 962 total sites, ahead of Virginia's 954. And Synergy says Northern Virginia will keep the single biggest concentration of hyperscale data centers, even as new capacity shifts toward Texas.",
+      "citationIds": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "If you build software or AI products, here's the practical part. The capacity your applications run on is being built in new places: inland, in rural counties, and on grids where data centers already draw a large share of the power. And the counts depend on who's counting. When a number feeds a decision, check which tracker it came from, and when it was pulled.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Every chart and source in this video is in the full graphic at DEV.co. And if you're building software or AI, that's where you'll find us, too. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "aerial view data center building",
+          "data center exterior",
+          "server room data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "operating data centers in Virginia, the most of any state",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Virginia, operating",
+            "value": 398,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co graphic, from Pew Research Center (Data Center Map), Feb. 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Operating data centers, Feb. 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Virginia",
+            "value": 398,
+            "citationId": "c2"
+          },
+          {
+            "label": "Texas",
+            "value": 296,
+            "citationId": "c2"
+          },
+          {
+            "label": "California",
+            "value": 277,
+            "citationId": "c2"
+          },
+          {
+            "label": "Ohio",
+            "value": 166,
+            "citationId": "c2"
+          },
+          {
+            "label": "New York",
+            "value": 148,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co graphic, from Pew Research Center (Data Center Map), Feb. 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server racks blinking lights",
+          "data center server racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "construction site cranes aerial",
+          "building construction aerial view",
+          "construction workers site"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.22,
+      "to": 0.66,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The Build-Out Gap",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=build-out-gap",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.66,
+      "to": 0.86,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "new U.S. data centers in development, on top of 3,000+ operating",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "In development",
+            "value": 1500,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co graphic, from Pew Research Center (Data Center Map), Feb. 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n03",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server room corridor",
+          "server racks data center",
+          "data center technician servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "aerial view industrial construction site",
+          "construction site aerial"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 0.45,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Georgia's pipeline, against the 94 data centers it runs today",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Georgia, planned as a share of operating",
+            "value": 150,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, calculated from Pew Research Center counts, Feb. 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 0.8,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Georgia's pipeline is bigger than what it runs today",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=growth",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center hallway servers",
+          "server room technician"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n05",
+      "from": 0.28,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Nearly half of planned data centers are in the South",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=regions",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n05",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "highway aerial view countryside",
+          "aerial drone flat landscape road"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "fiber optic network cables server",
+          "network switch cables data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.28,
+      "to": 0.66,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Texas and the Midwest, share of U.S. hyperscale capacity",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Operating, end-2025",
+            "value": 33,
+            "citationId": "c4"
+          },
+          {
+            "label": "Pipeline",
+            "value": 53,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Synergy Research Group, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n06",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center aisle servers",
+          "server racks cloud computing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "aerial farmland fields drone",
+          "rural countryside aerial view"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Two-thirds of the next wave is going rural",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=rural",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 6 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "power lines countryside",
+          "electricity pylons field"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "high voltage power lines",
+          "electrical transmission towers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.22,
+      "to": 0.48,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of Virginia's electricity went to data centers in 2023",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Virginia, data center share of electricity",
+            "value": 25.59,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: EPRI estimates, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n08",
+      "from": 0.48,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Data centers use a quarter of Virginia's electricity",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=power-share",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Virginia's data centers use more power than any other state's",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/embed/graphics/data-centers-by-state?theme=light&card=power-load",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · dev.co/graphics/data-centers-by-state"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "electrical substation",
+          "power plant transformer substation"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center building exterior",
+          "server room data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Texas vs. Virginia depends on the tracker",
+        "nodes": [
+          "Pew, operating — VA 398 · TX 296 — Virginia leads",
+          "Pew, planned — VA 287 · TX 170 — Virginia leads",
+          "Aterio, projected total — TX 962 · VA 954 — Texas passes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: Pew Research Center; Aterio via Visual Capitalist"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server room corridor",
+          "server racks data center",
+          "data center technician servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.34,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer coding computer",
+          "programmer writing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.34,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before a number feeds a decision",
+        "nodes": [
+          "Which tracker counted it",
+          "What “planned” includes",
+          "When the data was pulled",
+          "Which year the power data covers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer team office computers",
+          "server racks data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.9,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.9,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Software and AI, built by senior engineers",
+        "attribution": "Every chart and source: dev.co/graphics"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08",
+        "n09"
+      ],
+      "hook": "Data centers use a quarter of Virginia's electricity",
+      "copy": {
+        "youtubeTitle": "Data Centers Use a Quarter of Virginia's Electricity",
+        "youtubeDescription": "In 2023, data centers used 25.59% of Virginia's electricity, more than six times the U.S. share, according to EPRI estimates. Here's how the other states compare.\n\nFull graphic and sources: https://dev.co/graphics/data-centers-by-state\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In 2023, data centers used 25.59% of Virginia's electricity, more than six times the U.S. share, according to EPRI estimates. Here's how the other states compare.",
+        "tiktokCaption": "In 2023, data centers used 25.59% of Virginia's electricity, more than six times the U.S. share, according to EPRI estimates. Here's how the other states compare.",
+        "facebookCaption": "In 2023, data centers used 25.59% of Virginia's electricity, more than six times the U.S. share, according to EPRI estimates. Here's how the other states compare.",
+        "hashtags": [
+          "#DataCenters",
+          "#AIInfrastructure",
+          "#DEVco"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Georgia's pipeline is bigger than what it runs today",
+      "copy": {
+        "youtubeTitle": "Georgia's Data Center Pipeline Is Bigger Than What It Runs Today",
+        "youtubeDescription": "Georgia has 141 planned data centers against 94 operating, a 150% jump and the largest of any top-15 state, based on Pew Research Center's counts.\n\nFull graphic and sources: https://dev.co/graphics/data-centers-by-state\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Georgia has 141 planned data centers against 94 operating, a 150% jump and the largest of any top-15 state, based on Pew Research Center's counts.",
+        "tiktokCaption": "Georgia has 141 planned data centers against 94 operating, a 150% jump and the largest of any top-15 state, based on Pew Research Center's counts.",
+        "facebookCaption": "Georgia has 141 planned data centers against 94 operating, a 150% jump and the largest of any top-15 state, based on Pew Research Center's counts.",
+        "hashtags": [
+          "#DataCenters",
+          "#Georgia",
+          "#DEVco"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "The data center boom is heading south and inland",
+      "copy": {
+        "youtubeTitle": "The Data Center Boom Is Heading South and Inland",
+        "youtubeDescription": "The South holds 754 of the 1,556 planned U.S. data centers in Pew's regional counts, and the South and Midwest together hold three-quarters of the pipeline.\n\nFull graphic and sources: https://dev.co/graphics/data-centers-by-state\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The South holds 754 of the 1,556 planned U.S. data centers in Pew's regional counts, and the South and Midwest together hold three-quarters of the pipeline.",
+        "tiktokCaption": "The South holds 754 of the 1,556 planned U.S. data centers in Pew's regional counts, and the South and Midwest together hold three-quarters of the pipeline.",
+        "facebookCaption": "The South holds 754 of the 1,556 planned U.S. data centers in Pew's regional counts, and the South and Midwest together hold three-quarters of the pipeline.",
+        "hashtags": [
+          "#DataCenters",
+          "#AIInfrastructure",
+          "#DEVco"
+        ]
+      }
+    }
+  ],
+  "youtube": {
+    "description": "Virginia runs more data centers than any other state, but the next wave is heading south, inland and to rural counties. This video walks through DEV.co's Data Centers by State graphic, built on data from Pew Research Center, EPRI, Synergy Research Group and Aterio: who leads today, where more than 1,500 planned data centers are going, and how much electricity data centers already use.\n\nFull graphic and sources: https://dev.co/graphics/data-centers-by-state\nDEV.co: https://dev.co/\n\nChapters\n0:00 Intro\n0:15 Which state has the most data centers\n0:43 The Build-Out Gap\n1:17 Georgia's pipeline\n1:46 Moving south and inland\n2:21 Where hyperscale capacity is going\n2:49 The rural shift\n3:09 Power: a quarter of Virginia's electricity\n3:49 Will Texas pass Virginia?\n4:20 What it means for software and AI teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "data centers",
+      "data centers by state",
+      "AI infrastructure",
+      "cloud",
+      "software development",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Which state has the most data centers"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The Build-Out Gap"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Georgia's pipeline"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Moving south and inland"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Where hyperscale capacity is going"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The rural shift"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Power: a quarter of Virginia's electricity"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Will Texas pass Virginia?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What it means for software and AI teams"
+      }
+    ]
+  },
+  "thumbnailText": "Where the next data centers go",
+  "cta": {
+    "text": "Software and AI, built by senior engineers",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true
+}

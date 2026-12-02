@@ -1,8 +1,8 @@
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Captions } from "./Captions";
-import { LogoTile, Visual } from "./scenes/Visuals";
-import { theme } from "./theme";
+import { LogoTile, Visual, Wordmark } from "./scenes/Visuals";
+import { theme, useBrandTheme } from "./theme";
 import { msToFrames, placeScenes } from "./timing";
 import type { Placed, Props } from "./types";
 
@@ -33,7 +33,7 @@ export const BrandBug: React.FC<{ placed: Placed[]; vertical: boolean; top: numb
   return (
     <div style={{ position: "absolute", top, left, display: "flex", alignItems: "center", gap: 12, fontFamily: theme.font, opacity: 0.92 }}>
       <LogoTile size={vertical ? 52 : 46} />
-      <div style={{ fontSize: vertical ? 34 : 30, fontWeight: 750, color: onPaper ? theme.ink : "#fff", textShadow: onPaper ? "none" : "0 2px 10px rgba(0,0,0,.5)" }}>erp.io</div>
+      <Wordmark size={vertical ? 34 : 30} color={onPaper ? theme.ink : "#fff"} quiet={onPaper ? theme.grey2 : "rgba(255,255,255,.8)"} shadow={onPaper ? "none" : "0 2px 10px rgba(0,0,0,.5)"} />
     </div>
   );
 };
@@ -42,6 +42,7 @@ export const BrandBug: React.FC<{ placed: Placed[]; vertical: boolean; top: numb
 export const END_HOLD_MS = 3000;
 
 export const Master: React.FC<Props> = (props) => {
+  useBrandTheme(props.brand);
   const placed = placeScenes(props.manifest, props.timeline, props.timeline.segments.map((s) => s.id));
   const last = placed[placed.length - 1];
   if (last) last.frames = msToFrames(props.timeline.durationMs + END_HOLD_MS) - last.from;

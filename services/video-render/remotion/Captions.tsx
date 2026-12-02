@@ -1,6 +1,6 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
-import { FPS, theme } from "./theme";
+import { FPS, r, theme } from "./theme";
 import { chunkWords } from "./timing";
 import type { Timeline } from "./types";
 
@@ -24,11 +24,11 @@ export const Captions: React.FC<{
   if (!chunk) return null;
   return (
     <div style={{ position: "absolute", left: side, right: side, bottom, display: "flex", justifyContent: "center", fontFamily: theme.font }}>
-      <div style={{ background: "rgba(8,9,11,0.78)", borderRadius: 18, padding: `${size * 0.28}px ${size * 0.5}px`, textAlign: "center", lineHeight: 1.25, maxWidth: "100%" }}>
+      <div style={{ background: "rgba(8,9,11,0.78)", borderRadius: r(18), padding: `${size * 0.28}px ${size * 0.5}px`, textAlign: "center", lineHeight: 1.25, maxWidth: "100%" }}>
         {chunk.words.map((w, i) => {
           const active = nowMs >= w.startMs - 40 && nowMs <= w.endMs + 60;
           return (
-            <span key={i} style={{ fontSize: size, fontWeight: 750, color: active ? "#fff" : "#D6DCE8", background: active ? theme.blue : "transparent", borderRadius: 8, padding: "0 6px", margin: "0 1px" }}>
+            <span key={i} style={{ fontSize: size, fontWeight: 750, color: active ? "#fff" : "#D6DCE8", background: active ? theme.blue : "transparent", borderRadius: r(8), padding: "0 6px", margin: "0 1px" }}>
               {w.text}
             </span>
           );

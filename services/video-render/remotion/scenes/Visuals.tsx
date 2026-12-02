@@ -1,6 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { FPS, theme } from "../theme";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { FPS, r, theme } from "../theme";
 import type { BrollClip, Placed, Props } from "../types";
 
 const ease = Easing.bezier(0.22, 1, 0.36, 1);
@@ -102,7 +102,7 @@ export const Avatar: React.FC<{ file: string; placed: Placed; label: string; ver
             alignItems: "stretch",
           }}
         >
-          <div style={{ width: 8, backgroundColor: theme.blue, borderRadius: 4, marginRight: 20 }} />
+          <div style={{ width: 8, backgroundColor: theme.blue, borderRadius: r(4), marginRight: 20 }} />
           <div>
             <div style={{ fontSize: 46, fontWeight: 750, color: "#fff", textShadow: "0 2px 12px rgba(0,0,0,.5)" }}>{name}</div>
             {org ? <div style={{ fontSize: 30, fontWeight: 500, color: "#E6ECFF", textShadow: "0 2px 12px rgba(0,0,0,.5)" }}>{org}</div> : null}
@@ -122,11 +122,11 @@ const Node: React.FC<{ text: string; p: number; accent?: boolean; size?: number;
       background: accent ? theme.blue : theme.paper,
       color: accent ? "#fff" : theme.ink,
       border: `2px solid ${accent ? theme.blue : theme.blueLine}`,
-      borderRadius: 18,
+      borderRadius: r(18),
       padding: "22px 28px",
       fontSize: size,
       fontWeight: 650,
-      boxShadow: "0 10px 30px rgba(15,79,224,0.10)",
+      boxShadow: `0 10px 30px rgba(${theme.blueRgb}, 0.10)`,
       textAlign: "center",
       minWidth: wide ? 420 : 0,
       lineHeight: 1.2,
@@ -225,8 +225,8 @@ const Checklist: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, ve
       {v.nodes.map((t, i) => {
         const [lhs, rhs] = t.split("→").map((s) => s.trim());
         return (
-          <div key={t} style={{ opacity: p[i], transform: `translateX(${(1 - p[i]) * -30}px)`, display: "flex", alignItems: "center", gap: 18, background: theme.paper, border: `2px solid ${theme.line}`, borderRadius: 16, padding: "20px 24px" }}>
-            <div style={{ flex: "0 0 44px", height: 44, borderRadius: 22, background: theme.blue, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, fontWeight: 800 }}>✓</div>
+          <div key={t} style={{ opacity: p[i], transform: `translateX(${(1 - p[i]) * -30}px)`, display: "flex", alignItems: "center", gap: 18, background: theme.paper, border: `2px solid ${theme.line}`, borderRadius: r(16), padding: "20px 24px" }}>
+            <div style={{ flex: "0 0 44px", height: 44, borderRadius: r(22), background: theme.blue, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, fontWeight: 800 }}>✓</div>
             <div style={{ fontSize: vertical ? 36 : 32, fontWeight: 600, lineHeight: 1.2 }}>
               {lhs}
               {rhs ? <span style={{ color: theme.blue, fontWeight: 750 }}> → {rhs}</span> : null}
@@ -248,8 +248,8 @@ const Timeline: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, ver
         const [num, ...rest] = t.split("·").map((s) => s.trim());
         return (
           <div key={t} style={{ opacity: p[i], transform: `translateX(${(1 - p[i]) * -40}px)`, display: "flex", alignItems: "center", gap: 24 }}>
-            <div style={{ flex: "0 0 auto", width: 84, height: 84, borderRadius: 20, background: i === n - 1 ? theme.ink : theme.blue, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 42, fontWeight: 800 }}>{num}</div>
-            <div style={{ flex: 1, background: theme.paper, border: `2px solid ${theme.line}`, borderRadius: 16, padding: "20px 28px", fontSize: vertical ? 38 : 36, fontWeight: 650 }}>{rest.join(" · ")}</div>
+            <div style={{ flex: "0 0 auto", width: 84, height: 84, borderRadius: r(20), background: i === n - 1 ? theme.ink : theme.blue, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 42, fontWeight: 800 }}>{num}</div>
+            <div style={{ flex: 1, background: theme.paper, border: `2px solid ${theme.line}`, borderRadius: r(16), padding: "20px 28px", fontSize: vertical ? 38 : 36, fontWeight: 650 }}>{rest.join(" · ")}</div>
           </div>
         );
       })}
@@ -268,7 +268,7 @@ const Comparison: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, v
         const [head, big, sub] = t.split("—").map((s) => s.trim());
         const accent = n > 2 ? i === 1 : i === n - 1;
         return (
-          <div key={t} style={{ opacity: p[i], transform: `translateY(${(1 - p[i]) * 30}px)`, background: accent ? theme.blue : theme.paper, color: accent ? "#fff" : theme.ink, border: `2px solid ${accent ? theme.blue : theme.line}`, borderRadius: 22, padding: vertical ? "30px 28px" : "36px 32px", boxShadow: "0 14px 40px rgba(8,9,11,0.08)" }}>
+          <div key={t} style={{ opacity: p[i], transform: `translateY(${(1 - p[i]) * 30}px)`, background: accent ? theme.blue : theme.paper, color: accent ? "#fff" : theme.ink, border: `2px solid ${accent ? theme.blue : theme.line}`, borderRadius: r(22), padding: vertical ? "30px 28px" : "36px 32px", boxShadow: "0 14px 40px rgba(8,9,11,0.08)" }}>
             <div style={{ fontSize: vertical ? 32 : 30, fontWeight: 700, opacity: 0.85 }}>{head}</div>
             {big ? <div style={{ fontSize: vertical ? 50 : (n > 2 ? 48 : 56), fontWeight: 800, letterSpacing: "-0.02em", marginTop: 12, fontFamily: big.match(/\d/) ? theme.font : theme.font }}>{big}</div> : null}
             {sub ? <div style={{ fontSize: vertical ? 28 : 26, marginTop: 12, opacity: 0.8, lineHeight: 1.3 }}>{sub}</div> : null}
@@ -280,15 +280,22 @@ const Comparison: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, v
 };
 
 // ── Charts ─────────────────────────────────────────────────────────────────
+/** A value as the source printed it: same decimals (25.59 stays 25.59), thousands separated. */
+const figure = (value: number, target: number) => {
+  const decimals = (String(target).split(".")[1] ?? "").length;
+  return value.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+};
+
 const Stat: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, vertical }) => {
   const frame = useCurrentFrame();
   const v = placed.scene.visual;
   const target = v.series[0]?.value ?? 0;
-  const k = interpolate(frame, [6, Math.min(placed.frames * 0.5, 50)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+  // The figure arrives whole: a count-up would put numbers on screen the source never printed.
+  const k = interpolate(frame, [4, 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
-      <div style={{ fontSize: vertical ? 260 : 280, fontWeight: 850, color: theme.blue, letterSpacing: "-0.04em", lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>
-        {Math.round(target * k)}
+      <div style={{ fontSize: vertical ? 260 : 280, fontWeight: 850, color: theme.blue, letterSpacing: "-0.03em", lineHeight: 1, opacity: k, transform: `scale(${0.92 + 0.08 * k})` }}>
+        {figure(target, target)}
         <span style={{ fontSize: vertical ? 140 : 150 }}>{v.unit}</span>
       </div>
       <div style={{ fontSize: vertical ? 48 : 52, fontWeight: 650, marginTop: 24, maxWidth: vertical ? 900 : 1300, lineHeight: 1.2, opacity: interpolate(frame, [10, 24], [0, 1], { extrapolateRight: "clamp" }) }}>{v.title}</div>
@@ -309,13 +316,35 @@ const Bars: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, vertica
         {v.series.map((s, i) => (
           <div key={s.label} style={{ display: "flex", alignItems: "center", gap: 24 }}>
             <div style={{ width: vertical ? 250 : 260, fontSize: vertical ? 36 : 34, fontWeight: 650, textAlign: "right" }}>{s.label}</div>
-            <div style={{ height: vertical ? 70 : 64, width: (W * s.value * p[i]) / max, background: i === v.series.length - 1 ? theme.ink : theme.blue, borderRadius: 12 }} />
-            <div style={{ fontSize: vertical ? 40 : 40, fontWeight: 800, color: theme.blue, opacity: p[i], fontVariantNumeric: "tabular-nums" }}>{Math.round(s.value * p[i])}</div>
+            <div style={{ height: vertical ? 70 : 64, width: (W * s.value * p[i]) / max, background: s.value === max ? theme.ink : theme.blue, borderRadius: r(12) }} />
+            <div style={{ fontSize: vertical ? 40 : 40, fontWeight: 800, color: theme.blue, opacity: p[i], fontVariantNumeric: "tabular-nums" }}>{figure(s.value, s.value)}{v.unit}</div>
           </div>
         ))}
       </div>
       <Source text={v.attribution} />
     </div>
+  );
+};
+
+// ── The source's own graphics ──────────────────────────────────────────────
+/**
+ * A screenshot of a chart from the source page, captured by the `images` stage
+ * at a desktop width (16:9) and a phone width (9:16), shown whole on paper with
+ * a slow push-in so it never sits still.
+ */
+const SourceImage: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, vertical }) => {
+  const frame = useCurrentFrame();
+  const o = interpolate(frame, [0, 14], [0, 1], { extrapolateRight: "clamp", easing: ease });
+  const zoom = interpolate(frame, [0, placed.frames], [1, 1.045]);
+  const v = placed.scene.visual;
+  return (
+    <AbsoluteFill style={{ padding: vertical ? "210px 50px 560px" : "70px 120px 150px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20 }}>
+      <Img
+        src={staticFile(`img-${placed.scene.id}-${vertical ? "tall" : "wide"}.png`)}
+        style={{ maxWidth: "100%", maxHeight: "100%", minHeight: 0, objectFit: "contain", opacity: o, transform: `scale(${zoom})`, borderRadius: r(18), boxShadow: `0 24px 60px rgba(${theme.blueRgb}, 0.12), 0 2px 8px rgba(8,9,11,0.08)` }}
+      />
+      {v.attribution ? <div style={{ flex: "0 0 auto", fontSize: vertical ? 28 : 24, color: theme.grey2, opacity: o }}>{v.attribution}</div> : null}
+    </AbsoluteFill>
   );
 };
 
@@ -333,8 +362,21 @@ const Quote: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, vertic
   );
 };
 
-export const LogoTile: React.FC<{ size: number }> = ({ size }) => (
-  <div style={{ width: size, height: size, borderRadius: size * 0.2, background: theme.blue, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: size * 0.56, fontWeight: 800, fontStyle: "italic", letterSpacing: "-0.04em", fontFamily: theme.font }}>E.</div>
+export const LogoTile: React.FC<{ size: number }> = ({ size }) => {
+  const m = theme.mark;
+  // A mark of several glyphs ("</>") sets smaller than a single letter ("E.").
+  const k = m.text.length > 2 ? 0.34 : 0.56;
+  return (
+    <div style={{ width: size, height: size, borderRadius: size * 0.2 * theme.radius, background: m.bg, color: m.fg, display: "flex", alignItems: "center", justifyContent: "center", fontSize: size * k, fontWeight: 800, fontStyle: m.italic ? "italic" : "normal", letterSpacing: "-0.04em", fontFamily: m.font || theme.font }}>{m.text}</div>
+  );
+};
+
+/** The brand's name as its site sets it: "DEV" bold, ".co" quieter. */
+export const Wordmark: React.FC<{ size: number; color: string; quiet: string; shadow?: string }> = ({ size, color, quiet, shadow }) => (
+  <div style={{ fontSize: size, fontFamily: theme.wordmark.font || theme.font, color, textShadow: shadow, letterSpacing: "-0.02em", whiteSpace: "nowrap" }}>
+    <span style={{ fontWeight: 750 }}>{theme.wordmark.bold}</span>
+    {theme.wordmark.rest ? <span style={{ fontWeight: 400, color: quiet }}>{theme.wordmark.rest}</span> : null}
+  </div>
 );
 
 const Cta: React.FC<{ placed: Placed; vertical: boolean; url: string }> = ({ placed, vertical, url }) => {
@@ -347,7 +389,7 @@ const Cta: React.FC<{ placed: Placed; vertical: boolean; url: string }> = ({ pla
       <LogoTile size={vertical ? 170 : 150} />
       <div style={{ fontSize: vertical ? 74 : 80, fontWeight: 800, letterSpacing: "-0.02em", marginTop: 40, maxWidth: vertical ? 920 : 1400, lineHeight: 1.1 }}>{v.text}</div>
       {v.attribution ? <div style={{ fontSize: vertical ? 38 : 38, color: theme.grey1, marginTop: 18 }}>{v.attribution}</div> : null}
-      <div style={{ marginTop: 40, fontSize: vertical ? 52 : 54, fontWeight: 750, color: "#fff", background: theme.blue, borderRadius: 999, padding: "18px 48px" }}>{url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</div>
+      <div style={{ marginTop: 40, fontSize: vertical ? 52 : 54, fontWeight: 750, color: "#fff", background: theme.blue, borderRadius: theme.radius < 1 ? r(12) : 999, padding: "18px 48px" }}>{url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</div>
     </div>
   );
 };
@@ -363,6 +405,7 @@ export const Visual: React.FC<{ placed: Placed; props: Props; vertical: boolean 
     const clip = props.avatarClips[placed.scene.id];
     if (clip) return <Avatar file={clip.file} placed={placed} label={v.text} vertical={vertical} />;
   }
+  if (v.type === "source_image") return <Paper><SourceImage placed={placed} vertical={vertical} /></Paper>;
   const pad = vertical ? "300px 60px 640px" : "90px 140px 170px";
   const body = (() => {
     if (v.type === "diagram" && v.template === "flow") return <Flow placed={placed} vertical={vertical} />;

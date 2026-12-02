@@ -9,8 +9,11 @@ if (!schema.success) {
   console.log("SCHEMA:", JSON.stringify(schema.error.issues.slice(0, 5), null, 1));
   process.exit(1);
 }
+// The brand's own host (from its CTA) and money rule, so every brand's fixture checks against itself.
+const brand = (m as unknown as { brand?: { forbidMoney?: boolean } }).brand;
+const host = new URL(m.cta.url).host.replace(/^www\./, "");
 const defects = checkManifest(m, {
-  editorial: NEUTRAL_PROFILE, forbidMoney: false, allowedCtaHosts: ["erp.io"], sourceHosts: ["erp.io"],
+  editorial: NEUTRAL_PROFILE, forbidMoney: brand?.forbidMoney ?? false, allowedCtaHosts: [host], sourceHosts: [host],
   maxAvatarSeconds: 60, maxAvatarStretchSec: 30, avatarOnlyInHook: false, minBrollShare: 0.4,
   minDurationSec: 300, maxDurationSec: 600, maxStaticSeconds: 13, minShorts: 2, shortMinSec: 15, shortMaxSec: 60,
 });
