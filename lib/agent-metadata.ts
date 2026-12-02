@@ -1259,7 +1259,7 @@ export const AGENT_META: Record<string, AgentMeta> = {
       { title: "Search the public index", detail: "Runs each search query through Serper (Google) restricted to recent results. LinkedIn post ids encode their publish time, so posts older than the age limit are dropped before anything else happens." },
       { title: "Skip what was already seen", detail: "Every post a previous run evaluated (accepted or rejected) is skipped for 21 days." },
       { title: "Read the post", detail: "Fetches the logged-out post page for the full text, author and comment count. Falls back to the search snippet when the page is not readable." },
-      { title: "Qualify and route", detail: "Claude rejects vendors, recruiters, job posts and vague asks, scores the rest 0\u2013100, and routes each to the brand that fits (DEV.co, ERP.io or SEO.co by default)." },
+      { title: "Qualify and route", detail: "Claude rejects vendors, recruiters, job posts and vague asks, scores the rest 0\u2013100, and routes each to the brand that fits (DEV.co, ERP.io, SEO.co, Link.Build or Digital.Marketing by default)." },
       { title: "Draft and email", detail: "Writes a short DM that references the post and a public comment option, then emails every lead above the score threshold to the team with the post link. Nothing is posted or messaged automatically." },
     ],
     inputs: [

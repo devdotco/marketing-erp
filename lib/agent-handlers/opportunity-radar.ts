@@ -325,7 +325,7 @@ For each opportunity, write:
 - dmDraft: a LinkedIn/Reddit DM, 3–5 short sentences, first person, from a person at the chosen brand. Reference something specific from their post. Say concretely how we'd help (for ERP.io, that the modules they named already exist; for DEV.co, that we build exactly this). End with a low-friction ask (a 15-minute call, or "happy to send a quick demo"). No hype, no emoji, no "I hope this finds you well", no fake familiarity, no claims about clients, prices or timelines that aren't in our brand list. Do not sign with a name — the sender adds it.
 - commentDraft: an optional 1–2 sentence public reply, useful on its own, no hard sell. Empty string if a comment would look like spam.
 ${extraGuidance ? `\nAdditional guidance from the team:\n${extraGuidance}\n` : ""}
-Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"score":0-100,"brand":"DEV.co|ERP.io|SEO.co|none","rejectReason":"... (if rejected)","need":"...","poster":"name if known","posterHeadline":"role/company if visible, else empty","whyFit":"...","dmDraft":"...","commentDraft":"..."}]} with one verdict per post key.`;
+Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"score":0-100,"brand":"exact brand name from the list above, or none","rejectReason":"... (if rejected)","need":"...","poster":"name if known","posterHeadline":"role/company if visible, else empty","whyFit":"...","dmDraft":"...","commentDraft":"..."}]} with one verdict per post key.`;
 
   const message = await completeMessage(client, {
     model,

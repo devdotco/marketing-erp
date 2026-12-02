@@ -26,6 +26,8 @@ const BRAND_COLORS: Record<string, string> = {
   "DEV.co": "#0F4FE0",
   "ERP.io": "#0B7A5C",
   "SEO.co": "#7C3AED",
+  "Link.Build": "#C2410C",
+  "Digital.Marketing": "#0E7490",
 };
 
 export function esc(s: string | undefined | null): string {
@@ -106,7 +108,7 @@ export function renderLeadsEmail({ leads, runUrl }: { leads: LeadCard[]; runUrl:
         ${leads.map(card).join("")}
         <tr><td style="padding:4px 4px 0">
           <a href="${esc(runUrl)}" style="font-size:13px;color:#0F4FE0;text-decoration:none;font-weight:600">See this run in app.erp.io/marketing →</a>
-          <p style="font-size:12px;color:#9ea1b4;line-height:1.6;margin:14px 0 0">Opportunity Radar searches public LinkedIn and Reddit posts every hour, keeps the ones where someone is asking for software, CRM/ERP or SEO help, and drafts a reply. Nothing is ever sent for you: LinkedIn bans accounts that automate messages, so a person opens the post and sends the DM. Reply-all with “not a fit” examples and the filter gets tuned.</p>
+          <p style="font-size:12px;color:#9ea1b4;line-height:1.6;margin:14px 0 0">Opportunity Radar searches public LinkedIn and Reddit posts every hour, keeps the ones where someone is asking for software, CRM/ERP, SEO, link building or digital marketing help, and drafts a reply. Nothing is ever sent for you: LinkedIn bans accounts that automate messages, so a person opens the post and sends the DM. Reply-all with “not a fit” examples and the filter gets tuned.</p>
         </td></tr>
       </table>
     </td></tr>
