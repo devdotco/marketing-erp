@@ -1,6 +1,6 @@
 // X (Twitter) OAuth 2.0 PKCE helpers
 // Required X app settings: OAuth 2.0, type = "Web App", callback URL configured
-// Scopes needed: tweet.write users.read offline.access
+// Scopes needed: tweet.write users.read offline.access, plus media.write for video
 
 import crypto from "crypto";
 
@@ -25,7 +25,7 @@ export function getAuthorizationUrl(opts: {
     response_type: "code",
     client_id: process.env.X_CLIENT_ID!,
     redirect_uri: process.env.X_REDIRECT_URI!,
-    scope: "tweet.write users.read offline.access",
+    scope: "tweet.read tweet.write users.read media.write offline.access",
     state: opts.state,
     code_challenge: opts.codeChallenge,
     code_challenge_method: "S256",

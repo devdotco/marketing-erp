@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
       if (account.expiresAt < new Date(now.getTime() + 5 * 60 * 1000)) {
         if (!account.refreshToken) throw new Error("Token expired and no refresh token");
 
-        const refreshed =
+        const refreshed: { accessToken: string; refreshToken?: string; expiresAt: Date } =
           account.platform === "LINKEDIN"
             ? await refreshLinkedInToken(account.refreshToken)
             : await refreshXToken(account.refreshToken);
@@ -44,6 +44,8 @@ export async function POST(req: NextRequest) {
           where: { id: account.id },
           data: {
             accessToken: refreshed.accessToken,
+            // X rotates refresh tokens; LinkedIn's stays the same.
+            ...(refreshed.refreshToken ? { refreshToken: refreshed.refreshToken } : {}),
             expiresAt: refreshed.expiresAt,
             updatedAt: new Date(),
           },

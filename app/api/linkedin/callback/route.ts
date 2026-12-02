@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { appUrl } from "@/lib/base-path";
 import { auth } from "@/lib/auth";
 import { exchangeCode, fetchProfile, fetchAdminOrgs } from "@/lib/social/linkedin-oauth";
 import { prisma } from "@/lib/prisma";
@@ -6,30 +7,29 @@ import { getActiveWorkspaceId } from "@/lib/actions/workspace";
 
 export const dynamic = "force-dynamic";
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
 
 export async function GET(req: NextRequest) {
   const session = await auth();
-  if (!session?.user) return NextResponse.redirect(new URL("/login", APP_URL));
+  if (!session?.user) return NextResponse.redirect(appUrl("/login"));
 
   const code = req.nextUrl.searchParams.get("code");
   const state = req.nextUrl.searchParams.get("state");
   const error = req.nextUrl.searchParams.get("error");
 
-  if (error) return NextResponse.redirect(new URL("/social/accounts?error=denied", APP_URL));
+  if (error) return NextResponse.redirect(appUrl("/social/accounts?error=denied"));
 
   const storedState = req.cookies.get("li_oauth_state")?.value;
   if (!state || state !== storedState) {
-    return NextResponse.redirect(new URL("/social/accounts?error=state", APP_URL));
+    return NextResponse.redirect(appUrl("/social/accounts?error=state"));
   }
 
-  if (!code) return NextResponse.redirect(new URL("/social/accounts?error=no_code", APP_URL));
+  if (!code) return NextResponse.redirect(appUrl("/social/accounts?error=no_code"));
 
   const [, includeOrgFlag] = state.split(":");
   const includeOrg = includeOrgFlag === "1";
 
   const workspaceId = await getActiveWorkspaceId();
-  if (!workspaceId) return NextResponse.redirect(new URL("/onboarding", APP_URL));
+  if (!workspaceId) return NextResponse.redirect(appUrl("/onboarding"));
 
   try {
     const tokens = await exchangeCode(code);
@@ -104,11 +104,11 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    const res = NextResponse.redirect(new URL("/social/accounts?success=1", APP_URL));
+    const res = NextResponse.redirect(appUrl("/social/accounts?success=1"));
     res.cookies.delete("li_oauth_state");
     return res;
   } catch (err) {
     console.error("LinkedIn callback error:", err);
-    return NextResponse.redirect(new URL("/social/accounts?error=exchange", APP_URL));
+    return NextResponse.redirect(appUrl("/social/accounts?error=exchange"));
   }
 }

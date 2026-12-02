@@ -28,8 +28,10 @@ export async function publishXPost(opts: {
   return { id: data.data.id };
 }
 
+/** X rotates refresh tokens: the old one is dead once used, so callers must store the new one. */
 export async function refreshXToken(refreshToken: string): Promise<{
   accessToken: string;
+  refreshToken: string;
   expiresAt: Date;
 }> {
   const credentials = Buffer.from(
@@ -53,9 +55,10 @@ export async function refreshXToken(refreshToken: string): Promise<{
 
   if (!res.ok) throw new Error("X token refresh failed");
 
-  const data = await res.json() as { access_token: string; expires_in: number };
+  const data = await res.json() as { access_token: string; refresh_token?: string; expires_in: number };
   return {
     accessToken: data.access_token,
+    refreshToken: data.refresh_token ?? refreshToken,
     expiresAt: new Date(Date.now() + data.expires_in * 1000),
   };
 }

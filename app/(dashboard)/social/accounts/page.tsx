@@ -1,4 +1,5 @@
 import { getServerSession } from "@/lib/session";
+import { withBase } from "@/lib/base-path";
 import { redirect } from "next/navigation";
 import { resolveWorkspaceId, requireWorkspaceAccess } from "@/lib/actions/workspace";
 import { prisma } from "@/lib/prisma";
@@ -85,7 +86,7 @@ export default async function SocialAccountsPage() {
         >
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
             <a
-              href="/api/linkedin/connect"
+              href={withBase("/api/linkedin/connect")}
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -105,7 +106,7 @@ export default async function SocialAccountsPage() {
               Connect LinkedIn (Personal)
             </a>
             <a
-              href="/api/linkedin/connect?org=1"
+              href={withBase("/api/linkedin/connect?org=1")}
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -125,7 +126,7 @@ export default async function SocialAccountsPage() {
               Connect LinkedIn (+ Pages)
             </a>
             <a
-              href="/api/x/connect"
+              href={withBase("/api/x/connect")}
               style={{
                 display: "inline-flex",
                 alignItems: "center",

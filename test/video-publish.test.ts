@@ -7,6 +7,7 @@ import { presignUrl } from "@/lib/video/storage";
 import { draftYoutube } from "@/lib/video/publish/youtube";
 import { draftFacebookReel, draftInstagram, publishInstagram } from "@/lib/video/publish/meta";
 import { draftTiktok, tiktokChunks } from "@/lib/video/publish/tiktok";
+import { publishX, X_CHUNK } from "@/lib/video/publish/x";
 import { captionWithTags, PublishError, type StoredFile, type TargetCopy } from "@/lib/video/publish/types";
 
 let failures = 0;
@@ -149,6 +150,33 @@ async function main() {
     let err: unknown;
     await draftTiktok(memFile(1000), copy, "tt", { fetchImpl: f.impl, sleep: noSleep }).catch((e) => (err = e));
     check("tiktok: a missing scope is blocked (reconnect)", err instanceof PublishError && err.blocked, String(err));
+  }
+  {
+    const size = 2 * X_CHUNK + 10;
+    const f = fakeFetch([
+      () => json({ data: { id: "m1" } }),
+      () => new Response(null, { status: 204 }),
+      () => new Response(null, { status: 204 }),
+      () => new Response(null, { status: 204 }),
+      () => json({ data: { id: "m1", processing_info: { state: "pending", check_after_secs: 1 } } }),
+      () => json({ data: { id: "m1", processing_info: { state: "succeeded" } } }),
+      () => json({ data: { id: "t9" } }, 201),
+    ]);
+    const r = await publishX(memFile(size), copy, "xt", { fetchImpl: f.impl, sleep: noSleep });
+    const init = JSON.parse(String(f.calls[0].body));
+    check("x: initialize as tweet_video with the file size", f.calls[0].url.endsWith("/2/media/upload/initialize") && init.media_category === "tweet_video" && init.total_bytes === size, init);
+    const appends = f.calls.filter((c) => c.url.endsWith("/media/upload/m1/append"));
+    check("x: three segments, indexed from 0", appends.length === 3 && (appends[2].body as FormData).get("segment_index") === "2", appends.length);
+    check("x: polls STATUS until processing succeeds", f.calls[5].url.includes("command=STATUS&media_id=m1"), f.calls[5].url);
+    const post = JSON.parse(String(f.calls[6].body));
+    check("x: the post carries the media and the tagged caption", post.media.media_ids[0] === "m1" && post.text.includes("#erp"), post);
+    check("x: PUBLISHED with the status URL", r.status === "PUBLISHED" && "platformUrl" in r && r.platformUrl === "https://x.com/i/status/t9", r);
+  }
+  {
+    const f = fakeFetch([() => json({ title: "Forbidden", detail: "missing media.write" }, 403)]);
+    let err: unknown;
+    await publishX(memFile(1000), copy, "xt", { fetchImpl: f.impl, sleep: noSleep }).catch((e) => (err = e));
+    check("x: a 403 is blocked (reconnect)", err instanceof PublishError && err.blocked, String(err));
   }
 
   if (failures) {
