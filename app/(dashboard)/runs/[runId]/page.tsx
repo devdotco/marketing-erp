@@ -17,6 +17,7 @@ import { checkOutput, normalizeOutput, REVIEW_KEY } from "@/lib/agents/integrity
 import { RunReview } from "@/components/runs/RunReview";
 import { RunInputs } from "@/components/runs/RunInputs";
 import { LocalTime } from "@/components/ui/LocalTime";
+import { OpportunityLeads } from "@/components/runs/OpportunityLeads";
 
 export const metadata = {
   title: "Run",
@@ -342,6 +343,10 @@ export default async function RunDetailPage({ params }: { params: Promise<{ runI
                 </pre>
               </details>
             </>
+          )}
+
+          {hasReadableOutput && output && run.agentConfig.agentSlug === "opportunity-radar" && (
+            <OpportunityLeads output={output} />
           )}
 
           {hasReadableOutput && output && !keywordReport && (

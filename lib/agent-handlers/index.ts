@@ -29,6 +29,7 @@ import { newsletterHandler } from "./newsletter";
 import { onSitePublisherHandler } from "./on-site-publisher";
 import { onboarderHandler } from "./onboarder";
 import { operatorHandler } from "./operator";
+import { opportunityRadarHandler } from "./opportunity-radar";
 import { outboundCroHandler } from "./outbound-cro";
 import { outboundEmailHandler } from "./outbound-email";
 import { outboundLinkedinHandler } from "./outbound-linkedin";
@@ -94,6 +95,7 @@ const HANDLERS: Record<string, AgentHandler> = {
   "on-site-publisher": onSitePublisherHandler,
   "onboarder": onboarderHandler,
   "operator": operatorHandler,
+  "opportunity-radar": opportunityRadarHandler,
   "outbound-cro": outboundCroHandler,
   "outbound-email": outboundEmailHandler,
   "outbound-linkedin": outboundLinkedinHandler,

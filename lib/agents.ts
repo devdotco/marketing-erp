@@ -586,6 +586,18 @@ export const AGENTS: Agent[] = [
 
   // ── Outbound Engine ───────────────────────────────────────────────────
   {
+    slug: "opportunity-radar",
+    name: "Opportunity Radar",
+    suite: "outbound",
+    suiteName: "Outbound Engine",
+    status: "ACTIVE",
+    description: "Finds people asking in public for what you sell (\"looking for someone to build a custom CRM, DM me\") on LinkedIn and Reddit, every hour. Rejects vendors, recruiters and job posts, routes each lead to the right brand, drafts a specific DM, and emails the team. Never messages anyone itself.",
+    integrations: ["Serper (Google search API)", "SendGrid"],
+    companions: ["outbound-strategist", "community"],
+    cadence: "Hourly",
+    defaultSchedule: "0 * * * *",
+  },
+  {
     slug: "outbound-scout",
     name: "Scout",
     suite: "outbound",

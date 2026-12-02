@@ -1,5 +1,6 @@
 import { GOOGLE_DEFAULT_SECOND_VOICE, GOOGLE_DEFAULT_VOICE, GOOGLE_TTS_MODEL_OPTIONS, GOOGLE_VOICE_OPTIONS } from "@/lib/voice/google-tts";
 import { VOICE_PROVIDER_DEFAULT, VOICE_PROVIDER_OPTIONS } from "@/lib/voice/provider";
+import { DEFAULT_BRANDS, DEFAULT_QUERIES, DEFAULT_RECIPIENTS } from "@/lib/opportunity-radar/defaults";
 
 export interface AgentStep {
   title: string;
@@ -1252,6 +1253,28 @@ export const AGENT_META: Record<string, AgentMeta> = {
     requirements: ["Business Brief published via the Onboarder agent", "At least one analytics integration connected for live metric population (optional but strongly recommended for the situational analysis section)"],
   },
 
+  "opportunity-radar": {
+    overview: "Opportunity Radar watches public LinkedIn and Reddit posts for buyers asking for help you sell \u2014 \"looking for someone to build a custom CRM\", \"can anyone recommend an SEO agency\" \u2014 and gets a drafted reply in front of your team while the post is still fresh. LinkedIn has no post-search API and bans accounts that automate DMs, so the agent searches Google's public index through Serper, reads each post's public page, and leaves the sending to a person. Every post it has looked at is remembered, so each email only contains new leads.",
+    steps: [
+      { title: "Search the public index", detail: "Runs each search query through Serper (Google) restricted to recent results. LinkedIn post ids encode their publish time, so posts older than the age limit are dropped before anything else happens." },
+      { title: "Skip what was already seen", detail: "Every post a previous run evaluated (accepted or rejected) is skipped for 21 days." },
+      { title: "Read the post", detail: "Fetches the logged-out post page for the full text, author and comment count. Falls back to the search snippet when the page is not readable." },
+      { title: "Qualify and route", detail: "Claude rejects vendors, recruiters, job posts and vague asks, scores the rest 0\u2013100, and routes each to the brand that fits (DEV.co, ERP.io or SEO.co by default)." },
+      { title: "Draft and email", detail: "Writes a short DM that references the post and a public comment option, then emails every lead above the score threshold to the team with the post link. Nothing is posted or messaged automatically." },
+    ],
+    inputs: [
+      { key: "notifyEmails", label: "Email Leads To", type: "textarea", defaultValue: DEFAULT_RECIPIENTS, hint: "Comma-separated addresses. One email per run, only when there are new leads." },
+      { key: "brands", label: "Brands and What They Sell", type: "textarea", defaultValue: DEFAULT_BRANDS, hint: "One brand per line: name, URL and what it is the best fit for. The agent routes each lead to one of these and only claims what is written here." },
+      { key: "searchQueries", label: "Search Queries", type: "textarea", defaultValue: DEFAULT_QUERIES, hint: "One Google query per line (site:, quotes and OR work). Each query costs $0.001 per run." },
+      { key: "searchWindow", label: "Search Window", type: "select", options: ["Past 24 hours", "Past week", "Past month"], defaultValue: "Past week", hint: "Google's recency filter. Google indexes LinkedIn posts with a delay, so Past week plus the age limit below catches more than Past 24 hours." },
+      { key: "maxAgeHours", label: "Max Post Age (hours)", type: "number", defaultValue: "72", hint: "Posts older than this are ignored. These threads fill with vendor replies within hours; older ones are rarely worth a DM." },
+      { key: "minScore", label: "Minimum Fit Score", type: "number", defaultValue: "60", hint: "0\u2013100. Leads below this are kept in the run output as rejected, not emailed." },
+      { key: "extraGuidance", label: "Extra Guidance", type: "textarea", placeholder: "e.g. Skip posts from India-based agencies asking for white-label partners. Prefer US/UK/CA businesses.", hint: "Free-text rules added to the qualifier's instructions. Use it to tune what counts as a fit." },
+      { key: "sendEmail", label: "Send Email", type: "boolean", defaultValue: "true", hint: "Turn off to test queries without emailing the team." },
+    ],
+    outputs: ["Qualified leads with poster, post link, need, fit score, brand and a drafted DM + comment", "Rejected posts with the reason", "Email to the team listing every new lead", "Run stats: queries, hits, skipped as seen or too old"],
+    requirements: ["SERPER_API_KEY set on the deployment (serper.dev)", "SENDGRID_API_KEY set on the deployment, with a verified sender (EMAIL_FROM or OPPORTUNITY_RADAR_FROM)"],
+  },
   "outbound-scout": {
     overview: "The Outbound Scout sources fresh, ICP-matched prospects for one of this workspace's own outbound plays (Settings → Outbound Engine — each play defines its ICP, service offer, and channel campaigns). It can source from two different populations. \"ICP search\" is the default: live contact records pulled from Apollo.io that match the play's firmographic filters. \"Capital raise\" instead starts from SEC EDGAR — every company that filed a Form D in the last N days, i.e. every company that just raised money under Regulation D and has budget it didn't have last month — filters those against the play's capital-raise rules, and resolves the officers who signed each filing into contacts via Apollo. Either way results are deduplicated against your existing pipeline, and nothing is ever invented: with no prospect source connected the run refuses up front rather than fabricating a list, so nothing downstream (Strategist scoring, Instantly/Aimfox outreach) can run against fictional people. The one degraded case is deliberate and clearly labelled — a capital-raise run without Apollo returns the real companies and the real officers who signed their filings, with no email addresses, and saves none of them.",
     steps: [
