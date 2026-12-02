@@ -1008,5 +1008,38 @@
         "label": "What to do about it"
       }
     ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s29",
+      "atSec": 7,
+      "crop": "560:620:690:50"
+    },
+    "master": {
+      "kicker": "Google #1 result CTR",
+      "from": "30%",
+      "figure": "17.81%",
+      "line": "Where did the clicks go?",
+      "note": "U.S. desktop, Sep 2026 · Advanced Web Ranking"
+    },
+    "sh1": {
+      "kicker": "When Google shows AI",
+      "figure": "8%",
+      "line": "click a search result",
+      "note": "vs. 15% without an AI summary · Pew Research"
+    },
+    "sh2": {
+      "kicker": "Google #1 result CTR",
+      "from": "30%",
+      "figure": "26.06%",
+      "line": "The 30% shelf broke",
+      "note": "U.S. desktop, 2025 average · Advanced Web Ranking"
+    },
+    "sh3": {
+      "kicker": "Branded search",
+      "figure": "#3 > #1",
+      "line": "Brand beats rank",
+      "note": "Branded #3: 17.22% vs. non-branded #1: 13.36%"
+    }
   }
 }

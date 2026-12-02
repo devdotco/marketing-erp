@@ -1,7 +1,7 @@
 /**
  * Local end-to-end run of one manifest: narration → avatar → B-roll → render.
  *
- *   node src/local-run.mjs fixtures/erpio-intro.json [--stage narration|avatar|broll|images|stills|render|all]
+ *   node src/local-run.mjs fixtures/erpio-intro.json [--stage narration|avatar|broll|images|stills|render|thumbnails|all]
  *                          [--only master|shorts] [--platforms tiktok,instagram,facebook]
  *
  * The brand comes from the manifest's optional `brand` block (name, theme,
@@ -474,7 +474,41 @@ async function stills() {
   }
 }
 
-const stages = { narration, avatar, broll, images, render, stills };
+// ── Thumbnails: one 1280×720 for the master, one 1080×1920 per Short ───────
+/**
+ * From the manifest's `thumbnails` block:
+ *   { face: { scene: "<avatar scene id>", atSec: 7, crop: "w:h:x:y" }, master: ThumbSpec, <shortId>: ThumbSpec }
+ * ThumbSpec = { kicker, from?, figure, line, note? } (remotion/Thumbnail.tsx).
+ * The face is one frame of an avatar clip already rendered, so it costs nothing.
+ * Writes out/thumb-master.png and out/thumb-<shortId>.png.
+ */
+async function thumbnails() {
+  const spec = manifest.thumbnails;
+  if (!spec) throw new Error("manifest has no thumbnails block");
+  const { bundle } = await import("@remotion/bundler");
+  const { renderStill, selectComposition } = await import("@remotion/renderer");
+  let face = "";
+  if (spec.face) {
+    const clip = path.join(WORK, "public", `avatar-${spec.face.scene}.mp4`);
+    if (!existsSync(clip)) throw new Error(`run avatar first: ${path.basename(clip)} is missing`);
+    face = "thumb-face.png";
+    // crop "w:h:x:y" in the 1920×1080 clip: head and shoulders, so the face reads at feed size.
+    const crop = spec.face.crop ? ["-vf", `crop=${spec.face.crop}`] : [];
+    ff("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.face.atSec ?? 1), "-i", clip, "-frames:v", "1", ...crop, path.join(WORK, "public", face)]);
+  }
+  copyBrandFiles();
+  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  const jobs = [["master", "Thumbnail"], ...manifest.shorts.map((s) => [s.id, "ThumbnailShort"])].filter(([k]) => spec[k]);
+  for (const [k, id] of jobs) {
+    const inputProps = { brand: brandProps, thumb: spec[k], face };
+    const composition = await selectComposition({ serveUrl, id, inputProps });
+    const output = path.join(WORK, "out", `thumb-${k}.png`);
+    await renderStill({ composition, serveUrl, inputProps, frame: 0, output, imageFormat: "png", licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
+    log(`thumbnail ${path.basename(output)} ${composition.width}x${composition.height}`);
+  }
+}
+
+const stages = { narration, avatar, broll, images, render, stills, thumbnails };
 const order = STAGE === "all" ? ["narration", "avatar", "broll", "images", "render"] : [STAGE];
 for (const s of order) {
   log(`── ${s}`);
