@@ -115,7 +115,10 @@ function presenterLook() {
   if (hadClips) look = LOOKS.find((l) => l.id === LEGACY_LOOK);
   else {
     const lastUse = (pred) => history.reduce((at, h, i) => (pred(h) ? i : at), -1);
-    const settings = [...new Set(LOOKS.map((l) => l.setting))].sort((a, b) =>
+    // A requested setting (`presenter.setting`, e.g. from the sheet's Presenter Setting) narrows the choice.
+    const want = manifest.presenter?.setting;
+    if (want && !LOOKS.some((l) => l.setting === want)) throw new Error(`presenter.setting "${want}" is not one of ${[...new Set(LOOKS.map((l) => l.setting))].join(", ")}`);
+    const settings = [...new Set(LOOKS.map((l) => l.setting))].filter((s) => !want || s === want).sort((a, b) =>
       lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === a) - lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === b));
     const pool = LOOKS.filter((l) => l.setting === settings[0]);
     look = pool.sort((a, b) => lastUse((h) => h.lookId === a.id) - lastUse((h) => h.lookId === b.id))[0];
