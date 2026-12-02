@@ -1146,5 +1146,39 @@
     "text": "Start a 30-day free trial",
     "url": "https://erp.io/"
   },
-  "syntheticMedia": true
+  "syntheticMedia": true,
+  "presenter": {
+    "lookId": "17bdbe4034844962ae2ccb8390a5f68f"
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12,
+      "crop": "560:620:690:50"
+    },
+    "master": {
+      "kicker": "AI ERP",
+      "figure": "70%",
+      "line": "of ERP projects miss their business case",
+      "note": "ERP implementations, by ERP.io's count"
+    },
+    "sh1": {
+      "kicker": "AI in your ERP",
+      "figure": "NEVER",
+      "line": "lets AI write your ledger",
+      "note": "AI proposes. A policy engine decides."
+    },
+    "sh2": {
+      "kicker": "Shadow ledger",
+      "figure": "184 days",
+      "line": "tied to the penny",
+      "note": "Consecutive days, as reported by ERP.io"
+    },
+    "sh3": {
+      "kicker": "ERP.io pricing",
+      "figure": "$20",
+      "line": "per user per month",
+      "note": "Starter · any 2 modules · erp.io/pricing"
+    }
+  }
 }

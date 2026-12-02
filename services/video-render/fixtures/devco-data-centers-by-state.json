@@ -1106,5 +1106,36 @@
   "syntheticMedia": true,
   "presenter": {
     "lookId": "17bdbe4034844962ae2ccb8390a5f68f"
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s14",
+      "atSec": 8,
+      "crop": "560:620:690:50"
+    },
+    "master": {
+      "kicker": "U.S. data centers",
+      "figure": "1,500+",
+      "line": "planned. Where are they going?",
+      "note": "In development, on top of 3,000+ operating · Pew Research, Feb 2026"
+    },
+    "sh1": {
+      "kicker": "Virginia's electricity",
+      "figure": "25.59%",
+      "line": "goes to data centers",
+      "note": "2023 · EPRI estimates"
+    },
+    "sh2": {
+      "kicker": "Georgia data centers",
+      "figure": "+150%",
+      "line": "pipeline vs. what it runs today",
+      "note": "141 planned vs. 94 operating · Pew Research"
+    },
+    "sh3": {
+      "kicker": "Planned data centers",
+      "figure": "754",
+      "line": "of 1,556 are in the South",
+      "note": "Regional counts · Pew Research, Feb 2026"
+    }
   }
 }

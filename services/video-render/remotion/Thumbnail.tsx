@@ -27,14 +27,14 @@ export interface ThumbProps {
 }
 
 /** Shrinks a figure so long ones ("26.06%", "#3 > #1") still fit one line. */
-const figSize = (s: string, base: number) => Math.round(base * Math.min(1, 5.2 / Math.max(s.length, 1)));
+const figSize = (s: string, base: number) => Math.round(base * Math.min(1, 4.6 / Math.max(s.length, 1)));
 
 export const Thumbnail: React.FC<ThumbProps & { vertical?: boolean }> = ({ brand, thumb, face, vertical = false }) => {
   useBrandTheme(brand);
   const W = vertical ? 1080 : 1280;
   const ink = theme.ink;
   const glow = `rgba(${theme.blueRgb}, 0.55)`;
-  const fig = figSize(thumb.figure, vertical ? 330 : 250);
+  const fig = figSize(thumb.figure, vertical ? 320 : 250);
   return (
     <AbsoluteFill style={{ backgroundColor: ink, fontFamily: theme.font, color: "#fff", overflow: "hidden" }}>
       {/* Blue light behind the figure. */}
