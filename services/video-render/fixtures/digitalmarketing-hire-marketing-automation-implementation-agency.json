@@ -1,0 +1,1104 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/blog/hire-marketing-automation-implementation-agency",
+    "title": "How to Hire a Marketing Automation Implementation Agency",
+    "hash": "digitalmarketing-hire-marketing-automation-implementation-agency-2026-12-01"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://digital.marketing/blog/hire-marketing-automation-implementation-agency",
+      "title": "Digital.Marketing, How to Hire a Marketing Automation Implementation Agency (Nate Nead, Nov 30, 2026, updated Dec 1, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://chiefmartec.com/2026/05/2026-marketing-technology-landscape-supergraphic-peak-martech-achieved-maybe/",
+      "title": "Scott Brinker, 2026 Marketing Technology Landscape (via digital.marketing)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.apollo.io/insights/crm-integrations-guide",
+      "title": "Apollo, CRM integrations guide (via digital.marketing)"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.avidlyagency.com/blog/hubspot-onboarding-fees-2026",
+      "title": "Avidly, HubSpot onboarding fees 2026 (via digital.marketing); ratios only, 4.7x and 2.3x as the page states"
+    },
+    {
+      "id": "c4",
+      "url": "https://cropink.com/marketing-automation-statistics",
+      "title": "Nucleus Research, three-year marketing automation ROI of 5.44 per dollar (via digital.marketing)"
+    },
+    {
+      "id": "c5",
+      "url": "https://www.globenewswire.com/de/news-release/2025/03/06/3038076/32790/en/Act-On-Software-and-Ascend2-Reveal-Key-Trends-in-The-State-of-B2B-Marketing-Automation-2025-Research-Report.html",
+      "title": "Act-On and Ascend2, State of B2B Marketing Automation 2025 (via digital.marketing)"
+    }
+  ],
+  "titleOptions": [
+    "How to Hire a Marketing Automation Implementation Agency (Without Overpaying for Onboarding)",
+    "Configurator or Engineer? Hiring a Marketing Automation Agency",
+    "The Marketing Automation SOW Checklist: What a Real Implementation Includes"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most marketing automation proposals are priced as onboarding. But a real implementation is a different job: the data model, the integrations, and the lifecycle logic that turn a licence into revenue infrastructure. I'm Nate Nead with Digital.Marketing. Here's how to hire an agency that can build it.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Scott Brinker's 2026 martech landscape counted 15,505 products, growing just 0.79 percent year over year, the flattest growth in its 15-year history. The tools have stopped multiplying. The integration debt has not. And a configurator and a real engineering partner differ in three places: what the statement of work promises, what the build really costs, and what your team can defend six months after go-live.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with the statement of work. Three kinds of deliverable separate a serious one from a reseller quote. The first is the data model: an entity relationship diagram, custom object definitions, field mapping between the CRM and the automation platform, dedupe rules, and a written source of truth for every field that drives revenue. If the SOW doesn't name the fields, the agency hasn't thought about them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The second is integration scope. Every system in your stack should appear by name, with record volumes, sync cadence, auth method, and how it fails. A two-way CRM sync is a line item, not a deliverable. The deliverable is the field map, the conflict rules, and the error alerting.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "The third is lifecycle logic: lead scoring with concrete thresholds, routing rules with named owners, nurture tracks with suppression, and a path to re-engage dormant records. Apollo found that 70 percent of companies fail to integrate their sales plays into revenue tools. Lifecycle logic is usually where that shows up first.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, cost. The onboarding fees platforms publish are the floor, not the ceiling. HubSpot's required onboarding fees span a 4.7-fold range by hub and tier, and the full fee jumps 2.3 times from Professional to Enterprise. That's before any migration or integration work, which is where real implementations climb.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Nucleus Research puts the three-year return on marketing automation at 5.44 dollars for every dollar spent, with most buyers recovering the cost in under six months. But that ratio collapses when the data model is wrong. That's why the statement of work matters more than the sticker price.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Next, the team. Platform certification is table stakes. It proves the agency passed a vendor exam, not that it can migrate a six-million-record Salesforce org. Look for engineering adjacency. Ask who on the team has shipped production code in the last year, used an integration platform, owned an API integration end to end, or built reporting on a warehouse.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Ask for their three most recent migrations, with record counts and named references, and one build that went wrong. A configurator's case study describes campaigns launched. An engineer's describes architecture shipped. If every reference says we rebuilt their nurture tracks, you're hiring a configurator at an engineer's rate.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Keep the RFP short and specific. Ask for an entity relationship diagram from a past build, a redacted integration spec, a migration runbook, and a sample QA plan. Ask them to size your project three ways: most likely, 20 percent over, and 50 percent over. Research from Ascend2 and Act-On ranks the top barriers to marketing automation performance: quality data at 52 percent, strategy at 47, budget at 41, and integration at 40. A credible partner has a written method for each. A reseller has a slide.",
+      "citationIds": [
+        "c0",
+        "c5"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Then the contract. Pay on milestones tied to acceptance criteria, not hours: schema sign-off, integration cutover, lifecycle live, and 30-day stabilization. Your company owns the portal, the org, the integration secrets and every document. Admin access transfers at stabilization, not after the final invoice. And expect a 60- to 90-day support window after go-live.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Here's the one number to watch after go-live: field-hygiene completeness. That's the share of active records with every revenue-critical field filled in and validated. It tells you whether the data model took. Ninety days after cutover, you want it above 90 percent on new records, and climbing on the old ones. Below 80 percent, the scoring, routing and attribution built on top of it will erode, and the agency sold you onboarding at implementation prices.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "If you want your CRM, nurture flows and handoffs reviewed for the leads falling through the cracks, start at Digital.Marketing. The full guide is linked below. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team working computers office",
+          "developers team office monitors",
+          "people working on computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "products in the 2026 martech landscape",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "products in the 2026 martech landscape",
+            "value": 15505,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Scott Brinker, chiefmartec 2026 landscape, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.42,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "year-over-year growth, the flattest in the landscape's 15 years",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "year-over-year growth, the flattest in the landscape's 15 years",
+            "value": 0.79,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Scott Brinker, chiefmartec 2026 landscape, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Configurator vs. engineering partner: where they differ",
+        "nodes": [
+          "1 — The SOW — what it actually promises",
+          "2 — The cost — what the build really costs",
+          "3 — The handoff — what you can defend six months on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team brainstorming whiteboard",
+          "planning meeting sticky notes office",
+          "colleagues discussing project office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deliverable 1: the data model",
+        "nodes": [
+          "Entity relationship diagram",
+          "Custom object definitions",
+          "CRM ↔ automation field mapping",
+          "Dedupe rules",
+          "Source of truth for every revenue field"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deliverable 2: integration scope, per system",
+        "nodes": [
+          "Named system",
+          "Record volumes",
+          "Sync cadence",
+          "Auth method",
+          "Failure-mode note",
+          "Field map, conflict rules, error alerts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data network cables server",
+          "programmer working multiple monitors"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deliverable 3: lifecycle logic",
+        "nodes": [
+          "Lead scoring → concrete thresholds",
+          "Routing rules → named owners",
+          "Nurture tracks → suppression logic",
+          "Dormant records → re-engagement path"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 0.85,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of companies fail to integrate their sales plays into revenue tools",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of companies fail to integrate their sales plays into revenue tools",
+            "value": 70,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Apollo, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sales team meeting office",
+          "business team discussion laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "budget planning spreadsheet laptop",
+          "person reviewing documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "range across HubSpot's published onboarding fees, by hub and tier",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "range across HubSpot's published onboarding fees, by hub and tier",
+            "value": 4.7,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Avidly, 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 0.82,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "jump in full HubSpot onboarding, Professional to Enterprise",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "jump in full HubSpot onboarding, Professional to Enterprise",
+            "value": 2.3,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Avidly, 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer coding laptop office",
+          "programmer typing code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "three-year return per dollar spent on marketing automation",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "three-year return per dollar spent on marketing automation",
+            "value": 5.44,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Nucleus Research, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software engineer coding laptop",
+          "developer writing code monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.38,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask who on the team has…",
+        "nodes": [
+          "Shipped production code in the last year",
+          "Worked with an iPaaS (Workato, Tray, Boomi)",
+          "Owned an API integration end to end",
+          "Built reporting on a warehouse"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people reading documents",
+          "reviewing reports office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Read the case studies",
+        "nodes": [
+          "Configurator — Campaigns launched — “We rebuilt their nurture tracks”",
+          "Engineer — Architecture shipped — Migrations, integrations, post-mortems"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.14,
+      "to": 0.46,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A short, specific RFP",
+        "nodes": [
+          "An ERD from a past build",
+          "A redacted integration spec",
+          "A migration runbook",
+          "A sample QA plan",
+          "Sizing: likely, +20%, +50%"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.46,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Top barriers to B2B marketing automation performance",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Quality data",
+            "value": 52,
+            "citationId": "c5"
+          },
+          {
+            "label": "Overall strategy",
+            "value": 47,
+            "citationId": "c5"
+          },
+          {
+            "label": "Budget",
+            "value": 41,
+            "citationId": "c5"
+          },
+          {
+            "label": "Integration problems",
+            "value": 40,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ascend2 and Act-On, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business presentation meeting room",
+          "presentation slides meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract business",
+          "business handshake office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Pay on milestones, not hours",
+        "nodes": [
+          "1 · Schema sign-off",
+          "2 · Integration cutover",
+          "3 · Lifecycle live in production",
+          "4 · 30-day stabilization"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Put it in writing",
+        "nodes": [
+          "You own the portal and the org",
+          "You own integration secrets and docs",
+          "Admin access at stabilization",
+          "60–90 days of post-go-live support"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data entry computer spreadsheet",
+          "office worker spreadsheet computer",
+          "person typing laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.28,
+      "to": 0.66,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "field-hygiene target on new records, 90 days after cutover",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "field-hygiene target on new records, 90 days after cutover",
+            "value": 90,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Above 90% · Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "below this, scoring, routing and attribution erode",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "below this, scoring, routing and attribution erode",
+            "value": 80,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/hire-marketing-automation-implementation-agency"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.88,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n13",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Marketing automation, engineered",
+        "attribution": "The full guide: digital.marketing/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Top automation barrier: quality data",
+      "copy": {
+        "youtubeTitle": "The #1 Barrier to Marketing Automation Performance: Quality Data",
+        "youtubeDescription": "Ascend2 and Act-On rank the top barriers to B2B marketing automation performance: quality data at 52%, strategy at 47%, budget at 41%, integration at 40%. Here's what to ask for in the RFP.\n\nFull guide: https://digital.marketing/blog/hire-marketing-automation-implementation-agency\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Ascend2 and Act-On rank the top barriers to B2B marketing automation performance: quality data at 52%, strategy at 47%, budget at 41%, integration at 40%. Here's what to ask for in the RFP.",
+        "tiktokCaption": "Ascend2 and Act-On rank the top barriers to B2B marketing automation performance: quality data at 52%, strategy at 47%, budget at 41%, integration at 40%. Here's what to ask for in the RFP.",
+        "facebookCaption": "Ascend2 and Act-On rank the top barriers to B2B marketing automation performance: quality data at 52%, strategy at 47%, budget at 41%, integration at 40%. Here's what to ask for in the RFP.",
+        "hashtags": [
+          "#MarketingAutomation",
+          "#MarTech",
+          "#B2BMarketing"
+        ],
+        "title": "The #1 Barrier to Marketing Automation Performance: Quality Data",
+        "text": "Ascend2 and Act-On rank the top barriers to B2B marketing automation performance: quality data at 52%, strategy at 47%, budget at 41%, integration at 40%. Here's what to ask for in the RFP."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n12",
+        "n13"
+      ],
+      "hook": "The one number to watch after go-live",
+      "copy": {
+        "youtubeTitle": "The One Number to Watch After a Marketing Automation Go-Live",
+        "youtubeDescription": "Field-hygiene completeness: the share of active records with every revenue-critical field filled in and validated. 90 days after cutover, aim above 90% on new records. Below 80%, scoring, routing and attribution erode.\n\nFull guide: https://digital.marketing/blog/hire-marketing-automation-implementation-agency\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Field-hygiene completeness: the share of active records with every revenue-critical field filled in and validated. 90 days after cutover, aim above 90% on new records. Below 80%, scoring, routing and attribution erode.",
+        "tiktokCaption": "Field-hygiene completeness: the share of active records with every revenue-critical field filled in and validated. 90 days after cutover, aim above 90% on new records. Below 80%, scoring, routing and attribution erode.",
+        "facebookCaption": "Field-hygiene completeness: the share of active records with every revenue-critical field filled in and validated. 90 days after cutover, aim above 90% on new records. Below 80%, scoring, routing and attribution erode.",
+        "hashtags": [
+          "#MarketingAutomation",
+          "#CRM",
+          "#RevOps"
+        ],
+        "title": "The One Number to Watch After a Marketing Automation Go-Live",
+        "text": "Field-hygiene completeness: the share of active records with every revenue-critical field filled in and validated. 90 days after cutover, aim above 90% on new records. Below 80%, scoring, routing and attribution erode."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Marketing automation, engineered",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11,
+      "crop": "520:580:820:30"
+    },
+    "master": {
+      "kicker": "HubSpot onboarding fees",
+      "figure": "4.7×",
+      "line": "Only the floor",
+      "note": "Range of published fees by hub and tier · Avidly, 2026"
+    },
+    "sh1": {
+      "kicker": "Top automation barrier",
+      "figure": "52%",
+      "line": "Is your data ready?",
+      "note": "Quality data, the top-ranked barrier · Ascend2 & Act-On"
+    },
+    "sh2": {
+      "kicker": "90 days after go-live",
+      "figure": "90%+",
+      "line": "Did the data model take?",
+      "note": "Field-hygiene completeness on new records"
+    }
+  },
+  "presenter": {
+    "setting": "kitchen",
+    "lookId": "47b81c68d29647bbabac433fa13e1633"
+  },
+  "thumbnailText": "Configurator or engineer?",
+  "youtube": {
+    "description": "Most marketing automation proposals are priced as onboarding, but a real implementation designs the data model, the integrations and the lifecycle logic that turn a licence into revenue infrastructure. This video walks through Digital.Marketing's guide to hiring a marketing automation implementation agency: what belongs in the statement of work, why published onboarding fees are only the floor, how to tell a configurator from an engineering partner, what to ask in the RFP and contract, and the one number to watch after go-live.\n\nFull guide: https://digital.marketing/blog/hire-marketing-automation-implementation-agency\nDigital.Marketing: https://digital.marketing/\n\nChapters\n0:00 Intro\n0:18 Configurator vs. engineer\n0:46 What a real SOW includes\n1:49 Onboarding fees are the floor\n2:28 Vetting the team\n3:09 The RFP\n3:44 Contract terms\n4:09 The number to watch\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "marketing automation implementation",
+      "marketing automation agency",
+      "HubSpot implementation",
+      "marketing automation RFP",
+      "CRM integration",
+      "RevOps",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Configurator vs. engineer"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What a real SOW includes"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Onboarding fees are the floor"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Vetting the team"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The RFP"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Contract terms"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The number to watch"
+      }
+    ]
+  }
+}
