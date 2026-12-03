@@ -120,7 +120,35 @@ const digitalmarketing: Theme = {
   ],
 };
 
-export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing };
+/**
+ * Law.co, from the live law.co site's CSS (--lawx-* / --cro-* tokens): navy ink
+ * #111827 on white, one teal accent (#14b8a6, #0f766e where it carries white
+ * text), Inter throughout. The mark is the logo's "L/" with its teal slash.
+ */
+const lawco: Theme = {
+  blue: "#0F766E",
+  blueHi: "#14B8A6",
+  blueLo: "#115E59",
+  blueWash: "#ECFDF9",
+  blueLine: "#B4EDE3",
+  blueRgb: "15, 118, 110",
+  ink: "#111827",
+  ink2: "#1E293B",
+  grey1: "#334155",
+  grey2: "#64748B",
+  line: "#E2E8F0",
+  surface: "#F8FAFC",
+  paper: "#FFFFFF",
+  ok: "#0F766E",
+  font: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
+  mono: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace',
+  radius: 0.6,
+  mark: { text: "L/", bg: "#111827", fg: "#fff", font: "", italic: false, image: "lawco-mark-white.png" },
+  wordmark: { bold: "LAW", rest: ".co", font: "" },
+  fontFiles: [{ family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" }],
+};
+
+export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing, lawco };
 
 /**
  * The active brand's tokens. Components read `theme.x` while rendering, so the

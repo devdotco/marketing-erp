@@ -429,6 +429,30 @@ async function images() {
       await viewport(1000);
       await cdp("Page.navigate", { url: t.s.visual.imageUrl });
       await sleep(4500); // charts animate in
+      // `visual.selector` (+ `selectorIndex`) crops to one element of an ordinary page, such as a
+      // blog post's inline chart: fixed and sticky bars are hidden and the shot is taken in place.
+      const sel = t.s.visual.selector;
+      if (sel) {
+        await viewport(1000);
+        await sleep(1500);
+        const el = await cdp("Runtime.evaluate", {
+          returnByValue: true,
+          expression: `(() => {
+            for (const n of document.querySelectorAll("*")) { const p = getComputedStyle(n).position; if (p === "fixed" || p === "sticky") n.style.visibility = "hidden"; }
+            const e = document.querySelectorAll(${JSON.stringify(sel)})[${Number(t.s.visual.selectorIndex ?? 0)}];
+            if (!e) return null;
+            e.scrollIntoView({ block: "start" });
+            const b = e.getBoundingClientRect();
+            return { x: b.x + scrollX, y: b.y + scrollY, w: b.width, h: b.height };
+          })()`,
+        }).then((d) => d.result.result.value);
+        if (!el) throw new Error(`${t.s.id}: no element ${sel}[${t.s.visual.selectorIndex ?? 0}] on ${t.s.visual.imageUrl}`);
+        await sleep(800);
+        const shot = await cdp("Page.captureScreenshot", { format: "png", captureBeyondViewport: true, clip: { x: el.x, y: el.y, width: el.w, height: Math.ceil(el.h), scale: 1 } });
+        writeFileSync(t.file, Buffer.from(shot.result.data, "base64"));
+        log(`image ${path.basename(t.file)} ← ${sel}[${t.s.visual.selectorIndex ?? 0}] of ${t.s.visual.imageUrl}`);
+        continue;
+      }
       // The graphic's card is the first element with an id; crop to it.
       const box = await cdp("Runtime.evaluate", {
         returnByValue: true,

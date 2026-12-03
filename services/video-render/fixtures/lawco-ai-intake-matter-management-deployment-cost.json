@@ -1,0 +1,814 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://law.co/blog/ai-intake-matter-management-deployment-cost",
+    "title": "Costing an AI Intake and Matter Management Agent Deployment",
+    "hash": "lawco-ai-intake-matter-management-deployment-cost-2026-11-16"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/ai-intake-matter-management-deployment-cost",
+      "title": "Law.co, Costing an AI Intake and Matter Management Agent Deployment (Eric Lamanna, Nov 16, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://www.cloudzero.com/blog/harvey-ai-pricing/",
+      "title": "CloudZero, reported legal AI platform pricing, 2026 (via law.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://hennessey.com/2024-law-firm-lead-form-response-time-study/",
+      "title": "Hennessey Digital, 2024 law firm lead form response time study (via law.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.thomsonreuters.com/en-us/posts/technology/agentic-ai-oversight-challenges/",
+      "title": "Thomson Reuters, agentic AI oversight (via law.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.openlaw.com/attorneys/blog/soc2-compliance-legal-tech",
+      "title": "SOC 2 Type 2 in legal tech (via law.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://www.2civility.org/lawyers-are-billing-more-time-as-ai-adoption-grows-according-to-2026-clio-legal-trends-report/",
+      "title": "2Civility on the 2026 Clio Legal Trends Report (via law.co)"
+    },
+    {
+      "id": "c6",
+      "url": "https://resources.rework.com/libraries/lead-management/lead-response-time",
+      "title": "MIT and InsideSales lead response time study (via law.co)"
+    }
+  ],
+  "titleOptions": [
+    "What an AI Intake Agent Really Costs a Law Firm",
+    "The $360K Floor: Costing AI for Legal Intake and Matter Management",
+    "AI Matter Management: Five Budgets the Per-Seat Price Leaves Out"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A legal AI vendor hands you a per-seat price. On a 25-seat deployment, that can be a $360,000 purchase order, and a first-year commitment of more than $900,000. I'm Nate Nead with Law.co. Let's cost an AI intake and matter management deployment the honest way.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "First, what does this agent actually do? It works the front door of the firm. For each new inquiry it drafts the conflict check, writes the intake summary, and drafts the matter-opening narrative, with an attorney approving along the way. And the front door needs help. In a Hennessey Digital study of 1,377 U.S. law firms, 27 percent gave no response to a web lead within a week.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's the trap. Vendors publish their price per lawyer, per month, because it's the simplest number to defend in a board deck. It's also the smallest line in the final bill. Reported pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum and a 12-month commitment. That's a floor of roughly $360,000 a year, before any services work begins.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So don't budget one number. Model the deployment as five separate budgets: software, integration, oversight, governance, and inference infrastructure. Give each its own unit cost, and then hold every vendor proposal up against them. Use that structure to read the quote, not the quote to define the structure.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Integration is the largest variable cost. An intake agent isn't one integration. It's a chain: a lead source, a conflicts database, document management, e-signature, a practice management platform, and accounting for the matter-opening handoff. The article budgets $25,000 to $75,000 of professional services for a clean deployment, and double that where a firm has customized matter numbering, conflicts logic, or document taxonomy.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "And the attorney doesn't disappear. An agent that drafts a conflict waiver or classifies a matter needs supervised review, and that review is a recurring cost. Plan on five to fifteen minutes of attorney time per flagged intake during the first six months, then a lower, steady-state figure after calibration.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Governance carries its own bill. The system has to keep a record of every decision: which prompt produced which draft, which document was retrieved, which attorney approved what, and where the data lived. SOC 2 Type 2 has become the baseline expectation for legal AI vendors. And for a 25-attorney firm, a realistic first-year estimate for policy work, retention mapping, training, and audit tooling is $40,000 to $120,000.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then there's inference. Managed services fold it into the seat price. Private and hybrid deployments don't. A 25-seat intake agent handling about 300 inquiries a month can use $1,500 to $6,000 a month in model inference alone, depending on model routing and context length. Storage, retrieval indexing, and private serving come on top.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now the other side of the ledger. Clio's 2026 Legal Trends Report projects that the billable share of a lawyer's workday will rise to 42 percent. 85 percent of legal professionals report adopting AI, and 64 percent of AI-adopting firms report a positive revenue impact, up from 36 percent. And a classic lead response study found that calling a web lead within 5 minutes, instead of 30, raised the odds of qualifying it 21 times.",
+      "citationIds": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "So how do you read a proposal? A good one separates the five budgets and puts a unit cost on each. It names your practice management, conflicts, and document systems. It says where inference runs, and under which attestation. And it states the attorney review hours it assumes. Then ask for one thing: the full-year cost, by month, for 25 seats and 300 inquiries a month. A vague answer is the signal to keep shopping.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "The full cost breakdown and every source are on the Law.co blog. And if you want intake automation with attorney approval built in, that's what we build at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing documents office",
+          "attorney working laptop office",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "27% of firms didn't answer a web lead within a week",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/ai-intake-matter-management-deployment-cost",
+        "queries": [],
+        "text": "",
+        "attribution": "Hennessey Digital, 2024 · via law.co/blog",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting signing contract",
+          "reviewing invoice paperwork desk",
+          "businessman reading contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What the per-seat price sets",
+        "nodes": [
+          "Per lawyer, per month — $1,000–$1,200 — reported pricing, one leading platform",
+          "Minimum — 20–25 seats — 12-month commitment",
+          "Entry floor — ~$360,000 a year — before any services work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: CloudZero, 2026, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five budgets, not one price",
+        "nodes": [
+          "Software licensing",
+          "Integration",
+          "Human oversight",
+          "Governance and audit",
+          "Inference infrastructure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing budget spreadsheet",
+          "financial planning meeting office",
+          "people reviewing documents meeting table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer coding laptop",
+          "computer code screen",
+          "programmer working computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One intake agent, six integrations",
+        "nodes": [
+          "Lead source",
+          "Conflicts",
+          "Document management",
+          "E-signature",
+          "Practice management",
+          "Accounting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Integration services",
+        "nodes": [
+          "Clean deployment — $25K–$75K — standard practice management setup",
+          "Customized setup — about 2× — custom matter numbering, conflicts logic or taxonomy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.42,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents desk",
+          "person reviewing paperwork office",
+          "woman reading document office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Attorney review per flagged intake",
+        "nodes": [
+          "First six months — 5–15 min — per flagged intake",
+          "After calibration — lower — a steady-state figure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "An auditable record of every decision",
+        "nodes": [
+          "Which prompt produced which draft",
+          "Which document was retrieved",
+          "Which attorney approved what",
+          "Where the data lived"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.45,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "cybersecurity lock computer",
+          "data center servers lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Governance, first year",
+        "nodes": [
+          "Vendor baseline — SOC 2 Type 2 — audited over a 6-month minimum",
+          "25-attorney firm — $40K–$120K — policy, retention mapping, training, audit tooling"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center servers",
+          "server rack lights",
+          "cloud computing servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Inference for a 25-seat intake agent",
+        "nodes": [
+          "Volume — ~300 — inquiries a month",
+          "Model inference — $1,500–$6,000 — a month, by routing and context length",
+          "On top — storage, retrieval, serving — not included"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.58,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Clio 2026: the benefit side",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/ai-intake-matter-management-deployment-cost",
+        "queries": [],
+        "text": "",
+        "attribution": "2Civility on Clio Legal Trends, 2026 · via law.co/blog",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.58,
+      "to": 0.72,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "receptionist answering phone office",
+          "woman phone call office desk",
+          "customer service phone call office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "higher odds of qualifying a web lead called within 5 minutes vs. 30",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "higher odds of qualifying a web lead called within 5 minutes vs. 30",
+            "value": 21,
+            "citationId": "c6"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MIT and InsideSales lead response study, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A defensible proposal",
+        "nodes": [
+          "Five budgets, a unit cost on each",
+          "Your practice management, conflicts and DMS, by name",
+          "Where inference runs, under which attestation",
+          "Attorney review hours, ramp and steady state"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.52,
+      "to": 0.66,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting conference room",
+          "executives discussing documents meeting",
+          "team meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Show us the full-year cost, by month, for 25 seats and 300 inquiries a month.",
+        "attribution": "The one question to put to a vendor"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.8,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Intake automation with attorney approval built in",
+        "attribution": "Full cost breakdown: law.co/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "The per-seat price is the smallest line",
+      "copy": {
+        "youtubeTitle": "The $360K Floor Under a Legal AI Per-Seat Price",
+        "youtubeDescription": "Reported per-seat pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum: a floor of roughly $360,000 a year before any services work.\n\nFull article and sources: https://law.co/blog/ai-intake-matter-management-deployment-cost\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Reported per-seat pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum: a floor of roughly $360,000 a year before any services work. General information, not legal advice.",
+        "tiktokCaption": "Reported per-seat pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum: a floor of roughly $360,000 a year before any services work. General information, not legal advice.",
+        "facebookCaption": "Reported per-seat pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum: a floor of roughly $360,000 a year before any services work. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirm"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "One intake agent, six integrations",
+      "copy": {
+        "youtubeTitle": "One Legal AI Intake Agent, Six Integrations",
+        "youtubeDescription": "An AI intake agent isn't one integration but a chain of six. Law.co budgets $25,000 to $75,000 of professional services for a clean deployment, and about double for customized setups.\n\nFull article and sources: https://law.co/blog/ai-intake-matter-management-deployment-cost\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An AI intake agent isn't one integration but a chain of six. Law.co budgets $25,000 to $75,000 of professional services for a clean deployment, and about double for customized setups. General information, not legal advice.",
+        "tiktokCaption": "An AI intake agent isn't one integration but a chain of six. Law.co budgets $25,000 to $75,000 of professional services for a clean deployment, and about double for customized setups. General information, not legal advice.",
+        "facebookCaption": "An AI intake agent isn't one integration but a chain of six. Law.co budgets $25,000 to $75,000 of professional services for a clean deployment, and about double for customized setups. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirmOps"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Intake automation with attorney approval built in",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "What AI intake really costs",
+  "presenter": {
+    "setting": "wall"
+  }
+}

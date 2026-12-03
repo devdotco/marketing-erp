@@ -33,6 +33,7 @@ export const Thumbnail: React.FC<ThumbProps & { vertical?: boolean }> = ({ brand
   useBrandTheme(brand);
   const W = vertical ? 1080 : 1280;
   const ink = theme.ink;
+  const inkRgb = [1, 3, 5].map((i) => parseInt(ink.slice(i, i + 2), 16)).join(",");
   const glow = `rgba(${theme.blueRgb}, 0.55)`;
   const fig = figSize(thumb.figure, vertical ? 320 : 250);
   return (
@@ -51,8 +52,8 @@ export const Thumbnail: React.FC<ThumbProps & { vertical?: boolean }> = ({ brand
           <Img src={staticFile(face)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: vertical ? "50% 20%" : "50% 30%" }} />
           {/* Fade the photo into the ink so the text side stays clean. */}
           <AbsoluteFill style={{ background: vertical
-            ? `linear-gradient(180deg, rgba(12,12,11,0) 55%, ${ink} 100%)`
-            : `linear-gradient(90deg, ${ink} 0%, rgba(12,12,11,0.6) 22%, rgba(12,12,11,0) 48%)` }} />
+            ? `linear-gradient(180deg, rgba(${inkRgb},0) 55%, ${ink} 100%)`
+            : `linear-gradient(90deg, ${ink} 0%, rgba(${inkRgb},0.6) 22%, rgba(${inkRgb},0) 48%)` }} />
         </div>
       ) : null}
 
