@@ -25,34 +25,50 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..");
 
 // ── Config for this run ────────────────────────────────────────────────────
-// Nate's identities in HeyGen. The account's own labels are wrong (see memory):
-// group "Ryan Nead" is Nate, the voice "Nate Nead" is not. Go by id only.
-// The presenter is the same for every brand, so these are not per-manifest.
-const PRESENTER = {
-  heygenAvatarGroupId: "636fc8b4d9e5425f833dfa25f2d6023e",
-  heygenEngine: "avatar_v",
-  voiceId: "73e24b1a22784b2396d0d218f8ad2756",
-  voiceSeed: 7,
+// The presenters. HeyGen's own labels are unreliable (Nate's groups are both
+// named "Ryan Nead", the voice named "Nate Nead" is not him), so go by id only.
+// Each person speaks ONLY with their own voice, and their looks must sit in
+// their own groups; the avatar stage re-checks that against HeyGen. Group
+// b73ddd0c90b74654a7413e4c38ccfca5 (labelled "Nate Nead") is Dallin: never use it.
+const PEOPLE = {
+  nate: { name: "Nate Nead", groups: ["636fc8b4d9e5425f833dfa25f2d6023e", "4e35e121df0c4b6f986b7765b6a188fe"], voiceId: "73e24b1a22784b2396d0d218f8ad2756", voiceSeed: 7 },
+  eric: { name: "Eric Lamanna", groups: ["b0a7cb52295a42a08100b69b37a6bc17"], voiceId: "2a17e59ff4be4927910b8ad49098c309", voiceSeed: 7 },
+  tim: { name: "Tim Carter", groups: ["9004853279534664baa8fe885538db80"], voiceId: "7ea383fa58cc4bfea1760db7e8f61351", voiceSeed: 7 },
+  samuel: { name: "Samuel Edwards", groups: ["1fa086262c864bc59b480142f2215310"], voiceId: "7cd56df5022641adb6fc092b62ddbcdc", voiceSeed: 7 },
 };
+const NEVER_GROUPS = ["b73ddd0c90b74654a7413e4c38ccfca5"];
+const NEVER_VOICES = ["1069b762071d404f8c456e2b84bd5e03", "7b112183cbc64d23b91e6288eb840509"];
+const HEYGEN_ENGINE = "avatar_v";
 /**
- * Nate's looks, all in the group above (checked by eye, 2026-12-02). Videos
- * rotate through them so the same scene isn't on every channel: each new video
- * gets the setting used least recently, then the look in it used least
+ * Every usable look, by person (checked by eye: Nate 2026-12-02, the rest
+ * 2026-12-03). `kind` is "video" for a filmed digital twin, "photo" for a
+ * HeyGen photo avatar (landscape ones only: portrait photos don't fill 16:9).
+ * Videos rotate so the same scene isn't on every channel: each new video gets
+ * the person's setting used least recently, then the look in it used least
  * recently. `faceCrop` frames head and shoulders in the 1920×1080 clip for
  * thumbnails (crop=w:h:x:y); a manifest's thumbnails.face.crop overrides it.
  */
 const LOOKS = [
-  { id: "17bdbe4034844962ae2ccb8390a5f68f", setting: "couch", note: "blue shirt, leaning on the couch", faceCrop: "560:620:690:50" },
-  { id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch" },
-  { id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
-  { id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island", faceCrop: "520:580:820:30" },
-  { id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
-  { id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
-  { id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
-  { id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall", faceCrop: "560:620:632:150" },
-  { id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
-  { id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "17bdbe4034844962ae2ccb8390a5f68f", setting: "couch", note: "blue shirt, leaning on the couch", faceCrop: "560:620:690:50" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island", faceCrop: "520:580:820:30" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall", faceCrop: "560:620:632:150" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "be2ed4634cb645628cf7c6eb1aa12bb5", setting: "agency", note: "navy polo, agency office with a marketing slogan on the wall (photo avatar)" },
 ];
+for (const l of LOOKS) if (!PEOPLE[l.person]?.groups.includes(l.group) || NEVER_GROUPS.includes(l.group)) throw new Error(`LOOKS: ${l.id} is not in ${l.person}'s groups`);
 /** The look every video used before rotation; kept for manifests rendered with it. */
 const LEGACY_LOOK = "17bdbe4034844962ae2ccb8390a5f68f";
 /** Which look each video got, newest last. Outside the repo: it is this machine's history. */
@@ -86,8 +102,24 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const NAME = path.basename(manifestPath, ".json");
 const brandIn = { ...ERPIO, ...(manifest.brand ?? {}) };
+/**
+ * The presenter: `presenter.person` (nate | eric | tim | samuel), else the
+ * person a pinned look belongs to, else Nate (every manifest before 2026-12-03).
+ * Fixed before narration, because the voice is the person's.
+ */
+const PERSON_KEY = (() => {
+  const want = manifest.presenter?.person?.toLowerCase();
+  const pinned = LOOKS.find((l) => l.id === manifest.presenter?.lookId);
+  if (want && !PEOPLE[want]) throw new Error(`presenter.person "${want}" is not one of ${Object.keys(PEOPLE).join(", ")}`);
+  if (want && pinned && pinned.person !== want) throw new Error(`presenter.lookId ${pinned.id} is ${pinned.person}'s, not ${want}'s; refusing`);
+  return want ?? pinned?.person ?? "nate";
+})();
+const PERSON = PEOPLE[PERSON_KEY];
+if (NEVER_VOICES.includes(PERSON.voiceId)) throw new Error("refusing a voice on the never-use list");
 const BRAND = {
-  ...PRESENTER,
+  heygenEngine: HEYGEN_ENGINE,
+  voiceId: PERSON.voiceId,
+  voiceSeed: PERSON.voiceSeed,
   name: brandIn.name,
   theme: brandIn.theme,
   speak: brandIn.speak.map((r) => ({ re: new RegExp(r.match, "g"), say: r.say, display: r.display })),
@@ -101,35 +133,38 @@ const WORK = path.join(ROOT, ".work", NAME);
  * The video's look. Pinned in the manifest (`presenter.lookId`) the first time
  * the avatar stage runs, so every re-run, cache key and thumbnail agrees. A
  * manifest with avatar clips from before rotation keeps the look they used.
+ * Only the presenter's own looks are ever candidates.
  */
 function presenterLook() {
+  const mine = LOOKS.filter((l) => l.person === PERSON_KEY);
   const pinned = manifest.presenter?.lookId;
   if (pinned) {
-    const look = LOOKS.find((l) => l.id === pinned);
-    if (!look) throw new Error(`presenter.lookId ${pinned} is not one of Nate's looks; refusing`);
+    const look = mine.find((l) => l.id === pinned);
+    if (!look) throw new Error(`presenter.lookId ${pinned} is not one of ${PERSON.name}'s looks; refusing`);
     return look;
   }
   const hadClips = Object.keys(readJson(path.join(WORK, "avatar", "clips.json"), {})).length > 0;
   const history = readJson(LOOK_HISTORY, []);
   let look;
-  if (hadClips) look = LOOKS.find((l) => l.id === LEGACY_LOOK);
+  if (hadClips && PERSON_KEY === "nate") look = LOOKS.find((l) => l.id === LEGACY_LOOK);
   else {
     const lastUse = (pred) => history.reduce((at, h, i) => (pred(h) ? i : at), -1);
-    // A requested setting (`presenter.setting`, e.g. from the sheet's Presenter Setting) narrows the choice.
-    const want = manifest.presenter?.setting;
-    if (want && !LOOKS.some((l) => l.setting === want)) throw new Error(`presenter.setting "${want}" is not one of ${[...new Set(LOOKS.map((l) => l.setting))].join(", ")}`);
-    const settings = [...new Set(LOOKS.map((l) => l.setting))].filter((s) => !want || s === want).sort((a, b) =>
-      lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === a) - lastUse((h) => LOOKS.find((l) => l.id === h.lookId)?.setting === b));
-    const pool = LOOKS.filter((l) => l.setting === settings[0]);
+    const settingOf = (h) => mine.find((l) => l.id === h.lookId)?.setting;
+    // A requested setting (`presenter.setting`, from the sheet's Presenter column) narrows the choice.
+    const want = manifest.presenter?.setting?.toLowerCase();
+    const all = [...new Set(mine.map((l) => l.setting))];
+    if (want && !all.includes(want)) throw new Error(`presenter.setting "${want}" is not one of ${PERSON.name}'s: ${all.join(", ")}`);
+    const settings = all.filter((s) => !want || s === want).sort((a, b) => lastUse((h) => settingOf(h) === a) - lastUse((h) => settingOf(h) === b));
+    const pool = mine.filter((l) => l.setting === settings[0]);
     look = pool.sort((a, b) => lastUse((h) => h.lookId === a.id) - lastUse((h) => h.lookId === b.id))[0];
   }
-  manifest.presenter = { ...(manifest.presenter ?? {}), lookId: look.id };
+  manifest.presenter = { ...(manifest.presenter ?? {}), person: PERSON_KEY, lookId: look.id };
   writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
   if (!history.some((h) => h.manifest === NAME)) {
-    history.push({ manifest: NAME, lookId: look.id, setting: look.setting, at: new Date().toISOString() });
+    history.push({ manifest: NAME, person: PERSON_KEY, lookId: look.id, setting: look.setting, at: new Date().toISOString() });
     writeJson(LOOK_HISTORY, history);
   }
-  log(`presenter look ${look.id} (${look.setting}: ${look.note}) pinned in the manifest`);
+  log(`presenter ${PERSON.name}, look ${look.id} (${look.setting}: ${look.note}) pinned in the manifest`);
   return look;
 }
 for (const d of ["", "narration", "avatar", "broll", "out", "public"]) mkdirSync(path.join(WORK, d), { recursive: true });
@@ -278,10 +313,11 @@ async function avatar() {
       log(`avatar ${scene.id} reused from ${legacy.file}`);
       continue;
     }
-    // The person, not just the look: refuse a look outside Nate's group.
-    const looks = await heygen("GET", `/v3/avatars/looks?group_id=${BRAND.heygenAvatarGroupId}`);
+    // The person, not just the look: refuse a look outside the presenter's own group.
+    if (!PERSON.groups.includes(LOOK.group) || NEVER_GROUPS.includes(LOOK.group)) throw new Error(`look ${LOOK.id} is not ${PERSON.name}'s; refusing`);
+    const looks = await heygen("GET", `/v3/avatars/looks?group_id=${LOOK.group}`);
     const look = (Array.isArray(looks) ? looks : looks.data ?? []).find((l) => l.id === LOOK.id);
-    if (!look) throw new Error(`look ${LOOK.id} is not in avatar group ${BRAND.heygenAvatarGroupId}; refusing`);
+    if (!look) throw new Error(`look ${LOOK.id} is not in avatar group ${LOOK.group}; refusing`);
     if (!look.supported_api_engines?.includes(BRAND.heygenEngine)) throw new Error(`look does not support ${BRAND.heygenEngine}; refusing rather than substituting`);
 
     log(`avatar ${scene.id}: uploading ${((b - a) / 2 / w.rate).toFixed(1)} s of ${seg.id}`);
