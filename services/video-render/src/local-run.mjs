@@ -131,6 +131,33 @@ const BRAND = {
   speak: brandIn.speak.map((r) => ({ re: new RegExp(r.match, "g"), say: r.say, display: r.display })),
   assets: Object.fromEntries(Object.entries(brandIn.assets ?? {}).map(([k, v]) => [k, v.replace(/^~(?=\/)/, homedir())])),
 };
+/**
+ * Years are read as years ("twenty nineteen", "nineteen ninety-eight", "two thousand five"),
+ * not as amounts ("two thousand nineteen"), wherever the text marks a number as a year: after
+ * in/since/from/by/until/through/before/after/during/of/between/and/to/early/late/mid/around/the or a
+ * month, after "May 14,", or at the start of a sentence. They are added as speak rules, so the
+ * captions still show "2019". Counts are written with commas ("2,000 files") and are never touched.
+ */
+const ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+const TEENS = ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+const twoDigits = (n) => (n < 10 ? ONES[n] : n < 20 ? TEENS[n - 10] : TENS[Math.floor(n / 10)] + (n % 10 ? `-${ONES[n % 10]}` : ""));
+function yearWords(y) {
+  const hi = Math.floor(y / 100), lo = y % 100;
+  if (y >= 2000 && y <= 2009) return y === 2000 ? "two thousand" : `two thousand ${ONES[lo]}`;
+  return `${twoDigits(hi)} ${lo === 0 ? "hundred" : lo < 10 ? `oh ${ONES[lo]}` : twoDigits(lo)}`;
+}
+const MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec";
+const yearRe = (y) => new RegExp(
+  `(?<=(?:\\b(?:[Ii]n|[Ss]ince|[Ff]rom|[Bb]y|[Uu]ntil|[Tt]hrough|[Bb]efore|[Aa]fter|[Dd]uring|of|[Bb]etween|and|to|[Ee]arly|[Ll]ate|[Mm]id|[Aa]round|[Tt]he|${MONTHS})\\s+|\\b\\d{1,2},\\s+|^|[.!?:;]\\s+|\\(|-))(${y})(?![\\d%]|[,.]\\d|\\s*percent)`,
+  "g");
+const yearsInScript = new Set(
+  (manifest.segments ?? []).flatMap((s) => [...String(s.text).matchAll(yearRe("(?:19|20)\\d\\d"))].map((m) => m[1])),
+);
+// Longest reading first, so the captions turn "two thousand five" into 2005, not "2000 five".
+const yearRules = [...yearsInScript].map((y) => ({ re: yearRe(y), say: yearWords(Number(y)), display: y }));
+for (const r of yearRules.sort((a, b) => b.say.length - a.say.length)) BRAND.speak.push(r);
+
 /** What the compositions are told about the brand. */
 const brandProps = { name: BRAND.name, theme: BRAND.theme };
 const WORK = path.join(ROOT, ".work", NAME);
