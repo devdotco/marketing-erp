@@ -1,0 +1,964 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://law.co/blog/build-custom-ai-legal-stack",
+    "title": "How to Build Your Custom AI Legal Stack",
+    "hash": "lawco-build-custom-ai-legal-stack-2026-11-04"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/build-custom-ai-legal-stack",
+      "title": "Law.co, How to Build Your Custom AI Legal Stack (Samuel Edwards, Nov 4, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://www.ncbar.org/nc-lawyer/2026-05/by-the-numbers-what-surveys-show-about-law-firm-ai-adoption/",
+      "title": "8am 2026 Legal Industry Report, via NC Bar (via law.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://legal.thomsonreuters.com/blog/how-ai-is-transforming-the-legal-profession/",
+      "title": "Thomson Reuters, 2026 generative AI adoption study (via law.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "title": "NIST AI Risk Management Framework 1.0, core functions (via law.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.together.ai/blog/finetuning",
+      "title": "Together AI, fine-tuning results, 2024 (via law.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://www.premai.io/blog/ai-data-residency-requirements-by-region-the-complete-enterprise-compliance-guide/",
+      "title": "AI data residency and the U.S. CLOUD Act (via law.co)"
+    },
+    {
+      "id": "c6",
+      "url": "https://legal.thomsonreuters.com/blog/retrieval-augmented-generation-in-legal-tech/",
+      "title": "Thomson Reuters, retrieval-augmented generation in legal tech (via law.co)"
+    },
+    {
+      "id": "c7",
+      "url": "https://www.nortonrosefulbright.com/en-us/knowledge/publications/18733d31/colorado-enacts-revised-ai-law",
+      "title": "Norton Rose Fulbright, Colorado enacts revised AI law (via law.co)"
+    }
+  ],
+  "titleOptions": [
+    "How to Build a Custom AI Legal Stack You Can Defend",
+    "The Six Layers of a Law Firm AI Stack",
+    "43% of Law Firms Have No AI Policy. Build the Stack Anyway, Defensibly"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "43 percent of legal professionals say their firm has no formal AI policy, and no plans to write one. Only 9 percent say their firm has a written policy that's actually enforced. Yet firms keep building with AI. I'm Nate Nead with Law.co. Here's how to build a custom AI legal stack you can defend.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Adoption has outrun governance. A 2026 Thomson Reuters study found 41 percent of law firms and 47 percent of corporate legal departments using generative AI, up from 28 and 23 percent a year earlier. So a custom AI stack isn't a differentiator anymore. A defensible one is. The architecture you pick today is the control plane a regulator, a client, or a disciplinary body will ask about tomorrow.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Layer one isn't a model. It's the decision. The first mistake firms make is choosing a model before scoping the work. Reviewing contracts, summarizing discovery, and triaging intake all need different latency, context, and oversight. So before procurement, write down the three to five workflows the stack will own in its first year: the data each one touches, the attorney who signs off on the output, and the regulatory exposure if it's wrong. That inventory is the Map step of the NIST AI Risk Management Framework, alongside Govern, Measure, and Manage.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Layer two is the model. There are three archetypes: a hosted frontier model behind an enterprise API, an open-weight model fine-tuned in a private tenancy, or a hybrid that routes between them. And fine-tuning has changed the math. Together AI reported that fine-tuning Llama 3 8B on proprietary data moved its accuracy from 47.2 percent to 65.2 percent, ahead of the much larger 70B model at 64.2, for under $100 in training cost. For a stable task like clause extraction, a tuned small model behind the firewall is often cheaper per call, and easier to audit.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Data residency matters too. The U.S. CLOUD Act lets American law enforcement compel U.S. companies to produce data stored abroad. So picking a European cloud region doesn't, by itself, make your data sovereign. Firms with E U client matters, government work, or sealed records should plan for a private or hybrid deployment.",
+      "citationIds": [
+        "c0",
+        "c5"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Layer three is data and retrieval. Model choice sets the ceiling. Retrieval decides where your stack lands under it. Thomson Reuters backs its legal AI retrieval pipeline with more than 1,200 attorney-editors. The lesson isn't to copy the vendor. It's that curated sources and provenance matter more than raw model scale. A defensible retrieval layer has four parts: an authoritative source index, a vector store whose access controls mirror your matter permissions, chunking that preserves citation lineage, and an evaluation harness scored against attorney-labeled queries.",
+      "citationIds": [
+        "c0",
+        "c6"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Layer four is orchestration, where single prompts become multi-step work. A diligence memo, for example, routes through intake classification, document retrieval, extraction, redline generation, and reviewer assignment, each step with its own model and data scope. Ad hoc scripts hit a ceiling fast. And agents raise the governance cost: every agent step needs an auditable rationale, a bounded tool set, and a point where an attorney can intercept.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Layer five, oversight and governance, decides whether anything above it can be used in client work. It needs four concrete artifacts: a system inventory, per-decision audit records, a human checkpoint for any output that leaves the firm, and a corrective-action log. Without them, there's nothing to show a client, an insurer, or a disciplinary board. And the rules keep moving. Colorado repealed its original AI Act and replaced it with a new law, signed on May 14, 2026. So treat policies, prompts, and model cards as versioned artifacts, not static documents.",
+      "citationIds": [
+        "c0",
+        "c3",
+        "c7"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Layer six is integration, because a stack that lives in a separate browser tab doesn't get used. Wire it into document management, matter management, time and billing, intake, and email, with permissions that mirror matter-level access. Then sequence it: intake and conflicts first, then internal knowledge search, then document review, then drafting, then litigation support. The common failure is pushing agentic drafting into production before retrieval and oversight are solid.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Over the next year, the biggest variable is regulation. Expect jurisdictional routing, choosing models, retention, and oversight thresholds by where the matter sits, to become a baseline requirement. Clio's 2026 data already shows 86 percent AI adoption at mid-sized firms, and 71 percent at solos. So the question isn't whether to build. It's whether what you've built can be defended.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "The full layer-by-layer guide and every source are on the Law.co blog. And if you want secure AI built for law firms, that's what we do at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "attorney working laptop office",
+          "lawyer reviewing documents office",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Using generative AI, a year apart",
+        "nodes": [
+          "Law firms — 28% → 41% — Thomson Reuters, 2026",
+          "Corporate legal departments — 23% → 47% — Thomson Reuters, 2026"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Thomson Reuters, 2026, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Firm AI policy, as legal professionals report it",
+        "nodes": [
+          "No formal policy, no plans — 43% — of legal professionals",
+          "Written policy, actually enforced — 9% — of legal professionals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: 8am 2026 Legal Industry Report, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard office",
+          "colleagues discussing documents meeting",
+          "business people meeting conference room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "For each of 3–5 first-year workflows, write down",
+        "nodes": [
+          "The data it touches",
+          "The attorney who signs off on the output",
+          "The regulatory exposure if it's wrong"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "NIST AI RMF: four functions, one per stack concern",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/build-custom-ai-legal-stack",
+        "queries": [],
+        "text": "",
+        "attribution": "NIST AI RMF 1.0, 2023 · via law.co/blog",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three model archetypes",
+        "nodes": [
+          "Hosted frontier model, enterprise API",
+          "Open-weight model, fine-tuned in a private tenancy",
+          "A hybrid that routes between them"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.33,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Accuracy on Together AI's task",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Llama 3 8B, base",
+            "value": 47.2,
+            "citationId": "c4"
+          },
+          {
+            "label": "Llama 3 70B",
+            "value": 64.2,
+            "citationId": "c4"
+          },
+          {
+            "label": "Llama 3 8B, fine-tuned",
+            "value": 65.2,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Together AI, 2024, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server rack lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server racks blue lights",
+          "world map network connections",
+          "cloud data security"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Plan for private or hybrid if you handle",
+        "nodes": [
+          "EU client matters",
+          "Government work",
+          "Sealed records"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, on the U.S. CLOUD Act"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3574,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.3574,
+      "to": 0.56,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library books",
+          "legal books shelf",
+          "library bookshelves reading"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.56,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A defensible retrieval layer",
+        "nodes": [
+          "An authoritative source index",
+          "Access controls that mirror matter permissions",
+          "Chunking that keeps citation lineage",
+          "An evaluation harness on attorney-labeled queries"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A diligence memo, orchestrated",
+        "nodes": [
+          "Intake classification",
+          "Document retrieval",
+          "Extraction",
+          "Redline generation",
+          "Reviewer assignment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code monitor",
+          "software developer coding",
+          "computer code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Every agent step needs",
+        "nodes": [
+          "An auditable rationale",
+          "A bounded tool set",
+          "A point where an attorney can intercept"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four oversight artifacts",
+        "nodes": [
+          "A system inventory",
+          "Per-decision audit records",
+          "A human checkpoint for output leaving the firm",
+          "A corrective-action log"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.5,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents desk",
+          "businesswoman reviewing paperwork office",
+          "man reading document office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Colorado's AI rules, rewritten",
+        "nodes": [
+          "SB 24-205 — repealed — the original AI Act",
+          "SB 26-189 — signed May 14, 2026 — reshaped rules, delayed enforcement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Norton Rose Fulbright, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Wire the stack into",
+        "nodes": [
+          "Your AI stack",
+          "Document management",
+          "Matter management",
+          "Time and billing",
+          "Intake",
+          "Email"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "A workable order",
+        "nodes": [
+          "1 · Intake and conflicts",
+          "2 · Internal knowledge search",
+          "3 · Document review",
+          "4 · Drafting",
+          "5 · Litigation support"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "government building columns",
+          "courthouse exterior",
+          "state capitol building"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.4,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AI adoption, Clio 2026",
+        "nodes": [
+          "Mid-sized firms — 86% — adoption",
+          "Solo practitioners — 71% — adoption"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Clio 2026, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The question isn't whether to build, but whether what's been built can be defended.",
+        "attribution": "Law.co, How to Build Your Custom AI Legal Stack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.8782,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.8782,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Secure AI, built for law firms",
+        "attribution": "Full guide: law.co/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "A small fine-tuned model beat a 70B one",
+      "copy": {
+        "youtubeTitle": "A Fine-Tuned 8B Model vs. a 70B Model for Legal AI",
+        "youtubeDescription": "Together AI reported that fine-tuning Llama 3 8B on proprietary data moved its accuracy from 47.2% to 65.2%, ahead of Llama 3 70B at 64.2%, for under $100 in training cost. For a stable legal task, a tuned small model behind the firewall is often cheaper per call and easier to audit.\n\nFull guide and sources: https://law.co/blog/build-custom-ai-legal-stack\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Together AI reported that fine-tuning Llama 3 8B on proprietary data moved its accuracy from 47.2% to 65.2%, ahead of Llama 3 70B at 64.2%, for under $100 in training cost. For a stable legal task, a tuned small model behind the firewall is often cheaper per call and easier to audit. General information, not legal advice.",
+        "tiktokCaption": "Together AI reported that fine-tuning Llama 3 8B on proprietary data moved its accuracy from 47.2% to 65.2%, ahead of Llama 3 70B at 64.2%, for under $100 in training cost. For a stable legal task, a tuned small model behind the firewall is often cheaper per call and easier to audit. General information, not legal advice.",
+        "facebookCaption": "Together AI reported that fine-tuning Llama 3 8B on proprietary data moved its accuracy from 47.2% to 65.2%, ahead of Llama 3 70B at 64.2%, for under $100 in training cost. For a stable legal task, a tuned small model behind the firewall is often cheaper per call and easier to audit. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirm"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "4 artifacts for legal AI",
+      "copy": {
+        "youtubeTitle": "The 4 Oversight Artifacts Every Law Firm AI Stack Needs",
+        "youtubeDescription": "Oversight decides whether a law firm's AI can be used in client work. It needs four artifacts: a system inventory, per-decision audit records, a human checkpoint for any output that leaves the firm, and a corrective-action log.\n\nFull guide and sources: https://law.co/blog/build-custom-ai-legal-stack\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Oversight decides whether a law firm's AI can be used in client work. It needs four artifacts: a system inventory, per-decision audit records, a human checkpoint for any output that leaves the firm, and a corrective-action log. General information, not legal advice.",
+        "tiktokCaption": "Oversight decides whether a law firm's AI can be used in client work. It needs four artifacts: a system inventory, per-decision audit records, a human checkpoint for any output that leaves the firm, and a corrective-action log. General information, not legal advice.",
+        "facebookCaption": "Oversight decides whether a law firm's AI can be used in client work. It needs four artifacts: a system inventory, per-decision audit records, a human checkpoint for any output that leaves the firm, and a corrective-action log. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#AIGovernance",
+          "#LawFirm"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Secure AI, built for law firms",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "43% have no AI policy",
+  "presenter": {
+    "person": "nate",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "youtube": {
+    "description": "43% of legal professionals say their firm has no formal AI policy, yet adoption keeps climbing. Using Law.co's guide, this video walks through the six layers of a custom AI legal stack (the workflow decision, the model, retrieval, orchestration, oversight and integrations) and how to sequence them so the stack can be defended to a client, an insurer or a regulator.\n\nFull guide and sources: https://law.co/blog/build-custom-ai-legal-stack\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:18 Adoption has outrun governance\n0:45 Layer 1: Start with the decision\n1:20 Layer 2: The model\n1:58 Data residency\n2:18 Layer 3: Data and retrieval\n2:53 Layer 4: Orchestration and agents\n3:22 Layer 5: Oversight and governance\n3:59 Layer 6: Integrations and sequencing\n4:31 What changes next year\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal AI",
+      "AI legal stack",
+      "law firm AI",
+      "private LLM",
+      "AI governance",
+      "legal tech",
+      "NIST AI RMF",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Adoption has outrun governance"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Layer 1: Start with the decision"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Layer 2: The model"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Data residency"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Layer 3: Data and retrieval"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Layer 4: Orchestration and agents"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Layer 5: Oversight and governance"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Layer 6: Integrations and sequencing"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What changes next year"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 7
+    },
+    "master": {
+      "kicker": "Legal pros say their firm has",
+      "figure": "43%",
+      "line": "no formal AI policy",
+      "note": "And no plans to write one · 8am 2026 report via Law.co"
+    },
+    "sh1": {
+      "kicker": "Fine-tuned Llama 3 8B",
+      "from": "47.2%",
+      "figure": "65.2%",
+      "line": "Beat the 70B model",
+      "note": "70B scored 64.2% · Together AI, 2024 via Law.co"
+    },
+    "sh2": {
+      "kicker": "Legal AI oversight",
+      "figure": "4",
+      "line": "artifacts to show a client",
+      "note": "Inventory, audit records, checkpoint, corrective log · Law.co"
+    }
+  }
+}
