@@ -63,7 +63,7 @@ const LOOKS = [
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)" },
-  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant", faceCrop: "560:620:816:10" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "be2ed4634cb645628cf7c6eb1aa12bb5", setting: "agency", note: "navy polo, agency office with a marketing slogan on the wall (photo avatar)" },

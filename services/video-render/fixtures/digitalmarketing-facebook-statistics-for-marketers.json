@@ -205,17 +205,23 @@
       "from": 0,
       "to": 0.205,
       "visual": {
-        "type": "source_image",
-        "template": "",
-        "title": "Facebook ads reach 2.32 billion people",
+        "type": "chart",
+        "template": "stat",
+        "title": "users Facebook ads could reach, October 2026",
         "nodes": [],
         "edges": [],
-        "series": [],
-        "unit": "",
-        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-reach",
+        "series": [
+          {
+            "label": "users Facebook ads could reach, October 2026",
+            "value": 2.32,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "B",
+        "imageUrl": "",
         "queries": [],
         "text": "",
-        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+        "attribution": "Source: DataReportal (Manochi analysis of Meta's ad tools), Oct 2026, via Digital.Marketing"
       },
       "caption": ""
     },
@@ -572,17 +578,23 @@
       "from": 0.4,
       "to": 1,
       "visual": {
-        "type": "source_image",
-        "template": "",
-        "title": "Average Facebook engagement rate: 0.15%",
+        "type": "chart",
+        "template": "stat",
+        "title": "average Facebook engagement rate by followers, 2025",
         "nodes": [],
         "edges": [],
-        "series": [],
-        "unit": "",
-        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-engagement",
+        "series": [
+          {
+            "label": "average Facebook engagement rate by followers, 2025",
+            "value": 0.15,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
         "queries": [],
         "text": "",
-        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+        "attribution": "Source: Socialinsider, brand pages, via Digital.Marketing"
       },
       "caption": ""
     },
@@ -668,9 +680,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "social media manager laptop",
-          "woman working on laptop social media",
-          "marketing team laptop"
+          "woman working on laptop office",
+          "marketing team laptop",
+          "marketer planning at desk"
         ],
         "text": "",
         "attribution": ""
@@ -707,17 +719,21 @@
       "from": 0.3,
       "to": 1,
       "visual": {
-        "type": "source_image",
-        "template": "",
-        "title": "Average Facebook ads cost per lead, 2026",
-        "nodes": [],
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Facebook lead campaigns, 2026",
+        "nodes": [
+          "Cost per lead — $27.39 — down about 1% vs. 2025",
+          "Cost per click — $1.80 — lead campaigns",
+          "Click-through rate — 2.70% — lead campaigns"
+        ],
         "edges": [],
         "series": [],
         "unit": "",
-        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-cpl",
+        "imageUrl": "",
         "queries": [],
         "text": "",
-        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+        "attribution": "Source: WordStream by LocaliQ, Facebook Ads Benchmarks 2026, via Digital.Marketing"
       },
       "caption": ""
     },
@@ -771,17 +787,20 @@
       "from": 0,
       "to": 0.52,
       "visual": {
-        "type": "source_image",
-        "template": "",
-        "title": "Meta advertising revenue, Q3 2026",
-        "nodes": [],
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Meta advertising, Q3 2026 (all Meta apps)",
+        "nodes": [
+          "Ad revenue — $63.06 billion — up 26%",
+          "Ad impressions — +10% — vs. a year earlier"
+        ],
         "edges": [],
         "series": [],
         "unit": "",
-        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-revenue",
+        "imageUrl": "",
         "queries": [],
         "text": "",
-        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+        "attribution": "Source: Meta Form 10-Q, Q3 2026, all Meta apps, via Digital.Marketing"
       },
       "caption": ""
     },
@@ -996,7 +1015,7 @@
   "syntheticMedia": true,
   "thumbnailText": "Facebook's new center",
   "youtube": {
-    "description": "",
+    "description": "Facebook ads can reach 2.32 billion people, but that reach fell by 26.5 million in the year to October 2026 while TikTok's grew 17.4 percent. Tim Carter walks through Digital.Marketing's Facebook Statistics for Marketers graphic: where Facebook's users are (India alone outnumbers all of Europe), who they are, how Americans use it, which post formats earn engagement, and what a Facebook lead costs by industry. Sources include DataReportal, Meta's Q3 2026 10-Q, Pew Research Center, Socialinsider and WordStream by LocaliQ.\n\nFull graphic and sources: https://digital.marketing/graphics/facebook-statistics-for-marketers\nDigital.Marketing: https://digital.marketing/\n\nChapters\n0:00 Intro\n0:16 How many people Facebook reaches\n0:59 Reach is shrinking\n1:25 Where Facebook's users are\n2:00 Age and gender worldwide\n2:33 Facebook in the U.S.\n3:21 Engagement rates\n4:18 Facebook ad costs\n4:58 Meta ad prices\n5:24 What to do about it\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
     "tags": [
       "facebook statistics",
       "facebook statistics 2026",
@@ -1052,5 +1071,30 @@
   "presenter": {
     "person": "tim",
     "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.5,
+      "crop": "560:620:816:10"
+    },
+    "master": {
+      "kicker": "Facebook ad reach, 1 year",
+      "figure": "−26.5M",
+      "line": "Is Facebook shrinking?",
+      "note": "Oct 2025 → Oct 2026 · DataReportal"
+    },
+    "sh1": {
+      "kicker": "Facebook ad reach",
+      "figure": "400M",
+      "line": "India beats all of Europe",
+      "note": "Europe: 261.8M · DataReportal, Oct 2026"
+    },
+    "sh2": {
+      "kicker": "Facebook cost per lead",
+      "figure": "5×",
+      "line": "Dentists pay more per lead",
+      "note": "$61.56 vs. $12.30 (careers) · WordStream 2026"
+    }
   }
 }
