@@ -1,0 +1,1007 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "PKCE",
+        "say": "pixie",
+        "display": "PKCE"
+      },
+      {
+        "match": "RFC 9700",
+        "say": "R F C ninety seven hundred",
+        "display": "RFC 9700"
+      },
+      {
+        "match": "2027\\.1",
+        "say": "twenty twenty seven point one",
+        "display": "2027.1"
+      },
+      {
+        "match": "2028\\.2",
+        "say": "twenty twenty eight point two",
+        "display": "2028.2"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://dev.co/custom-mcp-server-salesforce-netsuite",
+    "title": "Building a Custom MCP Server for Salesforce or NetSuite",
+    "hash": "devco-custom-mcp-server-salesforce-netsuite-2026-11-30"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/custom-mcp-server-salesforce-netsuite",
+      "title": "DEV.co, Building a Custom MCP Server for Salesforce or NetSuite (Nov 30, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://equixly.com/blog/2025/03/29/mcp-server-new-security-nightmare/",
+      "title": "Equixly, MCP server security testing, 2025 (via dev.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://datatracker.ietf.org/doc/rfc9700/",
+      "title": "IETF RFC 9700, OAuth 2.0 Security Best Current Practice, 2025 (via dev.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4247329078.html",
+      "title": "Oracle NetSuite help, Token-Based Authentication end of support (via dev.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks",
+      "title": "Invariant Labs, MCP tool poisoning attacks, April 2025 (via dev.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "title": "OWASP LLM06:2025 Excessive Agency (via dev.co)"
+    },
+    {
+      "id": "c6",
+      "url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html",
+      "title": "Salesforce Developer Docs, API request limits, 2026 (via dev.co)"
+    }
+  ],
+  "titleOptions": [
+    "Building a Custom MCP Server for Salesforce and NetSuite (Safely)",
+    "43% of MCP Servers Had Command Injection. Here's How to Build Yours",
+    "Custom MCP Server for Salesforce or NetSuite: Auth, Tools and Approvals"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "In 2025, independent security testing found command injection in 43 percent of the MCP servers it tested. Now picture a server like that wired into Salesforce or NetSuite, with write access. I'm Eric Lamanna with DEV.co. Here's how to build one that's safe to hand to an AI agent.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The Model Context Protocol gives an AI agent a standard way to read, search and write in your systems. So the engineering question isn't whether it can connect. It's what to expose, how to authenticate, and what to refuse. DEV.co's answer comes down to two rules. Every tool enforces least privilege, and every financial write passes through a human. Skip either one, and you've built a fast, confident path to data loss.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with authentication. On the Salesforce side, the path is well understood. Your MCP server signs in as a Connected App, using the OAuth 2.0 JWT bearer flow or the client-credentials flow, and binds to a named integration user with a restricted profile. Give that user object-level permissions only, never modify all data. And for any interactive or public client, add PKCE, which RFC 9700 now requires for every authorization code flow.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "NetSuite is mid-transition. Token-Based Authentication has been the default, but Oracle has announced that new token-based integrations stop being accepted at release 2027.1, and full support ends at 2028.2. So build with OAuth 2.0 machine-to-machine from day one. If a legacy token is still in the environment, isolate it behind one internal adapter, so swapping it later is a secrets rotation, not a rewrite. Keep every secret in a secrets manager, not in environment variables, and have the server mint short-lived tokens for each tool call, tied to the actual user.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next, the tool contracts. They're the real security boundary, because a model will call whatever it's given. In April 2025, Invariant Labs disclosed tool poisoning: malicious instructions hidden in a tool's description, invisible to the user, but acted on by the model. So keep every tool narrow. A lead-read tool reads leads, and returns a declared list of fields. A stage-update tool takes one Opportunity, and a stage from a fixed list. There is no generic query tool, and no execute tool.",
+      "citationIds": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "That matters, because MCP servers in the wild aren't hardened. In Equixly's 2025 testing, 43 percent of tested implementations had command injection, 30 percent had server-side request forgery, and 22 percent had path traversal. So treat every tool description, parameter name and return field as attacker-influenced input. Return values are an attack surface too. Strip user-written text, like case notes and memo fields, before it goes back to the model, so a poisoned note can't rewrite the agent's instructions. And log every call to a separate audit stream.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Inside NetSuite, you'll likely use more than one API. SuiteTalk REST is the modern path: default to it for reads, lookups, and simple record changes on customers, sales orders, invoices and items. SOAP is older and heavier, but still the only path for some record types and searches. And when several records must post together or not at all, wrap that in a RESTlet. Put a thin adapter over all three, so a raw SOAP fault never reaches the model.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now the most important control: approval gating. Any tool that moves money, creates a transaction, or changes a close date needs a human in the loop. It works as a two-phase call. First, the tool validates the arguments, saves a pending action with a signed intent, and returns a plain-English summary of the change. Then a person clicks approve, and only then does the server write to NetSuite. No single model call ever posts a journal entry. And write the rules down: any transaction posting, any close-date change past the current period, any large change to an Opportunity amount, and any permission grant.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Plan for rate limits, too. Salesforce enforces a rolling 24-hour API pool across REST, SOAP and Bulk, and the ceiling depends on the edition. A chatty agent in a Developer org will hit 15,000 calls and stop. Enterprise starts at 100,000, plus more for each Sales Cloud license. NetSuite limits concurrency instead, so queue writes per account, and give the agent a bulk-import tool that batches, rather than looping one row at a time.",
+      "citationIds": [
+        "c6"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "How big is the build? For a production MCP server in front of both Salesforce and NetSuite, DEV.co's estimate is 10 to 16 weeks, for a pod of two to three engineers. The range widens with how many write tools you expose, how heavily NetSuite is customized, and whether the approval screen is new, or lives inside a tool you already have.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Once it ships, watch one number: the share of proposed writes that approvers reject in the first 60 days. Below about 5 percent, approvers are rubber-stamping, and the tools are too generous. Above 25 percent, the agent keeps proposing things it shouldn't, so tighten the tool surface. If you can't measure that ratio at all, your audit log is incomplete.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "The full guide is on DEV.co. And if you want an MCP server built with these guardrails, that's what we do. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software engineer coding monitor office",
+          "programmer working code desk",
+          "developer writing code computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What to expose, how to authenticate, what to refuse",
+        "nodes": [
+          "AI agent",
+          "Custom MCP server",
+          "Salesforce · NetSuite"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Two rules for the MCP layer",
+        "nodes": [
+          "Least privilege in every tool contract",
+          "A human gate on every financial write"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "two factor authentication smartphone",
+          "entering password laptop",
+          "cybersecurity padlock digital"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05b",
+      "segmentId": "n03",
+      "from": 0.17,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Salesforce: the integration user",
+        "nodes": [
+          "Connected App, OAuth 2.0 JWT bearer or client credentials",
+          "A named integration user with a restricted profile",
+          "Object-level permissions, never modify all data",
+          "PKCE for interactive and public clients (RFC 9700)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "OAuth 2.0 with PKCE, as RFC 9700 requires",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/custom-mcp-server-salesforce-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · dev.co/custom-mcp-server-salesforce-netsuite",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "NetSuite TBA timeline",
+        "nodes": [
+          "Day one — OAuth 2.0 — build machine-to-machine",
+          "Release 2027.1 — No new TBA — new TBA integrations not accepted",
+          "Release 2028.2 — TBA ends — full TBA support ends"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Oracle NetSuite, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programming code monitor",
+          "source code screen scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 0.5,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tool poisoning: instructions hidden in a tool's description, invisible to the user, acted on by the model.",
+        "attribution": "Invariant Labs, April 2025, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Keep every tool narrow",
+        "nodes": [
+          "Lead read — Leads only — returns a declared list of fields",
+          "Stage update — One field — a stage from a fixed list, one Opportunity",
+          "Generic query — None — and no execute tool either"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Per OWASP LLM06:2025, excessive agency, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of tested MCP servers had command injection",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of tested MCP servers had command injection",
+            "value": 43,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Equixly, 2025, via dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.17,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Vulnerabilities found in tested MCP servers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/custom-mcp-server-salesforce-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · dev.co/custom-mcp-server-salesforce-netsuite · Source: Equixly, 2025",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 0.675,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security hacker code",
+          "hacker computer screen code",
+          "security code screen dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.675,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accounting software computer office",
+          "finance team computer office",
+          "business accounting laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Three ways into NetSuite",
+        "nodes": [
+          "SuiteTalk REST — Default — reads, lookups, simple record changes",
+          "SOAP — Fallback — some record types and searches",
+          "RESTlet — All or nothing — records that must post together"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "manager approving document office",
+          "signing document desk",
+          "approval stamp document"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A two-phase call for every financial write",
+        "nodes": [
+          "Agent proposes",
+          "Validate, save signed intent",
+          "Plain-English summary",
+          "Human approves",
+          "Server writes to NetSuite"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cloud computing data network",
+          "data center corridor servers",
+          "network cables server"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.68,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Salesforce base API calls per 24 hours (thousands)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Developer",
+            "value": 15,
+            "citationId": "c6"
+          },
+          {
+            "label": "Enterprise / Professional",
+            "value": 100,
+            "citationId": "c6"
+          },
+          {
+            "label": "Unlimited / Performance",
+            "value": 100,
+            "citationId": "c6"
+          }
+        ],
+        "unit": "K",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Salesforce Developer Docs, 2026, via dev.co. Plus more per Sales Cloud license."
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server rack",
+          "fiber optic cables data",
+          "data servers blinking"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers team meeting",
+          "developers team office computers",
+          "engineering team whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.28,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Sizing the build",
+        "nodes": [
+          "Timeline — 10–16 weeks — production server for both systems",
+          "Team — 2–3 engineers — one pod",
+          "Scope drivers — Write tools — NetSuite customization, approval screen"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co estimate"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics dashboard laptop",
+          "person reviewing charts laptop office",
+          "data analysis computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Rejected writes, first 60 days",
+        "nodes": [
+          "Under 5% — Rubber-stamping — the tools are too generous",
+          "In between — Healthy — trend lower over the first quarter",
+          "Over 25% — Overreaching — tighten the tool surface"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.86,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Agent-ready systems, built safely",
+        "attribution": "Full guide: dev.co/custom-mcp-server-salesforce-netsuite"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "43% of tested MCP servers had command injection",
+      "copy": {
+        "youtubeTitle": "43% of Tested MCP Servers Had Command Injection",
+        "youtubeDescription": "In Equixly's 2025 testing, 43% of tested MCP server implementations had command injection, 30% had SSRF and 22% had path traversal. Here's why that matters before you connect an AI agent to Salesforce or NetSuite.\n\nFull guide: https://dev.co/custom-mcp-server-salesforce-netsuite\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In Equixly's 2025 testing, 43% of tested MCP server implementations had command injection, 30% had SSRF and 22% had path traversal. Here's why that matters before you connect an AI agent to Salesforce or NetSuite.",
+        "tiktokCaption": "In Equixly's 2025 testing, 43% of tested MCP server implementations had command injection, 30% had SSRF and 22% had path traversal. Here's why that matters before you connect an AI agent to Salesforce or NetSuite.",
+        "facebookCaption": "In Equixly's 2025 testing, 43% of tested MCP server implementations had command injection, 30% had SSRF and 22% had path traversal. Here's why that matters before you connect an AI agent to Salesforce or NetSuite.",
+        "hashtags": [
+          "#MCP",
+          "#AIAgents",
+          "#AppSec"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "NetSuite TBA is ending",
+      "copy": {
+        "youtubeTitle": "NetSuite Token-Based Auth Is Ending: Build on OAuth 2.0",
+        "youtubeDescription": "Oracle has announced that new NetSuite Token-Based Authentication integrations stop being accepted at release 2027.1, and full TBA support ends at 2028.2. Build new integrations on OAuth 2.0 machine-to-machine from day one.\n\nFull guide: https://dev.co/custom-mcp-server-salesforce-netsuite\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Oracle has announced that new NetSuite Token-Based Authentication integrations stop being accepted at release 2027.1, and full TBA support ends at 2028.2. Build new integrations on OAuth 2.0 machine-to-machine from day one.",
+        "tiktokCaption": "Oracle has announced that new NetSuite Token-Based Authentication integrations stop being accepted at release 2027.1, and full TBA support ends at 2028.2. Build new integrations on OAuth 2.0 machine-to-machine from day one.",
+        "facebookCaption": "Oracle has announced that new NetSuite Token-Based Authentication integrations stop being accepted at release 2027.1, and full TBA support ends at 2028.2. Build new integrations on OAuth 2.0 machine-to-machine from day one.",
+        "hashtags": [
+          "#NetSuite",
+          "#OAuth",
+          "#AIAgents"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Agent-ready systems, built safely",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "MCP for Salesforce + NetSuite",
+  "youtube": {
+    "description": "A custom MCP server is the right layer between an AI agent and Salesforce or NetSuite, as long as every tool enforces least privilege and every financial write passes through a human. This video walks through DEV.co's guide: authentication on both platforms, tool contracts that resist prompt injection, NetSuite's APIs, approval gating, rate limits, build size and the one number to watch after launch.\n\nFull guide: https://dev.co/custom-mcp-server-salesforce-netsuite\nDEV.co: https://dev.co/\n\nChapters\n0:00 Intro\n0:17 Two rules for the MCP layer\n0:41 Salesforce authentication\n1:08 NetSuite authentication\n1:41 Tool contracts and tool poisoning\n2:09 How hardened are MCP servers?\n2:42 SuiteTalk REST, SOAP and RESTlets\n3:10 Approval gating\n3:44 Rate limits\n4:10 Sizing the build\n4:30 What to watch after launch\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "MCP server",
+      "Model Context Protocol",
+      "Salesforce integration",
+      "NetSuite integration",
+      "AI agents",
+      "AI security",
+      "OAuth 2.0",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Two rules for the MCP layer"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Salesforce authentication"
+      },
+      {
+        "segmentId": "n04",
+        "label": "NetSuite authentication"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Tool contracts and tool poisoning"
+      },
+      {
+        "segmentId": "n06",
+        "label": "How hardened are MCP servers?"
+      },
+      {
+        "segmentId": "n07",
+        "label": "SuiteTalk REST, SOAP and RESTlets"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Approval gating"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Rate limits"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Sizing the build"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What to watch after launch"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 15,
+      "crop": "760:840:580:10"
+    },
+    "master": {
+      "kicker": "Command injection rate",
+      "figure": "43%",
+      "line": "Now add write access",
+      "note": "Tested MCP servers · Equixly, 2025, via dev.co"
+    },
+    "sh1": {
+      "kicker": "Command injection rate",
+      "figure": "43%",
+      "line": "in tested MCP servers",
+      "note": "Equixly, 2025 · via dev.co"
+    },
+    "sh2": {
+      "kicker": "NetSuite token-based auth",
+      "figure": "2028.2",
+      "line": "Full support ends",
+      "note": "New TBA integrations stop at 2027.1 · Oracle, via dev.co"
+    }
+  }
+}
