@@ -65,7 +65,7 @@
     {
       "id": "n01",
       "role": "hook",
-      "text": "A legal AI vendor hands you a per-seat price. On a 25-seat deployment, that can be a $360,000 purchase order, and a first-year commitment of more than $900,000. I'm Nate Nead with Law.co. Let's cost an AI intake and matter management deployment the honest way.",
+      "text": "A legal AI vendor hands you a per-seat price. On 25 seats, that's a $360,000 purchase order. Add integration, attorney review and audit tooling, and it's a first-year commitment of more than $900,000. I'm Nate Nead with Law.co. Let's cost this the honest way.",
       "citationIds": [
         "c0"
       ]
@@ -82,7 +82,7 @@
     {
       "id": "n03",
       "role": "explain",
-      "text": "Here's the trap. Vendors publish their price per lawyer, per month, because it's the simplest number to defend in a board deck. It's also the smallest line in the final bill. Reported pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum and a 12-month commitment. That's a floor of roughly $360,000 a year, before any services work begins.",
+      "text": "Here's the trap. Vendors publish their price per lawyer, per month, because it's the simplest number to defend in a board deck. It's also the smallest line in the final bill. Reported pricing for one leading legal AI platform runs $1,000 to $1,200 per lawyer per month, with a 20 to 25 seat minimum and a 12-month commitment. That's a floor of roughly $360,000 a year, before any services work begins. And that floor says nothing about the conflicts connector, the intake form rewrites, the workflow mapping, the audit logging, or the attorney review time the system absorbs.",
       "citationIds": [
         "c0",
         "c1"
@@ -91,7 +91,7 @@
     {
       "id": "n04",
       "role": "explain",
-      "text": "So don't budget one number. Model the deployment as five separate budgets: software, integration, oversight, governance, and inference infrastructure. Give each its own unit cost, and then hold every vendor proposal up against them. Use that structure to read the quote, not the quote to define the structure.",
+      "text": "Firms that use the per-seat number as their budget end up funding everything else from a reserve they didn't plan to touch. So don't budget one number. Model the deployment as five separate budgets: software, integration, oversight, governance, and inference infrastructure. Give each its own unit cost, and then hold every vendor proposal up against them. Use that structure to read the quote, not the quote to define the structure.",
       "citationIds": [
         "c0"
       ]
@@ -99,7 +99,7 @@
     {
       "id": "n05",
       "role": "explain",
-      "text": "Integration is the largest variable cost. An intake agent isn't one integration. It's a chain: a lead source, a conflicts database, document management, e-signature, a practice management platform, and accounting for the matter-opening handoff. The article budgets $25,000 to $75,000 of professional services for a clean deployment, and double that where a firm has customized matter numbering, conflicts logic, or document taxonomy.",
+      "text": "Integration is the largest variable cost. An intake agent isn't one integration. It's a chain: a lead source, a conflicts database, document management, e-signature, a practice management platform, and accounting for the matter-opening handoff. Each one has its own authentication model and its own data schema. And these aren't drop-in automations: the agent's authority at each step has to be explicitly scoped, and that scoping is engineering work. The article budgets $25,000 to $75,000 of professional services for a clean deployment, and double that where a firm has customized matter numbering, conflicts logic, or document taxonomy.",
       "citationIds": [
         "c0",
         "c3"
@@ -108,7 +108,7 @@
     {
       "id": "n06",
       "role": "explain",
-      "text": "And the attorney doesn't disappear. An agent that drafts a conflict waiver or classifies a matter needs supervised review, and that review is a recurring cost. Plan on five to fifteen minutes of attorney time per flagged intake during the first six months, then a lower, steady-state figure after calibration.",
+      "text": "And the attorney doesn't disappear. An agent that drafts a conflict waiver or classifies a matter needs supervised review, and that review is a recurring cost. The question isn't whether to budget for it, but where to put the control points, and how many people to staff them with. Plan on five to fifteen minutes of attorney time per flagged intake during the first six months, then a lower, steady-state figure after calibration.",
       "citationIds": [
         "c0"
       ]
@@ -125,7 +125,7 @@
     {
       "id": "n08",
       "role": "explain",
-      "text": "Then there's inference. Managed services fold it into the seat price. Private and hybrid deployments don't. A 25-seat intake agent handling about 300 inquiries a month can use $1,500 to $6,000 a month in model inference alone, depending on model routing and context length. Storage, retrieval indexing, and private serving come on top.",
+      "text": "Then there's inference. Managed services fold it into the seat price. Private and hybrid deployments don't. A 25-seat intake agent handling about 300 inquiries a month can use $1,500 to $6,000 a month in model inference alone, depending on model routing and context length. Storage, retrieval indexing, and private serving come on top. Treat it as a separate forecast, not a pass-through.",
       "citationIds": [
         "c0"
       ]
@@ -179,7 +179,7 @@
       "id": "s02",
       "segmentId": "n02",
       "from": 0,
-      "to": 0.45,
+      "to": 0.2,
       "visual": {
         "type": "broll",
         "template": "",
@@ -200,9 +200,34 @@
       "caption": ""
     },
     {
+      "id": "s02b",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.63,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "For each new inquiry, the agent drafts",
+        "nodes": [
+          "A conflict check",
+          "An intake summary",
+          "A matter-opening narrative",
+          "For an attorney to approve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
       "id": "s03",
       "segmentId": "n02",
-      "from": 0.45,
+      "from": 0.63,
       "to": 1,
       "visual": {
         "type": "source_image",
@@ -225,7 +250,7 @@
       "id": "s04",
       "segmentId": "n03",
       "from": 0,
-      "to": 0.3,
+      "to": 0.26,
       "visual": {
         "type": "broll",
         "template": "",
@@ -248,8 +273,8 @@
     {
       "id": "s05",
       "segmentId": "n03",
-      "from": 0.3,
-      "to": 1,
+      "from": 0.26,
+      "to": 0.72,
       "visual": {
         "type": "diagram",
         "template": "comparison",
@@ -270,10 +295,60 @@
       "caption": ""
     },
     {
+      "id": "s05b",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the per-seat floor leaves out",
+        "nodes": [
+          "The conflicts connector",
+          "Intake form rewrites",
+          "Workflow mapping",
+          "Audit logging",
+          "Attorney review time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Costing an AI Intake and Matter Management Agent Deployment"
+      },
+      "caption": ""
+    },
+    {
       "id": "s06",
       "segmentId": "n04",
       "from": 0,
-      "to": 0.78,
+      "to": 0.26,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing budget spreadsheet",
+          "financial planning meeting office",
+          "people reviewing documents meeting table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.26,
+      "to": 1,
       "visual": {
         "type": "diagram",
         "template": "checklist",
@@ -296,34 +371,10 @@
       "caption": ""
     },
     {
-      "id": "s07",
-      "segmentId": "n04",
-      "from": 0.78,
-      "to": 1,
-      "visual": {
-        "type": "broll",
-        "template": "",
-        "title": "",
-        "nodes": [],
-        "edges": [],
-        "series": [],
-        "unit": "",
-        "imageUrl": "",
-        "queries": [
-          "team reviewing budget spreadsheet",
-          "financial planning meeting office",
-          "people reviewing documents meeting table"
-        ],
-        "text": "",
-        "attribution": ""
-      },
-      "caption": ""
-    },
-    {
       "id": "s08",
       "segmentId": "n05",
       "from": 0,
-      "to": 0.2,
+      "to": 0.14,
       "visual": {
         "type": "broll",
         "template": "",
@@ -334,9 +385,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "software developer coding laptop",
-          "computer code screen",
-          "programmer working computer office"
+          "person typing laptop office",
+          "office worker computer screens",
+          "woman working laptop desk"
         ],
         "text": "",
         "attribution": ""
@@ -346,8 +397,8 @@
     {
       "id": "s09",
       "segmentId": "n05",
-      "from": 0.2,
-      "to": 0.62,
+      "from": 0.14,
+      "to": 0.49,
       "visual": {
         "type": "diagram",
         "template": "flow",
@@ -371,9 +422,33 @@
       "caption": ""
     },
     {
+      "id": "s09b",
+      "segmentId": "n05",
+      "from": 0.49,
+      "to": 0.69,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code monitor",
+          "software developer coding",
+          "computer code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
       "id": "s10",
       "segmentId": "n05",
-      "from": 0.62,
+      "from": 0.69,
       "to": 1,
       "visual": {
         "type": "diagram",
@@ -397,7 +472,7 @@
       "id": "s11",
       "segmentId": "n06",
       "from": 0,
-      "to": 0.42,
+      "to": 0.385,
       "visual": {
         "type": "avatar",
         "template": "",
@@ -416,8 +491,8 @@
     {
       "id": "s12",
       "segmentId": "n06",
-      "from": 0.42,
-      "to": 0.6,
+      "from": 0.385,
+      "to": 0.65,
       "visual": {
         "type": "broll",
         "template": "",
@@ -429,8 +504,8 @@
         "imageUrl": "",
         "queries": [
           "lawyer reading documents desk",
-          "person reviewing paperwork office",
-          "woman reading document office"
+          "businesswoman reviewing paperwork office",
+          "man reading document office"
         ],
         "text": "",
         "attribution": ""
@@ -440,7 +515,7 @@
     {
       "id": "s13",
       "segmentId": "n06",
-      "from": 0.6,
+      "from": 0.65,
       "to": 1,
       "visual": {
         "type": "diagram",
@@ -464,7 +539,7 @@
       "id": "s14",
       "segmentId": "n07",
       "from": 0,
-      "to": 0.45,
+      "to": 0.4,
       "visual": {
         "type": "diagram",
         "template": "checklist",
@@ -488,8 +563,8 @@
     {
       "id": "s15",
       "segmentId": "n07",
-      "from": 0.45,
-      "to": 0.62,
+      "from": 0.4,
+      "to": 0.58,
       "visual": {
         "type": "broll",
         "template": "",
@@ -512,7 +587,7 @@
     {
       "id": "s16",
       "segmentId": "n07",
-      "from": 0.62,
+      "from": 0.58,
       "to": 1,
       "visual": {
         "type": "diagram",
@@ -536,7 +611,7 @@
       "id": "s17",
       "segmentId": "n08",
       "from": 0,
-      "to": 0.3,
+      "to": 0.25,
       "visual": {
         "type": "broll",
         "template": "",
@@ -559,7 +634,7 @@
     {
       "id": "s18",
       "segmentId": "n08",
-      "from": 0.3,
+      "from": 0.25,
       "to": 1,
       "visual": {
         "type": "diagram",
@@ -584,7 +659,7 @@
       "id": "s19",
       "segmentId": "n09",
       "from": 0,
-      "to": 0.58,
+      "to": 0.67,
       "visual": {
         "type": "source_image",
         "template": "",
@@ -605,8 +680,8 @@
     {
       "id": "s20",
       "segmentId": "n09",
-      "from": 0.58,
-      "to": 0.72,
+      "from": 0.67,
+      "to": 0.8,
       "visual": {
         "type": "broll",
         "template": "",
@@ -629,7 +704,7 @@
     {
       "id": "s21",
       "segmentId": "n09",
-      "from": 0.72,
+      "from": 0.8,
       "to": 1,
       "visual": {
         "type": "chart",
@@ -656,7 +731,7 @@
       "id": "s22",
       "segmentId": "n10",
       "from": 0,
-      "to": 0.52,
+      "to": 0.53,
       "visual": {
         "type": "diagram",
         "template": "checklist",
@@ -680,8 +755,8 @@
     {
       "id": "s23",
       "segmentId": "n10",
-      "from": 0.52,
-      "to": 0.66,
+      "from": 0.53,
+      "to": 0.64,
       "visual": {
         "type": "broll",
         "template": "",
@@ -704,7 +779,7 @@
     {
       "id": "s24",
       "segmentId": "n10",
-      "from": 0.66,
+      "from": 0.64,
       "to": 1,
       "visual": {
         "type": "quote",
@@ -725,7 +800,7 @@
       "id": "s25",
       "segmentId": "n11",
       "from": 0,
-      "to": 0.8,
+      "to": 0.9,
       "visual": {
         "type": "avatar",
         "template": "",
@@ -744,7 +819,7 @@
     {
       "id": "s26",
       "segmentId": "n11",
-      "from": 0.8,
+      "from": 0.9,
       "to": 1,
       "visual": {
         "type": "cta",
@@ -809,6 +884,87 @@
   "syntheticMedia": true,
   "thumbnailText": "What AI intake really costs",
   "presenter": {
-    "setting": "wall"
+    "setting": "wall",
+    "lookId": "5ed0782079604caab2ca3f65631c7501"
+  },
+  "youtube": {
+    "description": "A per-seat price is the smallest line in the bill for a legal AI deployment. Using Law.co's cost breakdown, this video models an AI intake and matter management agent as five budgets (software, integration, attorney oversight, governance and inference) and shows what to ask a vendor before you sign.\n\nFull article and sources: https://law.co/blog/ai-intake-matter-management-deployment-cost\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:19 What the intake agent does\n0:44 The per-seat trap\n1:21 Five budgets, not one price\n1:46 Integration\n2:28 Attorney oversight\n2:53 Governance and audit\n3:22 Inference\n3:48 The benefit side\n4:17 Reading a vendor proposal\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal AI",
+      "AI intake",
+      "matter management",
+      "law firm technology",
+      "legal tech costs",
+      "AI agents for law firms",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What the intake agent does"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The per-seat trap"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Five budgets, not one price"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Integration"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Attorney oversight"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Governance and audit"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Inference"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The benefit side"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Reading a vendor proposal"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4,
+      "crop": "560:620:632:150"
+    },
+    "master": {
+      "kicker": "25-seat legal AI deployment",
+      "from": "$360K",
+      "figure": "$900K+",
+      "line": "What the price leaves out",
+      "note": "First-year commitment · Law.co cost breakdown"
+    },
+    "sh1": {
+      "kicker": "Legal AI, per seat",
+      "figure": "$360K",
+      "line": "The smallest line in the bill",
+      "note": "25-seat floor, reported pricing · via Law.co"
+    },
+    "sh2": {
+      "kicker": "One AI intake agent",
+      "figure": "6",
+      "line": "integrations, not one",
+      "note": "Services $25K–$75K, ~2× if customized · Law.co"
+    }
   }
 }
