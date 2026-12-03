@@ -1,0 +1,987 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bPII\\b",
+        "say": "P I I",
+        "display": "PII"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+    "title": "AI Redaction Before Disclosure Across Thousands of Deal Files",
+    "hash": "vdrai-ai-redaction-before-disclosure-data-room-2026-12-01"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+      "title": "VDR.ai, AI Redaction Before Disclosure Across Thousands of Deal Files, Eric Lamanna, Dec 1, 2026"
+    },
+    {
+      "id": "c1",
+      "url": "https://www.motherjones.com/politics/2019/01/paul-manafort-failed-redaction/",
+      "title": "Mother Jones, Paul Manafort's failed redaction (Jan 2019) (via vdr.ai)"
+    },
+    {
+      "id": "c2",
+      "url": "https://github.com/microsoft/presidio/tree/main/presidio-analyzer",
+      "title": "Microsoft Presidio analyzer (via vdr.ai)"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.nature.com/articles/s41598-025-04971-9",
+      "title": "Scientific Reports (2025), hybrid PII detection benchmark on financial documents (via vdr.ai)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.bakerdonelson.com/webfiles/Publications/20250822_Cost-of-a-Data-Breach-Report-2025.pdf",
+      "title": "IBM / Ponemon, Cost of a Data Breach Report 2025 (via vdr.ai)"
+    },
+    {
+      "id": "c5",
+      "url": "https://secureprivacy.ai/blog/gdpr-pseudonymization-vs-anonymization-technical-implementation-guide-2026",
+      "title": "Secure Privacy, GDPR pseudonymization vs anonymization (2026) (via vdr.ai)"
+    }
+  ],
+  "titleOptions": [
+    "AI Redaction Before Disclosure: Why Black Boxes Leak and How to Fix It",
+    "How AI Redacts Thousands of Deal Files Before a Bidder Sees Them",
+    "Black Boxes Aren't Redaction: AI Masking for Data Rooms"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A black box on a page isn't a redaction if the text underneath can still be copied. In a data room, that can put customer names, pricing and personal data in front of a bidder. I'm Samuel Edwards with VDR.ai, and this is how AI redaction should work before disclosure.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The reference case is from 2019. Paul Manafort's lawyers filed a redacted brief whose black rectangles sat on top of fully selectable text. Anyone who pasted those passages into a plain-text editor could read them. The same failure shows up quietly in due diligence. A draft overlay merged over text. A scanned PDF with its OCR in a hidden layer. A spreadsheet exported with hidden rows. An Office document shipped with tracked changes still on. Each one looks redacted on screen, and isn't. What looks black on the page can still be copied off it.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So the mask has to be burned into the file itself, not into a viewing layer. Strip the metadata, flatten the annotations, remove hidden sheets, and re-render the file, so a bidder who downloads it can't recover what was removed. Anything less is a presentation problem, not a confidentiality control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Three categories make up most of this work. Customer names: anchor accounts, reference contracts, logo decks. Pricing terms: per-unit rates, rebates, most-favored-nation clauses, discount ladders. And PII: seller-side employees in HR files, and personal data inside counterparty documents. Each one needs a different detector.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Transformer-based entity recognition catches names in prose. Regex and dictionary rules catch account numbers, tax IDs and contract identifiers. Contextual scoring cuts false positives when a name turns up in boilerplate. Microsoft's Presidio analyzer is the most widely studied open implementation of this pattern, and a published benchmark on financial documents used a hybrid of rules and machine learning, because neither works alone.",
+      "citationIds": [
+        "c0",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the part that matters most. Agentic detection produces proposals, not published redactions. Each mask stays in draft, tied to its source text, and goes to a reviewer whose permissions match the content: deal counsel on contracts, HR on personnel files, finance on pricing. The reviewer accepts, rejects or widens each mask, and signs the batch. Only a signed batch reaches the bidder-visible index.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "This is where AI diligence agents earn their keep. One agent run across a 4,000-file corpus can propose tens of thousands of masks, cluster them by document type, and let a reviewer approve by pattern instead of one box at a time. Customer names in a sales pipeline export can be approved as a class, as long as the pseudonyms, Customer A, Customer B, stay consistent across files. Pattern approval plus per-file spot checks is how a small clean team keeps up with a corpus that would otherwise take weeks of manual box-drawing. And a person, not the model, still signs off.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "evidence",
+      "text": "Why go to this much trouble? Look at what a leaked record costs. IBM's 2025 Cost of a Data Breach Report puts the global average breach at 4.4 million dollars, the first year-over-year drop in five years. In the United States, the average is 10.2 million, the highest of any region in the report. And customer PII costs 160 dollars per record. For employee PII, it's 168. Those figures measure different things, but each one is a reason to get redaction right before anything leaves the room.",
+      "citationIds": [
+        "c4",
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Those masks should be reversible for the people who hold the key, and permanent for everyone else. Customer A has an entry in a mapping vault that only cleared reviewers can read. The bidder only ever sees Customer A. When a shortlisted buyer reaches a later round, the vault can swap the real names back in a controlled release, with a log of who reviewed which file, and when.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "That audit log isn't optional. It records each proposal, each reviewer action, each version served to each bidder, and each download. If a counterparty later claims a name reached the wrong party, the log answers file by file and user by user. Pair it with screenshot and copy restrictions, because no reviewer can undo a bidder's screen capture. The control has to sit at the viewer, not only in the file.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "One more distinction. Masking a name to Customer A with a reversible mapping is pseudonymization, and under GDPR Recital 26, that's still personal data. True anonymization falls outside GDPR, but diligence rarely wants it: the buyer still has to reconcile revenue by customer. NIST Special Publication 800-188 frames the trade-off: pick a release model, then test how easily the data could be re-identified. For a data room, the practical choice is almost always pseudonymized data with a tightly gated key.",
+      "citationIds": [
+        "c0",
+        "c5"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "So here's the question for any vendor: show me the audit trail for a redacted file. The proposal, the reviewer who signed it, the bidder-visible version, and the key that reverses it. A good answer walks through it on a sample file in minutes. A weak answer describes a policy. If you're choosing a data room, ask that question first. I'm Samuel Edwards. The full article is on VDR.ai.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "courthouse exterior",
+          "law books courtroom",
+          "legal documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop text editor",
+          "copy paste computer screen",
+          "person typing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Redacted on screen, readable underneath",
+        "nodes": [
+          "Draft overlay merged over text",
+          "OCR in a hidden PDF layer",
+          "Spreadsheet with hidden rows",
+          "Tracked changes left on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Burn the mask into the file",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustration · vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "selector": "figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Burn the mask into the file",
+        "nodes": [
+          "Strip metadata",
+          "Flatten annotations",
+          "Remove hidden sheets",
+          "Re-render the file"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business documents paperwork office",
+          "stack of documents desk",
+          "reviewing contract documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What gets masked",
+        "nodes": [
+          "Customer names — Accounts — anchor accounts, reference contracts, logo decks",
+          "Pricing terms — Rates — per-unit rates, rebates, MFN clauses, discount ladders",
+          "PII — People — HR files, personal data in counterparty documents"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three detectors, one pass",
+        "nodes": [
+          "Entity recognition → names in prose",
+          "Regex and dictionaries → IDs and account numbers",
+          "Contextual scoring → fewer false positives"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programmer screen code closeup",
+          "data processing computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3544,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.3544,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Reviewer sign-off before disclosure",
+        "nodes": [
+          "AI proposes masks",
+          "Masks held in draft",
+          "Reviewer accepts, rejects or widens",
+          "Signed batch",
+          "Bidder-visible index"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing documents laptop",
+          "office team working computers",
+          "business people reviewing papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Approve by pattern",
+        "nodes": [
+          "Corpus — 4,000 files — one agent run",
+          "Proposals — Tens of thousands — of masks, clustered by document type",
+          "Approval — By pattern — plus per-file spot checks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Consistent pseudonyms",
+        "nodes": [
+          "Pipeline export names → approved as a class",
+          "Mapping → Customer A, Customer B",
+          "Same pseudonym across files",
+          "Per-file spot checks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security data breach",
+          "server room data center",
+          "laptop security lock"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.15,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What a leaked record costs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · IBM / Ponemon 2025, via vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "selector": "figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cost per breached record",
+        "nodes": [
+          "Customer PII — $160 — per record, IBM 2025",
+          "Employee PII — $168 — per record, IBM 2025"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: IBM / Ponemon, Cost of a Data Breach Report 2025, via VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people office meeting serious",
+          "boardroom meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "safe vault door",
+          "bank vault",
+          "locked safe"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "The mapping vault",
+        "nodes": [
+          "1 · Customer name masked to “Customer A”",
+          "2 · Mapping held in a vault only cleared reviewers read",
+          "3 · Later round: real names swapped back in a controlled release",
+          "4 · Each review logged by file, person and time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the audit log records",
+        "nodes": [
+          "Each proposal",
+          "Each reviewer action",
+          "Each version served to each bidder",
+          "Each download"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person looking at laptop screen office",
+          "laptop screen dark room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Pseudonymization vs anonymization",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · Secure Privacy, via vdr.ai/blog/ai-redaction-before-disclosure-data-room",
+        "selector": "figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two regimes",
+        "nodes": [
+          "Pseudonymized — In GDPR scope — reversible with a key; keeps revenue by customer",
+          "Anonymized — Outside GDPR — re-identification not reasonably likely; little use in diligence"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.4323,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask the vendor to show",
+        "nodes": [
+          "The proposal",
+          "The reviewer who signed it",
+          "The bidder-visible version",
+          "The key that reverses it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.4323,
+      "to": 0.8552,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.8552,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Redaction you can prove after close",
+        "attribution": "The full article: vdr.ai/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Redacted on screen. Readable underneath.",
+      "copy": {
+        "youtubeTitle": "Why Black-Box Redactions Can Still Be Read",
+        "youtubeDescription": "In 2019, a redacted court brief in Paul Manafort's case put black boxes over selectable text, and pasting it into an editor revealed the passages. Overlays, hidden OCR layers, hidden rows and tracked changes cause the same failure in due diligence.\n\nFull article: https://vdr.ai/blog/ai-redaction-before-disclosure-data-room\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In 2019, a redacted court brief in Paul Manafort's case put black boxes over selectable text, and pasting it into an editor revealed the passages. Overlays, hidden OCR layers, hidden rows and tracked changes cause the same failure in due diligence.",
+        "tiktokCaption": "In 2019, a redacted court brief in Paul Manafort's case put black boxes over selectable text, and pasting it into an editor revealed the passages. Overlays, hidden OCR layers, hidden rows and tracked changes cause the same failure in due diligence.",
+        "facebookCaption": "In 2019, a redacted court brief in Paul Manafort's case put black boxes over selectable text, and pasting it into an editor revealed the passages. Overlays, hidden OCR layers, hidden rows and tracked changes cause the same failure in due diligence.",
+        "hashtags": [
+          "#Redaction",
+          "#DueDiligence",
+          "#DataRoom"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "What one leaked customer record costs",
+      "copy": {
+        "youtubeTitle": "What a Leaked Customer Record Costs: $160 (IBM 2025)",
+        "youtubeDescription": "IBM's 2025 Cost of a Data Breach Report: $4.4M global average breach, $10.2M in the U.S., $160 per customer PII record and $168 per employee PII record.\n\nFull article: https://vdr.ai/blog/ai-redaction-before-disclosure-data-room\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "IBM's 2025 Cost of a Data Breach Report: $4.4M global average breach, $10.2M in the U.S., $160 per customer PII record and $168 per employee PII record.",
+        "tiktokCaption": "IBM's 2025 Cost of a Data Breach Report: $4.4M global average breach, $10.2M in the U.S., $160 per customer PII record and $168 per employee PII record.",
+        "facebookCaption": "IBM's 2025 Cost of a Data Breach Report: $4.4M global average breach, $10.2M in the U.S., $160 per customer PII record and $168 per employee PII record.",
+        "hashtags": [
+          "#DataBreach",
+          "#Privacy",
+          "#MergersAndAcquisitions"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Approve masks by pattern, not box by box",
+      "copy": {
+        "youtubeTitle": "How AI Agents Help Redact Thousands of Deal Files",
+        "youtubeDescription": "One AI agent run across a 4,000-file data room can propose tens of thousands of masks, cluster them by document type, and let reviewers approve by pattern, with consistent pseudonyms and per-file spot checks.\n\nFull article: https://vdr.ai/blog/ai-redaction-before-disclosure-data-room\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "One AI agent run across a 4,000-file data room can propose tens of thousands of masks, cluster them by document type, and let reviewers approve by pattern, with consistent pseudonyms and per-file spot checks.",
+        "tiktokCaption": "One AI agent run across a 4,000-file data room can propose tens of thousands of masks, cluster them by document type, and let reviewers approve by pattern, with consistent pseudonyms and per-file spot checks.",
+        "facebookCaption": "One AI agent run across a 4,000-file data room can propose tens of thousands of masks, cluster them by document type, and let reviewers approve by pattern, with consistent pseudonyms and per-file spot checks.",
+        "hashtags": [
+          "#AI",
+          "#DueDiligence",
+          "#DataRoom"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Redaction you can prove after close",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.5,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "U.S. avg. data breach",
+      "figure": "$10.2M",
+      "line": "Is that black box opaque?",
+      "note": "IBM / Ponemon, Cost of a Data Breach 2025"
+    },
+    "sh1": {
+      "kicker": "A redacted court brief",
+      "figure": "2019",
+      "line": "Copy, paste, readable",
+      "note": "Black boxes sat over selectable text"
+    },
+    "sh2": {
+      "kicker": "Customer PII, per record",
+      "figure": "$160",
+      "line": "What one leak costs",
+      "note": "IBM / Ponemon, Cost of a Data Breach 2025"
+    },
+    "sh3": {
+      "kicker": "One agent run",
+      "figure": "4,000 files",
+      "line": "Approve by pattern",
+      "note": "Per-file spot checks · reviewer signs off"
+    }
+  },
+  "thumbnailText": "Black boxes leak",
+  "youtube": {
+    "description": "A black box on a page is not a redaction if the text underneath can still be copied. Samuel Edwards walks through how AI redaction should work before deal files reach a bidder: burning masks into the file, the detectors that find customer names, pricing terms and PII, reviewer sign-off, reversible pseudonyms in a mapping vault, and the audit trail a data room should be able to show after close. Based on VDR.ai's article by Eric Lamanna.\n\nFull article: https://vdr.ai/blog/ai-redaction-before-disclosure-data-room\nVDR.ai: https://vdr.ai/\n\nChapters\n0:00 Intro\n0:15 Black boxes that aren't opaque\n0:46 Burn the mask into the file\n1:02 What gets masked\n1:22 How the detectors work\n1:46 Reviewer sign-off\n2:11 Approving by pattern\n2:44 What a leaked record costs\n3:15 Reversible masks and the vault\n3:34 The audit log\n3:57 Pseudonymization vs anonymization\n4:28 The question for any vendor\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI redaction",
+      "data room",
+      "virtual data room",
+      "due diligence",
+      "M&A",
+      "PII redaction",
+      "pseudonymization",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Black boxes that aren't opaque"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Burn the mask into the file"
+      },
+      {
+        "segmentId": "n04",
+        "label": "What gets masked"
+      },
+      {
+        "segmentId": "n05",
+        "label": "How the detectors work"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Reviewer sign-off"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Approving by pattern"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What a leaked record costs"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Reversible masks and the vault"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The audit log"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Pseudonymization vs anonymization"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The question for any vendor"
+      }
+    ]
+  }
+}
