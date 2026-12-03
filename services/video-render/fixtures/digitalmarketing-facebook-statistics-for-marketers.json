@@ -1,0 +1,1056 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://digital.marketing/graphics/facebook-statistics-for-marketers",
+    "title": "Facebook Statistics for Marketers (2026)",
+    "hash": "digitalmarketing-facebook-statistics-for-marketers-2026-12-02"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://datareportal.com/essential-facebook-stats",
+      "title": "DataReportal (Manochi analysis of Meta's ad tools), Essential Facebook statistics and trends for 2026, October 2026 (via digital.marketing)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+      "title": "Meta Platforms, Form 10-Q for the quarter ended Sept. 30, 2026 (via digital.marketing)"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.socialinsider.io/social-media-benchmarks/facebook",
+      "title": "Socialinsider, 2026 Facebook Engagement Benchmarks (via digital.marketing)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.wordstream.com/wp-content/uploads/2026/09/ws-guide-facebook-ads-benchmarks-2026.pdf",
+      "title": "WordStream by LocaliQ, Facebook Ads Benchmarks 2026 (via digital.marketing)"
+    },
+    {
+      "id": "c5",
+      "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+      "title": "Pew Research Center, Americans' Use of Social Media in 2026 (via digital.marketing)"
+    },
+    {
+      "id": "c6",
+      "url": "https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/",
+      "title": "Pew Research Center, Americans' Social Media Use 2025 (via digital.marketing)"
+    },
+    {
+      "id": "c0",
+      "url": "https://digital.marketing/graphics/facebook-statistics-for-marketers",
+      "title": "Digital.Marketing, Facebook Statistics for Marketers (2026), updated Dec 2, 2026"
+    }
+  ],
+  "titleOptions": [
+    "India Has More Facebook Users Than All of Europe: Facebook Stats for 2026",
+    "Facebook Statistics for Marketers in 2026",
+    "Facebook's Reach Is Shrinking. Here's What Marketers Should Know"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Facebook ads can reach 2.32 billion people. But four in ten of them live in South and Southeast Asia, and India alone has more Facebook users than all of Europe. I'm Tim Carter with Digital.Marketing. Let's go through the Facebook numbers that matter for marketers in 2026.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with size. In October 2026, Meta's ad tools said Facebook ads could reach 2.32 billion users. That's 27.9 percent of everyone on Earth, and 37.8 percent of internet users. Ad reach is the closest public measure of Facebook's size, because Meta stopped publishing Facebook-only user counts. Meta now reports people across all its apps: 3.64 billion people used at least one of Facebook, Instagram, Messenger or WhatsApp on an average day in September 2026. One caution: ad reach counts accounts advertisers can target, which may include duplicate or non-human accounts. So it isn't a count of unique people.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "And that reach is no longer growing. It fell by 26.5 million, or 1.1 percent, in the year to October 2026, and by 75.3 million in just the three months from July. Over the same year, Instagram's ad reach rose 2.5 percent, and TikTok's rose 17.4 percent. That's 346 million more people in TikTok's ad reach, in the same year Facebook's shrank.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So where are Facebook's users? India has the most, with an ad reach of 400 million. That's about twice the United States, at 198 million. Next come Indonesia, Brazil, the Philippines and Mexico, and Vietnam, Bangladesh, Egypt and Thailand complete the top 10. By region, Southern Asia and South-Eastern Asia together hold 40.9 percent of Facebook's ad audience. Northern America holds 9.6 percent. And India alone, at 400 million, outnumbers all of Europe, at 261.8 million.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Now, who are they? Worldwide, adults aged 25 to 34 are the largest group, at 31.7 percent of the adult ad audience, and men aged 25 to 34 alone make up 18.7 percent. Men outnumber women in every age group until 65 and over, where women lead, 3.8 percent to 3.4. Adults 65 and over are just 7.2 percent of the audience. Overall, the ad audience is 56.3 percent male and 43.1 percent female.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The U.S. looks different. In Pew Research Center's 2026 survey, 70 percent of American adults said they use Facebook, second only to YouTube, at 84. That share has held between 68 and 71 percent in every Pew survey since 2016. And it's a daily habit: in early 2025, 37 percent of U.S. adults said they visit Facebook several times a day.",
+      "citationIds": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's what surprises a lot of marketers. In the U.S., the likeliest Facebook users aren't the oldest. 78 percent of Americans aged 30 to 49 use it, against 71 percent of those 50 to 64, 69 percent of 18 to 29 year olds, and 59 percent of those 65 and over. And women are more likely to use it than men, 77 percent to 63.",
+      "citationIds": [
+        "c5"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now to organic posts. Socialinsider analyzed almost 25 million posts from brand pages. The average engagement rate by followers in 2025 was 0.15 percent, unchanged from 2024. That's a post's reactions, comments and shares, divided by the page's followers.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Format matters. Text-only status posts led, at 0.20 percent. Albums and Reels each earned 0.18, and images 0.15. Link posts earned just 0.05 percent, a third of the average. That helps explain why brands that need clicks end up paying for them. More recently, in the third quarter of 2026, link posts held at 0.05 percent, while images fell to 0.08. And a good engagement rate is one that beats the benchmark for the same format and method, because rates divided by followers run far lower than rates divided by reach.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So what does paying cost? In WordStream by LocaliQ's 2026 benchmarks, the average Facebook lead campaign paid 27 dollars and 39 cents per lead, down about 1 percent from the year before. The cost per click was 1 dollar 80, and the click-through rate was 2.70 percent. Traffic campaigns paid 60 cents a click.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "But that average hides a wide range. Dentists paid 61 dollars and 56 cents per lead. That's about five times the 12 dollars and 30 cents paid by career and employment advertisers. Beauty and personal care paid 50 dollars and 91 cents, and real estate just 13 dollars and 74 cents.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "And across Meta's apps, ads are getting pricier. Meta's advertising revenue reached 63.06 billion dollars in the third quarter of 2026, up 26 percent. Ad impressions rose 10 percent, and the average price per ad rose 14 percent. Those figures cover all of Meta's apps, not Facebook alone, though Meta says substantially all of its revenue comes from advertising on Facebook and Instagram.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "apply",
+      "text": "So what do you do with this? First, check where your audience actually is. Facebook's reach is shrinking overall, and in the U.S. its share of adults is steady, not growing. Second, don't write it off as an older crowd: in the U.S., 30 to 49 year olds use it most. Third, judge your posts against the benchmark for the same format, and don't count on organic link posts for traffic. And fourth, plan your lead budget on your own industry's numbers, not the overall average.",
+      "citationIds": [
+        "c1",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "cta",
+      "text": "Every chart and source in this video is in the full graphic at Digital.Marketing. And if you want help getting more from Facebook, that's what we do. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.205,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Facebook ads reach 2.32 billion people",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-reach",
+        "queries": [],
+        "text": "",
+        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.205,
+      "to": 0.35,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of everyone on Earth is in Facebook's ad reach",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of everyone on Earth is in Facebook's ad reach",
+            "value": 27.9,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DataReportal (Manochi analysis of Meta's ad tools), Oct 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.35,
+      "to": 0.52,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "people scrolling smartphone",
+          "person using social media phone",
+          "woman scrolling phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.52,
+      "to": 0.78,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "people used at least one Meta app on an average day, Sept 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "people used at least one Meta app on an average day, Sept 2026",
+            "value": 3.64,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "B",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Meta Form 10-Q, Q3 2026, all Meta apps, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n02",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "crowd of people using phones",
+          "people on phones in city",
+          "commuters using smartphones"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "fewer people in Facebook's ad reach than a year earlier",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "fewer people in Facebook's ad reach than a year earlier",
+            "value": 26.5,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "M",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DataReportal (Manochi analysis of Meta's ad tools), Oct 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ad reach change, Oct 2025 to Oct 2026",
+        "nodes": [
+          "Facebook — −1.1% — −26.5 million",
+          "Instagram — +2.5% — +48.1 million",
+          "TikTok — +17.4% — +346 million"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DataReportal (Manochi analysis of Meta's ad tools), Oct 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.8,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "India alone has more Facebook users than all of Europe",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=feed-center",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Facebook ad reach, October 2026",
+        "nodes": [
+          "India — 400 million — one country",
+          "Europe — 261.8 million — four UN regions combined"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DataReportal (Manochi analysis of Meta's ad tools), Oct 2026, via Digital.Marketing (Europe total calculated by Digital.Marketing)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "young adults using smartphones",
+          "friends looking at phone",
+          "group of friends phones"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Men outnumber women on Facebook in every age group until 65+",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=age-gender",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "U.S. Facebook use has held at about 7 in 10 adults since 2016",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=us-trend",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of U.S. adults visit Facebook several times a day",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of U.S. adults visit Facebook several times a day",
+            "value": 37,
+            "citationId": "c6"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Pew Research Center, Feb.–March 2025 survey, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.402,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.402,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "In the U.S., 30- to 49-year-olds are the likeliest to use Facebook",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=us-age",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "liking post on smartphone",
+          "scrolling social media feed phone",
+          "person using phone social media"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average Facebook engagement rate: 0.15%",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-engagement",
+        "queries": [],
+        "text": "",
+        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Link posts earn a third of the average Facebook engagement rate",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=post-types",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 0.5,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop office",
+          "person clicking mouse computer",
+          "laptop work desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Facebook engagement rate by followers, Q3 2026",
+        "nodes": [
+          "Link posts — 0.05% — held steady",
+          "Image posts — 0.08% — from 0.15% in 2025"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Socialinsider, brand pages, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "social media manager laptop",
+          "woman working on laptop social media",
+          "marketing team laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business owner laptop",
+          "entrepreneur working on laptop",
+          "business owner computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average Facebook ads cost per lead, 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-cpl",
+        "queries": [],
+        "text": "",
+        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A Facebook lead costs dentists five times what it costs recruiters",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=cpl-industry",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 6 · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "dental clinic",
+          "dentist office",
+          "dental office reception"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.52,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Meta advertising revenue, Q3 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/embed/graphics/facebook-statistics-for-marketers?theme=light&card=stat-revenue",
+        "queries": [],
+        "text": "",
+        "attribution": "Key stat · digital.marketing/graphics/facebook-statistics-for-marketers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.52,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "rise in Meta's average price per ad, Q3 2026 vs. a year earlier",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "rise in Meta's average price per ad, Q3 2026 vs. a year earlier",
+            "value": 14,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Meta Form 10-Q, Q3 2026, all Meta apps, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "social media apps on smartphone",
+          "phone apps home screen",
+          "scrolling instagram phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team meeting laptop",
+          "people analyzing data laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0.15,
+      "to": 0.92,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before your next Facebook plan",
+        "nodes": [
+          "Check where your audience actually is",
+          "Don't write off U.S. 30–49 year olds",
+          "Benchmark posts by format",
+          "Don't count on organic link posts for traffic",
+          "Plan lead budgets on your industry's numbers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0.92,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing analytics laptop",
+          "business people office computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.87,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n14",
+      "from": 0.87,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Turn Facebook attention into leads",
+        "attribution": "Every chart and source: digital.marketing/graphics"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "India has more Facebook users than all of Europe",
+      "copy": {
+        "youtubeTitle": "India Has More Facebook Users Than All of Europe",
+        "youtubeDescription": "Facebook ads reach 400 million people in India, about twice the U.S. (198 million) and more than all of Europe (261.8 million), per DataReportal's October 2026 ad-reach data.\n\nFull graphic and sources: https://digital.marketing/graphics/facebook-statistics-for-marketers\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Facebook ads reach 400 million people in India, about twice the U.S. (198 million) and more than all of Europe (261.8 million), per DataReportal's October 2026 ad-reach data.",
+        "tiktokCaption": "Facebook ads reach 400 million people in India, about twice the U.S. (198 million) and more than all of Europe (261.8 million), per DataReportal's October 2026 ad-reach data.",
+        "facebookCaption": "Facebook ads reach 400 million people in India, about twice the U.S. (198 million) and more than all of Europe (261.8 million), per DataReportal's October 2026 ad-reach data.",
+        "hashtags": [
+          "#Facebook",
+          "#SocialMediaMarketing",
+          "#DigitalMarketing"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10",
+        "n11"
+      ],
+      "hook": "Dentists pay 5× more per Facebook lead",
+      "copy": {
+        "youtubeTitle": "Dentists Pay 5x More per Facebook Lead Than Recruiters",
+        "youtubeDescription": "The average Facebook lead campaign paid $27.39 per lead in WordStream by LocaliQ's 2026 benchmarks. Dentists paid $61.56, about five times the $12.30 paid by career and employment advertisers.\n\nFull graphic and sources: https://digital.marketing/graphics/facebook-statistics-for-marketers\nDigital.Marketing: https://digital.marketing/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The average Facebook lead campaign paid $27.39 per lead in WordStream by LocaliQ's 2026 benchmarks. Dentists paid $61.56, about five times the $12.30 paid by career and employment advertisers.",
+        "tiktokCaption": "The average Facebook lead campaign paid $27.39 per lead in WordStream by LocaliQ's 2026 benchmarks. Dentists paid $61.56, about five times the $12.30 paid by career and employment advertisers.",
+        "facebookCaption": "The average Facebook lead campaign paid $27.39 per lead in WordStream by LocaliQ's 2026 benchmarks. Dentists paid $61.56, about five times the $12.30 paid by career and employment advertisers.",
+        "hashtags": [
+          "#FacebookAds",
+          "#LeadGeneration",
+          "#PaidSocial"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Turn Facebook attention into leads",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Facebook's new center",
+  "youtube": {
+    "description": "",
+    "tags": [
+      "facebook statistics",
+      "facebook statistics 2026",
+      "facebook ads cost per lead",
+      "facebook engagement rate",
+      "facebook demographics",
+      "social media marketing",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "How many people Facebook reaches"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Reach is shrinking"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where Facebook's users are"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Age and gender worldwide"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Facebook in the U.S."
+      },
+      {
+        "segmentId": "n08",
+        "label": "Engagement rates"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Facebook ad costs"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Meta ad prices"
+      },
+      {
+        "segmentId": "n13",
+        "label": "What to do about it"
+      }
+    ]
+  },
+  "presenter": {
+    "person": "tim",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  }
+}
