@@ -24,7 +24,8 @@ export const Captions: React.FC<{
   if (!chunk) return null;
   return (
     <div style={{ position: "absolute", left: side, right: side, bottom, display: "flex", justifyContent: "center", fontFamily: theme.font }}>
-      <div style={{ background: "rgba(8,9,11,0.78)", borderRadius: r(18), padding: `${size * 0.28}px ${size * 0.5}px`, textAlign: "center", lineHeight: 1.25, maxWidth: "100%" }}>
+      <div style={{ background: "rgba(8,9,11,0.78)", borderRadius: r(18), padding: `${size * 0.28}px ${size * 0.5}px`, textAlign: "center", lineHeight: 1.25, maxWidth: "100%", display: "flex", flexWrap: "wrap", justifyContent: "center" }}>
+        {/* The words are spans with no whitespace between them, so wrap them as flex items or a long chunk runs off the frame. */}
         {chunk.words.map((w, i) => {
           const active = nowMs >= w.startMs - 40 && nowMs <= w.endMs + 60;
           return (
