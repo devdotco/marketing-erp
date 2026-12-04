@@ -1,0 +1,1033 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "\\bITGCs\\b",
+        "say": "I T G Cs",
+        "display": "ITGCs"
+      },
+      {
+        "match": "\\bITGC\\b",
+        "say": "I T G C",
+        "display": "ITGC"
+      },
+      {
+        "match": "\\bPCAOB\\b",
+        "say": "P C A O B",
+        "display": "PCAOB"
+      },
+      {
+        "match": "\\bAICPA\\b",
+        "say": "A I C P A",
+        "display": "AICPA"
+      },
+      {
+        "match": "\\bCUECs\\b",
+        "say": "C U E Cs",
+        "display": "CUECs"
+      },
+      {
+        "match": "\\bCUEC\\b",
+        "say": "C U E C",
+        "display": "CUEC"
+      },
+      {
+        "match": "\\bPBC\\b",
+        "say": "P B C",
+        "display": "PBC"
+      },
+      {
+        "match": "SOC 1 Type II",
+        "say": "sock one type two",
+        "display": "SOC 1 Type II"
+      },
+      {
+        "match": "SOC 1",
+        "say": "sock one",
+        "display": "SOC 1"
+      },
+      {
+        "match": "\\bSOC\\b",
+        "say": "sock",
+        "display": "SOC"
+      },
+      {
+        "match": "SAS 145",
+        "say": "sass one forty-five",
+        "display": "SAS 145"
+      },
+      {
+        "match": "SAS 142",
+        "say": "sass one forty-two",
+        "display": "SAS 142"
+      },
+      {
+        "match": "Part I\\.A",
+        "say": "Part one A",
+        "display": "Part I.A"
+      },
+      {
+        "match": "\\bCOSO\\b",
+        "say": "Coso",
+        "display": "COSO"
+      },
+      {
+        "match": "journal ID",
+        "say": "journal I D",
+        "display": "journal ID"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "7345954865384e9792d3111dc80e228b"
+  },
+  "source": {
+    "url": "https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence",
+    "title": "What Your External Auditor Needs From an AI-Driven ERP"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence",
+      "title": "ERP.io, What Your External Auditor Needs From an AI-Driven ERP (Timothy Carter, Dec 4, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://www.compliancestack.ai/sox-pulse-weekly/2026-05-19",
+      "title": "ITGC deficiencies the top PCAOB finding category for six consecutive inspection cycles (via erp.io)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.journalofaccountancy.com/news/2026/oct/pcaobs-latest-data-reveals-cleaner-inspection-findings/",
+      "title": "Journal of Accountancy, 2025 PCAOB Part I.A deficiency rates by firm tier (via erp.io)"
+    },
+    {
+      "id": "c3",
+      "url": "https://schneiderdowns.com/our-thoughts-on/ai-in-soc-examinations-what-the-aicpas-new-tqa-section-9561-means-for-service-organizations/",
+      "title": "AICPA TQA Section 9561, AI in SOC examinations, Sep 11, 2026 (via erp.io)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.mondaq.com/unitedstates/new-technology/1618262/the-evolution-of-soc-reporting-final-insights-from-the-2024-soc-benchmark-study-part-three",
+      "title": "2024 SOC Benchmark Study: 14.7 CUECs per SOC 1 report on average (via erp.io)"
+    },
+    {
+      "id": "c5",
+      "url": "https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence",
+      "title": "COSO, Achieving Effective Internal Control Over Generative AI, Feb 2026: eight capability types (via erp.io)"
+    },
+    {
+      "id": "c6",
+      "url": "https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence",
+      "title": "AICPA SAS No. 145, ITGC scoping (via erp.io)"
+    },
+    {
+      "id": "c7",
+      "url": "https://www.cpapracticeadvisor.com/2020/07/09/new-aicpa-audit-evidence-standard-recognizes-evolving-nature-of-business/39238/",
+      "title": "AICPA SAS No. 142, Audit Evidence (via erp.io)"
+    }
+  ],
+  "titleOptions": [
+    "What Your External Auditor Needs From an AI-Driven ERP",
+    "AI ERP External Audit: ITGCs, SOC 1 and Evidence",
+    "Your AI-ERP Went Live. Here's What the Auditor Asks For"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Your AI-driven ERP just went live. Next comes the external auditor, with a list. I'm Tim Carter, Chief Revenue Officer at ERP.io. Here's what that auditor will ask for, and how to have it ready before the first request lands.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with why the bar is high. ITGC deficiencies, meaning IT general controls, have been the top PCAOB finding category for six consecutive inspection cycles. Information produced by the entity, cloud segregation of duties, and access and change management lead the list every time. And in 2025, Part I.A deficiency rates ranged from 8 percent at the Big Four to 58 percent at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-ERP.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's the key idea. The auditor does not audit the agents. They audit the controls around what the agents feed into the ledger: how data enters, who can change the model's behavior, how exceptions route, and what evidence the ledger keeps when a journal posts. The documents they'll ask for are specific, and you can know them in advance.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Scoping starts with SAS 145. The auditor must identify every IT application subject to risk from the use of IT. For an agentic ERP, that's the ledger, the orchestration layer, the retrieval and prompt stores, every model endpoint called during a close, and any tool the agent uses to post or approve. Then expect four ITGC domains: logical access, change management over code and models, computer operations, and data integrity over what the agent reads.",
+      "citationIds": [
+        "c0",
+        "c6"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "One rule I'd underline: treat the model configuration as change-managed code. That's the system prompts, the tool-use policies, and the retrieval indexes. If agents can rewrite a prompt in production, SAS 145 flags it as an unaddressed IT risk.",
+      "citationIds": [
+        "c0",
+        "c6"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "If your AI-ERP is a service organization, the auditor will ask for a current SOC 1 Type II covering the audit period. In September 2026, the AICPA confirmed that AI doesn't create a new kind of SOC examination, but service auditors must evaluate whether the AI is part of transaction processing. Read three things: the scope of controls tested, the opinion paragraph, and the exceptions. And watch two edges: a bridge period when the report ends before your cutover, and carved-out subservice organizations, like the model provider or the cloud.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then there are CUECs, complementary user entity controls. They're the controls the service organization assumes you run. According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 of them. Every one needs a named owner in finance, a documented procedure, and evidence the auditor can test. For an agent-driven ERP, expect role provisioning, review of approval-threshold changes, exception queue review, journal validation against source documents, and sign-off on the reconciliation the AI assembles.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Next, evidence for every agent decision. SAS 142 recognizes AI and automated tools as sources of audit evidence, but the audit senior will still trace a sample from source to ledger. For each agent posting, have the input document, the extracted fields with confidence scores, the matching policy, any exception path, the human approval where required, and the posted journal. Bundle it per transaction, retrievable by journal ID, with hashes linking the stored document to what the agent saw.",
+      "citationIds": [
+        "c0",
+        "c7"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "To check coverage, use COSO. In February 2026, it extended its internal control framework to generative AI, with eight capability types, from ingestion and posting to judgment, monitoring, and human-AI interaction. Map every ITGC and CUEC to a capability. A capability with no mapped control is either out of scope, or a reason the auditor will ask for extra substantive work.",
+      "citationIds": [
+        "c5"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Now build the first PBC list, before the engagement letter is signed. At minimum: the SOC 1 Type II with a bridge letter, CUEC test results, ITGC populations and samples, the agent configuration change log, the exception queue log with aging, and the journal population tagged human, agent, or system. Two documents are often missed: a daily reconciliation of sub-ledger counts to source-system counts, and the shadow-ledger comparison from your parallel run.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Running an AI-ERP to this standard costs more than running one on vendor defaults, and it takes real finance capacity in the first year. The trade-off is that the first-year scope expansion, the thing that pushes many implementations into qualified opinions, doesn't happen.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "The payback on a faster close only starts counting from the audit the opinion is clean on. So build the evidence first. The full checklist is on the ERP.io blog. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Top PCAOB finding category, six inspection cycles running: ITGC deficiencies",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "consecutive PCAOB inspection cycles with ITGC deficiencies as the top finding category",
+            "value": 6,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SOX Pulse Weekly, May 2026, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.42,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing documents office",
+          "accountant reviewing financial documents",
+          "business documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "2025 PCAOB Part I.A deficiency rates by firm tier",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/blog · Source: Journal of Accountancy, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "computer servers blinking lights",
+          "data center technology"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the auditor tests: the controls around the agents",
+        "nodes": [
+          "How data enters",
+          "Who can change the model's behavior",
+          "How exceptions route",
+          "What evidence the ledger keeps when a journal posts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "SAS 145: each one is an in-scope application",
+        "nodes": [
+          "The ledger",
+          "Orchestration layer",
+          "Retrieval and prompt stores",
+          "Model endpoints called during a close",
+          "Tools the agent uses to post or approve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four ITGC domains",
+        "nodes": [
+          "Logical access",
+          "Change management over code and models",
+          "Computer operations",
+          "Data integrity over the agent's inputs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer typing code screen",
+          "software code on monitor",
+          "developer writing code laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting conference room documents",
+          "auditors meeting office table",
+          "team reviewing report meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Reading a SOC 1 Type II: three things",
+        "nodes": [
+          "The exact scope of controls tested",
+          "The opinion paragraph: no scope limitation, no modified opinion",
+          "The exceptions section"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: AICPA TQA Section 9561 (Sep 2026), via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two edges that disappoint",
+        "nodes": [
+          "Bridge period — report ends before cutover — vendor covers it with a representation letter",
+          "Carve-outs — model provider, cloud, data warehouse — tested by you or their own SOC 1"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant hands calculator close up",
+          "hands typing laptop close up office",
+          "calculator paperwork hands desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.2,
+      "to": 0.47,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "CUECs in the average SOC 1 report",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "CUECs in the average SOC 1 report",
+            "value": 14.7,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: 2024 SOC Benchmark Study, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.47,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Common CUECs for an agent-driven ERP",
+        "nodes": [
+          "Role provisioning and deprovisioning",
+          "Review of approval-threshold changes",
+          "Exception queue review",
+          "Journals validated against source documents",
+          "Sign-off on the AI-assembled reconciliation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "filing folders office cabinet",
+          "paper documents stack office",
+          "office worker organizing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One evidence bundle per agent posting",
+        "nodes": [
+          "Input document",
+          "Extracted fields + confidence",
+          "Matching policy",
+          "Exception path",
+          "Human approval",
+          "Posted journal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io; SAS No. 142"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data security encryption abstract",
+          "digital lock cybersecurity",
+          "secure data technology"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business strategy whiteboard meeting",
+          "team planning whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "COSO, Feb 2026: eight AI capability types",
+        "nodes": [
+          "Ingestion",
+          "Transformation",
+          "Posting",
+          "Orchestration",
+          "Judgment",
+          "Monitoring",
+          "Regulatory intelligence",
+          "Human-AI interaction"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: COSO, Achieving Effective Internal Control Over Generative AI, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The first PBC list, at minimum",
+        "nodes": [
+          "SOC 1 Type II + bridge letter",
+          "CUEC test results",
+          "ITGC populations and samples",
+          "Agent configuration change log",
+          "Exception queue log, with aging",
+          "Journals tagged human, agent or system"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two documents often missed",
+        "nodes": [
+          "Daily reconciliation — sub-ledger counts vs source-system counts — for the IPE testing",
+          "Shadow-ledger comparison — from the parallel run — opening-balance integrity"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The trade-off",
+        "nodes": [
+          "Vendor defaults — cheaper to run — first-year scope expansion risk",
+          "Audit-ready — more finance capacity — no first-year scope expansion"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, What Your External Auditor Needs From an AI-Driven ERP"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI ERP software that runs the work",
+        "attribution": "Full checklist: erp.io/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "AI ERP software that runs the work",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "What Your External Auditor Needs From an AI-Driven ERP",
+    "description": "What does an external auditor need from an AI-driven ERP? Tim Carter, Chief Revenue Officer at ERP.io, walks through ITGC scoping under SAS 145, what a SOC 1 Type II covers and where it stops, the CUECs you're expected to run, per-transaction evidence bundles, COSO's eight AI capability types, and what belongs in the first PBC list after go-live.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence\n\nChapters\n0:00 Intro\n0:14 Why the bar is high\n0:44 What the auditor actually tests\n1:04 Scoping under SAS 145\n1:34 Prompts are change-managed code\n1:50 The SOC 1 Type II, and where it stops\n2:24 CUECs you must run\n2:58 Evidence for every agent decision\n3:30 Mapping to COSO's eight capabilities\n3:56 The first PBC list\n4:25 What it costs\n4:41 Clean opinion first\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI ERP",
+      "external audit",
+      "ITGC",
+      "SOC 1 Type II",
+      "CUEC",
+      "SAS 145",
+      "internal controls",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why the bar is high"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What the auditor actually tests"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Scoping under SAS 145"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Prompts are change-managed code"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The SOC 1 Type II, and where it stops"
+      },
+      {
+        "segmentId": "n07",
+        "label": "CUECs you must run"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Evidence for every agent decision"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Mapping to COSO's eight capabilities"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The first PBC list"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What it costs"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Clean opinion first"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "SOC 1 reports average 14.7 CUECs",
+      "copy": {
+        "youtubeTitle": "SOC 1 Reports Average 14.7 CUECs. Who Owns Yours?",
+        "youtubeDescription": "According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 complementary user entity controls: the controls your service organization assumes you run. Each needs a named owner in finance, a documented procedure, and evidence your external auditor can test. Here's what they look like for an AI-driven ERP.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 complementary user entity controls: the controls your service organization assumes you run. Each needs a named owner in finance, a documented procedure, and evidence your external auditor can test. Here's what they look like for an AI-driven ERP.",
+        "tiktokCaption": "According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 complementary user entity controls: the controls your service organization assumes you run. Each needs a named owner in finance, a documented procedure, and evidence your external auditor can test. Here's what they look like for an AI-driven ERP.",
+        "facebookCaption": "According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 complementary user entity controls: the controls your service organization assumes you run. Each needs a named owner in finance, a documented procedure, and evidence your external auditor can test. Here's what they look like for an AI-driven ERP.",
+        "hashtags": [
+          "#Audit",
+          "#SOC1",
+          "#AIERP"
+        ],
+        "title": "SOC 1 Reports Average 14.7 CUECs. Who Owns Yours?",
+        "text": "According to the 2024 SOC Benchmark Study, SOC 1 reports carry an average of 14.7 complementary user entity controls: the controls your service organization assumes you run. Each needs a named owner in finance, a documented procedure, and evidence your external auditor can test. Here's what they look like for an AI-driven ERP.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "ITGCs: the top PCAOB finding, six cycles running",
+      "copy": {
+        "youtubeTitle": "The Top PCAOB Finding, Six Inspection Cycles Running: ITGCs",
+        "youtubeDescription": "ITGC deficiencies have been the top PCAOB finding category for six consecutive inspection cycles, and in 2025 Part I.A deficiency rates ranged from 8% at the Big Four to 58% at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-driven ERP.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "ITGC deficiencies have been the top PCAOB finding category for six consecutive inspection cycles, and in 2025 Part I.A deficiency rates ranged from 8% at the Big Four to 58% at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-driven ERP.",
+        "tiktokCaption": "ITGC deficiencies have been the top PCAOB finding category for six consecutive inspection cycles, and in 2025 Part I.A deficiency rates ranged from 8% at the Big Four to 58% at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-driven ERP.",
+        "facebookCaption": "ITGC deficiencies have been the top PCAOB finding category for six consecutive inspection cycles, and in 2025 Part I.A deficiency rates ranged from 8% at the Big Four to 58% at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-driven ERP.",
+        "hashtags": [
+          "#Audit",
+          "#ITGC",
+          "#AIERP"
+        ],
+        "title": "The Top PCAOB Finding, Six Inspection Cycles Running: ITGCs",
+        "text": "ITGC deficiencies have been the top PCAOB finding category for six consecutive inspection cycles, and in 2025 Part I.A deficiency rates ranged from 8% at the Big Four to 58% at non-U.S. non-affiliated firms. That's the bar your auditor brings to an AI-driven ERP.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/ai-erp-external-auditor-itgc-soc1-evidence\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "800:900:525:0"
+    },
+    "master": {
+      "kicker": "Top PCAOB finding, 6 cycles",
+      "figure": "ITGCs",
+      "line": "Is your AI-ERP ready?",
+      "note": "What your external auditor will ask for · erp.io/blog"
+    },
+    "sh1": {
+      "kicker": "SOC 1 reports average",
+      "figure": "14.7",
+      "line": "CUECs. Who owns yours?",
+      "note": "2024 SOC Benchmark Study, via erp.io"
+    },
+    "sh2": {
+      "kicker": "PCAOB deficiency rates, 2025",
+      "figure": "8–58%",
+      "line": "Depends on firm tier",
+      "note": "Part I.A · Journal of Accountancy, 2026, via erp.io"
+    }
+  }
+}
