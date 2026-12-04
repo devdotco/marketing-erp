@@ -534,12 +534,12 @@
         "template": "timeline",
         "title": "A deal as a graph of steps, attorney checkpoint at each",
         "nodes": [
-          "Intake",
-          "Conflicts",
-          "Drafting",
-          "Redline negotiation",
-          "Closing checklist",
-          "Post-signature obligations"
+          "1 · Intake",
+          "2 · Conflicts",
+          "3 · Drafting",
+          "4 · Redline negotiation",
+          "5 · Closing checklist",
+          "6 · Post-signature obligations"
         ],
         "edges": [],
         "series": [],
@@ -889,9 +889,9 @@
       "segmentIds": [
         "n08"
       ],
-      "hook": "Legal AI research tools: 17–33% hallucination",
+      "hook": "Legal AI research tools: 17% to 33% hallucination",
       "copy": {
-        "youtubeTitle": "Legal AI Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
+        "youtubeTitle": "Legal AI Research Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
         "youtubeDescription": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
         "instagramCaption": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when. General information, not legal advice.",
         "tiktokCaption": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when. General information, not legal advice.",
@@ -901,7 +901,7 @@
           "#LegalTech",
           "#LawFirm"
         ],
-        "title": "Legal AI Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
+        "title": "Legal AI Research Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
         "text": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
       }
     },
