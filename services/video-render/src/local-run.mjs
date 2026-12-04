@@ -65,7 +65,7 @@ const LOOKS = [
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "0253e001d06a44d19e50d718e01f8e16", setting: "suit", note: "navy suit and tie (photo avatar, PORTRAIT image: check the 16:9 framing)", portrait: true },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
-  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)", faceCrop: "900:1000:470:0" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)" },
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant" },
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "7345954865384e9792d3111dc80e228b", setting: "office", note: "tropical shirt, office with a city view (photo avatar)" },
@@ -252,8 +252,9 @@ const segmentWav = (seg) =>
 function displayWords(words) {
   const out = [];
   outer: for (let i = 0; i < words.length; i++) {
-    for (const r of BRAND.speak) {
-      const said = r.say.split(/\s+/);
+    // The voice may return "twenty-four" as one word or as "twenty", "four": try both.
+    for (const said of BRAND.speak.flatMap((r) => [...new Set([r.say.split(/\s+/).join(" "), r.say.split(/[\s-]+/).join(" ")])].map((s) => Object.assign(s.split(" "), { r })))) {
+      const r = said.r;
       const n = said.length;
       const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.toLowerCase());
       const last = words[i + n - 1]?.text ?? "";
