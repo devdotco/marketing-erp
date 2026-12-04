@@ -1,0 +1,1004 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "ASC 606",
+        "say": "A S C six oh six",
+        "display": "ASC 606"
+      },
+      {
+        "match": "CSVs",
+        "say": "C S Vs",
+        "display": "CSVs"
+      },
+      {
+        "match": "GPU-second",
+        "say": "G P U second",
+        "display": "GPU-second"
+      },
+      {
+        "match": "v2 meter",
+        "say": "V two meter",
+        "display": "v2 meter"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://dev.co/usage-based-saas-billing-stripe-meters",
+    "title": "Usage-Based SaaS Billing With Stripe Meters and Entitlements",
+    "hash": "devco-usage-based-saas-billing-stripe-meters-2026-12-03"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/usage-based-saas-billing-stripe-meters",
+      "title": "DEV.co, Usage-Based SaaS Billing With Stripe Meters and Entitlements (Dec 3, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api",
+      "title": "Stripe Docs, recording usage with the API, meter event throughput, 2026 (via dev.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.prnewswire.com/news-releases/usage-based-pricing-adoption-up-32-according-to-new-openview-report-301416075.html",
+      "title": "OpenView via PR Newswire, usage-based vs. traditional SaaS growth and net retention, 2021 (via dev.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://getlago.com/blog/revenue-leakage-saas-billing",
+      "title": "Lago, revenue leakage in SaaS billing, involuntary churn share, 2024 (via dev.co)"
+    }
+  ],
+  "titleOptions": [
+    "Usage-Based Billing on Stripe: Meters, Entitlements and the Job Most Teams Skip",
+    "Stripe Meters and Entitlements: Where Usage-Based SaaS Billing Leaks Revenue",
+    "Usage-Based SaaS Billing With Stripe Meters, Explained"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Usage-based billing on Stripe leaks revenue in quiet ways. An event lands outside the window. A webhook arrives out of order. A job nobody built never runs. I'm Eric Lamanna with DEV.co. Here are the four pieces that have to fit together, and how to keep them lined up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Usage-based SaaS billing on Stripe hinges on four pieces. Meters record usage events. Entitlements decide access. Overage pricing handles the tail of consumption. And a nightly reconciliation job catches dropped events before your customers find them. Each piece has its own failure mode. Reconciliation keeps the four aligned, and it's the part most teams skip, until an auditor or a customer catches the miss.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with the meter event pipeline. Stripe's Meter Events endpoint takes a request for each unit of usage: a token, an API call, a seat-minute, a GPU-second. There are three choke points to design around: throughput, the timestamp window, and idempotency. On throughput, Stripe allows one concurrent call per customer per meter. So you can't shard one customer's events across workers and expect speed. Batching happens inside a single stream.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The ceilings are stepped. The default in live mode is 1,000 events per second. The v2 meter event stream raises that to 10,000. And the enterprise tier goes to 200,000, but it's gated behind a sales conversation, not self-serve. So plan the client around the tier your largest tenant will actually hit, not the average one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Timestamps are bounded, too. Events outside the retention window are rejected outright. Events that are late, but still inside the window, may be accepted without landing on an invoice that's already finalized. From your side, that looks exactly like a successful write. That's where leaked revenue hides. And derive idempotency keys from the usage event itself: customer, resource and hour. Not from the HTTP retry wrapper, which re-inserts duplicates when a transient error bounces through a queue.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, entitlements. The old pattern was a plan features table in your own database, updated by webhook listeners whenever a subscription changed. It worked until it didn't. A webhook retry arrived out of order after a plan change, the local table went stale, and an enterprise customer couldn't export CSVs for a week. Stripe shipped the Entitlements API at its Sessions conference in 2024 to replace that. Features map to products on the billing side, and your app reads a customer's active entitlements and gates behavior on them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Plan for three gotchas. Entitlements are per customer, not per user, so seat-level access still lives in your app. Features are mappings, not quotas. A feature that says 100,000 API calls doesn't enforce 100,000. The meter does. And trials still need handling, because an entitlement doesn't know a trial has ended if your subscription state hasn't updated.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then, overage pricing. Three shapes dominate. Graduated, where tiered rates stack as usage climbs. Volume, where one rate applies to all usage, based on the total. And packaged, sold in blocks. Graduated is the right default for API products. The trap is volume pricing. When a customer crosses a tier boundary, the new rate applies to all of that period's usage. Going from 99 percent of a tier to 101 percent re-prices the whole month. That's not a bug, but it is a surprise worth a mid-cycle notification.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Why does this work matter now? DEV.co's guide charts OpenView's numbers from 2021. Usage-based companies grew revenue 29.9 percent, against 21.7 percent for their traditional subscription peers. And their net retention was 120 percent, against 110. As more SaaS companies move to usage-based pricing, getting the billing right is table stakes.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "That brings us to the nightly reconciliation job. Treat Stripe's meter totals as the system of record for billing, and your own usage log as the system of record for truth. Every night, compare the trailing 24 hours, with a few hours of overlap for late arrivals. Pull Stripe's meter summaries per customer and meter. Pull the same counts from your write-ahead usage log. Diff the two, and flag any pair where your count beats Stripe's. Then replay what's still inside the retention window, and open an adjustment memo for the rest.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Leakage shows up in two places. Dropped or late events: revenue that was earned, but never billed. And involuntary churn from failed payments, which Lago puts at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for subscriptions that are past due. And under ASC 606, usage is variable consideration, so material leakage reads as a control weakness, not just lost revenue.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Stripe's Entitlements API solved one of the four pieces, not all four. You still own the meter client, the pricing shape, and the reconciliation job. Build that job before launch, not after the first customer catches the miss. The full guide is on DEV.co, and if you want this pipeline built right, that's what we do. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "saas dashboard laptop office",
+          "software developer laptop office",
+          "business analytics laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Four pieces of usage-based billing on Stripe",
+        "nodes": [
+          "Meters: usage events",
+          "Entitlements: access",
+          "Overage pricing: the tail",
+          "Nightly reconciliation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code monitor",
+          "code on computer screen",
+          "developer coding desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three choke points in the meter pipeline",
+        "nodes": [
+          "Throughput: one concurrent call per customer per meter",
+          "Timestamp window: late events can miss the invoice",
+          "Idempotency: keys from the usage event itself"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.73,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Stripe meter event throughput ceiling by tier",
+        "nodes": [
+          "Default, live mode — 1,000 eps — self-serve",
+          "v2 meter event stream — 10,000 eps — for tenants above the default",
+          "Enterprise — 200,000 eps — gated behind sales contact"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.73,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "clock time lapse office",
+          "calendar deadline desk",
+          "watch time ticking"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.19,
+      "to": 0.585,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.585,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where meter events go missing",
+        "nodes": [
+          "Outside the window — Rejected — the API says no",
+          "Late, inside the window — Silent — may miss a finalized invoice",
+          "Retry wrapper keys — Duplicates — key on customer, resource, hour"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "database server code screen",
+          "software engineer debugging code",
+          "computer code screen dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "It worked until it didn't: an out-of-order webhook, a stale table, and a customer who couldn't export CSVs for a week.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Stripe Entitlements, launched at Sessions 2024",
+        "nodes": [
+          "Features mapped to Products",
+          "Plan change updates entitlements by webhook",
+          "Your app reads active entitlements",
+          "Access gated on them"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers discussing code screen",
+          "programmers pair programming office",
+          "developer explaining code colleague"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three entitlement gotchas",
+        "nodes": [
+          "Per customer, not per user: seats stay in your app",
+          "Mappings, not quotas: the meter enforces limits",
+          "Trials need handling: entitlements follow subscription state"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator spreadsheet office",
+          "accountant working laptop",
+          "finance spreadsheet computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Three overage pricing shapes",
+        "nodes": [
+          "Graduated — Default — tiered rates stack as usage climbs",
+          "Volume — Trap — one rate for all usage, based on the total",
+          "Packaged — Blocks — usage sold in blocks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Volume pricing: cross from 99% to 101% of a tier, and the whole month re-prices at the new rate.",
+        "attribution": "DEV.co, Usage-Based SaaS Billing With Stripe Meters"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.56,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Revenue growth rate, usage-based vs. traditional SaaS",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Usage-based",
+            "value": 29.9,
+            "citationId": "c2"
+          },
+          {
+            "label": "Traditional subscription",
+            "value": 21.7,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: OpenView via PR Newswire, 2021, via DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.56,
+      "to": 0.76,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Net retention rate, usage-based vs. traditional SaaS",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Usage-based",
+            "value": 120,
+            "citationId": "c2"
+          },
+          {
+            "label": "Traditional subscription",
+            "value": 110,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: OpenView via PR Newswire, 2021, via DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "startup office team laptops",
+          "business team meeting laptop office",
+          "coworkers discussing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "night city office building",
+          "office at night computer",
+          "working late night computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The nightly reconciliation job",
+        "nodes": [
+          "Pull Stripe meter summaries",
+          "Pull your write-ahead usage log",
+          "Diff per customer and meter",
+          "Replay inside the window",
+          "Adjustment memo for the rest"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Involuntary churn: 20–40% of total subscription churn",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/usage-based-saas-billing-stripe-meters",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · dev.co/usage-based-saas-billing-stripe-meters · Lago, 2024",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.42,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "credit card payment declined",
+          "online payment credit card laptop",
+          "paying credit card laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Close the leakage loop",
+        "nodes": [
+          "Replay dropped and late events",
+          "Smart Retries on failed payments",
+          "Block usage on past-due subscriptions",
+          "Treat leakage as an ASC 606 control"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.232,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team office collaboration",
+          "developers working office computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.232,
+      "to": 0.78,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Usage-based billing, built to reconcile",
+        "attribution": "The full guide: dev.co/usage-based-saas-billing-stripe-meters"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03",
+        "n04"
+      ],
+      "hook": "Stripe meter events: 1,000 per second by default",
+      "copy": {
+        "youtubeTitle": "Stripe Meter Events: 1,000 per Second by Default, 200,000 at the Top",
+        "youtubeDescription": "Stripe's meter event ceilings are stepped: 1,000 events per second by default in live mode, 10,000 on the v2 meter event stream, and 200,000 on the enterprise tier, which is gated behind a sales conversation. Plan your billing client around the tier your largest tenant will actually hit.\n\nFull guide: https://dev.co/usage-based-saas-billing-stripe-meters\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Stripe's meter event ceilings are stepped: 1,000 events per second by default in live mode, 10,000 on the v2 meter event stream, and 200,000 on the enterprise tier, which is gated behind a sales conversation. Plan your billing client around the tier your largest tenant will actually hit.",
+        "tiktokCaption": "Stripe's meter event ceilings are stepped: 1,000 events per second by default in live mode, 10,000 on the v2 meter event stream, and 200,000 on the enterprise tier, which is gated behind a sales conversation. Plan your billing client around the tier your largest tenant will actually hit.",
+        "facebookCaption": "Stripe's meter event ceilings are stepped: 1,000 events per second by default in live mode, 10,000 on the v2 meter event stream, and 200,000 on the enterprise tier, which is gated behind a sales conversation. Plan your billing client around the tier your largest tenant will actually hit.",
+        "hashtags": [
+          "#Stripe",
+          "#SaaS",
+          "#UsageBasedPricing"
+        ],
+        "title": "Stripe Meter Events: 1,000 per Second by Default, 200,000 at the Top",
+        "text": "Stripe's meter event ceilings are stepped: 1,000 events per second by default in live mode, 10,000 on the v2 meter event stream, and 200,000 on the enterprise tier, which is gated behind a sales conversation. Plan your billing client around the tier your largest tenant will actually hit."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11",
+        "n12"
+      ],
+      "hook": "Failed payments: 20–40% of all churn",
+      "copy": {
+        "youtubeTitle": "Failed Payments Cause 20–40% of SaaS Subscription Churn",
+        "youtubeDescription": "Lago puts involuntary churn from failed payments at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for past-due subscriptions, and replay dropped meter events, so usage-based revenue doesn't leak.\n\nFull guide: https://dev.co/usage-based-saas-billing-stripe-meters\nDEV.co: https://dev.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Lago puts involuntary churn from failed payments at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for past-due subscriptions, and replay dropped meter events, so usage-based revenue doesn't leak.",
+        "tiktokCaption": "Lago puts involuntary churn from failed payments at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for past-due subscriptions, and replay dropped meter events, so usage-based revenue doesn't leak.",
+        "facebookCaption": "Lago puts involuntary churn from failed payments at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for past-due subscriptions, and replay dropped meter events, so usage-based revenue doesn't leak.",
+        "hashtags": [
+          "#SaaS",
+          "#Stripe",
+          "#Billing"
+        ],
+        "title": "Failed Payments Cause 20–40% of SaaS Subscription Churn",
+        "text": "Lago puts involuntary churn from failed payments at 20 to 40 percent of all subscription churn. Pair Smart Retries with a block on usage for past-due subscriptions, and replay dropped meter events, so usage-based revenue doesn't leak."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Usage-based billing, built to reconcile",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Stripe usage billing",
+  "youtube": {
+    "description": "Usage-based SaaS billing on Stripe hinges on four pieces fitting together: Meters for usage events, Entitlements for access, overage pricing for the tail, and a nightly reconciliation job that catches dropped events before customers do. This video walks through DEV.co's guide, with Stripe's meter throughput tiers, OpenView's growth and net retention numbers for usage-based companies, and Lago's data on involuntary churn.\n\nFull guide: https://dev.co/usage-based-saas-billing-stripe-meters\nDEV.co: https://dev.co/\n\nChapters\n0:00 Intro\n0:15 Four pieces of usage-based billing\n0:39 The meter event pipeline\n1:05 Throughput ceilings\n1:23 Timestamps and idempotency\n1:50 Stripe Entitlements\n2:19 Three entitlement gotchas\n2:41 Overage pricing shapes\n3:11 Why usage-based billing matters\n3:32 The nightly reconciliation job\n4:01 Revenue leakage and churn\n4:25 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "usage-based billing",
+      "Stripe Meters",
+      "Stripe Entitlements",
+      "SaaS billing",
+      "usage-based pricing",
+      "revenue leakage",
+      "billing reconciliation",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Four pieces of usage-based billing"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The meter event pipeline"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Throughput ceilings"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Timestamps and idempotency"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Stripe Entitlements"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Three entitlement gotchas"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Overage pricing shapes"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Why usage-based billing matters"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The nightly reconciliation job"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Revenue leakage and churn"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Churn from failed payments",
+      "figure": "20–40%",
+      "line": "Is your billing leaking?",
+      "note": "Share of all subscription churn · Lago, 2024, via dev.co"
+    },
+    "sh1": {
+      "kicker": "Stripe meter events, default",
+      "figure": "1,000/s",
+      "line": "Will your biggest tenant fit?",
+      "note": "v2 stream: 10,000/s · enterprise: 200,000/s · Stripe Docs, via dev.co"
+    },
+    "sh2": {
+      "kicker": "Churn from failed payments",
+      "figure": "20–40%",
+      "line": "of all subscription churn",
+      "note": "Lago, 2024 · via dev.co"
+    }
+  }
+}
