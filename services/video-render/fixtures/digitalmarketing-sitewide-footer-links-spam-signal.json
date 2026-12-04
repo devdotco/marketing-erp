@@ -1,0 +1,959 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "Link\\.Build",
+        "say": "Link dot Build",
+        "display": "Link.Build"
+      },
+      {
+        "match": "\\bUGC\\b",
+        "say": "U G C",
+        "display": "UGC"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://link.build/blog/sitewide-footer-links-spam-signal",
+    "title": "Sitewide and Footer Links, When They Help and When They Burn You",
+    "hash": "digitalmarketing-sitewide-footer-links-spam-signal-2026-12-04"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://link.build/blog/sitewide-footer-links-spam-signal",
+      "title": "Link.Build, Sitewide and Footer Links, When They Help and When They Burn You, Samuel Edwards, Dec 3, 2026 (read Dec 4, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "Sitewide Footer Links: When They Help and When They Burn You",
+    "Is Your Footer Link a Google Spam Signal?",
+    "The 70% Anchor Rule for Sitewide Footer Links"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A partner credit in the footer of a handful of client sites is normal. The same credit on 400 WordPress sites tied to one reseller's theme is the pattern Google's spam policy describes. I'm Samuel Edwards with Digital.Marketing. Here's when sitewide and footer links help you, and when they burn you.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "This comes from a piece I wrote for the Link.Build blog. The core idea: a sitewide or footer link is either an earned editorial signal or a template-level liability, and the link's shape across the host site decides which. Google's footer guidance from 2012 is still in its link schemes policy, unchanged. And it comes down to four measurable thresholds: anchor consistency, template density, link-to-domain ratio, and topical fit between host and destination.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Google's spam policies name three patterns that live in footers and templates. Footer links spread widely across unrelated sites. Keyword-rich widget links distributed at scale. And forum signatures with optimized anchors. The shared tell is repetition at the template level that the destination didn't write or edit. Matt Cutts, who ran Google's web spam team at the time, advised three to five related-domain footer links as a practical ceiling. That was never policy, but auditors still cite it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The gray area is the badge and the portfolio credit. One client cluster reads as editorial. Two hundred reads as a pattern. Scale decides, not intent. And if a link is paid, Google's documentation gives you three labels: rel sponsored for ads and paid placements, rel UGC for user-generated content, and rel nofollow when neither fits and you'd rather Google not associate your site with the page.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So when does a sitewide link pass the sniff test? When three things hold. The host and destination are on related topics. The anchor names a brand or a function, not a commercial keyword. And the link sits somewhere bounded and user-facing, like a portfolio page, a partner directory or a theme credit, not injected into every template a reseller controls. Widgets with real utility tend to survive, when the host sites actually use them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, template density. Divide referring-domain anchors by referring-domain links. A natural editorial placement sits near one to one. A sitewide footer pushes it toward one to N, where N is the host's indexed page count. Once N clears a few dozen, both Ahrefs and Majestic flag the concentration. So auditors count anchors once per referring domain. Skip that, and one sitewide credit can inflate your branded share by tens of points, and hide an exact-match problem underneath.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "And here's the part that should change how you think about buying links. Cyrus Shepard at Zyppy found that Google appears to record only one or two anchor texts per destination page, no matter how many links share the anchor. The thousands of copies you funded return the signal of one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Anchor consistency is the loudest tell. If 94 percent of your links from one domain share the same exact-match commercial anchor, the shape has already declared the link's purpose. Classifiers weight that more heavily on sitewide placements, because accidental repetition is less likely on a bounded template. Ahrefs data puts exact-match furthest from random in ranking correlation, but the overall correlation is weak. Concentrated exact-match more often gets discounted than rewarded.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Internal footer links are a different story. In a controlled SearchPilot test, a homepage footer grew from 30 to more than 100 internal links. Organic traffic rose 5 percent overall: 10 percent on desktop, at 95 percent confidence, and 5 percent on mobile, at 90 percent. That gets misread as a case for sitewide link building. It isn't. It was one site linking to its own pages. Riding in dozens of partner footers is a different conversation.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "There's also a healthy range for your anchor mix. The article cites the Conbersa range, with lower and upper bounds for branded, partial-match, generic and exact-match anchors. A sitewide footer typically pushes branded well above its upper bound, and that masks an exact-match problem underneath.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So run the same audit on the credits you place yourself. Before an agency badge goes sitewide, ask five questions. Template reach: what share of the host's pages will carry the link? Anchor: brand, function or commercial keyword? Topical fit: would a journalist link these two sites without being asked? Click plausibility: would a real visitor click it? And prior pattern: does the host already link to other vendors in that slot?",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "Then watch one number: the exact-match anchor share from that one referring domain, after deduplication. Above 50 percent on a commercial anchor, the anchor diversifies or the link comes down. Above 70 percent is the pattern Google's link schemes guidance has described since 2012.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "The full write-up is on the Link.Build blog, linked below. And if you want links that hold up to an audit, talk to us at Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web designer wireframe website",
+          "web developer coding website laptop",
+          "designer working website layout"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Sitewide and Footer Links, When They Help and When They Burn You",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://link.build/blog/sitewide-footer-links-spam-signal",
+        "queries": [],
+        "text": "",
+        "attribution": "link.build/blog/sitewide-footer-links-spam-signal",
+        "selector": "img[alt^='Sitewide and Footer Links']"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four thresholds decide the bucket",
+        "nodes": [
+          "Anchor consistency",
+          "Template density",
+          "Link-to-domain ratio",
+          "Host-destination topical fit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three spam patterns that live in footers and templates",
+        "nodes": [
+          "Footer links spread across unrelated sites",
+          "Keyword-rich widget links at scale",
+          "Forum signatures with optimized anchors"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Google spam policies, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Practical ceiling — 3 to 5 — related-domain footer links (Matt Cutts)",
+          "Status — Never policy — auditors still cite it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web designer working on website",
+          "designer laptop website layout",
+          "agency team website design"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.38,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Google's rel-value ladder",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://link.build/blog/sitewide-footer-links-spam-signal",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · link.build/blog/sitewide-footer-links-spam-signal",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When a sitewide link is defensible",
+        "nodes": [
+          "Host and destination on related topics",
+          "Anchor names a brand or function",
+          "Bounded, user-facing placement",
+          "Widgets the host sites actually use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online calculator laptop",
+          "person using website on laptop",
+          "browsing website laptop home"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.48,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Template density",
+        "nodes": [
+          "Editorial placement — 1 : 1 — one domain, one or two placements",
+          "Sitewide footer — 1 : N — N = the host's indexed pages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.48,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Template-level link distribution",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://link.build/blog/sitewide-footer-links-spam-signal",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustration · link.build/blog/sitewide-footer-links-spam-signal",
+        "selector": "figure:not(.onsite-chart) img",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics charts laptop office",
+          "analyst looking at charts computer",
+          "data report laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.335,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Sitewide copies — Thousands — of one anchor",
+          "Anchors Google appears to record — 1 or 2 — per destination page"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Cyrus Shepard, Zyppy, 2026, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.335,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "If this share of one domain's links use one exact-match anchor, the shape declares the purpose",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "If this share of one domain's links use one exact-match anchor, the shape declares the purpose",
+            "value": 94,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Exact-match anchors and rankings",
+        "nodes": [
+          "Exact-match — Furthest from random — in Ahrefs ranking-correlation data",
+          "Overall — Weak correlation — more often discounted than rewarded"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ahrefs data, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer editing website code",
+          "web developer typing code screen",
+          "programmer working on website"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.65,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Organic traffic uplift after a bigger homepage footer",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Desktop",
+            "value": 10,
+            "citationId": "c1"
+          },
+          {
+            "label": "Overall",
+            "value": 5,
+            "citationId": "c1"
+          },
+          {
+            "label": "Mobile",
+            "value": 5,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SearchPilot controlled test, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Internal vs. external footers",
+        "nodes": [
+          "Internal footer links — Rarely risky — one site, its own pages",
+          "Partner footers — Different conversation — template-level reach"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Healthy anchor profile",
+        "nodes": [
+          "Healthy range — Lower and upper bounds — branded, partial-match, generic, exact-match (Conbersa)",
+          "Sitewide footer — Branded above the bound — masks an exact-match problem underneath"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Conbersa range via Nautilinks, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team reviewing data laptop",
+          "people analyzing charts office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "seo audit laptop checklist",
+          "person checking list laptop office",
+          "marketer working laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five questions before a badge goes sitewide",
+        "nodes": [
+          "Template reach: what share of pages?",
+          "Anchor: brand, function or keyword?",
+          "Topical fit: would a journalist link them?",
+          "Click plausibility: would anyone click?",
+          "Prior pattern: other vendors in the slot?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "exact-match share from one domain: diversify the anchor or pull the link",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "exact-match share from one domain: diversify the anchor or pull the link",
+            "value": 50,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "the pattern Google's link schemes guidance has described since 2012",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "the pattern Google's link schemes guidance has described since 2012",
+            "value": 70,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Link.Build, Sitewide and Footer Links (Samuel Edwards, Dec 3, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.85,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n13",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Links that hold up to an audit",
+        "attribution": "Full write-up: link.build/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06",
+        "n07"
+      ],
+      "hook": "Thousands of footer links. The signal of one.",
+      "copy": {
+        "youtubeTitle": "Thousands of Footer Links, the Signal of One",
+        "youtubeDescription": "A sitewide footer link pushes a domain's anchor-to-link ratio from one-to-one toward one-to-N. And Cyrus Shepard at Zyppy found Google appears to record only one or two anchor texts per destination page, however many links share them.\n\nRead the article on Link.Build: https://link.build/blog/sitewide-footer-links-spam-signal\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSitewide links: https://seo.co/sitewide-links/\nAnchor text: https://seo.co/anchor-text/\nLink schemes: https://seo.co/link-scheme/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A sitewide footer link pushes a domain's anchor-to-link ratio from one-to-one toward one-to-N. And Cyrus Shepard at Zyppy found Google appears to record only one or two anchor texts per destination page, however many links share them.",
+        "tiktokCaption": "A sitewide footer link pushes a domain's anchor-to-link ratio from one-to-one toward one-to-N. And Cyrus Shepard at Zyppy found Google appears to record only one or two anchor texts per destination page, however many links share them.",
+        "facebookCaption": "A sitewide footer link pushes a domain's anchor-to-link ratio from one-to-one toward one-to-N. And Cyrus Shepard at Zyppy found Google appears to record only one or two anchor texts per destination page, however many links share them.",
+        "text": "A sitewide footer link pushes a domain's anchor-to-link ratio from one-to-one toward one-to-N. And Cyrus Shepard at Zyppy found Google appears to record only one or two anchor texts per destination page, however many links share them.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#AnchorText"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11",
+        "n12"
+      ],
+      "hook": "Above 70% exact-match: the link-scheme pattern",
+      "copy": {
+        "youtubeTitle": "Five Questions Before Your Footer Link Goes Sitewide",
+        "youtubeDescription": "Five questions before an agency badge or partner credit goes sitewide, and the number to watch after: above 50% exact-match anchor share from one domain, diversify or pull the link. Above 70% is the pattern Google's link schemes guidance has described since 2012.\n\nRead the article on Link.Build: https://link.build/blog/sitewide-footer-links-spam-signal\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSitewide links: https://seo.co/sitewide-links/\nAnchor text: https://seo.co/anchor-text/\nLink schemes: https://seo.co/link-scheme/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Five questions before an agency badge or partner credit goes sitewide, and the number to watch after: above 50% exact-match anchor share from one domain, diversify or pull the link. Above 70% is the pattern Google's link schemes guidance has described since 2012.",
+        "tiktokCaption": "Five questions before an agency badge or partner credit goes sitewide, and the number to watch after: above 50% exact-match anchor share from one domain, diversify or pull the link. Above 70% is the pattern Google's link schemes guidance has described since 2012.",
+        "facebookCaption": "Five questions before an agency badge or partner credit goes sitewide, and the number to watch after: above 50% exact-match anchor share from one domain, diversify or pull the link. Above 70% is the pattern Google's link schemes guidance has described since 2012.",
+        "text": "Five questions before an agency badge or partner credit goes sitewide, and the number to watch after: above 50% exact-match anchor share from one domain, diversify or pull the link. Above 70% is the pattern Google's link schemes guidance has described since 2012.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#Backlinks"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Links that hold up to an audit",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "agency",
+    "lookId": "be2ed4634cb645628cf7c6eb1aa12bb5"
+  },
+  "youtube": {
+    "title": "Sitewide Footer Links: When They Help and When They Burn You",
+    "description": "When does a sitewide or footer link pass real equity, and when does it read as a paid or manipulative link? Samuel Edwards walks through his Link.Build article: the spam patterns Google's policies name, template density and per-domain deduplication, anchor consistency, a SearchPilot internal footer test, and the 50% and 70% exact-match lines that decide whether a footer credit stays.\n\nRead the article on Link.Build: https://link.build/blog/sitewide-footer-links-spam-signal\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSitewide links: https://seo.co/sitewide-links/\nAnchor text: https://seo.co/anchor-text/\nLink schemes: https://seo.co/link-scheme/\n\nChapters\n0:00 Intro\n0:15 Earned signal or liability\n0:41 Google's three footer spam patterns\n1:09 Badges, scale and rel values\n1:32 When a sitewide link is defensible\n1:56 Template density\n2:24 One or two anchors per page\n2:38 Anchor consistency\n3:05 Internal footer links\n3:32 A healthy anchor mix\n3:49 Five questions to ask\n4:12 The 50% and 70% lines\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "sitewide links",
+      "footer links",
+      "link building",
+      "anchor text",
+      "link schemes",
+      "Google spam policies",
+      "backlink audit",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Earned signal or liability"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Google's three footer spam patterns"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Badges, scale and rel values"
+      },
+      {
+        "segmentId": "n05",
+        "label": "When a sitewide link is defensible"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Template density"
+      },
+      {
+        "segmentId": "n07",
+        "label": "One or two anchors per page"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Anchor consistency"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Internal footer links"
+      },
+      {
+        "segmentId": "n10",
+        "label": "A healthy anchor mix"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Five questions to ask"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The 50% and 70% lines"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6.5,
+      "crop": "800:880:610:0"
+    },
+    "master": {
+      "kicker": "Sitewide footer links",
+      "figure": "70%",
+      "line": "Credit or link scheme?",
+      "note": "Exact-match anchor share from one domain · Link.Build"
+    },
+    "sh1": {
+      "kicker": "Sitewide footer links",
+      "from": "Thousands",
+      "figure": "1–2",
+      "line": "anchors Google records",
+      "note": "Per destination page · Cyrus Shepard, Zyppy, via Link.Build"
+    },
+    "sh2": {
+      "kicker": "Exact-match anchor share",
+      "figure": "70%",
+      "line": "The link-scheme line",
+      "note": "From one domain · above 50%: diversify or pull · Link.Build"
+    }
+  },
+  "thumbnailText": "Credit or link scheme?"
+}
