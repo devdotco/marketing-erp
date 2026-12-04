@@ -1,0 +1,1034 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "ABA",
+        "say": "A B A",
+        "display": "ABA"
+      },
+      {
+        "match": "Rules 1\\.1 and 1\\.6",
+        "say": "Rules one point one and one point six",
+        "display": "Rules 1.1 and 1.6"
+      },
+      {
+        "match": "\\bCIO\\b",
+        "say": "C I O",
+        "display": "CIO"
+      },
+      {
+        "match": "\\bLLM\\b",
+        "say": "L L M",
+        "display": "LLM"
+      },
+      {
+        "match": "RegLab",
+        "say": "Reg Lab",
+        "display": "RegLab"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+    "title": "Spellbook vs LAW.co for AI Contract Drafting and Redlining"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+      "title": "Law.co, Spellbook vs LAW.co for AI Contract Drafting and Redlining (Eric Lamanna, Sep 24, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+      "title": "Stanford RegLab, legal AI research tools hallucinate 17%–33% of the time (via law.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+      "title": "Damien Charlotin's AI hallucination cases tracker, 1,598 cases as of June 2026 (via law.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+      "title": "Bloomberg Law 2024 workflow analysis: 22 vs 92 minutes per standard commercial contract (via law.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+      "title": "Mordor Intelligence: ~90% of legal teams use foundational AI models, 40% legal-specific (via law.co)"
+    }
+  ],
+  "titleOptions": [
+    "Spellbook vs Law.co: An Honest AI Contract Drafting Comparison",
+    "Spellbook vs Law.co for AI Contract Drafting and Redlining",
+    "Both Draft. Both Redline. So What's the Difference?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Spellbook and Law.co can both draft and redline a contract. So the real question isn't which one drafts better. It's which one knows what the deal is. I'm Eric Lamanna, and I wrote Law.co's comparison of the two. Here's an honest look at where each one fits, and where each one stops.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "For two years, the standard buyer story has been simple: pick the slickest Word add-in and roll it out to the transactional group. Spellbook has been the standard answer. But contract drafting is no longer one document, one lawyer, one Word window. It sits inside a governed workflow that touches intake, matter management, conflicts, playbook enforcement, retention, and privilege. And the tooling has to sit there with it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with what Spellbook does well. It's a Microsoft Word add-in. A lawyer opens a contract, invokes the side panel, and gets drafting suggestions, redline proposals, and clause-level benchmarking. Spellbook markets clause comparison against more than 2,000 industry standards. Its newer Spellbook Associate is positioned as agentic AI for multi-document transactional work, with a human reviewer at each stage. Within that surface, it's competent.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Where it stops is the workflow around the document. It doesn't run on infrastructure the firm controls. It doesn't orchestrate work across matter systems. And it doesn't enforce policy the way a general counsel or CIO would write it into an information security program. Pricing is a quieter friction: Spellbook publishes no rate card, and third-party estimates vary widely.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Law.co, deployed with ERP.io Legal, matches that Word-native surface. Drafting lives inside Word and inside the firm's document management system. The redlining engine proposes track changes, cites the playbook clause it's enforcing, and logs each accepted or rejected edit against the matter file. That much is table stakes.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The difference is underneath. Law.co runs on a private LLM deployment, either in the firm's own tenancy or in a dedicated cloud enclave, instead of a shared multi-tenant service. Prompts, retrieved passages, and drafted output stay inside the firm's data perimeter. Retention, model routing, and jurisdictional handling are configured centrally, not asserted in a vendor privacy policy.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's the real failure mode of a Word-only tool. It doesn't draft badly. It drafts well. It just doesn't know what the deal is. It sees the open file, not the superseded term sheet, the counterparty's markup in another folder, or the obligations to track after signing. Law.co's agentic layer treats a deal as a graph of steps: intake, conflicts, drafting, redline negotiation, closing checklists, and post-signature obligations, with attorney checkpoints at each step. So a redline suggestion already knows which playbook applies, which fallbacks the client approved, and who signs off.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then there's confidentiality. ABA Model Rules 1.1 and 1.6 reach into how a firm handles client data inside AI tools. A Stanford RegLab study found that leading purpose-built legal AI research tools hallucinate between 17 and 33 percent of the time. And a public tracker had identified 1,598 court cases involving AI hallucinations as of June 2026. So the question isn't whether a tool is accurate on average. It's whether you can prove which model produced which language, from which source, reviewed by which attorney, and when.",
+      "citationIds": [
+        "c0",
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Spellbook's audit surface is scoped to the document. Law.co logs every prompt, every retrieved passage, every model version, every agent decision, and every attorney override into an immutable trail tied to the matter. Policies are written as policy-as-code, retention follows the firm's own configuration, and attorney sign-offs are a required step in the workflow, recorded against the matter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "The efficiency case is real for both. In 2024, a Bloomberg Law analysis found that AI-assisted review of standard commercial contracts averaged 22 minutes, versus 92 minutes by hand. That's roughly a 76 percent cut, and both tools can capture it per document. The difference is how it scales. A Word add-in scales with seats. An orchestration platform scales with workflows: define one deal type once, and it runs across every matter that fits. That's why Law.co pricing is anchored to workflow deployment and volume, not a per-lawyer license.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Meanwhile, adoption is outpacing governance. Mordor Intelligence reports that nearly 90 percent of legal teams use foundational AI models, but only 40 percent use models built for legal or contract work. That gap is where firms are exposed.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "So the honest comparison isn't a feature grid. Both draft. Both redline. Both benchmark. If your transactional work fits inside one Word window, and your risk posture accepts multi-tenant software, Spellbook is a reasonable tool. If you need private model deployment, workflow orchestration, policy-as-code governance, and per-matter economics, the case for Law.co is direct.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "My advice: walk a live matter through both platforms, ask for the audit export, and read what actually lands in it. The difference shows in the trail, not in the demo. The full comparison is on the Law.co blog. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract laptop",
+          "attorney working laptop office",
+          "business contract signing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Contract drafting now sits inside a workflow",
+        "nodes": [
+          "Intake",
+          "Matter management",
+          "Conflicts",
+          "Playbook enforcement",
+          "Retention",
+          "Privilege"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop document",
+          "person editing document computer",
+          "writing document laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 0.63,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "industry standards for clause comparison, as Spellbook markets it",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Industry standards",
+            "value": 2000,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Spellbook's own marketing, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.63,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Spellbook, inside Word",
+        "nodes": [
+          "Drafting suggestions",
+          "Redline proposals",
+          "Clause-level benchmarking",
+          "Spellbook Associate: multi-document work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where a Word add-in stops",
+        "nodes": [
+          "Infrastructure the firm controls",
+          "Orchestration across matter systems",
+          "Policy enforcement, as a GC or CIO writes it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people reviewing documents meeting",
+          "office meeting paperwork",
+          "colleagues discussing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer office computer",
+          "attorney desk documents laptop",
+          "law office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A redline in Law.co",
+        "nodes": [
+          "Proposes track changes",
+          "Cites the playbook clause",
+          "Logs accept or reject to the matter"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server rack lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the model runs",
+        "nodes": [
+          "Shared multi-tenant service — vendor's cloud — policy set by the vendor",
+          "Private LLM deployment — firm tenancy or dedicated enclave — policy set by the firm"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.212,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.212,
+      "to": 0.44,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents folders office files",
+          "stack of documents desk",
+          "filing cabinet documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.44,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "A deal as a graph of steps, attorney checkpoint at each",
+        "nodes": [
+          "Intake",
+          "Conflicts",
+          "Drafting",
+          "Redline negotiation",
+          "Closing checklist",
+          "Post-signature obligations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.245,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "courthouse exterior",
+          "court building columns",
+          "justice scales gavel"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.245,
+      "to": 0.715,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AI hallucinations, in legal work",
+        "nodes": [
+          "Purpose-built legal research tools — 17–33% — hallucination rate, Stanford RegLab",
+          "Court cases involving AI hallucinations — 1,598 — public tracker, as of June 2026"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: Stanford RegLab; Damien Charlotin's tracker · via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.715,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Can you prove, on any engagement",
+        "nodes": [
+          "Which model produced which language",
+          "From which retrieval source",
+          "Reviewed by which attorney, and when"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Logged to an immutable trail, tied to the matter",
+        "nodes": [
+          "Every prompt",
+          "Every retrieved passage",
+          "Every model version",
+          "Every agent decision",
+          "Every attorney override"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer signing document",
+          "signing papers pen desk",
+          "business person signing contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.51,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Review time, standard commercial contracts",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Manual review",
+            "value": 92,
+            "citationId": "c3"
+          },
+          {
+            "label": "AI-assisted",
+            "value": 22,
+            "citationId": "c3"
+          }
+        ],
+        "unit": " min",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Bloomberg Law, 2024, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.51,
+      "to": 0.83,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How each one scales",
+        "nodes": [
+          "Word add-in — per seat — licensed per lawyer",
+          "Orchestration platform — per workflow — priced on deployment and volume"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.83,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team working office laptops",
+          "busy law office",
+          "coworkers office computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Legal teams using AI models",
+        "nodes": [
+          "Foundational AI models — ~90% — of legal teams",
+          "Models built for legal or contract work — 40% — of legal teams"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Mordor Intelligence, via Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businessman looking city window",
+          "office window thinking",
+          "lawyer thinking office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Document copilot vs governed platform (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/spellbook-vs-lawco-ai-contracts",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative positioning, not measured data · law.co/blog",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Choosing between them",
+        "nodes": [
+          "Spellbook fits — one Word window — multi-tenant SaaS is acceptable",
+          "Law.co fits — private deployment — orchestration, policy-as-code, per-matter economics"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Spellbook vs LAW.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n13",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Secure AI, built for law firms",
+        "attribution": "Full comparison: law.co/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Legal AI research tools: 17–33% hallucination",
+      "copy": {
+        "youtubeTitle": "Legal AI Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
+        "youtubeDescription": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when. General information, not legal advice.",
+        "tiktokCaption": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when. General information, not legal advice.",
+        "facebookCaption": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when. General information, not legal advice.",
+        "hashtags": [
+          "#LegalAI",
+          "#LegalTech",
+          "#LawFirm"
+        ],
+        "title": "Legal AI Tools Hallucinate 17–33% of the Time. Can You Prove Your Review?",
+        "text": "A Stanford RegLab study found leading purpose-built legal AI research tools hallucinate between 17% and 33% of the time, and a public tracker had logged 1,598 court cases involving AI hallucinations as of June 2026. The question for a firm isn't average accuracy: it's whether it can prove which model produced which language, from which source, reviewed by which attorney, and when.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Contract review: 92 minutes vs 22 with AI",
+      "copy": {
+        "youtubeTitle": "AI Contract Review: 92 Minutes Down to 22. Then What?",
+        "youtubeDescription": "A 2024 Bloomberg Law analysis found AI-assisted review of standard commercial contracts averaged 22 minutes versus 92 minutes by hand, roughly a 76% cut. Spellbook and Law.co can both capture that per document; the difference is whether it scales with seats or with workflows.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A 2024 Bloomberg Law analysis found AI-assisted review of standard commercial contracts averaged 22 minutes versus 92 minutes by hand, roughly a 76% cut. Spellbook and Law.co can both capture that per document; the difference is whether it scales with seats or with workflows. General information, not legal advice.",
+        "tiktokCaption": "A 2024 Bloomberg Law analysis found AI-assisted review of standard commercial contracts averaged 22 minutes versus 92 minutes by hand, roughly a 76% cut. Spellbook and Law.co can both capture that per document; the difference is whether it scales with seats or with workflows. General information, not legal advice.",
+        "facebookCaption": "A 2024 Bloomberg Law analysis found AI-assisted review of standard commercial contracts averaged 22 minutes versus 92 minutes by hand, roughly a 76% cut. Spellbook and Law.co can both capture that per document; the difference is whether it scales with seats or with workflows. General information, not legal advice.",
+        "hashtags": [
+          "#LegalAI",
+          "#ContractReview",
+          "#LegalTech"
+        ],
+        "title": "AI Contract Review: 92 Minutes Down to 22. Then What?",
+        "text": "A 2024 Bloomberg Law analysis found AI-assisted review of standard commercial contracts averaged 22 minutes versus 92 minutes by hand, roughly a 76% cut. Spellbook and Law.co can both capture that per document; the difference is whether it scales with seats or with workflows.\n\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Secure AI, built for law firms",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "youtube": {
+    "title": "Spellbook vs Law.co: An Honest AI Contract Drafting Comparison",
+    "description": "Spellbook and Law.co can both draft and redline a contract inside Word. This video, from Law.co's own comparison, walks through where Spellbook fits and where a Word add-in stops: private LLM deployment, deal-level orchestration, a matter-level audit trail, and per-seat versus per-workflow economics. It's written from the Law.co side, so walk a live matter through both before you decide.\n\nLaw.co: https://law.co/\nFull comparison: https://law.co/blog/spellbook-vs-lawco-ai-contracts\n\nChapters\n0:00 Intro\n0:16 The old buyer story\n0:41 What Spellbook does well\n1:07 Where a Word add-in stops\n1:27 Law.co in Word\n1:47 A private LLM underneath\n2:09 Knowing what the deal is\n2:44 Confidentiality and hallucinations\n3:18 The audit trail\n3:40 Efficiency, and how it scales\n4:14 Adoption outpacing governance\n4:29 Which one fits your firm\n4:49 Try both on a live matter\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "Spellbook",
+      "Law.co",
+      "AI contract drafting",
+      "contract redlining",
+      "legal AI",
+      "private LLM",
+      "legal tech",
+      "AI governance"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The old buyer story"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What Spellbook does well"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where a Word add-in stops"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Law.co in Word"
+      },
+      {
+        "segmentId": "n06",
+        "label": "A private LLM underneath"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Knowing what the deal is"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Confidentiality and hallucinations"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The audit trail"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Efficiency, and how it scales"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Adoption outpacing governance"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Which one fits your firm"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Try both on a live matter"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Spellbook vs Law.co",
+      "figure": "Both draft.",
+      "line": "So what's different?",
+      "note": "An honest comparison, from Law.co's side · law.co/blog"
+    },
+    "sh1": {
+      "kicker": "Legal AI research tools",
+      "figure": "17–33%",
+      "line": "hallucination rate",
+      "note": "Stanford RegLab, via law.co"
+    },
+    "sh2": {
+      "kicker": "Contract review time",
+      "from": "92 min",
+      "figure": "22 min",
+      "line": "Then what scales?",
+      "note": "Standard commercial contracts · Bloomberg Law, 2024, via law.co"
+    }
+  }
+}
