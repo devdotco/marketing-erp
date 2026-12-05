@@ -1,0 +1,1009 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "Phony\\.ai",
+        "say": "Phony dot A I",
+        "display": "Phony.ai"
+      },
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "SIP trunk",
+        "say": "sip trunk",
+        "display": "SIP trunk"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://phony.ai",
+    "title": "Phony.ai: AI phone software and voice agents",
+    "hash": "devco-phony-ai-2026-12-05"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://phony.ai/",
+      "title": "Phony.ai, AI phone software (homepage), read Dec 5, 2026"
+    },
+    {
+      "id": "c1",
+      "url": "https://phony.ai/providers",
+      "title": "Phony.ai, Providers: the four layers and what each one does"
+    },
+    {
+      "id": "c2",
+      "url": "https://phony.ai/platform/knowledge",
+      "title": "Phony.ai, Platform: Knowledge"
+    },
+    {
+      "id": "c3",
+      "url": "https://phony.ai/platform/actions",
+      "title": "Phony.ai, Platform: Actions"
+    },
+    {
+      "id": "c4",
+      "url": "https://phony.ai/platform/human-handoff",
+      "title": "Phony.ai, Platform: Human handoff"
+    },
+    {
+      "id": "c5",
+      "url": "https://phony.ai/disclosure",
+      "title": "Phony.ai, AI disclosure"
+    },
+    {
+      "id": "c6",
+      "url": "https://phony.ai/consent",
+      "title": "Phony.ai, Consent"
+    },
+    {
+      "id": "c7",
+      "url": "https://phony.ai/industries",
+      "title": "Phony.ai, Industries"
+    },
+    {
+      "id": "c8",
+      "url": "https://phony.ai/platform",
+      "title": "Phony.ai, Platform features"
+    }
+  ],
+  "titleOptions": [
+    "Introducing Phony.ai: How AI Voice Agents Actually Work",
+    "What Is Phony.ai? AI Phone Agents, Explained in 4 Layers",
+    "How AI Voice Agents Answer Your Business Calls"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "What if the calls your business misses were answered by an AI agent that says it's an AI, answers only from your own material, and hands the call to a person when it should? I'm Eric Lamanna with DEV.co. Today: what Phony.ai is, and how AI voice agents actually work.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Phony.ai is AI phone software for answering and placing business calls, and it's a module in the ERP.io suite. Its headline sums up the idea: an AI phone agent you configure, not a stack you are locked into. You choose the phone carrier, the voice, the speech to text and the language model. That's 4 layers you choose, with 13 provider options across them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So how does an AI voice agent work? Phony puts it simply: a phone agent is four services, and something to coordinate them. First, telephony carries the call and owns the number. Second, speech to text turns what the caller said into text, continuously, while they are still speaking. Third, a language model decides what to say, and which tools to call. And fourth, a voice speaks the reply. Then the loop starts again. When the agent needs to do something, like book a meeting, that tool runs inside the same turn, while the caller is still on the line.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Each layer is a choice. Telephony runs on Telnyx, Twilio, or your own SIP trunk. Speech to text comes from Deepgram, Google or Telnyx. The language model is OpenAI, Anthropic or Google, chosen per agent. And the voice is Cartesia, ElevenLabs, Google or OpenAI. Switching a provider is a configuration change, not a migration. And if you connect your own carrier account, the calls originate on it, and the numbers stay yours.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Setting up an agent takes three steps, and none of them is training a model. Instruct: write what the agent is for, what it must not do, and how to handle the calls you know it will get. Teach: give it your material, like pages, documents, and the answers your team repeats. Test: run calls against it before it takes a real one. Read what it got wrong, change the instructions, and run them again.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "That teach step matters more than it sounds. A language model without your material will still answer. It will describe a business like yours, and some of what it says will be wrong. So Phony's agent doesn't answer from memory. Mid-call, it searches your indexed material, and answers from what it finds. When your material doesn't cover something, it says it doesn't know. Retrieval happens during the call, not before it, because the passage that matters on turn six is rarely the one you would have loaded up front. And because nothing is trained, an update takes effect on the next call.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Talking is only half the job. As Phony puts it, an agent that can only talk is a recording with better manners. So the runtime exposes a fixed set of 11 actions, granted per agent. It can check calendar availability and book a meeting, capture a contact as fields, offer a callback, send a follow-up, and search your knowledge mid-sentence. Tools run inside the turn, so the agent can tell the caller the appointment is booked. Anything outside the list leaves by webhook.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "The most important action is knowing when to stop. Escalation is a tool the agent calls, on conditions you set: a keyword, a request, business value, or time of day. The person who picks up gets what the agent already learned, so the caller never has to start again. If nobody is free, the agent offers and records a callback instead of a hold queue. Phony's advice is to set the conditions generously at first, because every handover is a call you get to read and learn from. Then tighten. But one condition to set right away, and never loosen: anyone who asks for a person.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then there's trust. Phony's agents say they're an AI on every voice call, before the model is even queried, and claiming to be human is prohibited. Phony won't place a call it can't evidence consent for. Numbers are checked against do-not-call lists before every call, opt-outs apply account-wide, and every call stores its consent basis. There's no voice cloning without written authorization from the owner of that voice. Compliance is still the caller's job, but the platform refuses the calls that create the exposure.",
+      "citationIds": [
+        "c5",
+        "c6",
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Where does this fit? Phony lists 10 industries, from medical and dental practices to law firms, home services, real estate, insurance and logistics. Think callbacks, scheduling, intake and booking confirmations, for people who contacted you first. A dental practice can fill the chair and cut the no-shows. A real estate team can answer the listing enquiry in seconds, not hours. And Phony is blunt about the opposite: if your use case is dialing strangers at volume, it's the wrong tool.",
+      "citationIds": [
+        "c7",
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So if you're evaluating AI voice agents, here's what to ask. Can you choose each layer, and keep your own numbers? Does it answer from your material, or from a guess? Can you test it before a customer calls? Can it actually do things, like book the appointment? Does it hand off with context? And does it say it's an AI, and refuse calls without consent?",
+      "citationIds": [
+        "c0",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "You can talk to Phony's own agent at Phony.ai. And if you're building AI agents into your own software, that's what we do at DEV.co. I'm Eric Lamanna. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "receptionist answering office phone",
+          "business phone call office",
+          "customer service phone call"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Phony.ai: AI phone software",
+        "nodes": [
+          "Layers you choose — 4 — carrier, speech to text, model, voice",
+          "Provider options — 13 — across the four layers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One call, four layers",
+        "nodes": [
+          "Telephony",
+          "Speech to text",
+          "Language model",
+          "Voice"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/providers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman talking on smartphone",
+          "man talking on phone office",
+          "person phone call smiling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Every layer is a choice",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://phony.ai/providers",
+        "queries": [],
+        "text": "",
+        "attribution": "phony.ai/providers",
+        "selector": "section.section",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room network cables",
+          "data center servers",
+          "network switch cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop office",
+          "writing notes laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Three steps, none of them training a model",
+        "nodes": [
+          "1 · Instruct: what it's for, and what it must not do",
+          "2 · Teach: your pages, documents and answers",
+          "3 · Test: run calls, fix the instructions, rerun"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "It searches your material mid-call",
+        "nodes": [
+          "Add sources",
+          "Index",
+          "Caller asks",
+          "Agent searches",
+          "Answers or defers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/platform/knowledge"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents files office desk",
+          "paperwork office reading documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.403,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.403,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Tools run inside the turn",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://phony.ai/platform/actions",
+        "queries": [],
+        "text": "",
+        "attribution": "phony.ai/platform/actions",
+        "selector": "figure.diagram",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Some of the 11 actions",
+        "nodes": [
+          "Check availability",
+          "Book a meeting",
+          "Capture a contact",
+          "Offer a callback",
+          "Send a follow-up",
+          "Search knowledge"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/platform/actions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The caller never starts again",
+        "nodes": [
+          "Condition met",
+          "Agent escalates",
+          "Context travels",
+          "Person takes it",
+          "Or a callback"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/platform/human-handoff"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "call center agent headset",
+          "customer support headset office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "smartphone incoming call",
+          "phone ringing on desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Built into the platform",
+        "nodes": [
+          "Says it's an AI on every voice call",
+          "Consent-gated calls",
+          "Do-not-call check before every call",
+          "Opt-outs apply account-wide",
+          "Every call stores its consent basis",
+          "No cold calls, no purchased lists"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/disclosure, phony.ai/consent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract",
+          "signing document office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "receptionist talking on phone",
+          "front desk phone call",
+          "woman answering office phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "10 industries, for people who contacted you",
+        "nodes": [
+          "Phony.ai",
+          "Medical",
+          "Dental",
+          "Legal",
+          "Home services",
+          "Real estate",
+          "Insurance",
+          "Logistics",
+          "Education"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: phony.ai/industries (8 of 10 shown)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "plumber van technician",
+          "home repair technician"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting laptop discussion",
+          "business people meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.18,
+      "to": 0.92,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Questions to ask any AI voice agent",
+        "nodes": [
+          "Can you choose each layer?",
+          "Can you test it first?",
+          "Does it answer from your material?",
+          "Can it book, not just talk?",
+          "Does it hand off with context?",
+          "Does it disclose AI and check consent?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.92,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office worker using laptop",
+          "man working laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.79,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.79,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Building AI agents into your software?",
+        "attribution": "Talk to Phony's own agent: phony.ai"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "How AI phone agents work",
+      "copy": {
+        "title": "How an AI Voice Agent Works, in 4 Layers",
+        "text": "An AI phone agent is four services: telephony carries the call, speech to text transcribes the caller as they speak, a language model decides what to say and which tools to call, and a voice speaks the reply. Here's how Phony.ai lays it out.",
+        "hashtags": [
+          "#AIVoiceAgents",
+          "#AI",
+          "#VoiceAI"
+        ],
+        "youtubeTitle": "How an AI Voice Agent Works, in 4 Layers",
+        "youtubeDescription": "An AI phone agent is four services: telephony carries the call, speech to text transcribes the caller as they speak, a language model decides what to say and which tools to call, and a voice speaks the reply. Here's how Phony.ai lays it out.\n\nDEV.co: https://dev.co/\nPhony.ai: https://phony.ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An AI phone agent is four services: telephony carries the call, speech to text transcribes the caller as they speak, a language model decides what to say and which tools to call, and a voice speaks the reply. Here's how Phony.ai lays it out.",
+        "tiktokCaption": "An AI phone agent is four services: telephony carries the call, speech to text transcribes the caller as they speak, a language model decides what to say and which tools to call, and a voice speaks the reply. Here's how Phony.ai lays it out.",
+        "facebookCaption": "An AI phone agent is four services: telephony carries the call, speech to text transcribes the caller as they speak, a language model decides what to say and which tools to call, and a voice speaks the reply. Here's how Phony.ai lays it out."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "The AI agent that knows when to stop",
+      "copy": {
+        "title": "When Should an AI Phone Agent Hand Off?",
+        "text": "On Phony.ai, escalation is a tool the agent calls on conditions you set. The person who picks up gets what the agent already learned, so the caller never starts again. Nobody free? It records a callback instead of a hold queue.",
+        "hashtags": [
+          "#AIVoiceAgents",
+          "#CustomerService",
+          "#AI"
+        ],
+        "youtubeTitle": "When Should an AI Phone Agent Hand Off?",
+        "youtubeDescription": "On Phony.ai, escalation is a tool the agent calls on conditions you set. The person who picks up gets what the agent already learned, so the caller never starts again. Nobody free? It records a callback instead of a hold queue.\n\nDEV.co: https://dev.co/\nPhony.ai: https://phony.ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "On Phony.ai, escalation is a tool the agent calls on conditions you set. The person who picks up gets what the agent already learned, so the caller never starts again. Nobody free? It records a callback instead of a hold queue.",
+        "tiktokCaption": "On Phony.ai, escalation is a tool the agent calls on conditions you set. The person who picks up gets what the agent already learned, so the caller never starts again. Nobody free? It records a callback instead of a hold queue.",
+        "facebookCaption": "On Phony.ai, escalation is a tool the agent calls on conditions you set. The person who picks up gets what the agent already learned, so the caller never starts again. Nobody free? It records a callback instead of a hold queue."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "It answers from your material, not memory",
+      "copy": {
+        "title": "Why an AI Phone Agent Shouldn't Answer From Memory",
+        "text": "A language model without your material will still answer, and some of it will be wrong. Phony.ai's agent searches your own material mid-call and says when it doesn't know. Nothing is trained, so updates apply on the next call.",
+        "hashtags": [
+          "#AIVoiceAgents",
+          "#AI",
+          "#RAG"
+        ],
+        "youtubeTitle": "Why an AI Phone Agent Shouldn't Answer From Memory",
+        "youtubeDescription": "A language model without your material will still answer, and some of it will be wrong. Phony.ai's agent searches your own material mid-call and says when it doesn't know. Nothing is trained, so updates apply on the next call.\n\nDEV.co: https://dev.co/\nPhony.ai: https://phony.ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A language model without your material will still answer, and some of it will be wrong. Phony.ai's agent searches your own material mid-call and says when it doesn't know. Nothing is trained, so updates apply on the next call.",
+        "tiktokCaption": "A language model without your material will still answer, and some of it will be wrong. Phony.ai's agent searches your own material mid-call and says when it doesn't know. Nothing is trained, so updates apply on the next call.",
+        "facebookCaption": "A language model without your material will still answer, and some of it will be wrong. Phony.ai's agent searches your own material mid-call and says when it doesn't know. Nothing is trained, so updates apply on the next call."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Building AI agents into your software?",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "How AI voice agents work",
+  "youtube": {
+    "description": "What is Phony.ai, and how do AI voice agents actually work? Eric Lamanna of DEV.co walks through Phony.ai, AI phone software for answering and placing business calls: the four layers behind every call it handles (telephony, speech to text, a language model and a voice), how an agent is instructed, taught and tested, and how it answers from your own material, takes actions, hands off to a person, discloses that it's an AI and checks consent.\n\nDEV.co: https://dev.co/\nPhony.ai: https://phony.ai\n\nChapters\n0:00 Intro\n0:16 What is Phony.ai?\n0:38 How an AI voice agent works\n1:09 Choosing each layer\n1:36 Instruct, teach, test\n1:58 Answers from your material\n2:28 Actions on the call\n2:55 Human handoff\n3:27 Disclosure and consent\n3:55 Where it fits\n4:23 Questions to ask\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "Phony.ai",
+      "AI voice agents",
+      "AI phone agent",
+      "AI phone software",
+      "voice AI",
+      "conversational AI",
+      "speech to text",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What is Phony.ai?"
+      },
+      {
+        "segmentId": "n03",
+        "label": "How an AI voice agent works"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Choosing each layer"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Instruct, teach, test"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Answers from your material"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Actions on the call"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Human handoff"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Disclosure and consent"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Where it fits"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Questions to ask"
+      }
+    ],
+    "title": "Introducing Phony.ai: How AI Voice Agents Actually Work",
+    "hashtags": [
+      "#PhonyAI",
+      "#AIVoiceAgents",
+      "#VoiceAI",
+      "#AIPhoneAgent",
+      "#ConversationalAI",
+      "#DEVco"
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s26",
+      "atSec": 6.5,
+      "crop": "800:860:560:0"
+    },
+    "master": {
+      "kicker": "AI voice agents",
+      "figure": "4 layers",
+      "line": "What answers your phone?",
+      "note": "Telephony · speech to text · model · voice · phony.ai"
+    },
+    "sh1": {
+      "kicker": "AI phone agents",
+      "figure": "4 layers",
+      "line": "behind one AI call",
+      "note": "Phony.ai's four layers · phony.ai/providers"
+    },
+    "sh2": {
+      "kicker": "Human handoff",
+      "figure": "AI → you",
+      "line": "Knowing when to stop",
+      "note": "phony.ai/platform/human-handoff"
+    },
+    "sh3": {
+      "kicker": "AI phone agents",
+      "figure": "0 training",
+      "line": "Answers from your docs",
+      "note": "Indexed and retrieved mid-call · phony.ai"
+    }
+  }
+}
