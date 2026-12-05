@@ -1,0 +1,916 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "\\bALTER\\b",
+        "say": "alter",
+        "display": "ALTER"
+      },
+      {
+        "match": "\\bv2\\b",
+        "say": "V two",
+        "display": "v2"
+      },
+      {
+        "match": "\\bSQL\\b",
+        "say": "S Q L",
+        "display": "SQL"
+      },
+      {
+        "match": "\\bCSV\\b",
+        "say": "C S V",
+        "display": "CSV"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems",
+    "title": "Automated Schema Evolution in Long-Lived Legal AI Systems"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems",
+      "title": "Law.co, Automated Schema Evolution in Long-Lived Legal AI Systems (Eric Lamanna, Sep 4, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "Automated Schema Evolution for Long-Lived Legal AI Systems",
+    "Your Legal AI Is Only as Flexible as Its Database",
+    "Stop the Midnight SQL Fire Drill: Schema Evolution for Law Firms"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Every legal AI system sits on a database. And every time lawmakers invent a new filing class, that database has to stretch. Fail to stretch, and you get the red banner of incompatible data. I'm Nate Nead with Law.co. Here's how automated schema evolution keeps long-lived legal systems from breaking.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the lifespan problem. Decades of document management left many firms with schemas that look like archaeological strata. Some tables still cling to 20-character fields, because someone once worried about disk quotas. So when an AI agent tries to store a bilingual representation clause, or a blockchain hash of evidence, those relics throw foreign key errors.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The quick fix is to bolt on an auxiliary table. Then another. They sprawl like annexes on a mansion, until nobody remembers where the front door is. Statutes make it worse. Every revision brings new definitions, deadlines, and disclosure rules, and each one demands fresh columns or links. Old fields linger because deleting them feels risky, and junior developers are left wondering whether a field called case type fax is still real.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then there's the review loop. Human oversight protects clients. But sending every ALTER statement to a committee is like approving each keystroke with a wax seal. By the time a column rename reaches the agenda, developers have opened bypass tickets just to keep the sprint alive. Half the code assumes the change, and the database still refuses it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Automated evolution flips that workflow. Tools generate safe migrations, rehearse them in a sandbox, and present the diff with confidence metrics. Reviewers focus on intent instead of technical trivia, and decisions shrink to minutes. Law.co's article sets out three guiding principles.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Principle one: declarative first, imperative later. Think of a travel agent who asks for your destination before booking tickets. The team declares the final shape of the schema: its tables, columns, constraints, and types. Planning tools then compute the route from the current state to that target, in incremental steps that respect transactional safety. People debate business meaning, not SQL minutiae.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Principle two: compatibility is a contract with time. Every downstream report, integration, and audit script is a tenant in your schema. So evolution tools tag each change with a compatibility level. Additive changes are approved automatically. Breaking changes get flagged, and the pipeline can veto any migration that violates a grace period, pushing it to a quarterly or annual release window that everyone agreed on. Clients may never see a version number, but they feel the stability in every dashboard, search filter, and analytics export that keeps working.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Principle three: observability beats hopeful guessing. Deploying a migration without telemetry is like litigating with earplugs. Engineers need live insight into lock wait times, disk spikes, and query plan shifts the moment a change lands, with alerts when a migration runs past a service-level threshold. Those numbers feed retrospectives too, like finding an index that only misbehaves at fiscal-year close.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then the techniques. Versioned namespaces let old and new columns live side by side under clear prefixes. Applications switch to the v2 fields behind feature flags, monitors watch who still reads the old names, and when that usage drops to zero, a scheduled migration retires them. Idempotent scripts check whether each index or column already exists before creating it, so a replay after a blue-green failover is harmless.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Sometimes it's the meaning that moves, not the columns. An ontology bridge maps old values, like a single litigation type field, into a refined taxonomy of civil, criminal, or administrative, using deterministic rules. Because the mapping lives in code, auditors can trace every transformation, and dashboards keep their history instead of sprouting gaps.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Governance keeps all of this contained. Treat every schema change like a contract clause: no merge without a second set of eyes, in a pull request wired into continuous integration. Rehearse every night against disposable copy-on-write clusters, with synthetic exhibits, nested redactions, and odd Unicode. And generate the rollback with every build: reverse scripts, data snapshots, and restore commands, kept in tamper-evident archives.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "Looking ahead, research prototypes already study query patterns to suggest new materialized views and flag sparse fields for retirement, with governance gates still in place. And open, version-negotiated schemas could one day replace the CSV gymnastics of sharing data between firms.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Long-lived legal systems only thrive if their data blueprints evolve as gracefully as the laws they serve. Declare the target, treat compatibility as a contract, watch everything, and keep a rollback ready. The full article is on the Law.co blog. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead \u00b7 Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "old archive files shelves",
+          "archive boxes shelves",
+          "filing cabinet documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A legacy column limit meets a new clause type",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/blog \u00b7 Automated Schema Evolution",
+        "selector": "figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How the patchwork grows",
+        "nodes": [
+          "New clause type",
+          "20-char column limit",
+          "Foreign key error",
+          "Auxiliary table bolted on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Each statute revision brings",
+        "nodes": [
+          "New definitions",
+          "New deadlines",
+          "New disclosure rules",
+          "Fresh columns, codes and links"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting conference room",
+          "office meeting discussion table",
+          "team meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "A manual schema change",
+        "nodes": [
+          "1 \u00b7 ALTER proposed",
+          "2 \u00b7 Waits for the committee",
+          "3 \u00b7 Bypass tickets opened",
+          "4 \u00b7 Code and database disagree"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Automated evolution flips the workflow",
+        "nodes": [
+          "Generate a safe migration",
+          "Rehearse in a sandbox",
+          "Present the diff with confidence metrics",
+          "Reviewer checks intent"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer typing code screen",
+          "software developer coding computer",
+          "code on screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.312,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.312,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Declarative first, imperative later",
+        "nodes": [
+          "Declare the target schema",
+          "Planner computes the route",
+          "Incremental, transaction-safe steps"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Compatibility is an enforceable contract",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/blog \u00b7 Automated Schema Evolution",
+        "selector": "figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Compatibility levels",
+        "nodes": [
+          "Additive change \u2014 ships now \u2014 auto-approved",
+          "Breaking change \u2014 flagged \u2014 scheduled release window"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "it engineer monitors server",
+          "system administrator monitoring computers",
+          "programmer looking at monitors"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Watch every migration as it lands",
+        "nodes": [
+          "Lock wait times",
+          "Disk spikes",
+          "Query plan shifts",
+          "Alerts past a service-level threshold"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Versioned namespaces and soft deprecation",
+        "nodes": [
+          "1 \u00b7 Old and v2 columns side by side",
+          "2 \u00b7 Feature flags switch to v2",
+          "3 \u00b7 Monitors track old-name reads",
+          "4 \u00b7 Usage hits zero, old columns retire"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where migrations actually fail (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative positioning, not measured data \u00b7 law.co/blog",
+        "selector": "figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "An ontology bridge",
+        "nodes": [
+          "litigation_type",
+          "Civil",
+          "Criminal",
+          "Administrative"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing documents laptop",
+          "woman reviewing documents office laptop",
+          "accountant checking documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Schema pull request",
+        "nodes": [
+          "Change proposed",
+          "Linters annotate",
+          "Second reviewer",
+          "Merged via CI"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0.35,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server rack lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A rollback built with every migration",
+        "nodes": [
+          "Reverse scripts",
+          "Data snapshots",
+          "Targeted restore commands",
+          "Tamper-evident archive"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business partners handshake office",
+          "colleagues sharing documents office",
+          "lawyers meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where this is heading",
+        "nodes": [
+          "Self-tuning schemas \u2014 suggested from usage \u2014 governance gates still apply",
+          "Cross-firm exchange \u2014 open, version-negotiated schemas \u2014 instead of CSV gymnastics"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Automated Schema Evolution"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.736,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n13",
+      "from": 0.736,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Secure AI, built for law firms",
+        "attribution": "Full article: law.co/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04",
+        "n05"
+      ],
+      "hook": "Schema changes stuck in committee?",
+      "copy": {
+        "youtubeTitle": "Schema Changes Stuck in Committee? How Automated Migrations Flip the Review Loop",
+        "youtubeDescription": "Sending every ALTER statement to a committee is like approving each keystroke with a wax seal. Automated schema evolution generates safe migrations, rehearses them in a sandbox and shows the diff, so reviewers focus on intent.\n\nFull article: https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Sending every ALTER statement to a committee is like approving each keystroke with a wax seal. Automated schema evolution generates safe migrations, rehearses them in a sandbox and shows the diff, so reviewers focus on intent. General information, not legal advice.",
+        "tiktokCaption": "Sending every ALTER statement to a committee is like approving each keystroke with a wax seal. Automated schema evolution generates safe migrations, rehearses them in a sandbox and shows the diff, so reviewers focus on intent. General information, not legal advice.",
+        "facebookCaption": "Sending every ALTER statement to a committee is like approving each keystroke with a wax seal. Automated schema evolution generates safe migrations, rehearses them in a sandbox and shows the diff, so reviewers focus on intent. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#DataEngineering"
+        ],
+        "title": "Schema Changes Stuck in Committee? How Automated Migrations Flip the Review Loop",
+        "text": "Sending every ALTER statement to a committee is like approving each keystroke with a wax seal. Automated schema evolution generates safe migrations, rehearses them in a sandbox and shows the diff, so reviewers focus on intent.\n\nFull article: https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Breaking changes get scheduled. Additive ones ship.",
+      "copy": {
+        "youtubeTitle": "Compatibility Is a Contract: How Legal AI Schemas Change Without Breaking Reports",
+        "youtubeDescription": "Every report, integration and audit script depends on your schema. Evolution tools tag each change with a compatibility level: additive changes are approved automatically, breaking ones wait for an agreed release window.\n\nFull article: https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Every report, integration and audit script depends on your schema. Evolution tools tag each change with a compatibility level: additive changes are approved automatically, breaking ones wait for an agreed release window. General information, not legal advice.",
+        "tiktokCaption": "Every report, integration and audit script depends on your schema. Evolution tools tag each change with a compatibility level: additive changes are approved automatically, breaking ones wait for an agreed release window. General information, not legal advice.",
+        "facebookCaption": "Every report, integration and audit script depends on your schema. Evolution tools tag each change with a compatibility level: additive changes are approved automatically, breaking ones wait for an agreed release window. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#DatabaseDesign"
+        ],
+        "title": "Compatibility Is a Contract: How Legal AI Schemas Change Without Breaking Reports",
+        "text": "Every report, integration and audit script depends on your schema. Evolution tools tag each change with a compatibility level: additive changes are approved automatically, breaking ones wait for an agreed release window.\n\nFull article: https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Secure AI, built for law firms",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "nate",
+    "setting": "office",
+    "lookId": "a682aa18ba024f2ea86c9be662d3caea"
+  },
+  "youtube": {
+    "title": "Automated Schema Evolution for Long-Lived Legal AI Systems",
+    "description": "Every legal AI system sits on a database, and that database has to stretch each time the law changes. Based on Law.co's article, this video covers why legacy legal schemas break, the three principles behind automated schema evolution (declarative targets, compatibility as a contract, observability), and the techniques and governance that keep migrations safe: versioned namespaces, idempotent scripts, ontology bridges, nightly rehearsals and built-in rollbacks.\n\nLaw.co: https://law.co/\nFull article: https://law.co/blog/automated-schema-evolution-long-lived-legal-ai-systems\n\nChapters\n0:00 Intro\n0:19 The lifespan problem\n0:40 Patchwork tables and statutes\n1:07 The review-loop bottleneck\n1:27 Automated proposals\n1:45 Declarative first\n2:10 Compatibility as a contract\n2:44 Observability\n3:09 Versioned namespaces and idempotency\n3:36 Ontology bridges\n3:59 Governance and rollbacks\n4:26 What's next\n4:44 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "Law.co",
+      "legal AI",
+      "schema evolution",
+      "database migrations",
+      "legal tech",
+      "law firm technology",
+      "data governance"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The lifespan problem"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Patchwork tables and statutes"
+      },
+      {
+        "segmentId": "n04",
+        "label": "The review-loop bottleneck"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Automated proposals"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Declarative first"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Compatibility as a contract"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Observability"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Versioned namespaces and idempotency"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Ontology bridges"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Governance and rollbacks"
+      },
+      {
+        "segmentId": "n12",
+        "label": "What's next"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2.6
+    },
+    "master": {
+      "kicker": "Legal AI databases",
+      "figure": "ALTER",
+      "line": "at midnight?",
+      "note": "Automated schema evolution \u00b7 law.co/blog"
+    },
+    "sh1": {
+      "kicker": "Schema change review",
+      "figure": "Minutes",
+      "line": "not a wax seal",
+      "note": "Automated migrations \u00b7 law.co/blog"
+    },
+    "sh2": {
+      "kicker": "Schema changes",
+      "figure": "Additive",
+      "line": "ships. Breaking waits.",
+      "note": "Compatibility levels \u00b7 law.co/blog"
+    }
+  }
+}
