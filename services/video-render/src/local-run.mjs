@@ -58,7 +58,7 @@ const LOOKS = [
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall", faceCrop: "560:620:632:150" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant", faceCrop: "760:840:580:0" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)" },

@@ -1,0 +1,976 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing/ai",
+        "say": "Digital dot Marketing slash A I",
+        "display": "Digital.Marketing/ai"
+      },
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "search\\.co",
+        "say": "search dot co",
+        "display": "search.co"
+      },
+      {
+        "match": "\\bSEM\\b",
+        "say": "S E M",
+        "display": "SEM"
+      },
+      {
+        "match": "\\bAI OS\\b",
+        "say": "A I O S",
+        "display": "AI OS"
+      },
+      {
+        "match": "\\bCMS\\b",
+        "say": "C M S",
+        "display": "CMS"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/ai",
+    "title": "AI Digital Marketing Agents: Head of SEO & Head of SEM | Digital.Marketing",
+    "hash": "digitalmarketing-ai-2026-12-07"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/ai",
+      "title": "Digital.Marketing /ai: always-on AI marketing agents (Head of SEO, Head of SEM, AI OS), the continuous loop, automations, controls, measurement (read Dec 7, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://seo.co/ai/",
+      "title": "SEO.co /ai: AI SEO agents, weekly AI citation tracking across ChatGPT, Perplexity, Gemini, Claude and AI Overviews (read Dec 7, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "AI Marketing Agents That Never Stop Optimizing",
+    "Always-On AI Agents for SEO and Google Ads, Explained",
+    "Stop Prompting, Start Delegating: Always-On AI Marketing Agents"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most AI marketing tools wait for you to type a prompt. Close the tab, and they stop. I'm Nate Nead with Digital.Marketing, and today I want to show you something different: AI marketing agents that never stop optimizing. They keep working every day, even after you log off.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the shift. A chat tool answers a prompt, then forgets everything when the tab closes. It can't touch your site, your ads or your data, so you do all the work it suggests. Basic agents can break a goal into steps and use tools, but they only act when you ask, and they stop when you stop asking. An always-on agent team runs on a schedule, around the clock. It's connected to Search Console, Google Ads and your CMS, and it remembers every page, change and result.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Every agent runs the same eight-step loop: discover, analyze, recommend, approve, execute, verify, measure, and repeat. On a schedule, weekly for SEO and daily for Google Ads, the agent reads your priority pages, the pages that outrank them, Search Console, rank history, AI answer citations and your ad account. Only pages that changed move on. Deterministic checks run first, and AI is used only where judgment is needed, so scans stay fast.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The first agent is Head of SEO. It looks after one website and reads the whole first page, every week. It compares your priority pages with the pages that outrank them, and finds the gaps: missing subtopics, unanswered questions, thin sections, and schema they have and you don't. Then it turns those gaps into a prioritized queue of specific fixes. And when a page above you is rewritten, you hear about it, with the diff. You pick; it writes.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "What comes back is finished work, not a report about work. New titles and meta descriptions. Missing sections, written out. FAQ blocks, structured data and internal links. Content refreshes for pages that are losing clicks. And outreach emails, sent from your own mailbox. You see a before-and-after preview, you publish through your CMS, and the agent checks the live page.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "It also watches AI search, because discovery is moving from result pages to generated answers. Every week, the agent runs your buyers' prompts across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. It records who is mentioned and who is cited as a source, and it ties every lost citation to the pages the engines quote instead.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The second agent is Head of SEM, a paid search manager that checks your Google Ads account every day: campaigns, keywords, search terms, ads and budgets. Search terms that cost money but never convert become negative keywords. Searches that converted but aren't keywords yet are added. Budget moves toward campaigns that are winning, inside your spend cap. And weak ads are replaced with new ones, written from your approved claims and created paused.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then there are automations. Set them once, and they keep running after you close the tab. A content decay check runs every Monday and flags any page that loses 20% or more of its clicks over 28 days. There's a daily competitor feed, a weekly check on AI visibility, a daily wasted-spend alert, and a Friday digest for the whole team, by email or Slack.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now, always on doesn't mean out of control. Every new agent starts in Recommend mode. It can look, think and price the work, but publishing, emailing, buying placements and changing ads are all switched off. Only owners and admins can raise its autonomy, and an agent can never change its own settings. Approval holds a hard spending cap, every action is logged with who did it, and changes can be rolled back.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "It also measures honestly. When a change goes live, the agent opens windows at 7, 14, 28 and 90 days, and compares clicks and average position with the same span before. Every result sits next to the change and its date, as an observed change, not proof of cause. Nobody honest can guarantee rankings. What you get is more of the right work, done faster, with evidence for every decision.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "There are three ways to run it. Self-serve on search.co: connect Search Console and Google Ads, and approve what you want done. AI OS: our team installs the agents, connects your CMS, CRM and ad accounts, sets guardrails, and trains your team to run them. Or managed: our strategists run the agents for you, and bring you the decisions that matter.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "That's the real difference from a retainer: agents working every day, not every month, in a system your business owns. See how it works at Digital.Marketing/ai, or try the agents yourself on search.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing chatbot laptop",
+          "typing on laptop night",
+          "woman typing laptop close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.19,
+      "to": 0.59,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From chat to an agent team",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)",
+        "selector": "section",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.59,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "An always-on agent team",
+        "nodes": [
+          "Runs on a schedule, around the clock",
+          "Connected to Search Console, Google Ads and your CMS",
+          "Remembers every page, change and result",
+          "Shared with your team, with an audit trail"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The loop · steps 1–4",
+        "nodes": [
+          "Discover",
+          "Analyze",
+          "Recommend",
+          "Approve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05b",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.325,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The loop · steps 5–8",
+        "nodes": [
+          "Execute",
+          "Verify",
+          "Measure",
+          "Repeat"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.325,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "On a schedule",
+        "nodes": [
+          "Head of SEO — Weekly — priority pages, the pages that outrank them, Search Console, AI citations",
+          "Head of SEM — Daily — your Google Ads account"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programming code on monitor",
+          "code on computer screen",
+          "developer monitors code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "analyst looking at website analytics laptop",
+          "marketing analytics dashboard laptop",
+          "man reviewing data charts computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Head of SEO · every week",
+        "nodes": [
+          "Compares your pages with the pages that outrank them",
+          "Missing subtopics and unanswered questions",
+          "Thin sections, and schema they have and you don't",
+          "A prioritized queue of specific fixes",
+          "Competitor rewrites, with the diff"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman typing laptop close up",
+          "person writing on laptop desk",
+          "hands typing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Finished work, not a report about work",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)",
+        "selector": "section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Drafts, not surprises",
+        "nodes": [
+          "Before-and-after preview",
+          "Publish to your CMS",
+          "Agent checks the live page"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.405,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.405,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "AI search visibility · every week",
+        "nodes": [
+          "ChatGPT",
+          "Perplexity",
+          "Gemini",
+          "Claude",
+          "Google AI Overviews",
+          "Mentioned vs cited as a source"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online advertising laptop analytics",
+          "man looking at graphs on computer",
+          "business person laptop spreadsheet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Head of SEM · every day",
+        "nodes": [
+          "Wasted spend → negative keywords",
+          "Missed demand → new exact-match keywords",
+          "Budget-limited winners → more budget, inside your cap",
+          "Weak ads → new ads, created paused"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Set it once. It keeps running.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)",
+        "selector": "section",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Scheduled automations",
+        "nodes": [
+          "Content decay → every Monday",
+          "Competitor feed → daily",
+          "AI visibility changes → every Wednesday",
+          "Wasted-spend alert → daily",
+          "Weekly digest → every Friday"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "You stay in control",
+        "nodes": [
+          "Starts in Recommend mode",
+          "Owners decide autonomy",
+          "Hard spending caps",
+          "Every action logged",
+          "Rollback everywhere",
+          "Can't change its own settings"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man using tablet office",
+          "business owner reviewing tablet",
+          "woman approving on tablet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Measured, honestly",
+        "nodes": [
+          "Change goes live",
+          "7 days",
+          "14 days",
+          "28 days",
+          "90 days"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Never claimed — Proof of cause — rankings move for many reasons",
+          "Shown as — Observed change — next to the change and its date"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing results meeting laptop",
+          "business team looking at laptop",
+          "coworkers discussing data screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Three ways to run it",
+        "nodes": [
+          "Self-serve — search.co — connect Search Console and Google Ads, approve what you want",
+          "AI OS — Installed — we connect your stack, set guardrails, train your team",
+          "Managed — Done for you — our strategists run the agents"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting handshake office",
+          "consultant meeting client office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.79,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.79,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Agents that never stop optimizing",
+        "attribution": "See how it works: digital.marketing/ai"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Your AI tool stops when you do",
+      "copy": {
+        "youtubeTitle": "Chat Tool vs. Always-On AI Agent Team",
+        "youtubeDescription": "A chat tool answers a prompt and forgets when the tab closes. Basic agents stop when you stop asking. An always-on agent team runs on a schedule, around the clock, connected to Search Console, Google Ads and your CMS.\n\nRead the page: https://digital.marketing/ai\nAI SEO agents on SEO.co: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAgentic SEO: https://seo.co/agentic-seo/\nAI PPC management: https://ppc.co/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A chat tool answers a prompt and forgets when the tab closes. Basic agents stop when you stop asking. An always-on agent team runs on a schedule, around the clock, connected to Search Console, Google Ads and your CMS.",
+        "tiktokCaption": "A chat tool answers a prompt and forgets when the tab closes. Basic agents stop when you stop asking. An always-on agent team runs on a schedule, around the clock, connected to Search Console, Google Ads and your CMS.",
+        "facebookCaption": "A chat tool answers a prompt and forgets when the tab closes. Basic agents stop when you stop asking. An always-on agent team runs on a schedule, around the clock, connected to Search Console, Google Ads and your CMS.",
+        "title": "Chat Tool vs. Always-On AI Agent Team",
+        "text": "A chat tool answers a prompt and forgets when the tab closes. Basic agents stop when you stop asking. An always-on agent team runs on a schedule, around the clock, connected to Search Console, Google Ads and your CMS.",
+        "hashtags": [
+          "#AIAgents",
+          "#DigitalMarketing",
+          "#MarketingAutomation"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "The 8-step loop that keeps running",
+      "copy": {
+        "youtubeTitle": "The 8-Step Loop Behind Always-On AI Marketing Agents",
+        "youtubeDescription": "Discover, analyze, recommend, approve, execute, verify, measure, repeat. Head of SEO runs the loop weekly and Head of SEM daily, and only pages that changed move on.\n\nRead the page: https://digital.marketing/ai\nAI SEO agents on SEO.co: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAgentic SEO: https://seo.co/agentic-seo/\nAI PPC management: https://ppc.co/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Discover, analyze, recommend, approve, execute, verify, measure, repeat. Head of SEO runs the loop weekly and Head of SEM daily, and only pages that changed move on.",
+        "tiktokCaption": "Discover, analyze, recommend, approve, execute, verify, measure, repeat. Head of SEO runs the loop weekly and Head of SEM daily, and only pages that changed move on.",
+        "facebookCaption": "Discover, analyze, recommend, approve, execute, verify, measure, repeat. Head of SEO runs the loop weekly and Head of SEM daily, and only pages that changed move on.",
+        "title": "The 8-Step Loop Behind Always-On AI Marketing Agents",
+        "text": "Discover, analyze, recommend, approve, execute, verify, measure, repeat. Head of SEO runs the loop weekly and Head of SEM daily, and only pages that changed move on.",
+        "hashtags": [
+          "#AIAgents",
+          "#SEO",
+          "#GoogleAds"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Agents that never stop optimizing",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "73b40d0eb5654fc3baf1e62580d0eae1"
+  },
+  "youtube": {
+    "title": "AI Marketing Agents That Never Stop Optimizing",
+    "description": "Most AI marketing tools stop when you close the tab. Nate Nead walks through Digital.Marketing's always-on AI marketing agents: Head of SEO and Head of SEM run a continuous eight-step loop (discover, analyze, recommend, approve, execute, verify, measure, repeat), weekly for SEO and daily for Google Ads. You'll see what they write, how they track AI search citations, the automations that keep running, the controls that keep you in charge, and how results are measured.\n\nRead the page: https://digital.marketing/ai\nAI SEO agents on SEO.co: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAgentic SEO: https://seo.co/agentic-seo/\nAI PPC management: https://ppc.co/ai\n\nChapters\n0:00 Intro\n0:16 From chat to an always-on agent team\n0:45 The eight-step loop\n1:17 Head of SEO\n1:45 What the agents write\n2:09 AI search visibility\n2:32 Head of SEM\n3:00 Automations that keep running\n3:23 You stay in control\n3:48 Measured, honestly\n4:14 Three ways to run it\n4:37 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIMarketingAgents",
+      "#AIAgents",
+      "#AISEO",
+      "#GoogleAds",
+      "#AgenticSEO",
+      "#MarketingAutomation",
+      "#DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "From chat to an always-on agent team"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The eight-step loop"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Head of SEO"
+      },
+      {
+        "segmentId": "n05",
+        "label": "What the agents write"
+      },
+      {
+        "segmentId": "n06",
+        "label": "AI search visibility"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Head of SEM"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Automations that keep running"
+      },
+      {
+        "segmentId": "n09",
+        "label": "You stay in control"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Measured, honestly"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Three ways to run it"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 14.2,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "Your new marketing team?",
+      "figure": "2",
+      "line": "agents that never stop",
+      "note": "Head of SEO · Head of SEM · digital.marketing/ai"
+    },
+    "sh1": {
+      "kicker": "Which keeps working?",
+      "figure": "3",
+      "line": "kinds of AI tools",
+      "note": "Chat · Agents · An always-on agent team · digital.marketing/ai"
+    },
+    "sh2": {
+      "kicker": "The always-on loop",
+      "figure": "8",
+      "line": "steps, every cycle",
+      "note": "Weekly for SEO · daily for Google Ads · digital.marketing/ai"
+    }
+  },
+  "thumbnailText": "agents that never stop"
+}
