@@ -1,0 +1,1251 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "LLM\\.co",
+        "say": "L L M dot co",
+        "display": "LLM.co"
+      },
+      {
+        "match": "\\bLLMs\\b",
+        "say": "L L Ms",
+        "display": "LLMs"
+      },
+      {
+        "match": "\\bQLoRA\\b",
+        "say": "Q-Lora",
+        "display": "QLoRA"
+      },
+      {
+        "match": "\\bLoRA\\b",
+        "say": "Lora",
+        "display": "LoRA"
+      },
+      {
+        "match": "\\bH100\\b",
+        "say": "H one hundred",
+        "display": "H100"
+      },
+      {
+        "match": "\\b8x7B\\b",
+        "say": "eight by seven B",
+        "display": "8x7B"
+      },
+      {
+        "match": "\\bRAG\\b",
+        "say": "rag",
+        "display": "RAG"
+      },
+      {
+        "match": "\\bDPO\\b",
+        "say": "D P O",
+        "display": "DPO"
+      },
+      {
+        "match": "\\bCFO\\b",
+        "say": "C F O",
+        "display": "CFO"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "\\bCAD\\b",
+        "say": "cad",
+        "display": "CAD"
+      },
+      {
+        "match": "\\bQwen\\b",
+        "say": "Kwen",
+        "display": "Qwen"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/training-open-weights-ai-model",
+    "title": "Training Your Own Open Weights AI Model in 2027 | DEV.co",
+    "hash": "devco-training-open-weights-ai-model-2026-12-07"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/training-open-weights-ai-model",
+      "title": "DEV.co: What It Actually Takes to Train Your Own Open Weights Model (Eric Lamanna, Nov 30, 2026; read Dec 7, 2026): recipes, QLoRA memory, Chinchilla and Llama 3 token budgets, base models, post-training, data quality, H100 hours, engineering time, when the economics work"
+    },
+    {
+      "id": "c2",
+      "url": "https://llm.co",
+      "title": "LLM.co: private LLMs and custom AI on infrastructure you control (read Dec 7, 2026)"
+    }
+  ],
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "cta": {
+    "text": "Train it, or retrieve it?",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Training an AI model on your own data can take millions of GPU hours, or a small fraction of that. The gap between those two numbers is where the real decisions live. I'm Eric Lamanna with DEV.co. Here's what it actually takes: the opportunities, the struggles and the costs.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start at the top of the range. A true base model needs about 15 trillion tokens and millions of H100 hours. Meta trained Llama 3 on over 15 trillion tokens, seven times more data than Llama 2, using 7.7 million H100 GPU hours on custom clusters of 24,000 GPUs. Most companies don't need that. Adapting a model that has already been released costs far less.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "There are four honest ways to adapt an open weights model, and their costs differ by an order of magnitude. RAG, or retrieval-augmented generation, attaches your documents to a frozen model when it answers. LoRA and QLoRA train a few million adapter weights to teach tone, format or a small skill. Continued pretraining runs the full model on tens of billions of new tokens. Full fine-tuning updates every weight on a curated instruction set.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "If you remember one number from this video, make it this one. The QLoRA paper, in 2023, showed that fine-tuning a 65-billion-parameter model dropped from over 780 gigabytes of GPU memory to under 48 gigabytes, without losing quality against a 16-bit baseline. That changed the entry price, and it is the reason most buyers never leave LoRA territory. The open weights base stays frozen. You train a small set of adapter weights on top of it, enough to teach a tone, a format or a small skill.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So when is real training worth it? Continued pretraining earns its cost only when your data holds vocabulary, structure or reasoning the base model has never seen enough of. Think clinical notes, legal filings in a non-English jurisdiction, a proprietary CAD format, or decades of maintenance logs. Everything else is cheaper as retrieval.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, the token math. DeepMind's scaling work in 2022 put it at roughly 20 training tokens per parameter. Llama 3 went far past that, so continued pretraining nudges a well-fed model instead of feeding a starving one. A defensible rule is 1 to 5 billion high-quality domain tokens, mixed with 5 to 15% general text to prevent catastrophic forgetting. Below 500 million domain tokens, LoRA usually wins. Past 50 billion, you're rebuilding the base model.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Picking the base is a licensing and architecture decision before it's a quality decision. Llama 3 gives the most predictable fine-tuning behavior and the largest ecosystem of recipes. Qwen 2.5 is the strongest multilingual option. Mixtral 8x7B has 46.7 billion parameters, but activates only 12.9 billion per token. That changes your serving stack, so decide it early.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "A full post-training pipeline has three stages, and most teams skip one or two. Continued pretraining shifts the base. Supervised fine-tuning on 10,000 to 200,000 instruction pairs teaches format and task behavior. Then preference optimization aligns the model with what your reviewers actually prefer. DPO, Direct Preference Optimization, removed the separate reward model, and it trains in hours on commodity clusters instead of days.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The failure mode across all three stages is the same: thin, noisy data. A preference set of 200,000 rows with 30% label disagreement will produce a worse model than 20,000 rows that two reviewers agreed on. So spend the budget on labeling before you spend it on GPUs. And for a narrow classification problem, the economics almost always favor a small specialized model over a fine-tuned 70-billion-parameter one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Now the costs, in GPU hours. Continued pretraining of a 7 to 8 billion parameter model on 10 billion domain tokens lands around 15,000 to 25,000 H100 hours. Add 2,000 to 5,000 hours for fine-tuning and DPO. Then evaluation, where projects quietly overrun, typically adds another 10 to 20% on top of compute.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "But compute is the smaller line item. Senior engineering time to curate the data, write the recipe, set up checkpointing and run the evals usually dominates the first six months. A realistic estimate is 2 to 3 senior engineers for 4 to 6 months per model generation, before you serve a single token in production.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "So when does it pencil out? Regulated domains, where sending data to a hosted API is off the table. Vocabulary the base model demonstrably misses, measured on your own eval set. Inference volume high enough that an owned model beats per-token pricing. And multi-tenant products, with one fine-tuned base and a LoRA adapter per customer. Outside those cases, retrieval against a hosted frontier model is usually the honest answer.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Where to start? If your data can't leave your network, begin with a QLoRA fine-tune on Llama 3 or Qwen 2.5, and measure it against a realistic eval set. If you need budget approved, run a two-week spike with one engineer and a rented H100 node, and bring your CFO real numbers. LLM.co builds private LLMs on infrastructure you control. And for help with the build, talk to DEV.co.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room aisle lights",
+          "data center hallway"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Over 15 trillion training tokens behind Llama 3 · 7× Llama 2’s data",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "training tokens behind Llama 3 · 7× the data of Llama 2",
+            "value": 15,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "T",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Llama 3 pretraining: 7.7 million H100 hours",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/training-open-weights-ai-model",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model · Meta Llama 3 Model Card, 2024",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code on laptop",
+          "software developer coding at night",
+          "developer typing code monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.27,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Four ways to adapt an open weights model",
+        "nodes": [
+          "RAG — Retrieval — your documents, attached to a frozen model",
+          "LoRA / QLoRA — Adapters — a few million weights: tone, format, a small skill",
+          "Continued pretraining — Full model — tens of billions of new tokens",
+          "Full fine-tuning — Every weight — a curated instruction set"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center servers",
+          "server room",
+          "rows of servers data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer circuit board close up",
+          "motherboard macro",
+          "computer hardware chip close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 0.56,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Fine-tuning a 65-billion-parameter model",
+        "nodes": [
+          "Before QLoRA — over 780 GB — of GPU memory",
+          "With QLoRA — under 48 GB — no quality loss vs a 16-bit baseline"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model · QLoRA paper, 2023"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.56,
+      "to": 0.8,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineer working on computer office",
+          "man working at computer desk",
+          "software engineer at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "LoRA in one line",
+        "nodes": [
+          "Frozen open weights base",
+          "+ small adapter weights",
+          "Tone, format or a small skill"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.495,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.495,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When continued pretraining earns its cost",
+        "nodes": [
+          "Clinical notes",
+          "Legal filings in a non-English jurisdiction",
+          "A proprietary CAD format",
+          "Decades of maintenance logs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "a computer code running on screen",
+          "running codes on a computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.24,
+      "to": 0.46,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "training tokens per parameter · DeepMind scaling work, 2022",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "training tokens per parameter · DeepMind scaling work, 2022",
+            "value": 20,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.46,
+      "to": 0.84,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Continued pretraining: the token rule",
+        "nodes": [
+          "1–5B high-quality domain tokens",
+          "Mixed with 5–15% general text",
+          "Under 500M domain tokens → LoRA usually wins",
+          "Past 50B → you're rebuilding the base model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "blue colored cables",
+          "database storage of a server"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.47,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Picking the base model",
+        "nodes": [
+          "Llama 3 — Predictable — fine-tuning behavior, the largest recipe ecosystem",
+          "Qwen 2.5 — Multilingual — the strongest multilingual option",
+          "Mixtral 8x7B — Sparse — 46.7B parameters, 12.9B active per token"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.47,
+      "to": 0.74,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer looking at multiple monitors",
+          "programmer multiple screens",
+          "team of developers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "a close up video of cable wires connected on a motherboard",
+          "close up of a cpu"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A full post-training pipeline",
+        "nodes": [
+          "Continued pretraining",
+          "Supervised fine-tuning · 10,000–200,000 pairs",
+          "Preference optimization (DPO)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing work on laptop",
+          "colleagues discussing at computer",
+          "people reviewing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Direct Preference Optimization",
+        "nodes": [
+          "No separate reward model",
+          "Trains in hours, not days",
+          "On commodity clusters"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model · DPO paper (Stanford), 2023"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "people labeling data computer",
+          "woman reviewing documents at desk",
+          "office worker data entry"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.28,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Thin, noisy data is the failure mode",
+        "nodes": [
+          "200,000 rows — 30% label disagreement — a worse model",
+          "20,000 rows — two reviewers agreed — beats it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the budget goes first",
+        "nodes": [
+          "Labeling before GPUs",
+          "Narrow classification → a small specialized model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "close up of a cpu",
+          "a computer component in operation"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.22,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The compute bill, in H100 hours",
+        "nodes": [
+          "Continued pretraining — 15,000–25,000 hrs — 7–8B model, 10B domain tokens",
+          "Fine-tuning + DPO — 2,000–5,000 hrs — on top",
+          "Evaluation — +10–20% — on top of compute"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "running codes on a computer",
+          "close up of text on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.43,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineers discussing at whiteboard",
+          "software team meeting whiteboard",
+          "developers planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.43,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The bigger cost: people",
+        "nodes": [
+          "2–3 senior engineers",
+          "4–6 months per model generation",
+          "Data curation, recipe, checkpointing, evals",
+          "Before a single token in production"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "doctor using computer hospital",
+          "lawyer reading documents office",
+          "bank office computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.22,
+      "to": 0.63,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When training your own model pencils out",
+        "nodes": [
+          "Regulated data that can't go to a hosted API",
+          "Vocabulary the base model misses, on your own eval set",
+          "Inference volume where owned beats per-token pricing",
+          "Multi-tenant: one base + a LoRA adapter per customer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0.63,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman typing on laptop",
+          "person using laptop at desk",
+          "man typing on laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.395,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Measure against a realistic eval set",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/training-open-weights-ai-model",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/training-open-weights-ai-model · Meta Llama 3 Model Card, 2024",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n13",
+      "from": 0.395,
+      "to": 0.61,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineer working in data center laptop",
+          "technician with laptop server rack",
+          "it technician server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n13",
+      "from": 0.61,
+      "to": 0.93,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n13",
+      "from": 0.93,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Train it, or retrieve it?",
+        "attribution": "Talk to an engineer: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Fine-tuning memory: 780 GB → under 48 GB",
+      "copy": {
+        "youtubeTitle": "QLoRA: Fine-Tuning a 65B Model in Under 48 GB",
+        "youtubeDescription": "The QLoRA paper (2023) showed that fine-tuning a 65-billion-parameter model dropped from over 780 GB of GPU memory to under 48 GB, without losing quality against a 16-bit baseline. That's why most buyers never leave LoRA territory.\n\nWatch the full video on our channel.\n\nRead the article: https://dev.co/training-open-weights-ai-model\nDEV.co: https://dev.co/\nLLM.co, private LLMs on infrastructure you control: https://llm.co\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The QLoRA paper (2023) showed that fine-tuning a 65-billion-parameter model dropped from over 780 GB of GPU memory to under 48 GB, without losing quality against a 16-bit baseline. That's why most buyers never leave LoRA territory.",
+        "tiktokCaption": "The QLoRA paper (2023) showed that fine-tuning a 65-billion-parameter model dropped from over 780 GB of GPU memory to under 48 GB, without losing quality against a 16-bit baseline. That's why most buyers never leave LoRA territory.",
+        "facebookCaption": "The QLoRA paper (2023) showed that fine-tuning a 65-billion-parameter model dropped from over 780 GB of GPU memory to under 48 GB, without losing quality against a 16-bit baseline. That's why most buyers never leave LoRA territory.",
+        "title": "QLoRA: Fine-Tuning a 65B Model in Under 48 GB",
+        "text": "The QLoRA paper (2023) showed that fine-tuning a 65-billion-parameter model dropped from over 780 GB of GPU memory to under 48 GB, without losing quality against a 16-bit baseline. That's why most buyers never leave LoRA territory.",
+        "hashtags": [
+          "#QLoRA",
+          "#FineTuning",
+          "#OpenWeights"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10",
+        "n11"
+      ],
+      "hook": "The GPUs are the smaller cost",
+      "copy": {
+        "youtubeTitle": "The Real Cost of Training Your Own AI Model",
+        "youtubeDescription": "Continued pretraining of a 7–8B model on 10B domain tokens: about 15,000–25,000 H100 hours, plus 2,000–5,000 for fine-tuning and DPO, plus 10–20% for evaluation. The bigger line item is people: 2–3 senior engineers for 4–6 months per model generation.\n\nWatch the full video on our channel.\n\nRead the article: https://dev.co/training-open-weights-ai-model\nDEV.co: https://dev.co/\nLLM.co, private LLMs on infrastructure you control: https://llm.co\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Continued pretraining of a 7–8B model on 10B domain tokens: about 15,000–25,000 H100 hours, plus 2,000–5,000 for fine-tuning and DPO, plus 10–20% for evaluation. The bigger line item is people: 2–3 senior engineers for 4–6 months per model generation.",
+        "tiktokCaption": "Continued pretraining of a 7–8B model on 10B domain tokens: about 15,000–25,000 H100 hours, plus 2,000–5,000 for fine-tuning and DPO, plus 10–20% for evaluation. The bigger line item is people: 2–3 senior engineers for 4–6 months per model generation.",
+        "facebookCaption": "Continued pretraining of a 7–8B model on 10B domain tokens: about 15,000–25,000 H100 hours, plus 2,000–5,000 for fine-tuning and DPO, plus 10–20% for evaluation. The bigger line item is people: 2–3 senior engineers for 4–6 months per model generation.",
+        "title": "The Real Cost of Training Your Own AI Model",
+        "text": "Continued pretraining of a 7–8B model on 10B domain tokens: about 15,000–25,000 H100 hours, plus 2,000–5,000 for fine-tuning and DPO, plus 10–20% for evaluation. The bigger line item is people: 2–3 senior engineers for 4–6 months per model generation.",
+        "hashtags": [
+          "#AI",
+          "#MachineLearning",
+          "#LLM"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "What It Actually Takes to Train Your Own AI Model",
+    "Training Your Own Open Weights AI Model: Costs and Trade-Offs",
+    "Train It or Retrieve It? Open Weights Models on Your Own Data"
+  ],
+  "youtube": {
+    "title": "What It Actually Takes to Train Your Own AI Model",
+    "description": "What does it actually take to train an AI model on your own data? Eric Lamanna of DEV.co walks through the opportunities, the struggles and the costs of training an open weights model: the four ways to adapt one (RAG, LoRA and QLoRA, continued pretraining, full fine-tuning), the token math, picking a base model, the post-training pipeline and why noisy data sinks it. Then the costs, in H100 hours and engineering time, and the narrow set of cases where owning the model pays off.\n\nRead the article: https://dev.co/training-open-weights-ai-model\nDEV.co: https://dev.co/\nLLM.co, private LLMs on infrastructure you control: https://llm.co\n\nChapters\n0:00 Intro\n0:16 Training from scratch vs. adapting\n0:41 Four ways to adapt a model\n1:07 QLoRA changed the entry price\n1:38 When continued pretraining pays off\n1:58 The token math\n2:28 Picking a base model\n2:51 The post-training pipeline\n3:16 The data problem\n3:42 Compute costs in H100 hours\n4:05 The bigger cost: people\n4:23 When it pencils out\n4:47 Where to start\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#OpenWeights",
+      "#FineTuning",
+      "#LLM",
+      "#QLoRA",
+      "#MachineLearning",
+      "#PrivateAI",
+      "#AIDevelopment"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Training from scratch vs. adapting"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Four ways to adapt a model"
+      },
+      {
+        "segmentId": "n04",
+        "label": "QLoRA changed the entry price"
+      },
+      {
+        "segmentId": "n05",
+        "label": "When continued pretraining pays off"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The token math"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Picking a base model"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The post-training pipeline"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The data problem"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Compute costs in H100 hours"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The bigger cost: people"
+      },
+      {
+        "segmentId": "n12",
+        "label": "When it pencils out"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Where to start"
+      }
+    ]
+  },
+  "thumbnailText": "train it or retrieve it",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "760:840:580:10"
+    },
+    "master": {
+      "kicker": "Train your own AI model?",
+      "from": "7.7M",
+      "figure": "25K",
+      "line": "H100 hours to adapt one",
+      "note": "Llama 3 from scratch: 7.7M · continued pretraining of a 7–8B model: 15K–25K · dev.co"
+    },
+    "sh1": {
+      "kicker": "Fine-tune a 65B model",
+      "from": "780 GB",
+      "figure": "48 GB",
+      "line": "of GPU memory, with QLoRA",
+      "note": "Over 780 GB before · under 48 GB with QLoRA (2023) · dev.co"
+    },
+    "sh2": {
+      "kicker": "GPUs are the smaller cost",
+      "figure": "2–3",
+      "line": "engineers. 4–6 months.",
+      "note": "Senior engineers per model generation, before production · dev.co"
+    }
+  }
+}
