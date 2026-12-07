@@ -1,0 +1,1019 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bQofE\\b",
+        "say": "Q of E",
+        "display": "QofE"
+      },
+      {
+        "match": "\\bOCR\\b",
+        "say": "O C R",
+        "display": "OCR"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams",
+    "title": "Pricing AI Diligence Agents Against Traditional Advisory Teams",
+    "hash": "vdrai-ai-diligence-cost-vs-advisory-teams-2026-11-12"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams",
+      "title": "MergersAndAcquisitions.net, Pricing AI Diligence Agents Against Traditional Advisory Teams, Ryan Schwab, Nov 12, 2026 (cites PwC, UC Berkeley, Papermark 2026, Intralinks 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "AI Due Diligence Agents vs Advisory Teams: What They Really Cut",
+    "Pricing AI Diligence Agents Against Traditional Advisory Teams",
+    "AI Agents in M&A Due Diligence: Pros, Cons and the Real Savings"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Due diligence is often budgeted at one to three percent of enterprise value. But that number hides where AI agents actually cut the bill, and where they barely touch it. I'm Samuel Edwards with VDR.ai, and this is where agents earn their discount, and where they don't.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "On a middle-market deal, diligence typically runs $50,000 to $150,000, and most of it sits in two places: Quality of Earnings and legal. Agents compress some of those lines sharply, others only partly, and a few not at all. The split follows the task underneath, not the vendor on top. And adoption is moving fast. Half of corporate acquirers now use or pilot AI for diligence workflow management, up from 13% in 2024.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with Quality of Earnings, the single largest line in most buy-side budgets. On a $12 million SaaS deal, a firm might book around $45,000 for the workbook. On an $85 million private equity buyout, it can run $145,000. The tasks underneath suit agents well: pulling adjustments from trial balances, normalizing EBITDA across periods, mapping customer revenue cohorts, and drafting the memo.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "PwC's own illustration puts the gain in hours. Turning diligence findings into an investment committee memo takes about 15 hours by hand. A proficient associate using AI does it in roughly four. That's a 73% reduction on a single task. Agent-based Quality of Earnings stacks typically price between $25,000 and $60,000, on scope that would traditionally run $60,000 to $120,000.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "But the savings sit in associate hours. Partner oversight stays, because reliance letters still need a licensed CPA to sign them, and that professional liability doesn't flow through to a software vendor. So sellers underwriting their own workbook should pressure-test the vendor's math before assuming an agent cuts their bill in half.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Legal diligence comes down only about halfway. It runs $30,000 to $75,000 on mid-sized targets. Contract review agents extract reps, change-of-control triggers and assignment language, and draft the disclosure schedule framework, at roughly one-tenth of a first-year associate's hourly cost. A UC Berkeley review puts the ceiling at 40 to 70 percent efficiency gains for legal and financial diligence.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Sign-off is a different story. Legal opinions, closing certificates and representations still need a partner's name. So the math is lopsided. A package that once took 180 associate-hours at $450 now takes 40, plus $6,000 to $10,000 in platform fees, and partner review time doesn't change. That's why pricing matters more than the headline discount. Vendors moving to fixed per-matter pricing are the ones actually passing the savings to the buyer.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Commercial, operational and tax work resist agents. An agent can draft call targets, but it can't replace a live reference call with a customer holding a $4 million contract. It can parse the IT asset register before a site walkthrough, but the walkthrough is still field work. And tax structuring and reps and warranties insurance are judgment and relationship work. Savings here are real but narrow: typically 10 to 20 percent per workstream.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Underneath every stack sits the data room, and it doesn't disappear when an agent replaces an advisor. Enterprise data room pricing varies widely, from about $7,800 a year to roughly $68,000 per deal. Document-level AI needs a data room with permission control, OCR and audit trails the agent can reason over. For deals with trade-secret or regulated-industry exposure, an air-gapped deployment can add $20,000 to $100,000. Platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So decide workstream by workstream. Replace the humans on template-heavy, document-dense work, like QofE drafting, contract extraction and schedule frameworks: that's 40 to 70 percent compression. Augment them on partner review, operational reports and reference-call prep, for 15 to 30 percent. And keep them on tax structuring, insurance placement, reference calls and site visits, which still invoice full rates.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "The one number to track is the ratio of agent-and-platform costs to retained advisor fees, per workstream. For QofE and legal, a working stack pushes that toward one to two: about a third to platforms, two-thirds to residual advisor work. If it sits above one to one, the agent has added a cost layer on top of the old fee instead of replacing any of it. So budget each workstream separately, ask for the vendor's hour-reduction math line by line, and insist on someone accountable who signs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "So, the pros: real compression on document-heavy work, faster memos and cheaper extraction. The cons: partner hours, field work and judgment barely move, and platform costs grow underneath. A licensed professional still has to put their name on the conclusions. If you want task-specific agents working inside a secure data room, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business documents meeting table",
+          "financial documents review office",
+          "business people reviewing papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.27,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where middle-market diligence spend goes",
+        "nodes": [
+          "Typical spend — $50K–$150K — per middle-market deal",
+          "Concentrated in — QofE + legal — the two biggest lines"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Half of acquirers use or pilot AI",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "Intralinks 2026, via mergersandacquisitions.net",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Fee ranges by workstream",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "Papermark 2026, via mergersandacquisitions.net",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.33,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What a QofE workbook costs",
+        "nodes": [
+          "$12M SaaS deal — ~$45,000 — for the workbook",
+          "$85M PE buyout — $145,000 — Big Four-adjacent engagement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "QofE tasks that suit agents",
+        "nodes": [
+          "Pull adjustments from trial balances",
+          "Normalize EBITDA across periods",
+          "Map customer revenue cohorts",
+          "Draft the memo narrative"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Hours to turn findings into an IC memo",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "By hand",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Associate using AI",
+            "value": 4,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " hrs",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "PwC illustration, via mergersandacquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "QofE scope, priced two ways",
+        "nodes": [
+          "Agent-based stack — $25K–$60K — typical price",
+          "Traditional — $60K–$120K — same scope"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen",
+          "accountant signing paperwork",
+          "businessman signing contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What stays human in QofE",
+        "nodes": [
+          "Partner or director oversight",
+          "Reliance letters need a licensed CPA signatory",
+          "Liability doesn't pass to a software vendor"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract",
+          "legal documents desk",
+          "contract paperwork closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What contract review agents extract",
+        "nodes": [
+          "Reps",
+          "Change-of-control triggers",
+          "Assignment language",
+          "Disclosure schedule framework"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Legal diligence, with agents",
+        "nodes": [
+          "Legal DD — $30K–$75K — mid-sized targets",
+          "Agent cost — ~1/10 — of first-year associate hourly cost",
+          "Ceiling — 40–70% — efficiency gains (UC Berkeley review)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.286,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.286,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Associate hours drop, partner hours don't",
+        "nodes": [
+          "Before — 180 hrs — associate time at $450",
+          "After — 40 hrs — plus $6K–$10K platform fees",
+          "Partner review — Unchanged — still signs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pricing beats the headline discount",
+        "nodes": [
+          "Partner rates on a % of EV → same invoice",
+          "Fixed per-matter pricing → savings reach the buyer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "warehouse worker inventory tablet",
+          "inspector clipboard warehouse",
+          "factory inspection clipboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Agents prepare, people decide",
+        "nodes": [
+          "Commercial — Call prep — the reference call stays live",
+          "Operational — IT register — the walkthrough stays field work",
+          "Tax & R&W — Draft memo — structuring stays human"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Savings on these lines",
+        "nodes": [
+          "Typical savings — 10–20% — per workstream"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers",
+          "secure server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.46,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What document-level AI needs from the data room",
+        "nodes": [
+          "Permission control",
+          "OCR",
+          "Audit trails the agent can reason over"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.46,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Confidential deals",
+        "nodes": [
+          "Air-gapped deployment — +$20K–$100K — per transaction"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Platform & tool share of diligence spend",
+        "nodes": [
+          "Advisory-only budget — 1–2% — of total spend",
+          "With agents — 10–15% — of total spend"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting whiteboard planning",
+          "business strategy meeting",
+          "office team discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Replace, augment, or keep",
+        "nodes": [
+          "Replace — 40–70% — QofE drafting, contract extraction, schedule frameworks",
+          "Augment — 15–30% — partner review, ops reports, reference-call prep",
+          "Keep — Full rates — tax structuring, R&W placement, reference calls, site visits"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator financial report",
+          "financial analysis spreadsheet laptop",
+          "accountant calculator desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The one ratio to track",
+        "nodes": [
+          "Target — 1 : 2 — agent + platform vs retained advisor fees",
+          "Warning — Above 1 : 1 — a cost layer, not a discount"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersAndAcquisitions.net, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.548,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AI diligence agents: pros and cons",
+        "nodes": [
+          "Pros — Faster, cheaper — memos, extraction, document-heavy work",
+          "Cons — Judgment stays — partner hours, field work, platform costs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.548,
+      "to": 0.875,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.875,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI diligence agents, inside a secure data room",
+        "attribution": "Read the analysis: mergersandacquisitions.net"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04",
+        "n05"
+      ],
+      "hook": "An IC memo: 15 hours by hand, about 4 with AI",
+      "copy": {
+        "title": "15 Hours to 4: What AI Does to Diligence Memo Work",
+        "text": "PwC's illustration: turning diligence findings into an investment committee memo takes about 15 hours by hand and roughly four for an associate using AI, a 73% cut on that task. Agent-based Quality of Earnings stacks typically price at $25,000 to $60,000 on scope that traditionally runs $60,000 to $120,000, but reliance letters still need a licensed CPA to sign.\n\nRead the analysis: https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#MergersAndAcquisitions",
+          "#AI"
+        ],
+        "youtubeTitle": "15 Hours to 4: What AI Does to Diligence Memo Work",
+        "youtubeDescription": "PwC's illustration: turning diligence findings into an investment committee memo takes about 15 hours by hand and roughly four for an associate using AI, a 73% cut on that task. Agent-based Quality of Earnings stacks typically price at $25,000 to $60,000 on scope that traditionally runs $60,000 to $120,000, but reliance letters still need a licensed CPA to sign.\n\nRead the analysis: https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "PwC's illustration: turning diligence findings into an investment committee memo takes about 15 hours by hand and roughly four for an associate using AI, a 73% cut on that task. Agent-based Quality of Earnings stacks typically price at $25,000 to $60,000 on scope that traditionally runs $60,000 to $120,000, but reliance letters still need a licensed CPA to sign.",
+        "tiktokCaption": "PwC's illustration: turning diligence findings into an investment committee memo takes about 15 hours by hand and roughly four for an associate using AI, a 73% cut on that task. Agent-based Quality of Earnings stacks typically price at $25,000 to $60,000 on scope that traditionally runs $60,000 to $120,000, but reliance letters still need a licensed CPA to sign.",
+        "facebookCaption": "PwC's illustration: turning diligence findings into an investment committee memo takes about 15 hours by hand and roughly four for an associate using AI, a 73% cut on that task. Agent-based Quality of Earnings stacks typically price at $25,000 to $60,000 on scope that traditionally runs $60,000 to $120,000, but reliance letters still need a licensed CPA to sign."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "The diligence cost AI agents don't cut",
+      "copy": {
+        "title": "The Diligence Cost AI Agents Don't Cut",
+        "text": "The data room doesn't disappear when an agent replaces an advisor. Air-gapped deployments for sensitive deals can add $20,000 to $100,000, and platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget.\n\nRead the analysis: https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#DataRoom",
+          "#PrivateEquity"
+        ],
+        "youtubeTitle": "The Diligence Cost AI Agents Don't Cut",
+        "youtubeDescription": "The data room doesn't disappear when an agent replaces an advisor. Air-gapped deployments for sensitive deals can add $20,000 to $100,000, and platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget.\n\nRead the analysis: https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The data room doesn't disappear when an agent replaces an advisor. Air-gapped deployments for sensitive deals can add $20,000 to $100,000, and platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget.",
+        "tiktokCaption": "The data room doesn't disappear when an agent replaces an advisor. Air-gapped deployments for sensitive deals can add $20,000 to $100,000, and platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget.",
+        "facebookCaption": "The data room doesn't disappear when an agent replaces an advisor. Air-gapped deployments for sensitive deals can add $20,000 to $100,000, and platform and tool costs now typically run 10 to 15 percent of total diligence spend, up from 1 to 2 percent in an advisory-only budget."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI diligence agents, inside a secure data room",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "description": "Where do AI due diligence agents actually cut the bill, and where do they barely move it? Samuel Edwards breaks a middle-market diligence budget down workstream by workstream: Quality of Earnings, legal, commercial, operational and tax, plus the data room and platform costs that sit underneath every agent stack. The pros and cons come down to one split: agents compress preparation and document-heavy work, while partner sign-off, field work and judgment stay human. Based on Ryan Schwab's analysis on MergersAndAcquisitions.net.\n\nRead the analysis: https://mergersandacquisitions.net/insights/ai-diligence-cost-vs-advisory-teams\nVDR.ai: https://vdr.ai/\n\nChapters\n0:00 Intro\n0:15 Where diligence spend goes\n0:41 Quality of Earnings\n1:06 15 hours down to 4\n1:31 Who still signs\n1:47 Legal comes down halfway\n2:12 Associate hours vs partner hours\n2:38 Work that resists agents\n3:03 The data room underneath\n3:37 Replace, augment or keep\n4:00 The one ratio to track\n4:27 Pros and cons\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI due diligence",
+      "M&A due diligence",
+      "quality of earnings",
+      "legal due diligence",
+      "virtual data room",
+      "AI agents",
+      "private equity",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Where diligence spend goes"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Quality of Earnings"
+      },
+      {
+        "segmentId": "n04",
+        "label": "15 hours down to 4"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Who still signs"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Legal comes down halfway"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Associate hours vs partner hours"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Work that resists agents"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The data room underneath"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Replace, augment or keep"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The one ratio to track"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Pros and cons"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.5,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "IC memo work, with AI",
+      "from": "15 hrs",
+      "figure": "4 hrs",
+      "line": "So who still signs?",
+      "note": "PwC illustration, via MergersAndAcquisitions.net"
+    },
+    "sh1": {
+      "kicker": "Memo drafting time with AI",
+      "figure": "−73%",
+      "line": "A CPA still signs",
+      "note": "PwC illustration, via MergersAndAcquisitions.net"
+    },
+    "sh2": {
+      "kicker": "Platform share of diligence spend",
+      "from": "1–2%",
+      "figure": "10–15%",
+      "line": "The cost agents don't cut",
+      "note": "MergersAndAcquisitions.net, Nov 2026"
+    }
+  },
+  "thumbnailText": "15 hrs → 4 hrs"
+}

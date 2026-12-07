@@ -300,8 +300,16 @@ async function narration() {
   for (const s of segs) {
     const ms = (s.pcm.length / 2 / rate) * 1000;
     timeline.segments.push({ id: s.id, startMs: Math.round(at), durationMs: Math.round(ms) });
+    // The voice's timestamps drop the "$" of "$50,000": put it back on the captions, in script order.
+    const money = [...String(manifest.segments.find((x) => x.id === s.id).text).matchAll(/\$(\d[\d,.]*\d|\d)/g)].map((m) => m[1]);
+    // Same for the "%" of "13%".
+    const pct = [...String(manifest.segments.find((x) => x.id === s.id).text).matchAll(/(\d[\d,.]*)%/g)].map((m) => m[1]);
     for (const w of displayWords((s.meta.words ?? []).map((x) => ({ text: x.text, start: x.start_time, end: x.end_time })))) {
-      timeline.words.push({ segmentId: s.id, text: w.text, startMs: Math.round(at + w.start * 1000), endMs: Math.round(at + w.end * 1000) });
+      let text = w.text;
+      if (money.length && !text.startsWith("$") && text.replace(/[^\d,.]+$/, "") === money[0]) { text = `$${text}`; money.shift(); }
+      const num = text.match(/^(\d[\d,.]*?)([^\d%]*)$/);
+      if (pct.length && num && num[1] === pct[0]) { text = `${num[1]}%${num[2]}`; pct.shift(); }
+      timeline.words.push({ segmentId: s.id, text, startMs: Math.round(at + w.start * 1000), endMs: Math.round(at + w.end * 1000) });
     }
     parts.push(s.pcm, gap);
     at += ms + GAP_MS;
