@@ -1,0 +1,852 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "\\bCFO\\b",
+        "say": "C F O",
+        "display": "CFO"
+      },
+      {
+        "match": "ASC 606",
+        "say": "A S C six oh six",
+        "display": "ASC 606"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://erp.io/ai",
+    "title": "AI in ERP — agents, governance, and what actually posts",
+    "hash": "erpio-ai-2026-12-07"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://erp.io/ai",
+      "title": "ERP.io /ai: role-based agents, policy engine, authority levels 0–4, three ways AI goes wrong in finance, what AI never does, straight-through rate, FAQ; vendor bill inbox-to-journal-entry in seven seconds (read Dec 7, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage (read Dec 7, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "What an AI ERP Should Do, and What It Should Never Do",
+    "AI-Native ERP Explained: Agents, Guardrails and the Ledger",
+    "AI ERP Features That Actually Matter to a Controller"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Every ERP vendor now has an AI announcement, and most describe the same thing: an assistant panel bolted onto an interface designed in 2009. I'm Tim Carter with ERP.io. Let's look at what an AI ERP system should actually do, and what it should never be allowed to do.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The distinction that matters is who starts the work. In an AI-enabled system, a person opens the screen and starts the task, and the model helps them finish faster. In an AI-native system, the work starts without a person. A bill arrives, an agent picks it up, and a human appears only where judgment or authority is genuinely required. AI-enabled means a person does the work faster. AI-native means the work starts without one, and a person decides where it stops.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So the first feature is role-based agents, not a chatbot in the sidebar. Each agent owns a workflow the way a person would, with a scope, permissions, and a record of what it did. Accounts payable reads, codes, matches and routes. Accounts receivable invoices, chases and applies. Others cover the controller, the CFO, the month-end close, reconciliation, procurement, and revenue recognition with ASC 606 schedules.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Second, a policy engine between intention and execution. A person sets the objective. The agent proposes. A deterministic policy engine validates. Approval happens where it's required. Then the engine executes and the ledger records. Anything that fails policy lands in a human exception queue. On ERP.io, that takes a vendor bill from inbox to a balanced journal entry in seven seconds, with the policy check and approval gate shown in full.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Third, authority levels that you set. There are five. Level zero reads and answers questions from your data. Level one drafts, and a person commits. Level two executes inside rules a controller wrote. Level three is held until a named approver signs. Level four is restricted to specific human roles. You set it per agent, per workflow and per entity. Many customers run level two on payables and keep everything else at level one for the first year.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "risk",
+      "text": "Now, the part most vendors don't publish. There are three ways AI goes wrong in finance, and they're what a controller asks about in the second meeting. First, it's confidently wrong. A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. The answer is a confidence threshold that routes uncertain work to a person, and testing that measures the confidently-wrong rate, not just accuracy. A change that raises accuracy but adds confident errors doesn't ship.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "risk",
+      "text": "Second, it can't explain itself later. Six months on, an auditor asks why a transaction was coded a certain way. So every agent action records the model and version, the context and source records it read, a reasoning summary, the confidence, the policy applied, and the approver. And that record is exportable.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "risk",
+      "text": "Third, it quietly widens its own authority. That's why authority is enforced as middleware, not described in a prompt. An agent can't talk its way past the policy engine, because the engine isn't listening to the agent. It checks each proposed action against rules your controller wrote, in code, deterministically.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Which brings us to what AI should never do. It never writes to the general ledger directly: every posting goes through a deterministic engine that enforces balance, period control and permissions. It never releases funds: payment needs a named human approver at any amount and any confidence. It never closes a period: agents prepare the close, chase the owners and tie the subledgers, and a person signs. It never changes its own permissions. And it never sends to customers unsupervised: dunning notices and campaigns are drafted and queued, and a person releases them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "proof",
+      "text": "How do you know it's working? Track the straight-through rate: the share of documents that reach a posted transaction with zero human edit, per workflow, per customer, per week. A model change that lowers it doesn't ship. The agents learn from your posted history, and every correction becomes a labeled example. So the curve starts low and climbs. A vendor claiming high accuracy in week one is claiming to know a chart of accounts it has never seen.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "faq",
+      "text": "Three questions finance leaders always ask. Is our data used to train models? No: it stays in your tenant and isn't pooled into a shared model. What if the model provider goes down? Agent workflows queue instead of failing, and the ledger, reporting and close don't depend on the AI being available. And how do we explain this to our auditor? With three artifacts: the authority matrix, the audit trail export, and the policy definitions.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "Want proof on your own data? Send fifty real bills, or a month of bank activity, and we'll show you what the agents would have done next to what your team actually did. Start at ERP.io.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.34,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant working laptop office",
+          "finance team office computer",
+          "woman working on laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.34,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who starts the work?",
+        "nodes": [
+          "AI-enabled — A person starts the task — the model helps them finish faster",
+          "AI-native — The work starts without a person — a person decides where it stops"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Role-based agents, not a chatbot in the sidebar",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)",
+        "selector": "#agents"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing invoices",
+          "invoice paperwork desk",
+          "accounting documents calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI proposes. The engine posts.",
+        "nodes": [
+          "Objective",
+          "Agent proposes",
+          "Policy validates",
+          "Approval if required",
+          "Engine executes",
+          "Ledger records"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "A vendor bill, from inbox to a balanced journal entry",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "seconds from inbox to a balanced journal entry",
+            "value": 7,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " sec",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Authority levels 0–4. You set them.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)",
+        "selector": "#auth"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting finance team",
+          "team meeting conference room laptop",
+          "colleagues discussing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.266,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.266,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant checking spreadsheet",
+          "financial spreadsheet computer screen",
+          "person analyzing data spreadsheet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Way 1: confidently wrong",
+        "nodes": [
+          "A confidence threshold routes uncertain work to a person",
+          "Measure the confidently-wrong rate, not just accuracy",
+          "More confident errors? The change doesn't ship"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing documents",
+          "business documents review desk",
+          "reading financial report"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Way 2: it can't explain itself. Every action records:",
+        "nodes": [
+          "Model and version",
+          "Context and source records read",
+          "Reasoning summary",
+          "Confidence",
+          "Policy applied",
+          "Approver"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Way 3: it widens its own authority",
+        "nodes": [
+          "Agent proposes",
+          "Policy engine: rules in code",
+          "Execute, or exception queue"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "padlock security concept",
+          "office door lock key",
+          "security lock closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.125,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen",
+          "businessman signing contract",
+          "hand signing paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.125,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What AI never does",
+        "nodes": [
+          "Write to the general ledger directly",
+          "Release funds",
+          "Close a period",
+          "Change its own permissions",
+          "Send to customers unsupervised"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Straight-through rate, measured on your own corrections",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)",
+        "selector": "#acc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businesswoman analyzing charts office",
+          "accountant reviewing financial charts",
+          "business report charts paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cloud server data center",
+          "server room",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What finance leaders ask",
+        "nodes": [
+          "Training — Your data stays in your tenant — not pooled into a shared model",
+          "Outages — Agent workflows queue — ledger, reporting and close keep working",
+          "Auditors — Three artifacts — authority matrix, audit trail export, policy definitions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/ai (read Dec 7, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.776,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.776,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Agents that do the work",
+        "attribution": "Send fifty real bills: free assessment at erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "Agents that do the work",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "What an AI ERP Should Do, and What It Should Never Do",
+    "description": "What should an AI ERP system actually do, and what should it never be allowed to do? Tim Carter walks through the features that separate an AI-native ERP from an assistant bolted onto old software: role-based agents, a deterministic policy engine in front of the ledger, authority levels 0–4, a full audit trail, and a straight-through rate measured on your own corrections. Plus the three ways AI goes wrong in finance, and the five things ERP.io never lets an agent do.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/ai\n\nChapters\n0:00 Intro\n0:17 AI-enabled vs AI-native\n0:45 Role-based agents\n1:14 A policy engine before the ledger\n1:41 Authority levels 0–4\n2:09 Wrong with confidence\n2:39 Explaining itself later\n2:59 Widening its own authority\n3:17 What AI should never do\n3:50 Measuring accuracy\n4:16 Data, outages and auditors\n4:42 Test it on your own bills\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI ERP",
+      "AI-native ERP",
+      "ERP AI agents",
+      "finance automation",
+      "accounts payable automation",
+      "AI governance",
+      "month-end close",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "AI-enabled vs AI-native"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Role-based agents"
+      },
+      {
+        "segmentId": "n04",
+        "label": "A policy engine before the ledger"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Authority levels 0–4"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Wrong with confidence"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Explaining itself later"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Widening its own authority"
+      },
+      {
+        "segmentId": "n09",
+        "label": "What AI should never do"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Measuring accuracy"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Data, outages and auditors"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Test it on your own bills"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "What AI should never do in your ERP",
+      "copy": {
+        "youtubeTitle": "5 Things AI Should Never Do in Your ERP",
+        "youtubeDescription": "An AI ERP agent should never write to the general ledger directly, release funds, close a period, change its own permissions, or send to customers unsupervised. Payment needs a named human approver at any amount and any confidence. Here's the full list from ERP.io.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An AI ERP agent should never write to the general ledger directly, release funds, close a period, change its own permissions, or send to customers unsupervised. Payment needs a named human approver at any amount and any confidence. Here's the full list from ERP.io.",
+        "tiktokCaption": "An AI ERP agent should never write to the general ledger directly, release funds, close a period, change its own permissions, or send to customers unsupervised. Payment needs a named human approver at any amount and any confidence. Here's the full list from ERP.io.",
+        "facebookCaption": "An AI ERP agent should never write to the general ledger directly, release funds, close a period, change its own permissions, or send to customers unsupervised. Payment needs a named human approver at any amount and any confidence. Here's the full list from ERP.io.",
+        "hashtags": [
+          "#AIERP",
+          "#Accounting",
+          "#FinanceAutomation"
+        ],
+        "title": "5 Things AI Should Never Do in Your ERP",
+        "text": "An AI ERP agent should never write to the general ledger directly, release funds, close a period, change its own permissions, or send to customers unsupervised. Payment needs a named human approver at any amount and any confidence. Here's the full list from ERP.io.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "AI that's confidently wrong is worse",
+      "copy": {
+        "youtubeTitle": "Why Confidently Wrong AI Is Worse in Finance",
+        "youtubeDescription": "A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. ERP.io routes uncertain work to a person and measures the confidently-wrong rate, not just accuracy.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. ERP.io routes uncertain work to a person and measures the confidently-wrong rate, not just accuracy.",
+        "tiktokCaption": "A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. ERP.io routes uncertain work to a person and measures the confidently-wrong rate, not just accuracy.",
+        "facebookCaption": "A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. ERP.io routes uncertain work to a person and measures the confidently-wrong rate, not just accuracy.",
+        "hashtags": [
+          "#AIERP",
+          "#Accounting",
+          "#AIGovernance"
+        ],
+        "title": "Why Confidently Wrong AI Is Worse in Finance",
+        "text": "A model that codes a bill to the wrong account with high confidence is worse than one that declines to guess, because nobody reviews it. ERP.io routes uncertain work to a person and measures the confidently-wrong rate, not just accuracy.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Vendor bill to posted entry",
+      "figure": "7 sec",
+      "line": "And AI never posts it",
+      "note": "Inbox to balanced journal entry · erp.io/ai"
+    },
+    "sh1": {
+      "kicker": "Your AI agent should",
+      "figure": "Never",
+      "line": "release funds",
+      "note": "Named human approver, any amount · erp.io/ai"
+    },
+    "sh2": {
+      "kicker": "AI that's confidently",
+      "figure": "Wrong",
+      "line": "Nobody reviews it",
+      "note": "Three ways AI goes wrong in finance · erp.io/ai"
+    }
+  }
+}
