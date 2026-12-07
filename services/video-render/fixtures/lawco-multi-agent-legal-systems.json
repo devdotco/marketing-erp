@@ -1,0 +1,863 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "polo",
+    "lookId": "07a2263134194301b443d940b1eb2bcc"
+  },
+  "source": {
+    "url": "https://law.co/multi-agent-legal-systems",
+    "title": "Multi-Agent Legal Systems",
+    "hash": "lawco-multi-agent-legal-systems-2026-12-07"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/multi-agent-legal-systems",
+      "title": "Law.co, Multi-Agent Legal Systems"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/",
+      "title": "Law.co"
+    }
+  ],
+  "titleOptions": [
+    "Multi-Agent Legal AI: How Specialized Agents Share the Work",
+    "Beyond the Legal AI Chatbot: Multi-Agent Systems Explained",
+    "Six Legal AI Agents, One Orchestration Layer"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "One AI chatbot can answer a prompt. But a legal matter is intake, research, drafting, review and approvals, plus every handoff in between. I'm Nate Nead with Law.co. Here's how multi-agent legal systems split that work across specialized AI agents, and the controls they need.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the difference. A chatbot responds to prompts. You ask, it answers, and the work stops there. A multi-agent legal system coordinates specialized roles. One agent retrieves sources, another drafts, another reviews, and the system routes the work between them, adds review gates, takes approved actions in firm systems, and keeps an audit trail across the whole process. That's the shift: from one assistant answering questions to a team of agents moving a legal workflow forward, with an attorney still approving what goes out the door.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So what are the agents? Law.co designs six types, each built around one kind of task. Intake agents capture client facts, classify requests, spot missing information, and prepare the matter handoff. Research agents retrieve internal knowledge, precedents, policies, and the relevant matter documents. Drafting agents generate first-pass contracts, clauses, summaries, memos, and client communications.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then come three agents that keep the work in bounds. Review agents check source grounding, risk flags, missing context, and policy issues, and flag what needs escalating. Governance agents apply user permissions, matter boundaries, retention rules, and approval logic. And operations agents handle the plumbing: task routing, notifications, workflow triggers, system updates, and handoffs between people.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "But six agents with no coordination is just six new problems. Multi-agent systems need coordination, not chaos, and that's the job of the orchestration layer. Its rules decide which agent acts, what context it receives, which data it can access, how its output is reviewed, and when a human has to approve the next step. That comes down to three things. Task routing, by workflow stage, matter type, and risk level. Shared context across sources and matter facts. And human oversight, with attorney review gates before sensitive outputs move forward.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Let me walk one request through the system, step by step, because the order of those steps is where the safeguards live. First, a request comes in from an attorney, a staff member, or another system, with its matter and task context. Second, the orchestration layer picks the right agent, or chain of agents. Third, those agents retrieve firm knowledge, documents, and workflow data, and do the reasoning. Fourth, the output passes through risk checks, policy logic, permissions, and approval gates. And only then, fifth, does an approved output trigger an action, like a system update, a notification, or a record, with an audit trail behind it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "And the more agents you add, the more the control layer matters. Law.co builds in six controls. Agent permissions define which documents, tools, and systems each agent can touch. Context boundaries limit what matter data gets passed between agents. Action limits set where an agent may act on its own, and where human approval is mandatory. Review gates send client-facing drafts and high-risk actions to an attorney. Audit logs track prompts, sources, decisions, and approvals. And governance rules apply retention, acceptable use, and matter-level access.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "The value here isn't novelty. It's coordinated execution: agents that retrieve the right context, perform the right task, involve the right human reviewer, and move work through the right workflow. Instead of disconnected tools, specialized agents share context and coordinate their outputs. And every one of them operates within permissions, review rules, action limits, and audit requirements.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "apply",
+      "text": "How does a firm get there? Law.co works in four steps. First, map the legal workflows where several specialized agents could share the work without adding operational or legal risk. Second, design each agent's role: its purpose, tools, sources, permissions, and review requirements. Third, build the orchestration: routing, context sharing, approval gates, audit logs, and integrations with firm systems. And fourth, test behavior, output quality, and permissions before a controlled rollout.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Two questions come up every time. Do these systems need human oversight? For legal work, yes. Attorney approval gates, escalation logic, audit logs, and action boundaries should be built in from the start. And can they connect to private LLMs and RAG? Yes. Multi-agent systems can be designed to work with private LLM infrastructure, legal RAG systems, firm knowledge bases, and document repositories.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "The goal isn't more AI complexity. It's specialized legal work, coordinated under clear governance. If you want to map that out for your firm, start at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working laptop office",
+          "attorney reading documents desk",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "One chatbot vs. a multi-agent system",
+        "nodes": [
+          "One AI chatbot — answers prompts — the work stops at the reply",
+          "Multi-agent system — coordinates roles — routing, review gates, actions, audit trail"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A multi-agent legal operations grid",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/multi-agent-legal-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/multi-agent-legal-systems",
+        "selector": ".mals-agent-grid",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law books shelf library",
+          "person searching documents laptop office",
+          "bookshelf legal books"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Agents that do the work",
+        "nodes": [
+          "Intake: client facts, classification, matter handoff",
+          "Research: firm knowledge, precedents, matter documents",
+          "Drafting: first-pass contracts, clauses, memos, summaries"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Agents that keep the work in bounds",
+        "nodes": [
+          "Review: source grounding, risk flags, escalation",
+          "Governance: permissions, matter boundaries, retention, approvals",
+          "Operations: routing, notifications, triggers, handoffs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six agent types, one per kind of task",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/multi-agent-legal-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/multi-agent-legal-systems",
+        "selector": ".mals-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "busy office team working computers",
+          "office workers collaborating desks",
+          "team working together office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.17,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "One orchestration layer, six specialized agents",
+        "nodes": [
+          "Orchestration layer",
+          "Intake",
+          "Research",
+          "Drafting",
+          "Review",
+          "Governance",
+          "Operations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the orchestration layer handles",
+        "nodes": [
+          "Task routing: by workflow stage, matter type, risk level",
+          "Shared context: the same sources and matter facts",
+          "Human oversight: attorney review gates before sensitive outputs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.345,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.345,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One request, five steps",
+        "nodes": [
+          "Request + context",
+          "Agent selection",
+          "Retrieval + reasoning",
+          "Review + governance",
+          "Action + audit trail"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer signing document approval",
+          "businessman signing document desk",
+          "person approving paperwork office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room",
+          "network server cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.14,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six controls as agents multiply",
+        "nodes": [
+          "Agent permissions",
+          "Context boundaries",
+          "Action limits",
+          "Review gates",
+          "Audit logs",
+          "Governance rules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The control layer",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/multi-agent-legal-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/multi-agent-legal-systems",
+        "selector": ".mals-control-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "An orchestrated agent system under firm governance",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/multi-agent-legal-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/multi-agent-legal-systems",
+        "selector": ".mals-map-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 0.66,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting conference room",
+          "colleagues discussing documents meeting",
+          "team meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the value comes from",
+        "nodes": [
+          "Agent collaboration — shared context — not disconnected tools",
+          "Governed execution — inside the limits — permissions, review rules, action limits, audit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business planning whiteboard meeting",
+          "team planning sticky notes whiteboard",
+          "strategy meeting whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From isolated AI tasks to a coordinated system",
+        "nodes": [
+          "1 · Map the workflows",
+          "2 · Design each agent's role",
+          "3 · Build the orchestration",
+          "4 · Test, then a controlled rollout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Multi-Agent Legal Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Attorney approval gates, escalation logic, audit logs, and action boundaries should be built into the system from the start.",
+        "attribution": "Law.co, Multi-Agent Legal Systems FAQ"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "it technician server room",
+          "server rack data center",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.899,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.899,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Multi-agent legal AI, under attorney review",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "One chatbot, or a team of agents?",
+      "copy": {
+        "youtubeTitle": "Legal AI: One Chatbot vs. a Team of Agents",
+        "youtubeDescription": "A chatbot answers prompts. A multi-agent legal system coordinates specialized agents for research, drafting and review, with routing, review gates, approved actions and an audit trail.\n\nMulti-Agent Legal Systems: https://law.co/multi-agent-legal-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A chatbot answers prompts. A multi-agent legal system coordinates specialized agents for research, drafting and review, with routing, review gates, approved actions and an audit trail. General information, not legal advice.",
+        "tiktokCaption": "A chatbot answers prompts. A multi-agent legal system coordinates specialized agents for research, drafting and review, with routing, review gates, approved actions and an audit trail. General information, not legal advice.",
+        "facebookCaption": "A chatbot answers prompts. A multi-agent legal system coordinates specialized agents for research, drafting and review, with routing, review gates, approved actions and an audit trail. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#AIAgents"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "More agents, more controls",
+      "copy": {
+        "youtubeTitle": "The Control Layer Behind Multi-Agent Legal AI",
+        "youtubeDescription": "As AI agents multiply, the control layer matters more: agent permissions, context boundaries, action limits, attorney review gates, audit logs and governance rules.\n\nMulti-Agent Legal Systems: https://law.co/multi-agent-legal-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "As AI agents multiply, the control layer matters more: agent permissions, context boundaries, action limits, attorney review gates, audit logs and governance rules. General information, not legal advice.",
+        "tiktokCaption": "As AI agents multiply, the control layer matters more: agent permissions, context boundaries, action limits, attorney review gates, audit logs and governance rules. General information, not legal advice.",
+        "facebookCaption": "As AI agents multiply, the control layer matters more: agent permissions, context boundaries, action limits, attorney review gates, audit logs and governance rules. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#AIGovernance"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Multi-agent legal AI, under attorney review",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Beyond the legal AI chatbot",
+  "youtube": {
+    "description": "A single legal AI chatbot answers prompts. A multi-agent legal system coordinates specialized agents for intake, research, drafting, review, governance and operations under one orchestration layer, with attorney review gates and an audit trail. This video walks through the six agent types, how one request moves through the system, the controls that matter as agents multiply, and how Law.co rolls these systems out.\n\nMulti-Agent Legal Systems: https://law.co/multi-agent-legal-systems\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:18 Chatbot vs. multi-agent\n0:51 Agents that do the work\n1:18 Agents that keep it in bounds\n1:44 The orchestration layer\n2:19 One request, five steps\n3:00 The control layer\n3:36 Where the value comes from\n3:59 Four implementation steps\n4:34 Oversight, private LLMs and RAG\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "multi-agent AI",
+      "legal AI",
+      "AI agents for law firms",
+      "legal AI orchestration",
+      "human in the loop AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Chatbot vs. multi-agent"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Agents that do the work"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Agents that keep it in bounds"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The orchestration layer"
+      },
+      {
+        "segmentId": "n06",
+        "label": "One request, five steps"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The control layer"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Where the value comes from"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four implementation steps"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Oversight, private LLMs and RAG"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12,
+      "crop": "760:840:565:0"
+    },
+    "master": {
+      "kicker": "Legal AI agents",
+      "figure": "Beyond chatbots",
+      "line": "Who signs off?",
+      "note": "Law.co · Multi-Agent Legal Systems"
+    },
+    "sh1": {
+      "kicker": "Law firm AI",
+      "figure": "AI teams",
+      "line": "Not one chatbot",
+      "note": "Law.co · Multi-Agent Legal Systems"
+    },
+    "sh2": {
+      "kicker": "Legal AI agents",
+      "figure": "Who approves?",
+      "line": "The control layer",
+      "note": "Law.co · Multi-Agent Legal Systems"
+    }
+  }
+}
