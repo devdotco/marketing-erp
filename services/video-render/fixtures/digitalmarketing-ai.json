@@ -954,21 +954,21 @@
       "crop": "760:840:580:0"
     },
     "master": {
-      "kicker": "Your new marketing team?",
-      "figure": "2",
-      "line": "agents that never stop",
+      "kicker": "AI marketing agents",
+      "figure": "Always on",
+      "line": "Works after you log off",
       "note": "Head of SEO · Head of SEM · digital.marketing/ai"
     },
     "sh1": {
-      "kicker": "Which keeps working?",
-      "figure": "3",
-      "line": "kinds of AI tools",
+      "kicker": "Chat vs. agent team",
+      "figure": "Tab closed?",
+      "line": "Your AI tool stops",
       "note": "Chat · Agents · An always-on agent team · digital.marketing/ai"
     },
     "sh2": {
       "kicker": "The always-on loop",
-      "figure": "8",
-      "line": "steps, every cycle",
+      "figure": "Every day",
+      "line": "Your Google Ads, checked",
       "note": "Weekly for SEO · daily for Google Ads · digital.marketing/ai"
     }
   },

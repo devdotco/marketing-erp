@@ -985,8 +985,8 @@
     },
     "master": {
       "kicker": "What an SEO company does",
-      "figure": "3",
-      "line": "jobs, not just blog posts",
+      "figure": "Not just blogs",
+      "line": "Tech, content and authority",
       "note": "Technical · Content · Authority · SEO.co"
     },
     "sh1": {
@@ -996,9 +996,9 @@
       "note": "Most clients · early movement in 3–4 months · SEO.co"
     },
     "sh2": {
-      "kicker": "Getting cited by AI",
-      "figure": "5",
-      "line": "steps from entity to citation",
+      "kicker": "AI search",
+      "figure": "Get cited",
+      "line": "by ChatGPT and Perplexity",
       "note": "Entity · Crawl · Index · Retrieve · Cite · SEO.co"
     }
   },
