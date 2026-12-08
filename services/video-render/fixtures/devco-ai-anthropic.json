@@ -1,0 +1,1129 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bWebMCP\\b",
+        "say": "Web M C P",
+        "display": "WebMCP"
+      },
+      {
+        "match": "\\bMCP\\b",
+        "say": "M C P",
+        "display": "MCP"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "\\bSDKs\\b",
+        "say": "S D Ks",
+        "display": "SDKs"
+      },
+      {
+        "match": "\\bSDK\\b",
+        "say": "S D K",
+        "display": "SDK"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bERP\\b",
+        "say": "E R P",
+        "display": "ERP"
+      },
+      {
+        "match": "\\bIAM\\b",
+        "say": "I A M",
+        "display": "IAM"
+      },
+      {
+        "match": "\\bIDE\\b",
+        "say": "I D E",
+        "display": "IDE"
+      },
+      {
+        "match": "\\bPDF\\b",
+        "say": "P D F",
+        "display": "PDF"
+      },
+      {
+        "match": "\\bW3C\\b",
+        "say": "W three C",
+        "display": "W3C"
+      },
+      {
+        "match": "C#",
+        "say": "C sharp",
+        "display": "C#"
+      },
+      {
+        "match": "\\bChatGPT\\b",
+        "say": "Chat G P T",
+        "display": "ChatGPT"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/ai/anthropic",
+    "title": "Claude Development Services | Anthropic Claude API Integration | DEV.co",
+    "hash": "devco-ai-anthropic-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/ai/anthropic",
+      "title": "DEV.co: Claude development services from an Anthropic-fluent team (read Dec 8, 2026): one Claude tool-use turn (illustrative, 1.58 s, 8 spans), six shapes of Claude work, tool use and prompt caching, hosting and model routing, twelve-week delivery, code and prompts you own"
+    },
+    {
+      "id": "c2",
+      "url": "https://dev.co/ai/mcp",
+      "title": "DEV.co: MCP & WebMCP development (read Dec 8, 2026): N × M to N + M, what a server exposes, 3–6 weeks for a typical first production MCP server, tool inventory (forty vague tools vs six well-named), per-tool scopes, the 2026-07-28 spec, indirect prompt injection, human confirmation, audit logs, WebMCP 1–3 weeks, evals"
+    }
+  ],
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "cta": {
+    "text": "Build on Claude, safely",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Claude reads long documents carefully and calls tools reliably. But a strong model is not a production system. I'm Tim Carter with DEV.co. Here's how we build on Claude: the tools, the MCP servers, and the engineering that turns a demo into something your team can trust.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Production still takes engineering: tool design, prompt caching, retrieval, guardrails and evals. Look at one illustrative Claude tool-use turn. The request is authenticated, personal data is redacted, and retrieval runs. Claude asks for a tool, we run it through an MCP server, and Claude finishes the answer. Then the output is validated against a schema and scored. Eight steps, in about 1.6 seconds.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Most Claude work falls into six shapes. Product features, like summaries and extraction inside your app. Agents that call your CRM, ERP or ticketing systems through typed tools, with human approval on risky actions. MCP servers. Long-document analysis, with answers cited to the source. Coding agents on the Claude Agent SDK, the harness behind Claude Code. And batch processing through the Message Batches API.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Here's what a production integration looks like. Claude decides when to call a tool and returns structured arguments. Your code runs the tool, sends the result back, and Claude finishes the answer. Prompt caching on the long, stable system prompt cuts cost and latency on every turn after the first. In most Claude apps, it's the cheapest cost win.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "A few decisions get settled in the first sprint. Hosting: the Anthropic API gets new features first, while Claude on Amazon Bedrock or Google Vertex AI runs inside your own cloud account, billing and IAM. Then the model. Haiku for fast, high-volume routing. Sonnet for most production work. Opus for the hardest multi-step reasoning. One model for everything is the expensive default, so the eval set decides.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05b",
+      "role": "explain",
+      "text": "And a question we hear on almost every first call: is our data used to train Claude? Under its commercial terms, Anthropic does not train on API inputs and outputs by default. We also redact sensitive fields, keep logs in your account, and scope what each request can see. If data can't leave your network at all, a private open-weight model is the better fit.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, MCP. Anthropic created the Model Context Protocol, and we build MCP servers that expose your systems to Claude and any other MCP client. Before MCP, every model times every system meant a pile of glue code. Now you build one server per system, and any compliant host can discover its tools. N times M becomes N plus M.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "A server exposes three things: tools the agent can call, resources it can read, and prompts the host can offer a user. What it never exposes is your credentials. The server is the only part that holds them, and it decides, on every call, what actually runs. A typical first production MCP server takes 3 to 6 weeks.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's how we build one. We start with a tool inventory, not a tool dump. A model given forty vaguely named tools performs worse than one given six well-named ones. Every tool gets its own scope, so read customer and delete customer never share a credential.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then we treat the model as untrusted input. The failure people underestimate is indirect prompt injection: instructions hidden in a ticket, a web page or a PDF that your tool returns. So privileged tools stay away from unvetted text. Anything costly or hard to undo pauses for an explicit human approval. And every call is logged: who called which tool, with which arguments, and what changed.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "For web apps, there's a second path: WebMCP. The page registers its own actions, and an agent in the browser calls them inside the user's existing session. So it can do exactly what that person could do by clicking, and nothing more. It's still a W3C Community Group draft, not a standard, so we build it behind a thin adapter. A WebMCP tool layer typically takes 1 to 3 weeks.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "What holds it all together is evals. We build a graded task set. Does the agent pick the right tool, pass valid arguments, recover from an error, and refuse when it should? Then we attack it. From Claude prototype to production takes about twelve weeks, with a working build on real data, and an eval score, every two weeks.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Everything lives in your repository: prompts, tools and eval sets, versioned like code, with a thin provider layer so you're never locked in. If you want Claude working inside your real systems, bring us the use case. I'm Tim Carter with DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code on laptop",
+          "software developer coding monitor",
+          "developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "One Claude tool-use turn: 8 steps, about 1.6 s (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/anthropic",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)",
+        "selector": "figure.hai-trace"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developers discussing code on screen",
+          "two programmers looking at code",
+          "software developers pair programming"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Claude work, by what ships",
+        "nodes": [
+          "Product features",
+          "Agents with tool use",
+          "MCP servers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Claude work, by what ships",
+        "nodes": [
+          "Long-document analysis",
+          "Coding agents (Agent SDK)",
+          "Batch processing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A routed model, a cached system prompt, a typed tool",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/anthropic",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)",
+        "selector": "figure.hap-code"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One tool-use turn",
+        "nodes": [
+          "Claude asks for a tool",
+          "Your code runs it",
+          "Claude finishes the answer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "close up of text on computer screen",
+          "code on computer screen",
+          "running codes on a computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where Claude runs",
+        "nodes": [
+          "Anthropic API — First — new features land here first",
+          "Bedrock or Vertex AI — Your cloud — your account, billing and IAM"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.42,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Which Claude model for which job",
+        "nodes": [
+          "Haiku — Routing — fast, high-volume",
+          "Sonnet — Production — most work, at production cost",
+          "Opus — Hardest — long, multi-step reasoning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room aisle",
+          "data center hallway"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05b",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "padlock on computer keyboard",
+          "encrypted data on screen",
+          "server room security"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05b",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Is our data used to train Claude?",
+        "nodes": [
+          "Not API inputs or outputs, by default (commercial terms)",
+          "Sensitive fields redacted",
+          "Logs kept in your account",
+          "Can't leave your network → a private open-weight model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.43,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.43,
+      "to": 0.68,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables connected server",
+          "ethernet cables patch panel",
+          "server cables close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The integration problem",
+        "nodes": [
+          "Without MCP — N × M — a connector per model and system",
+          "With MCP — N + M — one server per system"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What an MCP server exposes",
+        "nodes": [
+          "Tools to call",
+          "Resources to read",
+          "Prompts to offer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 0.78,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "security lock computer screen",
+          "cyber security data protection",
+          "password login screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A typical first production MCP server",
+        "nodes": [
+          "One system, a handful of tools → 3–6 weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer whiteboard planning",
+          "engineers planning at whiteboard",
+          "team planning sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A tool inventory, not a tool dump",
+        "nodes": [
+          "Forty vague tools — Worse — vaguely named, overlapping",
+          "Six well-named tools — Better — names, schemas, clear boundaries"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How we build an MCP server",
+        "nodes": [
+          "A scope per tool",
+          "read_customer ≠ delete_customer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The server is the policy layer",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/mcp",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)",
+        "selector": "figure.mcp-figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The model is untrusted input",
+        "nodes": [
+          "Privileged tools away from unvetted text",
+          "Human approval on anything costly or hard to undo",
+          "Every call logged: who, which tool, what changed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person using web browser laptop",
+          "woman browsing website laptop",
+          "laptop web page scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "MCP server or WebMCP tool layer?",
+        "nodes": [
+          "MCP server — 3–6 wks — your infrastructure, OAuth scoped per tool",
+          "WebMCP — 1–3 wks — in the page, inherits the user's session"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web developer working on website",
+          "frontend developer coding",
+          "developer two monitors code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The eval set asks",
+        "nodes": [
+          "Right tool?",
+          "Valid arguments?",
+          "Recovers from errors?",
+          "Refuses when it should?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/mcp (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Prototype to production in twelve weeks",
+        "nodes": [
+          "1 · Discover · wk 1–2",
+          "2 · Prototype · wk 2–4",
+          "3 · Evaluate · wk 3–6",
+          "4 · Build · wk 4–10",
+          "5 · Launch · wk 10–12"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/anthropic (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.365,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer pushing code laptop",
+          "programmer working late office",
+          "software engineer desk monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0.365,
+      "to": 0.93,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.93,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build on Claude, safely",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06",
+        "n07"
+      ],
+      "hook": "One MCP server per system, not per model",
+      "copy": {
+        "youtubeTitle": "MCP Explained: One Server Per System",
+        "youtubeDescription": "Before MCP, every model times every system meant glue code. Build one MCP server per system and any compliant host can discover its tools. The server holds the credentials and decides what runs. A typical first production MCP server: 3 to 6 weeks.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nClaude development services: https://dev.co/ai/anthropic\nMCP & WebMCP development: https://dev.co/ai/mcp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Before MCP, every model times every system meant glue code. Build one MCP server per system and any compliant host can discover its tools. The server holds the credentials and decides what runs. A typical first production MCP server: 3 to 6 weeks.",
+        "tiktokCaption": "Before MCP, every model times every system meant glue code. Build one MCP server per system and any compliant host can discover its tools. The server holds the credentials and decides what runs. A typical first production MCP server: 3 to 6 weeks.",
+        "facebookCaption": "Before MCP, every model times every system meant glue code. Build one MCP server per system and any compliant host can discover its tools. The server holds the credentials and decides what runs. A typical first production MCP server: 3 to 6 weeks.",
+        "title": "MCP Explained: One Server Per System",
+        "text": "Before MCP, every model times every system meant glue code. Build one MCP server per system and any compliant host can discover its tools. The server holds the credentials and decides what runs. A typical first production MCP server: 3 to 6 weeks.",
+        "hashtags": [
+          "#MCP",
+          "#Claude",
+          "#AIAgents"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08",
+        "n09"
+      ],
+      "hook": "Giving an AI agent tools? Start here",
+      "copy": {
+        "youtubeTitle": "Giving an AI Agent Tools, Safely",
+        "youtubeDescription": "A model given forty vaguely named tools performs worse than one given six well-named ones. Scope every tool, keep privileged tools away from unvetted text, pause for human approval on anything costly, and log every call.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nClaude development services: https://dev.co/ai/anthropic\nMCP & WebMCP development: https://dev.co/ai/mcp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A model given forty vaguely named tools performs worse than one given six well-named ones. Scope every tool, keep privileged tools away from unvetted text, pause for human approval on anything costly, and log every call.",
+        "tiktokCaption": "A model given forty vaguely named tools performs worse than one given six well-named ones. Scope every tool, keep privileged tools away from unvetted text, pause for human approval on anything costly, and log every call.",
+        "facebookCaption": "A model given forty vaguely named tools performs worse than one given six well-named ones. Scope every tool, keep privileged tools away from unvetted text, pause for human approval on anything costly, and log every call.",
+        "title": "Giving an AI Agent Tools, Safely",
+        "text": "A model given forty vaguely named tools performs worse than one given six well-named ones. Scope every tool, keep privileged tools away from unvetted text, pause for human approval on anything costly, and log every call.",
+        "hashtags": [
+          "#MCP",
+          "#AIAgents",
+          "#AISecurity"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "How We Build on Claude: MCP Servers, Agents and Tool Use",
+    "Building on Anthropic's Claude: What Production Takes",
+    "Claude in Production: MCP, Tool Use and Evals"
+  ],
+  "youtube": {
+    "title": "How We Build on Claude: MCP Servers, Agents and Tool Use",
+    "description": "Claude reads long documents carefully and calls tools reliably, but production still takes engineering. Tim Carter of DEV.co walks through how we build on Anthropic's Claude: tool use and prompt caching, hosting on the Anthropic API, Bedrock or Vertex AI, routing between Haiku, Sonnet and Opus, and the MCP servers that make your systems callable by agents, with per-tool scopes, human approval on risky actions and audit logs. Plus WebMCP for web apps, and the evals that hold it all together.\n\nDEV.co: https://dev.co/\nClaude development services: https://dev.co/ai/anthropic\nMCP & WebMCP development: https://dev.co/ai/mcp\n\nChapters\n0:00 Intro\n0:17 One Claude tool-use turn\n0:43 Six shapes of Claude work\n1:10 Tool use and prompt caching\n1:31 Hosting and model routing\n1:57 Is our data used to train Claude?\n2:18 Why MCP\n2:42 What an MCP server exposes\n3:03 A tool inventory, not a tool dump\n3:19 Security: the model is untrusted input\n3:44 WebMCP for web apps\n4:09 Evals and the twelve-week plan\n4:29 Code you own\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#Claude",
+      "#Anthropic",
+      "#MCP",
+      "#AIAgents",
+      "#ModelContextProtocol",
+      "#AIDevelopment",
+      "#LLM"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "One Claude tool-use turn"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Six shapes of Claude work"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Tool use and prompt caching"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Hosting and model routing"
+      },
+      {
+        "segmentId": "n05b",
+        "label": "Is our data used to train Claude?"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Why MCP"
+      },
+      {
+        "segmentId": "n07",
+        "label": "What an MCP server exposes"
+      },
+      {
+        "segmentId": "n08",
+        "label": "A tool inventory, not a tool dump"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Security: the model is untrusted input"
+      },
+      {
+        "segmentId": "n10",
+        "label": "WebMCP for web apps"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Evals and the twelve-week plan"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Code you own"
+      }
+    ]
+  },
+  "thumbnailText": "build on Claude",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Claude, in production",
+      "figure": "12 weeks",
+      "line": "from prototype to production",
+      "note": "DEV.co's twelve-week Claude delivery plan · dev.co/ai/anthropic"
+    },
+    "sh1": {
+      "kicker": "Give agents your systems",
+      "figure": "3–6 wks",
+      "line": "to a production MCP server",
+      "note": "Typical first production MCP server · dev.co/ai/mcp"
+    },
+    "sh2": {
+      "kicker": "Giving an AI agent tools?",
+      "from": "40 vague",
+      "figure": "6 clear",
+      "line": "tools work better",
+      "note": "Forty vaguely named tools vs six well-named ones · dev.co/ai/mcp"
+    }
+  }
+}
