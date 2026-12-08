@@ -1,0 +1,1614 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "SEO\\.co",
+        "say": "S E O dot co",
+        "display": "SEO.co"
+      },
+      {
+        "match": "robots\\.txt",
+        "say": "robots dot T X T",
+        "display": "robots.txt"
+      },
+      {
+        "match": "\\bGA4\\b",
+        "say": "G A 4",
+        "display": "GA4"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://seo.co/",
+    "title": "SEO Company & SEO Agency | Technical + AI SEO Services | SEO.co",
+    "hash": "digitalmarketing-seo-co-choose-seo-company-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://seo.co/",
+      "title": "SEO.co homepage: comparison table (SEO.co vs typical agency, in-house hire, freelancer), services, AI search pipeline, process, why SEO.co, proof, FAQ (read Dec 8, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "How to Choose an SEO Company: 10 Tests Before You Sign",
+    "How to Vet an SEO Company Before You Hire",
+    "Choosing an SEO Company? Ask These Questions First"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Picking an SEO company is a bet on the next six to twelve months of your organic growth. Get it right, and search compounds quarter after quarter. Get it wrong, and you get a campaign that spikes and fades. I'm Tim Carter, chief relationship officer at SEO.co, here with Digital.Marketing. Here's how to vet an SEO company before you sign.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the first question: do you need an SEO company at all? SEO.co's homepage lays out an honest comparison of four options: a full-service SEO company, a typical agency, an in-house hire, or a freelancer. And it opens with a line worth remembering: there's no single right answer. An in-house hire, for example, gives you a senior strategist on your account. What the alternatives usually can't give you is everything at once: technical work, content and link building under one roof, AI search included, and capacity at enterprise scale.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "context",
+      "text": "A quick word on terms. SEO company and SEO agency are, in practice, interchangeable. Both describe a team you hire to grow organic search visibility. Agency tends to imply a broader marketing relationship. Company often signals a specialist focused purely on search. So don't vet the label. Vet what the team actually does. Here are the tests, in the order I'd run them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Test one: does the company run all three disciplines? Growing organic search today takes three things working in concert. A technically sound website. Content that matches real search intent. And the authority to be trusted by both Google and AI answer engines. In SEO.co's comparison, a typical agency gets a partial on doing technical work, content and link building in-house. So ask who does each piece, and whether it's run as one system. That's what compounds organic traffic, qualified leads and revenue quarter after quarter.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Probe the technical side first, because it's the layer search engines and language models read first. A serious answer covers crawl and indexation control: log-file analysis, robots.txt, XML sitemaps and canonical tags. Core Web Vitals and page speed, for rankings and for conversion. Information architecture, internal linking and JavaScript-rendering audits. And structured data that powers rich results and AI citations. If the proposal is mostly blog posts, you're looking at a content factory, not an SEO program.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Then the content side. Ask how they handle keyword research and search-intent mapping across the full funnel. Ask about topic clusters, which signal subject-matter depth. Ask about entity optimization and metadata, tuned for results pages and for answer engines. And ask for a content gap analysis against the competitors already ranking for the terms you want.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Test two: is AI search included, or sold as an upsell? Ranking in Google was a results-page problem. Getting cited in ChatGPT or Perplexity is a knowledge-graph problem. SEO.co describes a five-step pipeline: entity, crawl, index, retrieve, cite. Your brand has to be recognized as a real-world entity, parsed the way language-model pipelines read content, stored as structured facts, surfaced when someone asks, and named as the source in the answer. SEO.co's comparison marks AI search as not included by default for a typical agency, an in-house hire or a freelancer.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "So here's a question for your first call. Which prompts cite us today, and which cite our competitors? Monitoring both is part of generative engine optimization, alongside entity and knowledge-graph work, and content structured to be retrieved and quoted, not just ranked.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Test three: where do the links come from? This is where shortcuts hide. Hold a company to white-hat, editorially placed links and digital PR from publications people actually read. No private blog networks. No link farms. No paid link schemes. As SEO.co puts it, clever shortcuts get clawed back at the next core update. Ask how they manage anchor text and link velocity so placements survive Google's core updates. And ask whether they run backlink audits and disavow management to clean up toxic legacy profiles.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Test four: who will actually work on your account? In SEO.co's comparison, a senior strategist on the account varies at a typical agency, and varies with a freelancer. Ask who your strategist is and how senior they are. Ask whether the engineers, writers and digital PR specialists who ship the work answer to that person. And ask whether that's who you'll hear from when the monthly report lands.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Test five: what does the report measure? Reporting tied to revenue, not rankings, is a line in SEO.co's comparison table, and it's marked as missing for a typical agency. Transparent reporting looks like dashboards in GA4 and Google Search Console, with visibility tracking in tools like Ahrefs and Semrush. It covers organic traffic, keyword rankings, conversions and AI-citation share. And it tells you plainly what worked, what didn't, and what's next. The goal is organic traffic and revenue, not vanity metrics.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Test six: can they show you the process? SEO.co's standard is no black boxes. From the first audit to monthly reporting, you should always know what's being done and why. A sound engagement runs in four steps. Audit and diagnose: benchmark technical health, content, backlinks and AI-search visibility against the competitors already winning your keywords. Build a prioritized 90-day roadmap, highest-leverage fixes first. Execute in instrumented rollouts. Then measure, double down on what moves revenue, and retire what doesn't.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "Test seven: is it engineering, or a content treadmill? The approach SEO.co argues for is audits, hypotheses and instrumented rollouts: treating SEO like a system, not a content factory, with every change measured against organic traffic and revenue. So when you interview a company, ask for one change they made, what they expected it to do, and how they measured whether it worked.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "explain",
+      "text": "Test eight: are the timelines honest? According to SEO.co, most clients see early movement in 3 to 4 months, and meaningful organic growth in 6 to 12 months. Technical fixes and existing-page optimization can move rankings within weeks. New content and link authority compound over quarters. And it all depends on domain authority, competition, and how much technical debt your site carries, which is why a good company forecasts it in the initial audit. Measure any promise you hear against that.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n15",
+      "role": "explain",
+      "text": "Test nine: how do they handle commitment? SEO is a compounding investment, so SEO.co recommends a runway of at least six months to see meaningful results. But the healthy model earns renewals with performance, not lock-in. Look for a company willing to scope a defined first engagement, such as an audit and a 90-day roadmap, before you commit to an ongoing program. And ask for a clear breakdown of strategy, content, technical work and authority building, so you know exactly what you're paying for.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n16",
+      "role": "explain",
+      "text": "Test ten: do they fit your situation? Local, ecommerce and enterprise SEO are different jobs. Local means Google Business Profile management, consistent citations, review programs, and a landing page built for each city, never a name-swapped template. Ecommerce means category, product and faceted-navigation pages, product schema, and crawl-budget control for catalogs with thousands of SKUs. Enterprise means templated optimization across millions of URLs, and migration planning so a replatform doesn't cost you rankings. And in a regulated field like healthcare, finance or legal, ask how their process adapts.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n17",
+      "role": "explain",
+      "text": "Last, ask for proof with names on it: named brands and measurable lifts. On SEO.co's homepage, that's GoDaddy, with 312% more organic sessions over 18 months. Expedia, with 47% more non-brand search clicks. And Hewlett Packard, with a top 3 enterprise visibility category. Whoever you talk to, ask for the same three things: the brand, the metric, and the time frame. A result without all three is hard to judge.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n18",
+      "role": "apply",
+      "text": "So here's the short version. Does one team run technical, content and authority together? Is AI search in by default? Are the links editorial, with no shortcuts? Is there a senior strategist on your account? Is reporting tied to revenue? Is the process open, the timeline honest, and the first commitment defined? And can they show you named results?",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n19",
+      "role": "apply",
+      "text": "And is all this still worth it, with AI answer engines changing search? SEO.co's answer is more than ever, because the surfaces just multiplied. The same fundamentals that earn Google rankings, authority, relevance, structured content and technical health, are what get you cited in ChatGPT, Perplexity and AI Overviews.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n20",
+      "role": "cta",
+      "text": "Read the full breakdown on SEO.co, linked below. And if you want search that compounds, talk to us at Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting conference table",
+          "team discussing options office whiteboard",
+          "business meeting office discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Four ways to get SEO done",
+        "nodes": [
+          "SEO company — Full service — technical, content, links and AI search",
+          "Typical agency — Partial — varies by agency",
+          "In-house hire — One person — a senior strategist",
+          "Freelancer — Varies — one specialist"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "SEO company, in-house, or freelancer?",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 8
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman reading documents desk office",
+          "man reviewing papers office desk",
+          "business person reading contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Company or agency?",
+        "nodes": [
+          "SEO agency — Broader — often a wider marketing relationship",
+          "SEO company — Specialist — often focused purely on search"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team working together office computers",
+          "startup team collaborating office",
+          "marketing team meeting office laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test 1 · All three disciplines",
+        "nodes": [
+          "A technically sound website",
+          "Content that matches real search intent",
+          "Authority trusted by Google and AI answer engines"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Run as one operating system",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web developer coding website laptop",
+          "programmer typing code screen",
+          "developer working code monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.18,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Probe the technical side",
+        "nodes": [
+          "Crawl and indexation: log files, robots.txt, XML sitemaps, canonicals",
+          "Core Web Vitals and page speed",
+          "Architecture, internal linking, JavaScript rendering",
+          "Structured data for rich results and AI citations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room technician",
+          "network cables server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writer typing laptop desk",
+          "content writer working laptop",
+          "woman writing article laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Then the content side",
+        "nodes": [
+          "Keyword research and search-intent mapping",
+          "Topic clusters for subject-matter depth",
+          "Entity optimization and metadata",
+          "Content gap analysis against who ranks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person using smartphone search",
+          "woman typing question laptop",
+          "man using phone search app"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.16,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Test 2 · How AI search reads a brand",
+        "nodes": [
+          "Entity",
+          "Crawl",
+          "Index",
+          "Retrieve",
+          "Cite"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Answer engines need authority",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.567,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.567,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask on the first call",
+        "nodes": [
+          "Which prompts cite us today?",
+          "Which prompts cite our competitors?",
+          "Is content structured to be retrieved and quoted?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "newspaper printing press",
+          "reading newspaper coffee",
+          "journalist newsroom"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Test 3 · Where the links come from",
+        "nodes": [
+          "Earned — Editorial links — digital PR from publications people read",
+          "Never — Shortcuts — private blog networks, link farms, paid link schemes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask about link hygiene",
+        "nodes": [
+          "Anchor text and link velocity that survive core updates",
+          "Backlink audits and disavow management"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting conference table",
+          "consultant talking to client office",
+          "colleagues discussing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test 4 · Who works on your account?",
+        "nodes": [
+          "Who is your strategist, and how senior?",
+          "Do engineers, writers and PR answer to them?",
+          "Who do you hear from at the monthly report?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test 5 · What the report measures",
+        "nodes": [
+          "Organic traffic",
+          "Keyword rankings",
+          "Conversions",
+          "AI-citation share"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 0.75,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "colleagues looking at charts on screen",
+          "woman analyzing graphs laptop office",
+          "business people reviewing report charts"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Revenue — The goal — organic traffic and revenue",
+          "Vanity metrics — Not the goal — rankings alone"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test 6 · No black boxes",
+        "nodes": [
+          "You always know what's being done, and why"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.22,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "How an engagement runs",
+        "nodes": [
+          "1 · Audit and diagnose against the competitors winning your keywords",
+          "2 · A prioritized 90-day roadmap",
+          "3 · Execute in instrumented rollouts",
+          "4 · Measure, double down, retire what doesn't work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How an engagement runs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 5
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineer working computer office",
+          "team planning sticky notes wall",
+          "people brainstorming whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Test 7 · SEO as a system",
+        "nodes": [
+          "Audit",
+          "Hypothesis",
+          "Rollout",
+          "Measure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n13",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Engineering discipline",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Test 8 · Honest timelines",
+        "nodes": [
+          "Early movement — 3–4 months — most clients",
+          "Meaningful organic growth — 6–12 months — most clients"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n14",
+      "from": 0.45,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk",
+          "woman working laptop office planning",
+          "man working on laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n14",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "It depends on",
+        "nodes": [
+          "Domain authority",
+          "Competition",
+          "Technical debt"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n15",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake office",
+          "signing document desk pen",
+          "business people shaking hands"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n15",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test 9 · How they handle commitment",
+        "nodes": [
+          "A runway of at least six months",
+          "Renewals earned with performance, not lock-in",
+          "A defined first engagement: audit and 90-day roadmap",
+          "A clear breakdown of what you're paying for"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n16",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small shop owner opening store",
+          "local coffee shop owner",
+          "small business storefront owner"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s40",
+      "segmentId": "n16",
+      "from": 0.15,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Test 10 · Fit to your situation",
+        "nodes": [
+          "Local — Each city — Business Profile, citations, reviews, bespoke city pages",
+          "Ecommerce — Thousands of SKUs — category, product and faceted pages",
+          "Enterprise — Millions of URLs — templated optimization, migration planning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s41",
+      "segmentId": "n16",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online shopping laptop credit card",
+          "ecommerce warehouse packages",
+          "person shopping online laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s42",
+      "segmentId": "n17",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Proof with names on it",
+        "nodes": [
+          "Named brands",
+          "Measurable lifts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s43",
+      "segmentId": "n17",
+      "from": 0.16,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more organic sessions over 18 months (GoDaddy)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "more organic sessions over 18 months (GoDaddy)",
+            "value": 312,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Case study listed on the SEO.co homepage"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s44",
+      "segmentId": "n17",
+      "from": 0.42,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more non-brand search clicks (Expedia)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "more non-brand search clicks (Expedia)",
+            "value": 47,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Case study listed on the SEO.co homepage"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s45",
+      "segmentId": "n17",
+      "from": 0.6,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Hewlett Packard — Top 3 — enterprise visibility category"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Case study listed on the SEO.co homepage"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s46",
+      "segmentId": "n17",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask for all three",
+        "nodes": [
+          "The brand",
+          "The metric",
+          "The time frame"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s47",
+      "segmentId": "n18",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting handshake office",
+          "client meeting office discussion",
+          "business people meeting conference table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s48",
+      "segmentId": "n18",
+      "from": 0.12,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before you sign",
+        "nodes": [
+          "One team: technical, content, authority",
+          "AI search by default",
+          "Editorial links, no shortcuts",
+          "A senior strategist",
+          "Reporting tied to revenue",
+          "Open process, honest timeline, defined first step",
+          "Named results"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s49",
+      "segmentId": "n19",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman typing laptop home office",
+          "man typing laptop desk",
+          "person typing on laptop keyboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s50",
+      "segmentId": "n19",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Is SEO still worth it?",
+        "nodes": [
+          "Google rankings — Same fundamentals — authority, relevance, structure, technical health",
+          "AI answer engines — Same fundamentals — cited in ChatGPT, Perplexity and AI Overviews"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SEO.co homepage (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s51",
+      "segmentId": "n20",
+      "from": 0,
+      "to": 0.86,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s52",
+      "segmentId": "n20",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Search that compounds",
+        "attribution": "Full breakdown: seo.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Where do your SEO links come from?",
+      "copy": {
+        "youtubeTitle": "Vetting an SEO Company: Where Do the Links Come From?",
+        "youtubeDescription": "Hold an SEO company to editorially placed links and digital PR from publications people actually read. No private blog networks, no link farms, no paid link schemes: as SEO.co puts it, clever shortcuts get clawed back at the next core update.\n\nRead the page on SEO.co: https://seo.co/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nQuestions to ask your SEO company: https://seo.co/seo-agency-questions/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Hold an SEO company to editorially placed links and digital PR from publications people actually read. No private blog networks, no link farms, no paid link schemes: as SEO.co puts it, clever shortcuts get clawed back at the next core update.",
+        "tiktokCaption": "Hold an SEO company to editorially placed links and digital PR from publications people actually read. No private blog networks, no link farms, no paid link schemes: as SEO.co puts it, clever shortcuts get clawed back at the next core update.",
+        "facebookCaption": "Hold an SEO company to editorially placed links and digital PR from publications people actually read. No private blog networks, no link farms, no paid link schemes: as SEO.co puts it, clever shortcuts get clawed back at the next core update.",
+        "title": "Vetting an SEO Company: Where Do the Links Come From?",
+        "text": "Hold an SEO company to editorially placed links and digital PR from publications people actually read. No private blog networks, no link farms, no paid link schemes: as SEO.co puts it, clever shortcuts get clawed back at the next core update.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#DigitalMarketing"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n17"
+      ],
+      "hook": "Ask for proof with names on it",
+      "copy": {
+        "youtubeTitle": "Ask Your SEO Company for Proof With Names on It",
+        "youtubeDescription": "Named brands and measurable lifts. On SEO.co's homepage: GoDaddy, 312% more organic sessions over 18 months; Expedia, 47% more non-brand search clicks; Hewlett Packard, a top 3 enterprise visibility category. Ask any SEO company for the brand, the metric and the time frame.\n\nRead the page on SEO.co: https://seo.co/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nQuestions to ask your SEO company: https://seo.co/seo-agency-questions/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Named brands and measurable lifts. On SEO.co's homepage: GoDaddy, 312% more organic sessions over 18 months; Expedia, 47% more non-brand search clicks; Hewlett Packard, a top 3 enterprise visibility category. Ask any SEO company for the brand, the metric and the time frame.",
+        "tiktokCaption": "Named brands and measurable lifts. On SEO.co's homepage: GoDaddy, 312% more organic sessions over 18 months; Expedia, 47% more non-brand search clicks; Hewlett Packard, a top 3 enterprise visibility category. Ask any SEO company for the brand, the metric and the time frame.",
+        "facebookCaption": "Named brands and measurable lifts. On SEO.co's homepage: GoDaddy, 312% more organic sessions over 18 months; Expedia, 47% more non-brand search clicks; Hewlett Packard, a top 3 enterprise visibility category. Ask any SEO company for the brand, the metric and the time frame.",
+        "title": "Ask Your SEO Company for Proof With Names on It",
+        "text": "Named brands and measurable lifts. On SEO.co's homepage: GoDaddy, 312% more organic sessions over 18 months; Expedia, 47% more non-brand search clicks; Hewlett Packard, a top 3 enterprise visibility category. Ask any SEO company for the brand, the metric and the time frame.",
+        "hashtags": [
+          "#SEO",
+          "#SEOTips",
+          "#DigitalMarketing"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Search that compounds",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "youtube": {
+    "title": "How to Choose an SEO Company: 10 Tests Before You Sign",
+    "description": "How do you choose the right SEO company? Tim Carter, chief relationship officer at SEO.co, walks through ten tests to run before you sign, built from SEO.co's own comparison of SEO companies, typical agencies, in-house hires and freelancers: who does the technical, content and link work, whether AI search is included, where links come from, who works your account, what reporting measures, how honest the timelines are, and what proof to ask for.\n\nRead the page on SEO.co: https://seo.co/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nQuestions to ask your SEO company: https://seo.co/seo-agency-questions/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\n\nChapters\n0:00 Intro\n0:20 SEO company, in-house or freelancer?\n0:53 Company vs. agency\n1:17 Test 1: all three disciplines\n1:50 Probing technical SEO\n2:23 Probing content\n2:44 Test 2: AI search by default\n3:23 Ask which prompts cite you\n3:39 Test 3: where the links come from\n4:11 Test 4: who works on your account\n4:34 Test 5: what the report measures\n5:07 Test 6: no black boxes\n5:39 Test 7: SEO as a system\n6:04 Test 8: honest timelines\n6:33 Test 9: commitment and contracts\n7:03 Test 10: fit to your situation\n7:43 Proof with names on it\n8:12 The checklist\n8:32 Is SEO still worth it?\n8:53 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "how to choose an SEO company",
+      "SEO company",
+      "SEO agency",
+      "hire an SEO agency",
+      "vet an SEO company",
+      "link building",
+      "AI search",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "SEO company, in-house or freelancer?"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Company vs. agency"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Test 1: all three disciplines"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Probing technical SEO"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Probing content"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Test 2: AI search by default"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Ask which prompts cite you"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Test 3: where the links come from"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Test 4: who works on your account"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Test 5: what the report measures"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Test 6: no black boxes"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Test 7: SEO as a system"
+      },
+      {
+        "segmentId": "n14",
+        "label": "Test 8: honest timelines"
+      },
+      {
+        "segmentId": "n15",
+        "label": "Test 9: commitment and contracts"
+      },
+      {
+        "segmentId": "n16",
+        "label": "Test 10: fit to your situation"
+      },
+      {
+        "segmentId": "n17",
+        "label": "Proof with names on it"
+      },
+      {
+        "segmentId": "n18",
+        "label": "The checklist"
+      },
+      {
+        "segmentId": "n19",
+        "label": "Is SEO still worth it?"
+      },
+      {
+        "segmentId": "n20",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2.5,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Choosing an SEO company",
+      "figure": "Vet first",
+      "line": "before you sign",
+      "note": "Links · AI search · Reporting · Proof · SEO.co"
+    },
+    "sh1": {
+      "kicker": "SEO link building",
+      "figure": "No shortcuts",
+      "line": "they get clawed back",
+      "note": "No PBNs, link farms or paid links · SEO.co"
+    },
+    "sh2": {
+      "kicker": "Ask for named proof",
+      "figure": "+312%",
+      "line": "organic sessions in 18 months",
+      "note": "GoDaddy case study listed on SEO.co"
+    }
+  }
+}
