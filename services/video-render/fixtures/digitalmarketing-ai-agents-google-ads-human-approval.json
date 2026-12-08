@@ -1,0 +1,1017 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "validate_only",
+        "say": "validate only",
+        "display": "validate_only"
+      },
+      {
+        "match": "\\bEU AI Act\\b",
+        "say": "E U A I Act",
+        "display": "EU AI Act"
+      },
+      {
+        "match": "\\bMCC\\b",
+        "say": "M C C",
+        "display": "MCC"
+      },
+      {
+        "match": "\\bMCP\\b",
+        "say": "M C P",
+        "display": "MCP"
+      },
+      {
+        "match": "\\bOWASP's\\b",
+        "say": "oh-wasp's",
+        "display": "OWASP's"
+      },
+      {
+        "match": "\\bOAuth\\b",
+        "say": "oh-auth",
+        "display": "OAuth"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+    "title": "How to Build AI Agents That Safely Edit Your Google Ads Campaigns | Digital.Marketing",
+    "hash": "digitalmarketing-ai-agents-google-ads-human-approval-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+      "title": "Digital.Marketing blog: How to Build AI Agents That Safely Edit Your Google Ads Campaigns (Nate Nead, Nov 23, 2026, updated Dec 3, 2026; read Dec 8, 2026): 42 accounts, 63,252 mutations in 28 days, median 127; developer token tiers; MCC scope; validate_only; OWASP LLM06:2025; LangChain interrupt(); rollback log, 7 days; draft EU AI Act high-risk guidelines; vendor question"
+    },
+    {
+      "id": "c2",
+      "url": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+      "title": "Chart on the page: Google's Official MCP vs. What Agents Need to Edit Campaigns (3 read-only tools: list_accessible_customers, search, get_resource_metadata). Source: Enrich Labs, 2026"
+    },
+    {
+      "id": "c3",
+      "url": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+      "title": "Chart on the page: Performance Max Share of Total Google Ads Spend, 2024 6.7%, 2025 19.9% (Fluency client spend). Source: Fluency, 2026"
+    },
+    {
+      "id": "c4",
+      "url": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+      "title": "Chart on the page: Performance Max Year-over-Year Shifts, Q1 2026, 21,000+ accounts: CTR +30.2%, campaign volume +15.7%, CPC +5.7%, ROAS -4.5%. Source: Optmyzr, 2026"
+    }
+  ],
+  "titleOptions": [
+    "How to Let AI Agents Edit Google Ads (With a Human Signing Off)",
+    "AI Agents in Google Ads: Approval Gates, Dry Runs and Rollbacks",
+    "Would You Let an AI Agent Change Your Google Ads Bids?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "One study logged 63,252 changes across 42 Google Ads accounts in just 28 days. Handing that much live spend to an AI agent is an engineering problem, not a demo. I'm Samuel Edwards with Digital.Marketing, and this is how to build agents that edit Google Ads, with a human signing off first.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the catch. Google's own Ads MCP server, launched in April 2026, stays strictly read-only on the paths that matter. It exposes three read-only tools: list accessible customers, search, and get resource metadata. In other words, it can read your account, but it can't make the edits agents commonly need. Pausing a keyword, shifting a bid or creating a campaign all sit outside it. So an agent that edits campaigns has to drive the full Google Ads API with your own write tooling. Which means you own the approval gates, the diff previews and the rollback path.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Step one: start with the developer token, not the agent. Tokens begin at Test access, and must be approved for Basic before any call can touch a real production account. Until then, the API refuses, and nothing ships. Build the first version against a seeded test account. Then promote the token the way you promote code: Test, then Basic once a human has reviewed what the agent will do, then Standard once it's stable. And the agent should refuse anything beyond its tier.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Step two: lock the scope before the agent sees it. Create a dedicated manager account, an MCC, holding only the accounts the agent may touch, and scope its OAuth token to it. Calls against any other customer fail at the auth layer. Then allow-list the mutations, like pause keyword or update campaign budget, and reject everything else before it reaches Google. The MCC is the blast-radius boundary, not the system prompt.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Step three: make validate_only your dry run. Send the same request with validate_only set to true. Google runs the full validation and returns any errors without writing anything. That becomes the diff preview a human approves: the ad group, the before and after values, the projected daily spend change, and the validation result, in whatever the reviewer actually reads: a Slack message, a pull request comment, or a ticket. If validation fails, the agent doesn't quietly retry. The error goes back to a person.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Step four is the heart of it: build the approval gate before the mutate call. OWASP's guidance on excessive agency calls for a human in the loop on high-impact actions, and every Google Ads change is one. In LangChain, an interrupt halts the agent at the tool call, and the reviewer can approve, edit, reject with feedback, or respond. Anywhere else, same idea: pause the run, queue the change with its validate_only output, and resume only on an approval record signed by a named human.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Watch the volume, though. For bulk work, like rebuilding negatives across a Shopping campaign or pausing a long tail of weak keywords, batch the changes into one request with one approval, and show the total spend impact. Approving 400 keyword pauses one by one is where reviewers start clicking yes on everything.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Why does this matter now? Fluency found Performance Max's share of its clients' Google Ads spend went from 6.7% in 2024 to 19.9% in 2025, nearly triple in a year. And across more than 21,000 accounts, Optmyzr saw Performance Max click-through rate rise 30.2% in the first quarter of 2026, while cost per click rose 5.7% and return on ad spend fell 4.5%. That's the kind of mixed signal an unsupervised agent will optimize right past.",
+      "citationIds": [
+        "c1",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Step five: keep a rollback plan the agent didn't write. Every change writes two things: the API response, and its reverse operation to a rollback log. For a pause, an enable. For a budget change, the prior amount. For an added negative keyword, a delete. Keep at least seven days, with the approver, the agent's reasoning and the request ID on every record. Google's Change History won't restore a budget or bid strategy on its own, so script the reversal and rehearse it monthly. The human gate catches intent. The rollback catches reality.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "There's a regulatory line, too. Under the draft EU AI Act high-risk guidelines, a general-purpose AI system used in marketing counts as high-risk unless the provider expressly excludes high-risk uses. An agent that moves real budget for a European advertiser sits well inside that, and the documentation burden sits on you. So keep your scope exclusions in writing, make approval and rollback logs retrievable per account, and make sure whoever signed off on each change can be named.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So here's one question for any vendor that wants an agent on your Google Ads account. Show me last week's exact change, the validate_only response before it, the human who approved it, and the rollback record that would undo it. A good answer is a signed row in a database the vendor doesn't control, retrievable in under a minute. An evasive one is a dashboard screenshot, or a promise that the model is cautious.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "One tells you the guardrails exist. The other tells you they were never built. Read the full blueprint on Digital.Marketing, linked below. And if you want to know where your ad budget could work harder, talk to us. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.23,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Google's Ads MCP: read-only tools only",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing · data: Enrich Labs, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.23,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Google's Ads MCP vs. what agents need",
+        "nodes": [
+          "Official MCP — 3 read-only tools — list accessible customers, search, get resource metadata",
+          "Agents need — Mutations — pause keywords, change bids, create campaigns"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Enrich Labs, 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "With your own write tooling, you own",
+        "nodes": [
+          "The approval gates",
+          "The diff previews",
+          "The rollback path"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programmer writing code dark",
+          "source code scrolling screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Step 1 · Promote the developer token like code",
+        "nodes": [
+          "Test — Green-field — against a seeded test account",
+          "Basic — Human-reviewed — once a person has checked what the agent will do",
+          "Standard — Stable — and the agent refuses anything beyond its tier"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center lights",
+          "network security lock digital",
+          "cyber security data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.12,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 2 · Lock the scope first",
+        "nodes": [
+          "A dedicated MCC with only the accounts the agent may touch",
+          "OAuth refresh token scoped to that MCC",
+          "Other customer IDs fail at the auth layer",
+          "Allow-list: pause_keyword, update_campaign_budget, insert_negative_keyword"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Step 3 · validate_only is the dry run",
+        "nodes": [
+          "Same request",
+          "validate_only = true",
+          "Full validation",
+          "Errors, nothing written",
+          "Diff preview"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the reviewer sees",
+        "nodes": [
+          "The ad group",
+          "Before and after values",
+          "Projected daily spend change",
+          "The validation result"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman reading laptop office thinking",
+          "man reviewing work laptop office",
+          "person reading screen desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3935,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.3935,
+      "to": 0.69,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 4 · The reviewer can",
+        "nodes": [
+          "Approve the change as-is",
+          "Edit it",
+          "Reject it with feedback",
+          "Respond directly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LangChain human-in-the-loop middleware, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.69,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The approval gate",
+        "nodes": [
+          "Pause the run",
+          "Queue change + validate_only",
+          "Human signs approval",
+          "Resume"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.23,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person clicking mouse computer office",
+          "hand clicking computer mouse",
+          "office worker tired computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.23,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Bulk changes",
+        "nodes": [
+          "One by one — 400 approvals — where reviewers start clicking yes",
+          "Batched — 1 approval — with the total spend impact in the diff"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.39,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Performance Max share of total Google Ads spend (Fluency clients)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "2024",
+            "value": 6.7,
+            "citationId": "c3"
+          },
+          {
+            "label": "2025",
+            "value": 19.9,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Fluency, 2026, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.39,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Performance Max, year over year, Q1 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/ai-agents-google-ads-human-approval",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing · data: Optmyzr, 2026, 21,000+ accounts",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.11,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server room",
+          "technician server room",
+          "computer servers network cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.11,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Step 5 · Every change logs its reverse",
+        "nodes": [
+          "Pause — Enable — the reverse operation",
+          "Budget change — Prior amount — the reverse operation",
+          "Negative keyword added — Delete — the reverse operation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.89,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "On every rollback record",
+        "nodes": [
+          "At least 7 days of history",
+          "The approver's identity",
+          "The agent's reasoning",
+          "The request ID"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.89,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Human gate — Catches intent — before the change",
+          "Rollback — Catches reality — after the change"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.44,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "european union flags brussels",
+          "european parliament building",
+          "eu flag waving"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.44,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The paper trail the EU AI Act expects",
+        "nodes": [
+          "Scope exclusions in writing",
+          "Approval and rollback logs retrievable per account",
+          "The person who signed off on each change can be named"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: draft EU AI Act high-risk guidelines, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting laptop discussion",
+          "business people meeting conference table",
+          "client meeting office discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.54,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Show me, from last week",
+        "nodes": [
+          "The exact change the agent attempted",
+          "The validate_only response before it",
+          "The human who approved it",
+          "The rollback record that would undo it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.54,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Good answer — A signed row — in a database the vendor doesn't control, under a minute",
+          "Evasive answer — A screenshot — or a promise the model is cautious"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.8956,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.8956,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI agents, human approval",
+        "attribution": "Full blueprint: digital.marketing/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Performance Max's share of spend nearly tripled",
+      "copy": {
+        "youtubeTitle": "Performance Max's Share of Google Ads Spend Nearly Tripled",
+        "youtubeDescription": "Among Fluency's clients, Performance Max went from 6.7% of total Google Ads spend in 2024 to 19.9% in 2025. Across 21,000+ accounts, Optmyzr saw PMax CTR up 30.2% year over year in Q1 2026 while CPC rose 5.7% and ROAS fell 4.5%: the kind of mixed signal an unsupervised AI agent will optimize right past.\n\nRead the full blueprint: https://digital.marketing/blog/ai-agents-google-ads-human-approval\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\nConnecting an MCP server to Google Ads: https://ppc.co/blog/connect-mcp-google-ads\nPerformance Max statistics: https://ppc.co/graphics/performance-max-statistics\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Among Fluency's clients, Performance Max went from 6.7% of total Google Ads spend in 2024 to 19.9% in 2025. Across 21,000+ accounts, Optmyzr saw PMax CTR up 30.2% year over year in Q1 2026 while CPC rose 5.7% and ROAS fell 4.5%: the kind of mixed signal an unsupervised AI agent will optimize right past.",
+        "tiktokCaption": "Among Fluency's clients, Performance Max went from 6.7% of total Google Ads spend in 2024 to 19.9% in 2025. Across 21,000+ accounts, Optmyzr saw PMax CTR up 30.2% year over year in Q1 2026 while CPC rose 5.7% and ROAS fell 4.5%: the kind of mixed signal an unsupervised AI agent will optimize right past.",
+        "facebookCaption": "Among Fluency's clients, Performance Max went from 6.7% of total Google Ads spend in 2024 to 19.9% in 2025. Across 21,000+ accounts, Optmyzr saw PMax CTR up 30.2% year over year in Q1 2026 while CPC rose 5.7% and ROAS fell 4.5%: the kind of mixed signal an unsupervised AI agent will optimize right past.",
+        "title": "Performance Max's Share of Google Ads Spend Nearly Tripled",
+        "text": "Among Fluency's clients, Performance Max went from 6.7% of total Google Ads spend in 2024 to 19.9% in 2025. Across 21,000+ accounts, Optmyzr saw PMax CTR up 30.2% year over year in Q1 2026 while CPC rose 5.7% and ROAS fell 4.5%: the kind of mixed signal an unsupervised AI agent will optimize right past.",
+        "hashtags": [
+          "#GoogleAds",
+          "#PerformanceMax",
+          "#PPC"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Google's Ads MCP server is read-only",
+      "copy": {
+        "youtubeTitle": "Google's Ads MCP Server Can't Edit Your Campaigns",
+        "youtubeDescription": "Google's official Ads MCP server exposes three read-only tools. Pausing keywords, changing bids and creating campaigns sit outside it, so an AI agent that edits campaigns needs the full Google Ads API and your own write tooling, with your own approval gates, diff previews and rollback path.\n\nRead the full blueprint: https://digital.marketing/blog/ai-agents-google-ads-human-approval\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\nConnecting an MCP server to Google Ads: https://ppc.co/blog/connect-mcp-google-ads\nPerformance Max statistics: https://ppc.co/graphics/performance-max-statistics\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Google's official Ads MCP server exposes three read-only tools. Pausing keywords, changing bids and creating campaigns sit outside it, so an AI agent that edits campaigns needs the full Google Ads API and your own write tooling, with your own approval gates, diff previews and rollback path.",
+        "tiktokCaption": "Google's official Ads MCP server exposes three read-only tools. Pausing keywords, changing bids and creating campaigns sit outside it, so an AI agent that edits campaigns needs the full Google Ads API and your own write tooling, with your own approval gates, diff previews and rollback path.",
+        "facebookCaption": "Google's official Ads MCP server exposes three read-only tools. Pausing keywords, changing bids and creating campaigns sit outside it, so an AI agent that edits campaigns needs the full Google Ads API and your own write tooling, with your own approval gates, diff previews and rollback path.",
+        "title": "Google's Ads MCP Server Can't Edit Your Campaigns",
+        "text": "Google's official Ads MCP server exposes three read-only tools. Pausing keywords, changing bids and creating campaigns sit outside it, so an AI agent that edits campaigns needs the full Google Ads API and your own write tooling, with your own approval gates, diff previews and rollback path.",
+        "hashtags": [
+          "#GoogleAds",
+          "#AIAgents",
+          "#PPC"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI agents, human approval",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "youtube": {
+    "title": "How to Let AI Agents Edit Google Ads (With a Human Signing Off)",
+    "description": "A study of 42 Google Ads accounts logged 63,252 changes in 28 days. Samuel Edwards walks through Digital.Marketing's blueprint for AI agents that edit Google Ads safely: a developer token promoted like code, an MCC that bounds the blast radius, validate_only dry runs as the diff a human approves, an approval gate before every mutate call, and a rollback log the agent didn't write. Plus why Performance Max raises the stakes, the EU AI Act line, and the one question to ask any vendor.\n\nRead the full blueprint: https://digital.marketing/blog/ai-agents-google-ads-human-approval\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\nConnecting an MCP server to Google Ads: https://ppc.co/blog/connect-mcp-google-ads\nPerformance Max statistics: https://ppc.co/graphics/performance-max-statistics\n\nChapters\n0:00 Intro\n0:18 Google's MCP is read-only\n0:52 Start with the developer token\n1:17 Lock the MCC scope\n1:42 validate_only as a dry run\n2:11 The approval gate\n2:38 Batch bulk changes\n2:56 Why now: Performance Max\n3:27 A rollback plan\n3:59 The EU AI Act line\n4:25 The one question for vendors\n4:46 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI agents",
+      "Google Ads",
+      "Google Ads API",
+      "human in the loop",
+      "PPC automation",
+      "Performance Max",
+      "AI marketing",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Google's MCP is read-only"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Start with the developer token"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Lock the MCC scope"
+      },
+      {
+        "segmentId": "n05",
+        "label": "validate_only as a dry run"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The approval gate"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Batch bulk changes"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why now: Performance Max"
+      },
+      {
+        "segmentId": "n09",
+        "label": "A rollback plan"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The EU AI Act line"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The one question for vendors"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.4,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Google Ads changes",
+      "figure": "63,252",
+      "line": "Who approved each one?",
+      "note": "42 accounts · 28 days · via Digital.Marketing"
+    },
+    "sh1": {
+      "kicker": "PMax share of spend",
+      "from": "6.7%",
+      "figure": "19.9%",
+      "line": "Nearly tripled in a year",
+      "note": "Fluency client Google Ads spend · 2024 → 2025 · Fluency, 2026"
+    },
+    "sh2": {
+      "kicker": "Google's Ads MCP",
+      "figure": "Read-only",
+      "line": "Edits need your own tooling",
+      "note": "3 read-only tools · Enrich Labs, 2026 · via Digital.Marketing"
+    }
+  },
+  "thumbnailText": "63,252 changes. Who approved them?"
+}
