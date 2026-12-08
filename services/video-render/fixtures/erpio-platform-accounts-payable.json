@@ -1,0 +1,907 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "\\bAP\\b",
+        "say": "A.P",
+        "display": "AP"
+      },
+      {
+        "match": "\\bGL\\b",
+        "say": "G L",
+        "display": "GL"
+      },
+      {
+        "match": "\\bEDI\\b",
+        "say": "E D I",
+        "display": "EDI"
+      },
+      {
+        "match": "\\bCSV\\b",
+        "say": "C S V",
+        "display": "CSV"
+      },
+      {
+        "match": "\\b1099\\b",
+        "say": "ten ninety-nine",
+        "display": "1099"
+      },
+      {
+        "match": "Bill\\.com",
+        "say": "Bill dot com",
+        "display": "Bill.com"
+      },
+      {
+        "match": "Odoo",
+        "say": "Oh doo",
+        "display": "Odoo"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://erp.io/platform/accounts-payable",
+    "title": "Accounts payable without the keying",
+    "hash": "erpio-platform-accounts-payable-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://erp.io/platform/accounts-payable",
+      "title": "ERP.io accounts payable: the AP agent, six parts end to end, one bill by hand (11:50 touch time) vs with the agent (0:06), controls it structurally cannot break, duplicate detection, existing ledgers, not a payment rail, straight-through rate ~30% to high eighties by week twelve (read Dec 8, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://erp.io/customers#diedrich-roasters",
+      "title": "ERP.io customers: Diedrich Roasters, AI agents inside the ERP they already run (Odoo, Ramp); scoped from three screen recordings, live 11 days later; 456 bills graded; 96\u201399% on vendor, invoice number, bill date, total; 176 card expenses; 89% of would-be unattended posts right in every field (published with permission; read Dec 8, 2026)"
+    },
+    {
+      "id": "c3",
+      "url": "https://erp.io/case-studies/diedrich-roasters-case-study.pdf",
+      "title": "Diedrich Roasters case study PDF: ~250 bills a month; four verdicts confirm/fill/correct/escalate; field accuracy bill date 99%, invoice number 97%, total 96%, vendor 96%; 90 of 101 would-be auto-posts right (89%); first live scorecard 62%; line coding escalates more than it errs (measured Nov 11, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "Can Accounts Payable Run Itself? What It Takes, and a Real Client's Numbers",
+    "Autonomous Accounts Payable: How Far It Can Go, and Where a Person Stays",
+    "AP Automation With AI Agents: The Diedrich Roasters Numbers"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Can accounts payable run on its own, from the bill arriving to the entry in the books? I'm Eric Lamanna with ERP.io. Let's look at what that actually takes, what should never be automated, and what happened when we built it for a real client, Diedrich Roasters.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Why start with AP? It's the largest block of low-value work in most finance teams, and the one that scales linearly with growth. Take one ordinary bill, done by hand. Open the email and save the PDF. Find the vendor. Key the header and the lines. Look up the GL code. Find the purchase order and compare quantity and price. Email the approver, chase them on Thursday, and post the entry. That's 11 minutes and 50 seconds of touch time, for one bill.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Now the same bill with an agent. It's received and parsed, the vendor is matched, the lines are extracted and coded, it's matched to the purchase order, and it clears a duplicate check and a policy check, all without a person. A controller approves it, and it posts. Human touch time: 6 seconds. The agent reads, codes, matches and routes. Your team handles the exceptions and releases the money.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "End to end, that takes six parts. Every intake path: a dedicated inbox, supplier portals, EDI, scanned paper and forwarded email. A vendor master that stays clean, because duplicate vendors are the root of most AP mess. Two and three-way matching, with tolerances for quantity and price. Approvals that follow the matrix you already have. Payment runs, proposed by due date, discount and cash position. And 1099 and vendor compliance, kept current through the year instead of rebuilt in January.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "risk",
+      "text": "So, can it be fully autonomous? Honestly, no, and it shouldn't be. Once software is creating liabilities and proposing payments, the question isn't how much it automates. It's what it structurally cannot do. It cannot release funds, at any amount or any confidence. It cannot create a vendor and then pay it, because that combination is the classic fraud vector. It cannot post into a closed period. And it cannot slip past its threshold by rounding, because policy is checked deterministically, after the agent proposes.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Duplicate payments deserve their own mention. They're the most common expensive AP error, and they're rarely one re-keyed invoice. It's a statement re-sent as an invoice, a vendor changing its numbering mid-year, or the same work billed to two entities. So detection looks at invoice number, amount, date proximity, the vendor group and line-item similarity, and a suspected duplicate is held side by side for a person, not blocked silently.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "proof",
+      "text": "Now, a real client. Diedrich Roasters makes commercial coffee roasting equipment. They run Odoo for accounting and Ramp for company cards, with roughly 250 vendor bills a month. Odoo was already reading their bills, and people were still retyping them. Quantities on purchase-order bills came back as zero, due dates and account splits were fixed by hand, and card charges made a CSV round trip. They wanted the retyping gone, without changing systems, and nothing posted that couldn't be proven right.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "proof",
+      "text": "So we didn't replace anything. We built a bill reviewer that reads each document on its own, checks Odoo's draft field by field, and writes back only the fixes. Every field gets one of four verdicts: confirm, fill, correct or escalate. A card feed turns Ramp charges into coded Odoo expenses with the receipts attached. And every held bill goes to the AP specialist as an Odoo to-do, with the reason. It was scoped from three screen recordings, and writing to the live books 11 days later.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "proof",
+      "text": "The results were measured from production. The agent's reading of 456 bills was graded field by field against what staff actually posted. It was 96 to 99% right on vendor, invoice number, bill date and total. It created 176 card expenses in Odoo with receipts attached. Line coding is the hard part. The agent escalates far more often than it guesses wrong, which is the right way to fail.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "proof",
+      "text": "So what about unattended posting? Of the 101 bills the agent would have posted alone, 90 were right in every field. That's 89%. Good, and not good enough for the books, so unattended posting stays off, and a person still presses Post on every bill. The first live scorecard showed only 62%. One due-date rule caused most of it, and fixing that rule is how the number climbed. That's the real lesson: in AP, autonomy is earned one step at a time, with published numbers, including where it falls short.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "faq",
+      "text": "If you're weighing this for your own team, three things. You don't have to replace your ledger. It works on top of QuickBooks, NetSuite, Odoo and others, and writes back a finished bill. It isn't a payment rail, so your bank or Bill.com still moves the money. And expect a curve: the straight-through rate typically starts around 30% and reaches the high eighties by week twelve.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "Want to see it on your own books? Send us fifty real bills, and we'll show you what the agent would have coded next to what your team actually did. Start at ERP.io.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna \u00b7 ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant typing invoice computer",
+          "office worker data entry paperwork",
+          "accountant working laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "One ordinary bill: by hand vs with the agent",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)",
+        "selector": "#ba"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant laptop documents desk",
+          "accounting office paperwork computer",
+          "office worker computer documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Touch time for one ordinary bill",
+        "nodes": [
+          "By hand \u2014 11:50 \u2014 open, key, code, match, chase, post",
+          "With the agent \u2014 0:06 \u2014 a controller approves; the rest is automatic"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AP end to end: six parts",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)",
+        "selector": "#does"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "paying bills calculator desk",
+          "accounting documents calculator",
+          "finance paperwork office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.332,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.332,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the AP agent structurally cannot do",
+        "nodes": [
+          "Release funds, at any amount or any confidence",
+          "Create a vendor and then pay it",
+          "Post into a closed period",
+          "Slip past its threshold by rounding"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of invoices paperwork",
+          "paper documents pile office",
+          "accountant paperwork desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Duplicate detection looks at",
+        "nodes": [
+          "Invoice number",
+          "Amount and date proximity",
+          "Vendor group, not just the vendor record",
+          "Line-item similarity",
+          "Suspects held side by side for a person"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "coffee roasting machine",
+          "coffee roaster beans",
+          "coffee beans roasting factory"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diedrich Roasters: what people still retyped",
+        "nodes": [
+          "Quantities on purchase-order bills came back as zero",
+          "Due dates and account splits fixed by hand",
+          "A CSV round trip for every batch of card charges"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Every field gets one of four verdicts",
+        "nodes": [
+          "Confirm",
+          "Fill",
+          "Correct",
+          "Escalate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Diedrich Roasters: AI agents inside the ERP they already run",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/customers",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)",
+        "selector": "#diedrich-roasters"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant checking spreadsheet",
+          "financial spreadsheet computer screen",
+          "person analyzing data computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "Right, field by field, on 456 bills",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Bill date",
+            "value": 99,
+            "citationId": "c3"
+          },
+          {
+            "label": "Invoice no.",
+            "value": 97,
+            "citationId": "c3"
+          },
+          {
+            "label": "Total",
+            "value": 96,
+            "citationId": "c3"
+          },
+          {
+            "label": "Vendor",
+            "value": 96,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of would-be unattended posts right in every field (90 of 101 bills)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "right in every field",
+            "value": 89,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 0.82,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "Would-be unattended posts right in every field",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "First scorecard",
+            "value": 62,
+            "citationId": "c3"
+          },
+          {
+            "label": "Nov 11",
+            "value": 89,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Diedrich Roasters case study, erp.io/customers (measured Nov 11, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businessman clicking mouse computer",
+          "hand using computer mouse office",
+          "approving document computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team meeting office",
+          "colleagues discussing documents office",
+          "business meeting laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "If you're weighing it for your team",
+        "nodes": [
+          "Keep your ledger: QuickBooks, NetSuite, Odoo and others",
+          "Not a payment rail: your bank or Bill.com moves the money",
+          "Straight-through rate: around 30% at first, high eighties by week twelve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/platform/accounts-payable (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.764,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.764,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Stop keying vendor bills",
+        "attribution": "Send fifty real bills: free assessment at erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "Stop keying vendor bills",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Can Accounts Payable Run Itself? What It Takes, and a Real Client's Numbers",
+    "description": "Can accounts payable run on its own? Eric Lamanna walks through what autonomous AP actually takes: one ordinary bill goes from 11 minutes 50 seconds of touch time by hand to 6 seconds with an agent, the six parts of an end-to-end AP agent, and the controls it structurally cannot break, such as releasing funds. Then a real client, Diedrich Roasters: agents inside Odoo and Ramp, 456 bills graded against what staff posted, and why unattended posting stays off at 89%.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/platform/accounts-payable\nDiedrich Roasters case study: https://erp.io/customers#diedrich-roasters\n\nChapters\n0:00 Intro\n0:14 One bill, by hand\n0:40 The same bill with an agent\n1:03 Six parts of autonomous AP\n1:33 Can AP be fully autonomous?\n2:03 Duplicate payments\n2:28 Client story: Diedrich Roasters\n2:56 What we built\n3:24 Results from production\n3:48 Why a person still presses Post\n4:17 If you're weighing it\n4:37 Test it on 50 bills\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "accounts payable automation",
+      "AP automation",
+      "AI agents",
+      "autonomous accounts payable",
+      "AP agent",
+      "Odoo",
+      "finance automation",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "One bill, by hand"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The same bill with an agent"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six parts of autonomous AP"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Can AP be fully autonomous?"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Duplicate payments"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Client story: Diedrich Roasters"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What we built"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Results from production"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Why a person still presses Post"
+      },
+      {
+        "segmentId": "n11",
+        "label": "If you're weighing it"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Test it on 50 bills"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "89% right. A person still presses Post.",
+      "copy": {
+        "youtubeTitle": "89% Right, and Still Not Autonomous: AI in Accounts Payable",
+        "youtubeDescription": "Of the 101 bills an AI agent would have posted alone for Diedrich Roasters, 90 were right in every field: 89%. Good, and not good enough for the books, so unattended posting stays off and a person still presses Post. The first live scorecard was 62%; fixing one due-date rule is how it climbed.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/platform/accounts-payable\nDiedrich Roasters case study: https://erp.io/customers#diedrich-roasters\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Of the 101 bills an AI agent would have posted alone for Diedrich Roasters, 90 were right in every field: 89%. Good, and not good enough for the books, so unattended posting stays off and a person still presses Post. The first live scorecard was 62%; fixing one due-date rule is how it climbed.",
+        "tiktokCaption": "Of the 101 bills an AI agent would have posted alone for Diedrich Roasters, 90 were right in every field: 89%. Good, and not good enough for the books, so unattended posting stays off and a person still presses Post. The first live scorecard was 62%; fixing one due-date rule is how it climbed.",
+        "facebookCaption": "Of the 101 bills an AI agent would have posted alone for Diedrich Roasters, 90 were right in every field: 89%. Good, and not good enough for the books, so unattended posting stays off and a person still presses Post. The first live scorecard was 62%; fixing one due-date rule is how it climbed.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#AIAgents",
+          "#Accounting"
+        ],
+        "title": "89% Right, and Still Not Autonomous: AI in Accounts Payable",
+        "text": "Of the 101 bills an AI agent would have posted alone for Diedrich Roasters, 90 were right in every field: 89%. Good, and not good enough for the books, so unattended posting stays off and a person still presses Post. The first live scorecard was 62%; fixing one due-date rule is how it climbed.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/platform/accounts-payable\nDiedrich Roasters case study: https://erp.io/customers#diedrich-roasters\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Can AP run fully on its own?",
+      "copy": {
+        "youtubeTitle": "Can Accounts Payable Be Fully Autonomous?",
+        "youtubeDescription": "Honestly, no, and it shouldn't be. An AP agent cannot release funds at any amount or confidence, cannot create a vendor and then pay it, cannot post into a closed period, and cannot slip past its threshold by rounding. The question isn't how much it automates; it's what it structurally cannot do.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/platform/accounts-payable\nDiedrich Roasters case study: https://erp.io/customers#diedrich-roasters\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Honestly, no, and it shouldn't be. An AP agent cannot release funds at any amount or confidence, cannot create a vendor and then pay it, cannot post into a closed period, and cannot slip past its threshold by rounding. The question isn't how much it automates; it's what it structurally cannot do.",
+        "tiktokCaption": "Honestly, no, and it shouldn't be. An AP agent cannot release funds at any amount or confidence, cannot create a vendor and then pay it, cannot post into a closed period, and cannot slip past its threshold by rounding. The question isn't how much it automates; it's what it structurally cannot do.",
+        "facebookCaption": "Honestly, no, and it shouldn't be. An AP agent cannot release funds at any amount or confidence, cannot create a vendor and then pay it, cannot post into a closed period, and cannot slip past its threshold by rounding. The question isn't how much it automates; it's what it structurally cannot do.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#FinanceAutomation",
+          "#AIAgents"
+        ],
+        "title": "Can Accounts Payable Be Fully Autonomous?",
+        "text": "Honestly, no, and it shouldn't be. An AP agent cannot release funds at any amount or confidence, cannot create a vendor and then pay it, cannot post into a closed period, and cannot slip past its threshold by rounding. The question isn't how much it automates; it's what it structurally cannot do.\n\nERP.io: https://erp.io/\nRead the page: https://erp.io/platform/accounts-payable\nDiedrich Roasters case study: https://erp.io/customers#diedrich-roasters\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8,
+      "crop": "800:860:560:0"
+    },
+    "master": {
+      "kicker": "Touch time per AP bill",
+      "from": "11:50",
+      "figure": "0:06",
+      "line": "Can AP run itself?",
+      "note": "One ordinary bill, by hand vs with the agent \u00b7 erp.io"
+    },
+    "sh1": {
+      "kicker": "Auto-post bills fully right",
+      "figure": "89%",
+      "line": "Still not autonomous",
+      "note": "90 of 101 bills \u00b7 Diedrich Roasters case study \u00b7 erp.io"
+    },
+    "sh2": {
+      "kicker": "AI agent in accounts payable",
+      "figure": "Never",
+      "line": "releases the money",
+      "note": "Named human approver, any amount \u00b7 erp.io"
+    }
+  }
+}

@@ -64,7 +64,7 @@ const LOOKS = [
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)", faceCrop: "760:840:565:0" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "0253e001d06a44d19e50d718e01f8e16", setting: "suit", note: "navy suit and tie (photo avatar, PORTRAIT image: check the 16:9 framing)", portrait: true },
-  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop", faceCrop: "800:860:560:0" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)", faceCrop: "900:1000:470:0" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)", faceCrop: "760:840:580:10" },
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant", faceCrop: "760:840:700:0" },
