@@ -1,0 +1,989 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bQ&A\\b",
+        "say": "Q and A",
+        "display": "Q&A"
+      },
+      {
+        "match": "\\bGenAI\\b",
+        "say": "Gen A I",
+        "display": "GenAI"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://investmentbank.com/insights/ai-virtual-data-room-enhancements",
+    "title": "How AI Can Enhance Your Virtual Data Room",
+    "hash": "vdrai-ai-virtual-data-room-enhancements-2026-09-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://investmentbank.com/insights/ai-virtual-data-room-enhancements",
+      "title": "InvestmentBank.com, How AI Can Enhance Your Virtual Data Room, Nate Nead, Sep 22, 2026 (cites MarketsandMarkets, Deloitte 2025 GenAI in M&A survey, Peony, Thomson Reuters via Grata, Verizon 2025 DBIR, NIST AI RMF)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "In 2026, the leading virtual data rooms come with language models built in. They sort your uploads, propose redactions, draft answers to buyer questions and read bidder behavior. I'm Samuel Edwards with VDR.ai, and this is where each of those features belongs in a sale, and who still signs off.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The money is following. The global virtual data room market was valued at roughly $2.1 billion in 2023, and it's projected to reach $5.6 billion by 2029. And in the 2025 GenAI in M&A survey from Deloitte, 86% of corporate and private equity leaders said they've put generative AI into their deal work. So the real question isn't whether to use it. It's which feature fits which stage, and how to keep it from drifting into advice.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Vendors call all of it AI. Broken apart, there are five capabilities. Auto-indexing reads bulk uploads and slots them into a diligence taxonomy: corporate, financial, commercial, HR, IP, IT and legal. One vendor describes organizing hundreds of files into a working index in under three minutes. Bulk redaction flags personal data and privileged material across thousands of pages at once, instead of file by file.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Questionnaire drafting answers buyer questions with citations back to the source documents. Buyer analytics turn dwell time, downloads and Q&A cadence into engagement scores. And plain-language search finds things like all supplier contracts with change-of-control clauses expiring within 24 months. None of it replaces legal review, a real quality of earnings or an experienced banker. It compresses the mechanical work around those judgments.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So map each feature to a stage. Auto-indexing belongs to room setup, with a banker and counsel reviewing the folder tree. Redaction comes before Phase 1, approved by seller's counsel. Questionnaire drafting runs through the Q&A in Phases 1 and 2, owned by the workstream lead and the banker. Analytics matter from Phase 2 through final bids, and the deal team interprets them. And search helps at every stage, as long as someone checks the cited sources.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Room setup is where AI earns its least controversial gains. Sell-side teams have historically lost one to two weeks to collecting, renaming, deduplicating and mapping files. Classifiers now propose the folder structure and flag obvious gaps, like a missing cap table or no employee handbook. Treat that as a first draft. Someone still walks the tree and keeps things like unredacted customer names and source code out of Phase 1.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Redaction is the most useful AI feature in the room, and the one that most needs a human signature. A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder. But it can miss context. Black out a counterparty's name, and the terms, pricing and dates around it can still give the customer away.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Two rules belong in the deal playbook. First, AI redactions must be true redactions: the text is stripped from the file, not hidden under a black box. Second, a named person, usually seller's counsel, signs off on the redaction set before Phase 1 opens to more buyers. In Deloitte's survey, 67% named data security as their top concern with generative AI, and 65% named data quality.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Questionnaires are where calendars slip. A mid-market process can generate several hundred Q&A items. An AI module drafts each answer from the indexed room with pinpoint citations, and the banker edits, approves or reroutes it. Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. The payoff is shorter response windows, not fewer people.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Buyer analytics change how bankers read the room. Instead of raw download counts, the platform shows relative engagement curves, and it can flag a bidder whose activity dropped after reading a particular exhibit. Say two of five second-round bidders cool off after one contract. That doesn't necessarily mean they're out. It may be the cue for a management call or a supplemental exhibit. Reading that signal still takes an experienced advisor.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Then there's security. The 2025 Data Breach Investigations Report from Verizon found third-party involvement in breaches doubled, from 15% to 30%, across more than 22,000 analyzed incidents. A data room is a third-party system holding some of a company's most sensitive files. So confirm where prompts and documents go, whether AI outputs are logged and auditable, whether there's a documented AI risk posture, and whether the contract separates software from advice.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "Software can index, redact, draft and score. It doesn't decide whether to accept a bid, restructure an earnout or walk away. So ask which stage each feature serves, who signs off, how your data is handled, and what breaks if the AI is turned off. Process discipline, not tooling, still drives the outcome. To see AI built into a secure data room, visit VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0.0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0.0,
+      "to": 0.391,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The virtual data room market",
+        "nodes": [
+          "2023 — $2.1B — valued",
+          "2029 — $5.6B — projected, near 18.1% a year"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "MarketsandMarkets, via InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.391,
+      "to": 0.735,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Generative AI in dealmaking",
+        "nodes": [
+          "86% — have integrated GenAI — corporate & PE leaders, M&A"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Deloitte 2025 GenAI in M&A survey, via InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.735,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The real question",
+        "nodes": [
+          "Which feature fits which stage?",
+          "How do you keep it from drifting into advice?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.0,
+      "to": 0.547,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five AI capabilities in the room",
+        "nodes": [
+          "Auto-indexing & classification",
+          "PII & privilege redaction",
+          "DDQ answer drafting",
+          "Buyer behavior analytics",
+          "Natural-language search"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.547,
+      "to": 0.735,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Auto-indexing",
+        "nodes": [
+          "Hundreds of files — < 3 min — into a working index"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "One vendor's engineering notes (Peony), via InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.735,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Redaction at scale",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://investmentbank.com/insights/ai-virtual-data-room-enhancements",
+        "queries": [],
+        "text": "",
+        "attribution": "InvestmentBank.com",
+        "selector": "article figure:not(.onsite-chart)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.0,
+      "to": 0.661,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Drafting, analytics, search",
+        "nodes": [
+          "DDQ drafts cite source documents",
+          "Engagement scores from dwell time, downloads, Q&A",
+          "Ask in plain language, get ranked, cited answers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.661,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What AI doesn't replace",
+        "nodes": [
+          "Legal review",
+          "A real quality of earnings",
+          "An experienced banker"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.0,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Mapping AI capabilities to sell-side stages",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://investmentbank.com/insights/ai-virtual-data-room-enhancements",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative, InvestmentBank.com",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.0,
+      "to": 0.142,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team organizing files office",
+          "office paperwork filing",
+          "business team reviewing documents laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.142,
+      "to": 0.69,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Room setup, by hand",
+        "nodes": [
+          "Historically — 1–2 weeks — collecting, renaming, deduplicating, mapping"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.69,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Keep out of Phase 1",
+        "nodes": [
+          "Unredacted customer names",
+          "Employee compensation detail",
+          "Source code",
+          "Board minutes on prior sale processes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.0,
+      "to": 0.619,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.619,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where redaction misses",
+        "nodes": [
+          "Context-dependent sensitivity",
+          "A blacked-out name can still leak through terms, pricing and dates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.0,
+      "to": 0.625,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Two redaction rules",
+        "nodes": [
+          "True redactions: text stripped from the file, not boxes drawn over it",
+          "A named approver (usually seller's counsel) signs off before Phase 1"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.625,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Top generative AI concerns in M&A",
+        "nodes": [
+          "Data security — 67% — top concern",
+          "Data quality — 65% — close behind"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Deloitte 2025 GenAI in M&A survey, via InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.0,
+      "to": 0.257,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people working late office",
+          "team working on laptops office",
+          "busy office deadline"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.257,
+      "to": 0.584,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "AI-drafted Q&A",
+        "nodes": [
+          "Pulls material from the indexed room",
+          "Drafts with pinpoint citations",
+          "Banker edits, approves or reroutes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.584,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Reported AI time reduction",
+        "nodes": [
+          "Document review time — up to 70% — less (Thomson Reuters data, cited by analysts)",
+          "The payoff — shorter — response windows, not fewer people"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Thomson Reuters via Grata, cited by InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.0,
+      "to": 0.125,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting laptop",
+          "bankers meeting office",
+          "business people discussing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.125,
+      "to": 0.471,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businesswoman analyzing data laptop office",
+          "analyst reviewing report laptop office",
+          "team looking at laptop screen office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.471,
+      "to": 0.863,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two of five bidders cool off",
+        "nodes": [
+          "Not necessarily — out — of the process",
+          "Maybe the cue — for a call — or a supplemental exhibit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.863,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting handshake",
+          "executives meeting conference room",
+          "business negotiation meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.0,
+      "to": 0.447,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Third-party involvement in breaches",
+        "nodes": [
+          "Prior year — 15% — of breaches",
+          "2025 report — 30% — doubled"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Verizon 2025 DBIR, via InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.447,
+      "to": 0.611,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security lock screen",
+          "data security network",
+          "server room data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.611,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Confirm before you adopt",
+        "nodes": [
+          "Where do prompts and documents go?",
+          "Are AI outputs logged and auditable?",
+          "Is there a documented AI risk posture?",
+          "Does the contract separate software from advice?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.0,
+      "to": 0.343,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the advice line sits",
+        "nodes": [
+          "Software — Index, redact, draft, score — the mechanical layer",
+          "Advisors — Accept, restructure, walk — the judgment calls"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com, Sep 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.343,
+      "to": 0.78,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI built into a secure data room",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07",
+        "n08"
+      ],
+      "hook": "AI redaction is fast. Who signs off?",
+      "copy": {
+        "title": "AI Redaction in a Data Room: Who Signs Off?",
+        "text": "A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder, but it can miss context. Two rules: true redactions that strip the text from the file, and a named approver, usually seller's counsel, before Phase 1 opens to more buyers.\n\nVDR.ai: https://vdr.ai/\nRead the analysis: https://investmentbank.com/insights/ai-virtual-data-room-enhancements\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#MergersAndAcquisitions",
+          "#AI"
+        ],
+        "youtubeTitle": "AI Redaction in a Data Room: Who Signs Off?",
+        "youtubeDescription": "A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder, but it can miss context. Two rules: true redactions that strip the text from the file, and a named approver, usually seller's counsel, before Phase 1 opens to more buyers.\n\nVDR.ai: https://vdr.ai/\nRead the analysis: https://investmentbank.com/insights/ai-virtual-data-room-enhancements\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder, but it can miss context. Two rules: true redactions that strip the text from the file, and a named approver, usually seller's counsel, before Phase 1 opens to more buyers.",
+        "tiktokCaption": "A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder, but it can miss context. Two rules: true redactions that strip the text from the file, and a named approver, usually seller's counsel, before Phase 1 opens to more buyers.",
+        "facebookCaption": "A model can flag tens of thousands of names, contact details and privilege markers in the time a paralegal clears a single folder, but it can miss context. Two rules: true redactions that strip the text from the file, and a named approver, usually seller's counsel, before Phase 1 opens to more buyers."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09",
+        "n10"
+      ],
+      "hook": "Up to 70% less document review time",
+      "copy": {
+        "title": "AI Cuts Diligence Review Time. Bankers Still Read the Room",
+        "text": "Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. In a data room, that means shorter Q&A response windows, not fewer people. And when buyer analytics show two of five bidders cooling off, reading that signal still takes an experienced advisor.\n\nVDR.ai: https://vdr.ai/\nRead the analysis: https://investmentbank.com/insights/ai-virtual-data-room-enhancements\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#MergersAndAcquisitions",
+          "#AI"
+        ],
+        "youtubeTitle": "AI Cuts Diligence Review Time. Bankers Still Read the Room",
+        "youtubeDescription": "Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. In a data room, that means shorter Q&A response windows, not fewer people. And when buyer analytics show two of five bidders cooling off, reading that signal still takes an experienced advisor.\n\nVDR.ai: https://vdr.ai/\nRead the analysis: https://investmentbank.com/insights/ai-virtual-data-room-enhancements\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. In a data room, that means shorter Q&A response windows, not fewer people. And when buyer analytics show two of five bidders cooling off, reading that signal still takes an experienced advisor.",
+        "tiktokCaption": "Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. In a data room, that means shorter Q&A response windows, not fewer people. And when buyer analytics show two of five bidders cooling off, reading that signal still takes an experienced advisor.",
+        "facebookCaption": "Thomson Reuters data cited by analysts suggests AI can cut document review time by up to 70%. In a data room, that means shorter Q&A response windows, not fewer people. And when buyer analytics show two of five bidders cooling off, reading that signal still takes an experienced advisor."
+      }
+    }
+  ],
+  "titleOptions": [
+    "How AI Can Enhance Your Virtual Data Room (and Who Still Signs Off)",
+    "AI in the Virtual Data Room: Where Each Feature Belongs in a Sale",
+    "AI Data Rooms: Indexing, Redaction, Q&A Drafting and Buyer Analytics"
+  ],
+  "youtube": {
+    "description": "The leading virtual data rooms now ship with AI that indexes uploads, proposes redactions, drafts answers to diligence questions and reads bidder behavior. Samuel Edwards maps each feature to a stage of a sell-side process, shows where a named person still has to sign off, and lists what to confirm about security and the advice line before you adopt one. Based on Nate Nead's analysis on InvestmentBank.com.\n\nVDR.ai: https://vdr.ai/\nRead the analysis: https://investmentbank.com/insights/ai-virtual-data-room-enhancements\n\nChapters\n0:00 Intro\n0:17 The money is following\n0:43 Five AI capabilities\n1:09 Drafting, analytics, search\n1:33 Mapping features to deal stages\n1:58 Auto-indexing at room setup\n2:22 Redaction needs a signature\n2:42 Two redaction rules\n3:07 Faster Q&A, not fewer people\n3:29 Reading bidder behavior\n3:52 Security and the advice line\n4:19 Questions before you choose\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "virtual data room",
+      "AI data room",
+      "M&A due diligence",
+      "data room redaction",
+      "due diligence questionnaire",
+      "sell-side M&A",
+      "AI in M&A",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The money is following"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Five AI capabilities"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Drafting, analytics, search"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Mapping features to deal stages"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Auto-indexing at room setup"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Redaction needs a signature"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Two redaction rules"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Faster Q&A, not fewer people"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Reading bidder behavior"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Security and the advice line"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Questions before you choose"
+      }
+    ]
+  },
+  "cta": {
+    "text": "AI built into a secure data room",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.5,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "Document review time: up to",
+      "figure": "−70%",
+      "line": "So who still signs off?",
+      "note": "Thomson Reuters data, via InvestmentBank.com"
+    },
+    "sh1": {
+      "kicker": "AI redaction in the data room",
+      "figure": "Who signs?",
+      "line": "Before buyers see it",
+      "note": "InvestmentBank.com, Sep 2026"
+    },
+    "sh2": {
+      "kicker": "Review time with AI: up to",
+      "figure": "−70%",
+      "line": "Bankers still read the room",
+      "note": "Thomson Reuters data, via InvestmentBank.com"
+    }
+  },
+  "thumbnailText": "−70% review time (up to)"
+}
