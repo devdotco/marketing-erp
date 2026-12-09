@@ -1,0 +1,1004 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bRAG\\b",
+        "say": "rag",
+        "display": "RAG"
+      },
+      {
+        "match": "\\bBGE-M3\\b",
+        "say": "B G E M three",
+        "display": "BGE-M3"
+      },
+      {
+        "match": "\\bBGE\\b",
+        "say": "B G E",
+        "display": "BGE"
+      },
+      {
+        "match": "\\bBM25\\b",
+        "say": "B M twenty-five",
+        "display": "BM25"
+      },
+      {
+        "match": "\\bpgvector\\b",
+        "say": "P G vector",
+        "display": "pgvector"
+      },
+      {
+        "match": "\\bQdrant\\b",
+        "say": "Quadrant",
+        "display": "Qdrant"
+      },
+      {
+        "match": "\\bColBERT\\b",
+        "say": "Colbert",
+        "display": "ColBERT"
+      },
+      {
+        "match": "text-embedding-3",
+        "say": "text embedding three",
+        "display": "text-embedding-3"
+      },
+      {
+        "match": "\\bPDFs\\b",
+        "say": "P D Fs",
+        "display": "PDFs"
+      },
+      {
+        "match": "\\bPDF\\b",
+        "say": "P D F",
+        "display": "PDF"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/ai/rag",
+    "title": "RAG Development Services | Production Retrieval-Augmented Generation | DEV.co",
+    "hash": "devco-ai-rag-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/ai/rag",
+      "title": "DEV.co: RAG Development (read Dec 8, 2026): tutorial failure points, the eight-stage pipeline, 60% vs 90% accuracy is rarely the LLM, chunking 256–512 tokens with 50 overlap and 3–4 strategies, vector database picks, hybrid retrieval k=40 + RRF + rerank to top 6, reranker +15–30 points precision@3, citation-grounded generation and verification, the refunds example answer, eval-first delivery, six failure modes, when RAG is wrong, engagement 1–2 weeks / 6–10 weeks / monthly, 30-minute architecture call"
+    }
+  ],
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "cta": {
+    "text": "RAG that answers correctly, and proves it",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most RAG systems hallucinate. Often. The tutorial version works on a demo dataset, then falls apart on your real documents. I'm Eric Lamanna with DEV.co, and this is how we build retrieval-augmented generation that answers correctly, and proves it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Point that same tutorial pipeline at a real corpus: messy PDFs, tables, scanned documents, content in more than one language. Answer quality drops below the bar your business needs. Chunks split a sentence in half. The embedding model doesn't understand your domain vocabulary. Top-five retrieval misses the document with the answer. The model confabulates a citation that doesn't exist. And nobody has built a golden dataset to even measure the regression.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Production RAG is not a vibe. It's a measured system, and we deploy it as an eight-stage pipeline: document parsing, chunking, embedding, a vector store, hybrid retrieval, reranking, citation-grounded generation, and finally guardrails and evaluation. The difference between a RAG that's 60% accurate and one that's 90% accurate is rarely the language model. It's how each of those eight stages is tuned.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "It starts before any AI runs. Layout-aware parsers like Unstructured, Docling and Textract handle real-world PDFs, tables and scans. Then chunking: structure-aware and semantic, not naive fixed-size splitting, with tables kept as structured chunks. How big should a chunk be? There's no universal answer. 256 to 512 tokens with a 50-token overlap is a reasonable start. We test three or four strategies and keep the one that maximizes precision at three.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next come embeddings, benchmarked on your own data: text-embedding-3, Cohere, BGE-M3, Voyage and others. Then the vector store, chosen for your scale and your stack. pgvector if you're already on Postgres. Pinecone for zero ops. Qdrant or Weaviate for self-hosted hybrid search. Milvus or Turbopuffer at billion-vector scale.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Retrieval is where most pipelines quietly fail. Pure vector search misses exact-term queries: codes, identifiers, names. So we default to hybrid: dense vectors plus BM25 keyword search, 40 candidates from each, combined with reciprocal rank fusion. Then a cross-encoder reranker, such as Cohere Rerank, BGE or ColBERT, re-scores them and keeps the top six. A reranker lifts precision at three by 15 to 30 points. After chunking, it's the single highest-impact lever.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's the part most demos skip. The model may only answer from what was retrieved. The prompt is strict: answer only from context, cite the source, and if the context doesn't support it, say you don't know. The output is structured, with a citation on every claim. Then a verification step checks that each cited quote actually appears in the cited source, before the answer goes back to the user.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "example",
+      "text": "Under the hood, it's a few lines: hybrid retrieval, a reranker, and a citation-strict prompt, the same shape we ship to production. Ask about refunds, and the answer comes back: refunds are issued within five to seven business days to the original payment method. It's cited to page four of the policy PDF, and the citation is verified, one of one. Every claim in that answer is grounded in a retrieved source.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "None of that matters if you can't measure it. The difference between a demo and a production RAG system is a golden dataset and an automated eval that runs on every change. We build that harness first, before the pipeline. Prompt tweaks, model swaps and chunking changes are all measured against real questions, and a regression blocks the deploy instead of reaching your users. After launch, the guardrails keep going: citation verification, factuality scoring and continuous eval against that golden dataset. And every week, we review the evals and grow the dataset with real queries.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "That gives you a map of the six failure modes that kill RAG quality, and the fix for each. Chunks that split a sentence or table: layout-aware parsing. The right document missing from the top results: hybrid search and reranking. No reranker at all: always deploy one. Hallucination beyond the context: a strict prompt with per-claim citations. Citations that point to nothing: verification. And a system that slowly degrades: a golden dataset, and a regression blocks the deploy.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "One honest caveat. RAG is the wrong answer when the answers aren't in your documents. It retrieves and grounds; it doesn't reason about content that isn't in the corpus, so we pair it with agents or frontier models when needed. When RAG is the right pattern, a project runs in three steps: one to two weeks of discovery and architecture, six to ten weeks for the production build, then monthly operations, with weekly eval reviews.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Bring us your corpus. In a 30-minute call we'll look at your document mix, query patterns, quality bar and latency target. Then we'll tell you honestly whether RAG is the right pattern, and what kind of build it would take. Start at DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "filing cabinet documents office",
+          "binders of documents on shelf",
+          "paper files archive"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why the tutorial pipeline breaks",
+        "nodes": [
+          "Chunks split a sentence → in half",
+          "Embeddings → miss your vocabulary",
+          "Top-5 retrieval → misses the answer",
+          "The model → invents a citation",
+          "No golden dataset → no way to measure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "papers on desk close up",
+          "documents spread on table",
+          "reading paper documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer writing code on laptop",
+          "software developer coding monitor",
+          "developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The eight-stage RAG pipeline we deploy",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/rag",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "60% vs 90% accurate RAG: the gap is how each stage is tuned",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "accurate RAG, vs 60%: rarely the LLM, it's how each stage is tuned",
+            "value": 90,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading pdf document on computer screen",
+          "person reading documents on laptop",
+          "office worker reviewing papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Parsing, then chunking",
+        "nodes": [
+          "Real-world PDFs, tables, scans",
+          "Layout-aware parsing",
+          "Structure-aware, semantic chunks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How big should a chunk be?",
+        "nodes": [
+          "Start — 256–512 — tokens per chunk",
+          "Overlap — 50 — tokens",
+          "Test — 3–4 — strategies, keep the best precision@3"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room aisle lights",
+          "rows of servers data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Which vector database?",
+        "nodes": [
+          "On Postgres → pgvector",
+          "Zero ops → Pinecone",
+          "Self-hosted hybrid → Qdrant or Weaviate",
+          "Billion-vector scale → Milvus or Turbopuffer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard close up",
+          "hands typing keyboard",
+          "close up of text on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Hybrid retrieval, then a reranker",
+        "nodes": [
+          "Dense vectors · top 40",
+          "BM25 keywords · top 40",
+          "Reciprocal rank fusion",
+          "Cross-encoder reranker · keep 6"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 0.86,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Up to 30 points: a reranker lifts precision@3 by 15–30",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Up to 30 points: a reranker lifts precision@3 by 15–30",
+            "value": 30,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " pts",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "close up of a cpu",
+          "computer circuit board close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.515,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.515,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Citation-grounded generation",
+        "nodes": [
+          "Answer only from context",
+          "Cite the source, per claim",
+          "Unsupported → say you don't know",
+          "Verify every cited quote"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman reading on laptop office",
+          "person checking documents laptop",
+          "team reviewing work on laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What grounded retrieval looks like",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/rag",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)",
+        "selector": ".sp-code-grid"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer coding dark room",
+          "programmer code on monitor night",
+          "software engineer coding"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.25,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Eval-first delivery",
+        "nodes": [
+          "Golden dataset of real questions",
+          "Automated eval on every change",
+          "A regression blocks the deploy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineers discussing at whiteboard",
+          "software team meeting",
+          "developers planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "running codes on a computer",
+          "code on screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six failure modes that kill RAG quality",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/rag",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 5
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "When RAG is the wrong answer",
+        "nodes": [
+          "RAG — Retrieves and grounds — answers that are in your documents",
+          "Not RAG alone — Pair with agents — or frontier models, when the answer isn't in the corpus"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How RAG projects engage",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/rag",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/rag (read Dec 8, 2026)",
+        "selector": "section",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.885,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.885,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "RAG that answers correctly, and proves it",
+        "attribution": "Talk to an AI architect: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "A reranker: +15–30 points of precision@3",
+      "copy": {
+        "youtubeTitle": "The Single Biggest Precision Lever in RAG",
+        "youtubeDescription": "Pure vector search misses exact terms like codes and names, so production RAG runs hybrid retrieval: dense vectors plus BM25, fused, then a cross-encoder reranker. That reranker lifts precision@3 by 15 to 30 points.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRAG development services: https://dev.co/ai/rag\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Pure vector search misses exact terms like codes and names, so production RAG runs hybrid retrieval: dense vectors plus BM25, fused, then a cross-encoder reranker. That reranker lifts precision@3 by 15 to 30 points.",
+        "tiktokCaption": "Pure vector search misses exact terms like codes and names, so production RAG runs hybrid retrieval: dense vectors plus BM25, fused, then a cross-encoder reranker. That reranker lifts precision@3 by 15 to 30 points.",
+        "facebookCaption": "Pure vector search misses exact terms like codes and names, so production RAG runs hybrid retrieval: dense vectors plus BM25, fused, then a cross-encoder reranker. That reranker lifts precision@3 by 15 to 30 points.",
+        "title": "The Single Biggest Precision Lever in RAG",
+        "text": "Pure vector search misses exact terms like codes and names, so production RAG runs hybrid retrieval: dense vectors plus BM25, fused, then a cross-encoder reranker. That reranker lifts precision@3 by 15 to 30 points.",
+        "hashtags": [
+          "#RAG",
+          "#VectorSearch",
+          "#AIEngineering"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Build the eval before you ship the RAG",
+      "copy": {
+        "youtubeTitle": "Why Production RAG Needs a Golden Dataset",
+        "youtubeDescription": "The difference between a RAG demo and a production system is a golden dataset and an automated eval that runs on every change. Build it first, and a regression blocks the deploy instead of reaching your users. After launch, review the evals every week and grow the dataset with real queries.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRAG development services: https://dev.co/ai/rag\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The difference between a RAG demo and a production system is a golden dataset and an automated eval that runs on every change. Build it first, and a regression blocks the deploy instead of reaching your users. After launch, review the evals every week and grow the dataset with real queries.",
+        "tiktokCaption": "The difference between a RAG demo and a production system is a golden dataset and an automated eval that runs on every change. Build it first, and a regression blocks the deploy instead of reaching your users. After launch, review the evals every week and grow the dataset with real queries.",
+        "facebookCaption": "The difference between a RAG demo and a production system is a golden dataset and an automated eval that runs on every change. Build it first, and a regression blocks the deploy instead of reaching your users. After launch, review the evals every week and grow the dataset with real queries.",
+        "title": "Why Production RAG Needs a Golden Dataset",
+        "text": "The difference between a RAG demo and a production system is a golden dataset and an automated eval that runs on every change. Build it first, and a regression blocks the deploy instead of reaching your users. After launch, review the evals every week and grow the dataset with real queries.",
+        "hashtags": [
+          "#RAG",
+          "#LLMEvals",
+          "#AIEngineering"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "How We Build RAG That Answers Correctly, and Proves It",
+    "Why Most RAG Systems Hallucinate (and the Eight-Stage Fix)",
+    "Production RAG: Chunking, Reranking, Citations and Evals"
+  ],
+  "youtube": {
+    "title": "How We Build RAG That Answers Correctly, and Proves It",
+    "description": "Most RAG systems hallucinate: the tutorial pipeline that works on a demo dataset falls apart on real PDFs, tables and scans. Eric Lamanna of DEV.co walks through the eight-stage retrieval-augmented generation pipeline we deploy, from layout-aware parsing and chunking to hybrid retrieval, reranking and citation-grounded answers, plus the eval-first harness that keeps it honest and the six failure modes that kill RAG quality.\n\nDEV.co: https://dev.co/\nRAG development services: https://dev.co/ai/rag\n\nChapters\n0:00 Intro\n0:14 Why tutorial RAG breaks\n0:39 The eight-stage pipeline\n1:03 Parsing and chunking\n1:32 Embeddings and vector stores\n1:54 Hybrid retrieval and reranking\n2:25 Citation-grounded generation\n2:45 A grounded answer\n3:09 Eval-first delivery\n3:42 Six failure modes\n4:09 When RAG is the wrong answer\n4:33 Bring us your corpus\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#RAG",
+      "#RetrievalAugmentedGeneration",
+      "#LLM",
+      "#VectorDatabase",
+      "#AIEngineering",
+      "#GenerativeAI",
+      "#AIDevelopment"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why tutorial RAG breaks"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The eight-stage pipeline"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Parsing and chunking"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Embeddings and vector stores"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Hybrid retrieval and reranking"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Citation-grounded generation"
+      },
+      {
+        "segmentId": "n08",
+        "label": "A grounded answer"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Eval-first delivery"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Six failure modes"
+      },
+      {
+        "segmentId": "n11",
+        "label": "When RAG is the wrong answer"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Bring us your corpus"
+      }
+    ]
+  },
+  "thumbnailText": "RAG that answers correctly",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5
+    },
+    "master": {
+      "kicker": "RAG accuracy",
+      "from": "60%",
+      "figure": "90%",
+      "line": "It's rarely the LLM.",
+      "note": "60%- vs 90%-accurate RAG: how each pipeline stage is tuned · dev.co/ai/rag"
+    },
+    "sh1": {
+      "kicker": "Add a reranker",
+      "figure": "+15–30",
+      "line": "points of top-3 precision",
+      "note": "Cross-encoder reranker, precision@3 · dev.co/ai/rag"
+    },
+    "sh2": {
+      "kicker": "RAG demo vs production",
+      "figure": "Eval first",
+      "line": "a regression blocks the deploy",
+      "note": "Golden dataset + automated eval on every change · dev.co/ai/rag"
+    }
+  }
+}
