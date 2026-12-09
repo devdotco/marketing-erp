@@ -67,9 +67,17 @@ export function googleScopes(provider: string): string[] | null {
   return method?.kind === "google" ? method.scopes : null;
 }
 
-function clientConfig() {
-  const clientId = process.env.GOOGLE_CLIENT_ID;
-  const clientSecret = process.env.GOOGLE_CLIENT_SECRET;
+/**
+ * Business Profile can run on its own Google Cloud project (GOOGLE_GBP_CLIENT_ID /
+ * GOOGLE_GBP_CLIENT_SECRET): its API access is approved per project, and the
+ * project behind GOOGLE_CLIENT_ID is one we can't administer. Every other Google
+ * integration (Search Console, YouTube, …) stays on the default client, so their
+ * existing connections keep refreshing. Unset → Business Profile uses the default too.
+ */
+function clientConfig(provider?: string) {
+  const own = provider === "GOOGLE_BUSINESS_PROFILE" && process.env.GOOGLE_GBP_CLIENT_ID && process.env.GOOGLE_GBP_CLIENT_SECRET;
+  const clientId = own ? process.env.GOOGLE_GBP_CLIENT_ID : process.env.GOOGLE_CLIENT_ID;
+  const clientSecret = own ? process.env.GOOGLE_GBP_CLIENT_SECRET : process.env.GOOGLE_CLIENT_SECRET;
   if (!clientId || !clientSecret) throw new Error("Google OAuth is not configured on this server");
   return { clientId, clientSecret };
 }
@@ -78,7 +86,7 @@ export function googleAuthUrl(provider: string, state: string): string {
   const scopes = googleScopes(provider);
   if (!scopes) throw new Error(`${provider} is not a Google integration`);
   const params = new URLSearchParams({
-    client_id: clientConfig().clientId,
+    client_id: clientConfig(provider).clientId,
     redirect_uri: googleRedirectUri(),
     response_type: "code",
     scope: scopes.join(" "),
@@ -101,8 +109,8 @@ type TokenResponse = {
   error_description?: string;
 };
 
-async function tokenRequest(body: Record<string, string>): Promise<TokenResponse> {
-  const { clientId, clientSecret } = clientConfig();
+async function tokenRequest(body: Record<string, string>, provider?: string): Promise<TokenResponse> {
+  const { clientId, clientSecret } = clientConfig(provider);
   const res = await fetch(TOKEN_URL, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -117,12 +125,12 @@ async function tokenRequest(body: Record<string, string>): Promise<TokenResponse
   return data;
 }
 
-export async function exchangeGoogleCode(code: string): Promise<GoogleCredentials> {
+export async function exchangeGoogleCode(code: string, provider?: string): Promise<GoogleCredentials> {
   const t = await tokenRequest({
     code,
     grant_type: "authorization_code",
     redirect_uri: googleRedirectUri(),
-  });
+  }, provider);
   if (!t.refresh_token) {
     throw new Error("Google did not return a refresh token. Remove erp.io from your Google account's third-party access and try again.");
   }
@@ -155,7 +163,7 @@ export async function googleCredentials(integration: Integration): Promise<Googl
 
   let t: TokenResponse;
   try {
-    t = await tokenRequest({ refresh_token: creds.refresh_token, grant_type: "refresh_token" });
+    t = await tokenRequest({ refresh_token: creds.refresh_token, grant_type: "refresh_token" }, integration.provider);
   } catch (err) {
     if ((err as Error & { code?: string }).code === "invalid_grant") {
       throw new Error(`${integration.provider} access was revoked or expired — reconnect it on the Integrations page`);

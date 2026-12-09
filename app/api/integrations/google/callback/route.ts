@@ -52,7 +52,7 @@ export async function GET(req: NextRequest) {
 
   let creds: GoogleCredentials;
   try {
-    creds = await exchangeGoogleCode(code);
+    creds = await exchangeGoogleCode(code, provider);
   } catch (err) {
     console.error("[integrations/google] code exchange failed:", (err as Error).message);
     return fail((err as Error).message);
