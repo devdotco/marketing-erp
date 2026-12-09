@@ -1,0 +1,866 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "93-379",
+        "say": "ninety-three three seventy-nine",
+        "display": "93-379"
+      },
+      {
+        "match": "\\b512\\b",
+        "say": "five twelve",
+        "display": "512"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "polo",
+    "lookId": "07a2263134194301b443d940b1eb2bcc"
+  },
+  "source": {
+    "url": "https://law.co/blog/aba-formal-opinion-512-generative-ai-duties",
+    "title": "What ABA Formal Opinion 512 Requires for Generative AI Use",
+    "hash": "lawco-aba-formal-opinion-512-generative-ai-duties-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/aba-formal-opinion-512-generative-ai-duties",
+      "title": "Law.co, What ABA Formal Opinion 512 Requires for Generative AI Use (Dec 7, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/blog/aba-formal-opinion-512-generative-ai-duties",
+      "title": "Chart on that page: Law Firm AI Adoption by Firm Size, 2023 vs 2024 (ABA Legal Technology Survey via LawNext, 2025): 100+ attorneys 16% → 46%; overall profession 11% → 30%"
+    },
+    {
+      "id": "c2",
+      "url": "https://law.co/blog/aba-formal-opinion-512-generative-ai-duties",
+      "title": "Chart on that page: Attorney Concerns About Generative AI (ABA 2024 AI TechReport via StealthAgents, 2026): accuracy 74.7%, reliability 56.3%, data privacy and security 47.2%"
+    },
+    {
+      "id": "c3",
+      "url": "https://law.co/",
+      "title": "Law.co"
+    }
+  ],
+  "titleOptions": [
+    "ABA Formal Opinion 512: What It Requires When Lawyers Use Generative AI",
+    "ABA Opinion 512 Explained: Five Duties, Five Controls for Legal AI",
+    "Generative AI and Legal Ethics: What ABA Opinion 512 Asks of Your Firm"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "In July 2024, the American Bar Association issued Formal Opinion 512, on how lawyers use generative AI. It creates no new rules. It applies five old ones to a very new set of risks. I'm Nate Nead with Law.co. Here's what Opinion 512 actually asks of your firm.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The opinion applies five existing Model Rules to generative AI: competence, confidentiality, communication, fees, and supervision. And it expects firms to turn each duty into concrete technical and workflow controls. That matters, because adoption was climbing fast. In the ABA's Legal Technology Survey, AI use at firms with 100 or more attorneys went from 16% in 2023 to 46% in 2024. Across the whole profession, it went from 11% to 30%.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with competence. Model Rule 1.1 requires competent representation, and its Comment 8 extends that to relevant technology. Opinion 512 reads them together: a lawyer using a generative tool must understand its capabilities and limits well enough to evaluate its output on a given matter. So a litigator using a general-purpose chatbot for case law research isn't in the same place as one using a retrieval system grounded in a licensed caselaw corpus. The opinion doesn't require a specific stack. It does require you to know yours well enough to judge its output.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then confidentiality. Rule 1.6 has always barred disclosing information about a representation without informed consent. Opinion 512 extends that to AI inputs. According to the committee, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool, because those tools are designed in ways that could lead to disclosure. So a hosted model that trains on prompts, keeps them for human review, or sends them through third-party sub-processors is a disclosure risk. Either you get consent, or you keep that input out.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "That one sentence has heavy infrastructure consequences. In effect, the opinion rewards firms that run private deployments with auditable retention policies. And the practical response is architectural. Segregated tenancy. No-training commitments in the contract. Encryption in transit and at rest. And defined data residency. Then confidentiality becomes a documented control, not a judgment call on every matter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, communication. Rule 1.4 obliges lawyers to communicate the means by which work will be performed. Opinion 512 treats material AI use on a matter as one of those means, and recommends disclosure where the client would reasonably want to know. The threshold isn't every keystroke. It's use that could affect strategy, fees, confidentiality, or outcomes. So build disclosure into matter opening: surface model use and consent language at intake, log the client's response, and attach it to the matter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "On fees, Opinion 512 is explicit. A lawyer may not bill a client for hours not actually worked. If a generative tool compresses a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes. And the cost of the tool itself? Pass it through at cost, or absorb it as overhead, the principle the ABA set out in Formal Opinion 93-379. That means your billing system has to separate model costs from attorney review time. If it can't, those invoices will be hard to defend.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then supervision. Rules 5.1 and 5.3 cover supervising lawyers and nonlawyer assistants. Opinion 512 treats AI output as nonlawyer work product that needs attorney review before it reaches a client, a court, or a counterparty. Treat the model as a junior associate whose work you're responsible for signing. The difference is scale. A partner can't read every token, so review has to be built into the workflow: mandatory sign-off gates, escalation queues for high-risk output, and logging of prompts and outputs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Lawyers already feel the risk. In the ABA's 2024 AI TechReport, accuracy was the top concern, at 74.7%, then reliability at 56.3%, and data privacy and security at 47.2%. But none of the five duties is satisfied by an attestation. Each one produces evidence: model versions, data-handling logs, intake records, time and cost allocations, and review events. Treat Opinion 512 as a disclosure problem, and you get engagement letter language. Treat it as a controls problem, and you get an audit trail.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Yes, that costs something. It rules out most of the fastest, cheapest ways to deploy AI. Consumer tools go off the shortlist. Vendor contracts need more review. Engagement letters, billing templates, and intake workflows need revision. And review gates slow the very tasks AI was meant to speed up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "What you gain is a defensible answer when a client, opposing counsel, or a state bar asks how the output was produced, and why you were entitled to bill for it. To build AI workflows with those controls in place, start at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working on laptop office",
+          "attorney laptop desk",
+          "business person laptop law office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.14,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five existing Model Rules, applied to AI",
+        "nodes": [
+          "Competence · Rule 1.1",
+          "Confidentiality · Rule 1.6",
+          "Communication · Rule 1.4",
+          "Fees · Rule 1.5",
+          "Supervision · Rules 5.1 and 5.3"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Law firm AI adoption, 2023 vs 2024",
+        "nodes": [
+          "Overall profession — 11% → 30%",
+          "Firms with 100+ attorneys — 16% → 46%"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ABA Legal Technology Survey via LawNext, 2025, as charted on law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library books shelves",
+          "lawyer reading law books",
+          "legal books library"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Competence is partly a technical question",
+        "nodes": [
+          "Rule 1.1 + Comment 8: relevant technology",
+          "Understand the tool's capabilities and limits",
+          "Evaluate its output on each matter",
+          "Know your stack well enough to judge it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.17,
+      "to": 0.6,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A client's informed consent is required before inputting information relating to the representation into a self-learning GAI tool.",
+        "attribution": "Law.co, on ABA Formal Opinion 512"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When a hosted model is a disclosure risk",
+        "nodes": [
+          "It trains on prompts",
+          "It keeps prompts for human review",
+          "It sends them to third-party sub-processors",
+          "So: get consent, or keep the input out"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.472,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.472,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Confidentiality as architecture",
+        "nodes": [
+          "Segregated tenancy",
+          "No-training commitments in the contract",
+          "Encryption in transit and at rest",
+          "Defined data residency"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer meeting client office",
+          "attorney client consultation",
+          "business meeting two people office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Disclosure at matter opening",
+        "nodes": [
+          "Surface model use at intake",
+          "Consent language",
+          "Log the client's response",
+          "Attach it to the matter"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hourglass sand time",
+          "clock ticking close up",
+          "wall clock office time"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.16,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Bill the hours actually worked",
+        "nodes": [
+          "A drafting task — 4 hours",
+          "With a generative tool — 30 minutes — of review: that's what the invoice shows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The cost of the tool itself",
+        "nodes": [
+          "Pass it through at cost",
+          "Or absorb it as overhead",
+          "ABA Formal Opinion 93-379",
+          "Separate model cost from review time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing documents desk",
+          "attorney reading contract",
+          "person reviewing papers pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.16,
+      "to": 0.55,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Treat the model as a junior associate whose work you are responsible for signing.",
+        "attribution": "Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Supervision at scale",
+        "nodes": [
+          "Mandatory human sign-off gates",
+          "Escalation queues for high-risk output",
+          "Prompt and output logging"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Attorney concerns about generative AI",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/aba-formal-opinion-512-generative-ai-duties",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co · Source: ABA 2024 AI TechReport via StealthAgents, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Evidence, duty by duty",
+        "nodes": [
+          "Competence → model version and provenance",
+          "Confidentiality → data-handling logs, training-exclusion contracts",
+          "Communication → intake records",
+          "Fees → time and cost allocations",
+          "Supervision → review events"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract pen office",
+          "business contract signing",
+          "person signing document"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the opinion costs you",
+        "nodes": [
+          "Consumer tools go off the shortlist",
+          "Vendor contracts need more review",
+          "Engagement letters, billing and intake get revised",
+          "Review gates slow throughput"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, What ABA Formal Opinion 512 Requires"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.596,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.596,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI workflows with controls built in",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "If AI turns 4 hours into 30 minutes, what do you bill?",
+      "copy": {
+        "youtubeTitle": "AI Saved 4 Hours. Can You Still Bill Them?",
+        "youtubeDescription": "ABA Formal Opinion 512 is explicit on fees: a lawyer may not bill for hours not actually worked. If a generative tool turns a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes.\n\nLaw.co: https://law.co/\nWhat ABA Formal Opinion 512 Requires for Generative AI Use: https://law.co/blog/aba-formal-opinion-512-generative-ai-duties\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "ABA Formal Opinion 512 is explicit on fees: a lawyer may not bill for hours not actually worked. If a generative tool turns a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes. General information, not legal advice.",
+        "tiktokCaption": "ABA Formal Opinion 512 is explicit on fees: a lawyer may not bill for hours not actually worked. If a generative tool turns a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes. General information, not legal advice.",
+        "facebookCaption": "ABA Formal Opinion 512 is explicit on fees: a lawyer may not bill for hours not actually worked. If a generative tool turns a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirm"
+        ],
+        "title": "AI Saved 4 Hours. Can You Still Bill Them?",
+        "text": "ABA Formal Opinion 512 is explicit on fees: a lawyer may not bill for hours not actually worked. If a generative tool turns a four-hour drafting task into thirty minutes of review, the invoice reflects thirty minutes."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Client data in a self-learning AI tool?",
+      "copy": {
+        "youtubeTitle": "Client Data in AI Tools: When You Need Consent First",
+        "youtubeDescription": "Under ABA Formal Opinion 512, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool. Here's what makes a hosted model a disclosure risk.\n\nLaw.co: https://law.co/\nWhat ABA Formal Opinion 512 Requires for Generative AI Use: https://law.co/blog/aba-formal-opinion-512-generative-ai-duties\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Under ABA Formal Opinion 512, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool. Here's what makes a hosted model a disclosure risk. General information, not legal advice.",
+        "tiktokCaption": "Under ABA Formal Opinion 512, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool. Here's what makes a hosted model a disclosure risk. General information, not legal advice.",
+        "facebookCaption": "Under ABA Formal Opinion 512, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool. Here's what makes a hosted model a disclosure risk. General information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirm"
+        ],
+        "title": "Client Data in AI Tools: When You Need Consent First",
+        "text": "Under ABA Formal Opinion 512, a client's informed consent is required before you put information relating to the representation into a self-learning AI tool. Here's what makes a hosted model a disclosure risk."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI workflows with controls built in",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Big firms adopted AI. Now what?",
+  "youtube": {
+    "title": "ABA Formal Opinion 512: What It Requires When Lawyers Use Generative AI",
+    "description": "ABA Formal Opinion 512 creates no new ethics rules. It applies five existing Model Rules (competence, confidentiality, communication, fees and supervision) to generative AI, and expects firms to turn each duty into concrete technical and workflow controls. This video walks through what each duty asks of a firm, from client consent before using self-learning tools to billing only the time actually worked, and why each duty should leave an audit trail.\n\nLaw.co: https://law.co/\nWhat ABA Formal Opinion 512 Requires for Generative AI Use: https://law.co/blog/aba-formal-opinion-512-generative-ai-duties\n\nChapters\n0:00 Intro\n0:19 Five duties, one opinion\n0:52 Competence\n1:27 Confidentiality and consent\n2:27 Communication\n2:59 Fees: bill the time worked\n3:31 Supervision\n4:03 Evidence, not attestation\n4:39 What it costs, what you gain\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ABA Formal Opinion 512",
+      "generative AI legal ethics",
+      "AI for law firms",
+      "legal AI compliance",
+      "lawyer AI billing",
+      "attorney client confidentiality AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Five duties, one opinion"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Competence"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Confidentiality and consent"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Communication"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Fees: bill the time worked"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Supervision"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Evidence, not attestation"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What it costs, what you gain"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1
+    },
+    "master": {
+      "kicker": "Big-firm AI use",
+      "from": "16%",
+      "figure": "46%",
+      "line": "Now ABA Opinion 512",
+      "note": "Firms with 100+ attorneys, 2023 vs 2024 · ABA survey via LawNext"
+    },
+    "sh1": {
+      "kicker": "ABA Opinion 512",
+      "from": "4 hrs",
+      "figure": "30 min",
+      "line": "Bill only the time worked",
+      "note": "Law.co · drafting example from the opinion's fee rule"
+    },
+    "sh2": {
+      "kicker": "ABA Opinion 512",
+      "figure": "Consent first?",
+      "line": "Client data in AI tools",
+      "note": "Law.co · self-learning AI tools and Rule 1.6"
+    }
+  }
+}
