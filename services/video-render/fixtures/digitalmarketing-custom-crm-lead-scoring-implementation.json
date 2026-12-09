@@ -1,0 +1,968 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bICP\\b",
+        "say": "I C P",
+        "display": "ICP"
+      },
+      {
+        "match": "\\bMQLs\\b",
+        "say": "M Q Ls",
+        "display": "MQLs"
+      },
+      {
+        "match": "\\bMQL\\b",
+        "say": "M Q L",
+        "display": "MQL"
+      },
+      {
+        "match": "\\bSQL\\b",
+        "say": "S Q L",
+        "display": "SQL"
+      },
+      {
+        "match": "\\bSLA\\b",
+        "say": "S L A",
+        "display": "SLA"
+      },
+      {
+        "match": "\\bAE\\b",
+        "say": "A E",
+        "display": "AE"
+      },
+      {
+        "match": "\\bB2B\\b",
+        "say": "B to B",
+        "display": "B2B"
+      },
+      {
+        "match": "\\bQA\\b",
+        "say": "Q A",
+        "display": "QA"
+      },
+      {
+        "match": "\\bREADME\\b",
+        "say": "read me",
+        "display": "README"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+    "title": "Custom CRM Lead Scoring Built for Lifecycle Automation and Sales QA | Digital.Marketing",
+    "hash": "digitalmarketing-custom-crm-lead-scoring-implementation-2026-12-08"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+      "title": "Digital.Marketing blog: Custom CRM Lead Scoring Built for Lifecycle Automation and Sales QA (Samuel Edwards, Dec 8, 2026; read Dec 8, 2026): 76% of CRM users say fewer than half of entries are complete and accurate; custom properties; last 60 closed-won/closed-lost; 30 scoring rules; 208% more revenue from marketing with coordinated handoffs; reversible lifecycle stages; workflows stop within two quarters; five-minute SLA, escalation within an hour; 53% of MQLs go cold, 44% never get a sales touch; weekly 30-minute QA; MQL to SQL near 13% vs 35 to 40% for top performers; README; schema and automation are 70% of the work; four weeks of QA"
+    },
+    {
+      "id": "c2",
+      "url": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+      "title": "Chart on the page: Starting Weight Distribution for a 100-Point B2B Lead Scoring Model: behavioral 40, demographic 25, firmographic 25, negative deductions 10. Source: Scalarly, 2026"
+    },
+    {
+      "id": "c3",
+      "url": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+      "title": "Chart on the page: Conversion Lift Decays Within the First Three Minutes After Inquiry: 1 min 391%, 2 min 160%, 3 min 98% over baseline. Source: Cirrus Insight, 2026"
+    },
+    {
+      "id": "c4",
+      "url": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+      "title": "Chart on the page: Five Steps to Implement a Lead Scoring Strategy. Source: LLR Partners, 2026"
+    }
+  ],
+  "titleOptions": [
+    "Custom CRM Lead Scoring That Sales Actually Trusts",
+    "Your Lead Score Is a Routing Instruction, Not a Prediction",
+    "Why 53% of MQLs Go Cold (and How Lead Scoring Fixes It)"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A lead score is not a prediction of who will buy. It's a routing instruction: a number that changes a lifecycle stage, pages a rep, and starts a stopwatch. I'm Samuel Edwards with Digital.Marketing, and this is how to build custom CRM lead scoring that sales actually trusts.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Start with the fields, not the math. 76% of CRM users say fewer than half of their entries are complete and accurate. So before you weight anything, lock down a few custom properties filled by automation and enrichment, not by rep hope. An ICP fit tier. The lifecycle entry source. The last meaningful activity, like a demo request, not an email open. A required disqualification reason. An enrichment freshness date. And negative signal flags, like a competitor's domain.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Each property owns one job, is written by one source, and stays hidden from rep views, so sales never debates the math. Skip this, and you get a model where the score is form fills plus page views. That collapses the first time an account executive asks why a contact hit MQL.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Next, the weights. A common starting template for a 100-point B2B model puts 40 points on behavioral engagement, 25 on demographic fit, 25 on firmographic fit, and keeps 10 for negative deductions. Treat that as a starting point only. Pull your last 60 closed-won deals and your last 60 closed-lost, compute the conversion lift of each attribute, and replace every guessed weight with one your own data supports.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "If a signal doesn't separate winners from losers, remove it. Over-decorated models with 30 scoring rules are the second most common reason sales ignores the number. And alignment pays: teams with coordinated sales and marketing handoffs generate 208% more revenue from marketing than poorly aligned peers.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the part most teams miss. Scores don't create accountability. Lifecycle stage changes do. Every threshold should fire an automation: a nurture sequence, a rep assignment, a Slack ping, a task with a due date. And make the transitions reversible. A contact who hits MQL from a webinar sign-up, then no-shows twice, should drop back to Lead automatically.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "This is also where platform migrations break. Move from Marketo to HubSpot, keep the score totals but not the workflows, and sales stares at numbers nothing updates. So document every automation with its trigger, score change, lifecycle target and a named owner. A workflow nobody owns stops working within two quarters.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "A score threshold doesn't hand off a lead. A workflow does, and its first measure is time to first touch. A first call attempt within one minute of an inquiry lifts conversion 391% over baseline. At two minutes, it's 160%. By three, it's down to 98%. Speed to lead is the biggest conversion lever after score quality. So give top-tier scores a five-minute SLA, round-robin assignment with instant rep alerts, and automatic escalation if nobody dispositions the record within an hour. A score only pays off when someone acts on it fast.",
+      "citationIds": [
+        "c1",
+        "c3"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Here's where the pipeline really leaks. Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's most of the leak teams mistake for a scoring problem. It's a handoff problem. The fix is a required disposition on every lead: accepted, rejected with a reason, or returned to nurture. Those rejection reasons then feed straight back into your weights, so the score keeps learning. Without that loop, the handoff runs open-loop, and the score degrades quickly.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "What keeps it honest is a weekly handoff QA session: 30 minutes, marketing ops plus one frontline AE. Rate every MQL from the past seven days as correct, inflated or suppressed. Open the lowest-scoring closed-won deal and the highest-scoring closed-lost one; they name the weights that need to move. And work the rejected queue to zero.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Cross-industry, MQL to SQL conversion sits near 13%. Top performers using behavioral scoring reach 35 to 40%, and that gap comes almost entirely from the weekly cadence, not a smarter algorithm. Then write it down: a plain-English README with the property definitions, the weight table, the lifecycle rules, every automation and its owner, and a change log.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "So where do you start? Rebuilding from zero: lock down the properties and lifecycle definitions first. That's 70% of the work. Inheriting a score nobody trusts: run the weekly QA for four weeks before you touch a weight. Mid-migration: freeze the model, and port the properties and automations first. Whatever your starting point, the sequence is the same five steps: partner sales and marketing, pick the scoring attributes, build the model, automate it, and review it against real conversions every quarter.",
+      "citationIds": [
+        "c1",
+        "c4"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "A score sales trusts comes from the ritual, not the formula. Read the full playbook on Digital.Marketing, linked below. And if you want to know where your CRM is leaking leads, talk to us. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of CRM users say fewer than half their entries are complete and accurate",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "CRM users",
+            "value": 76,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Custom properties first",
+        "nodes": [
+          "ICP fit tier (A/B/C/D)",
+          "Lifecycle entry source",
+          "Last meaningful activity",
+          "Disqualification reason",
+          "Enrichment freshness date",
+          "Negative signal flags"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman working on laptop office graphs",
+          "marketing manager laptop office",
+          "business woman typing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Decorated — Form fills + page views — collapses at the first \"why?\"",
+          "Disciplined — One job, one source — hidden from rep views"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A 100-point starting template",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing · data: Scalarly, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Re-weight against your own deals",
+        "nodes": [
+          "Last 60 closed-won",
+          "Last 60 closed-lost",
+          "Lift per attribute",
+          "Replace guessed weights"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sales team meeting office",
+          "business team discussion whiteboard",
+          "marketing team meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more revenue from marketing with coordinated sales and marketing handoffs",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Aligned teams",
+            "value": 208,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.606,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.606,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Transitions are reversible",
+        "nodes": [
+          "Webinar sign-up",
+          "MQL",
+          "No-show twice",
+          "Back to Lead"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated businessman looking at laptop",
+          "stressed office worker computer",
+          "confused man looking at computer screen office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Document every automation",
+        "nodes": [
+          "Its trigger",
+          "Its score change",
+          "Its lifecycle target",
+          "A named owner"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Speed to lead",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing · data: Cirrus Insight, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The handoff SLA",
+        "nodes": [
+          "5-minute SLA for top-tier scores",
+          "Round-robin with instant rep alerts",
+          "Escalation if no disposition within an hour"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Where MQLs leak at the handoff",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Go cold during the handoff",
+            "value": 53,
+            "citationId": "c1"
+          },
+          {
+            "label": "Never get a sales touch",
+            "value": 44,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A required disposition",
+        "nodes": [
+          "Accepted",
+          "Rejected, with a reason",
+          "Returned to nurture",
+          "Reasons feed back into the weights"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small team meeting laptop",
+          "two colleagues reviewing laptop",
+          "coworkers discussing computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weekly handoff QA · 30 minutes",
+        "nodes": [
+          "Rate last week's MQLs: correct, inflated, suppressed",
+          "Lowest-scoring won vs. highest-scoring lost",
+          "Work the rejected queue to zero"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "MQL to SQL conversion",
+        "nodes": [
+          "Cross-industry — ~13% — MQL to SQL",
+          "Top performers — 35–40% — with behavioral scoring"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The plain-English README",
+        "nodes": [
+          "Property definitions",
+          "The weight table",
+          "Lifecycle rules",
+          "Every automation and its owner",
+          "A change log"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person planning notebook desk",
+          "businessman thinking laptop",
+          "whiteboard planning office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where to start",
+        "nodes": [
+          "From zero — Properties first — 70% of the work",
+          "Distrusted score — 4 weeks of QA — before touching a weight",
+          "Mid-migration — Freeze the model — port properties and automations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 8, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Five steps to implement lead scoring",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/custom-crm-lead-scoring-implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing · data: LLR Partners, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.896,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n13",
+      "from": 0.896,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Lead scoring sales trusts",
+        "attribution": "Full playbook: digital.marketing/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Call within a minute: 391% conversion lift",
+      "copy": {
+        "youtubeTitle": "Call a Lead Within 1 Minute: 391% Higher Conversion",
+        "youtubeDescription": "A first call attempt within one minute of an inquiry lifts conversion 391% over baseline, per Cirrus Insight; by three minutes the lift is down to 98%. That's why a lead score needs a handoff SLA: five minutes for top-tier scores, round-robin with instant alerts, and escalation within an hour.\n\nRead the full playbook: https://digital.marketing/blog/custom-crm-lead-scoring-implementation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLead nurturing: https://seo.co/lead-generation/lead-nurturing/\nGoogle Ads offline conversions with HubSpot: https://ppc.co/blog/google-ads-offline-conversions-hubspot\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A first call attempt within one minute of an inquiry lifts conversion 391% over baseline, per Cirrus Insight; by three minutes the lift is down to 98%. That's why a lead score needs a handoff SLA: five minutes for top-tier scores, round-robin with instant alerts, and escalation within an hour.",
+        "tiktokCaption": "A first call attempt within one minute of an inquiry lifts conversion 391% over baseline, per Cirrus Insight; by three minutes the lift is down to 98%. That's why a lead score needs a handoff SLA: five minutes for top-tier scores, round-robin with instant alerts, and escalation within an hour.",
+        "facebookCaption": "A first call attempt within one minute of an inquiry lifts conversion 391% over baseline, per Cirrus Insight; by three minutes the lift is down to 98%. That's why a lead score needs a handoff SLA: five minutes for top-tier scores, round-robin with instant alerts, and escalation within an hour.",
+        "title": "Call a Lead Within 1 Minute: 391% Higher Conversion",
+        "text": "A first call attempt within one minute of an inquiry lifts conversion 391% over baseline, per Cirrus Insight; by three minutes the lift is down to 98%. That's why a lead score needs a handoff SLA: five minutes for top-tier scores, round-robin with instant alerts, and escalation within an hour.",
+        "hashtags": [
+          "#LeadScoring",
+          "#SpeedToLead",
+          "#SalesOps"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "53% of MQLs go cold at the handoff",
+      "copy": {
+        "youtubeTitle": "53% of MQLs Go Cold During the Sales Handoff",
+        "youtubeDescription": "Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's the pipeline leak most teams mistake for a scoring problem. The fix: a required disposition on every lead, with rejection reasons fed back into the score's weights.\n\nRead the full playbook: https://digital.marketing/blog/custom-crm-lead-scoring-implementation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLead nurturing: https://seo.co/lead-generation/lead-nurturing/\nGoogle Ads offline conversions with HubSpot: https://ppc.co/blog/google-ads-offline-conversions-hubspot\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's the pipeline leak most teams mistake for a scoring problem. The fix: a required disposition on every lead, with rejection reasons fed back into the score's weights.",
+        "tiktokCaption": "Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's the pipeline leak most teams mistake for a scoring problem. The fix: a required disposition on every lead, with rejection reasons fed back into the score's weights.",
+        "facebookCaption": "Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's the pipeline leak most teams mistake for a scoring problem. The fix: a required disposition on every lead, with rejection reasons fed back into the score's weights.",
+        "title": "53% of MQLs Go Cold During the Sales Handoff",
+        "text": "Roughly 53% of MQLs go cold during the handoff, and 44% never get a sales touch at all. That's the pipeline leak most teams mistake for a scoring problem. The fix: a required disposition on every lead, with rejection reasons fed back into the score's weights.",
+        "hashtags": [
+          "#LeadScoring",
+          "#CRM",
+          "#MarketingOps"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Lead scoring sales trusts",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "agency",
+    "lookId": "be2ed4634cb645628cf7c6eb1aa12bb5"
+  },
+  "youtube": {
+    "title": "Custom CRM Lead Scoring That Sales Actually Trusts",
+    "description": "A lead score isn't a prediction of who will buy; it's a routing instruction. Samuel Edwards walks through Digital.Marketing's playbook for custom CRM lead scoring: custom properties first, weights re-fit against your own closed-won and closed-lost deals, reversible lifecycle automation, a handoff SLA built on speed to lead, and the weekly QA session that keeps the score honest.\n\nRead the full playbook: https://digital.marketing/blog/custom-crm-lead-scoring-implementation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLead nurturing: https://seo.co/lead-generation/lead-nurturing/\nGoogle Ads offline conversions with HubSpot: https://ppc.co/blog/google-ads-offline-conversions-hubspot\n\nChapters\n0:00 Intro\n0:15 Custom properties first\n1:00 Weight against your own deals\n1:42 Lifecycle automation\n2:03 Migrations and owners\n2:22 Speed to lead\n2:55 The handoff leak\n3:23 Weekly handoff QA\n3:43 13% vs. 35–40%\n4:05 Where to start\n4:33 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "lead scoring",
+      "CRM",
+      "HubSpot",
+      "marketing operations",
+      "MQL to SQL",
+      "speed to lead",
+      "sales and marketing alignment",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Custom properties first"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Weight against your own deals"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Lifecycle automation"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Migrations and owners"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Speed to lead"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The handoff leak"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Weekly handoff QA"
+      },
+      {
+        "segmentId": "n11",
+        "label": "13% vs. 35–40%"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Where to start"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnailText": "53% of MQLs go cold",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.0,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "MQLs that go cold",
+      "figure": "53%",
+      "line": "Blame your lead score?",
+      "note": "During the sales handoff · via Digital.Marketing"
+    },
+    "sh1": {
+      "kicker": "Call within 1 minute",
+      "figure": "391%",
+      "line": "Conversion lift vs. baseline",
+      "note": "First call attempt after inquiry · Cirrus Insight, 2026"
+    },
+    "sh2": {
+      "kicker": "MQLs at the handoff",
+      "figure": "44%",
+      "line": "Never get a sales touch",
+      "note": "And 53% go cold · via Digital.Marketing"
+    }
+  }
+}

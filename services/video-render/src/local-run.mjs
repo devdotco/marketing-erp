@@ -72,7 +72,7 @@ const LOOKS = [
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "519369c2e0834cfd98f6350752e76669", setting: "office", note: "floral shirt, office with a city view (photo avatar)" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant", faceCrop: "760:840:660:0" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)", faceCrop: "720:800:540:0" },
-  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "be2ed4634cb645628cf7c6eb1aa12bb5", setting: "agency", note: "navy polo, agency office with a marketing slogan on the wall (photo avatar)" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "be2ed4634cb645628cf7c6eb1aa12bb5", setting: "agency", note: "navy polo, agency office with a marketing slogan on the wall (photo avatar)", faceCrop: "760:840:580:0" },
 ];
 for (const l of LOOKS) if (!PEOPLE[l.person]?.groups.includes(l.group) || NEVER_GROUPS.includes(l.group)) throw new Error(`LOOKS: ${l.id} is not in ${l.person}'s groups`);
 /** The look every video used before rotation; kept for manifests rendered with it. */
