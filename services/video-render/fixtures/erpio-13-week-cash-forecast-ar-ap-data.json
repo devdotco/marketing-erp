@@ -1,0 +1,1077 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "P&L",
+        "say": "P and L",
+        "display": "P&L"
+      },
+      {
+        "match": "\\bHRIS\\b",
+        "say": "H R I S",
+        "display": "HRIS"
+      },
+      {
+        "match": "\\bPOs\\b",
+        "say": "P Os",
+        "display": "POs"
+      },
+      {
+        "match": "\\bPO\\b",
+        "say": "P O",
+        "display": "PO"
+      },
+      {
+        "match": "\\bAR\\b",
+        "say": "A R",
+        "display": "AR"
+      },
+      {
+        "match": "\\bAP\\b",
+        "say": "A P",
+        "display": "AP"
+      },
+      {
+        "match": "\\bDSO\\b",
+        "say": "D S O",
+        "display": "DSO"
+      },
+      {
+        "match": "\\bBAI2\\b",
+        "say": "B A I two",
+        "display": "BAI2"
+      },
+      {
+        "match": "\\bSFTP\\b",
+        "say": "S F T P",
+        "display": "SFTP"
+      },
+      {
+        "match": "\\bMAPE\\b",
+        "say": "M A P E",
+        "display": "MAPE"
+      },
+      {
+        "match": "\\bB2B\\b",
+        "say": "B to B",
+        "display": "B2B"
+      },
+      {
+        "match": "2/10 net 30",
+        "say": "two ten, net thirty",
+        "display": "2/10 net 30"
+      },
+      {
+        "match": "\\bEY\\b",
+        "say": "E Y",
+        "display": "EY"
+      },
+      {
+        "match": "U\\.S\\. Bank",
+        "say": "U S Bank",
+        "display": "U.S. Bank"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "7345954865384e9792d3111dc80e228b"
+  },
+  "source": {
+    "url": "https://erp.io/blog/13-week-cash-forecast-ar-ap-data",
+    "title": "Building a 13-Week Cash Flow Forecast From Live AR and AP Data"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/blog/13-week-cash-forecast-ar-ap-data",
+      "title": "ERP.io, Building a 13-Week Cash Flow Forecast From Live AR and AP Data (Eric Lamanna, Dec 7, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://www.centime.com/articles/13-week-cash-flow-forecast-mistakes",
+      "title": "82% of business failures trace to cash flow mismanagement, research cited by U.S. Bank (via erp.io)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.datarails.com/13-week-cash-flow-model/",
+      "title": "Datarails, 2026: confidence across the 13-week horizon (via erp.io)"
+    },
+    {
+      "id": "c3",
+      "url": "https://atradius.us/knowledge-and-research/reports/b2b-payment-practices-trends-in-the-us-2026",
+      "title": "Atradius 2026: about 70% of US companies face late B2B payments, 22% of receivables impacted (via erp.io)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.billtrust.com/resources/blog/2026-accounts-receivable-benchmark-report",
+      "title": "Billtrust 2026: DSO tiers, top 28, 2025 average 39, median 46 days (via erp.io)"
+    },
+    {
+      "id": "c6",
+      "url": "https://www.pkfod.com/insights/a-cfos-lifeline-mastering-the-13-week-cash-flow-forecast/",
+      "title": "PKF O'Connor Davies, 2024: overlapping horizon layers (via erp.io)"
+    },
+    {
+      "id": "c7",
+      "url": "https://www.ey.com/en_us/cfo-agenda/dna-treasurer-survey",
+      "title": "EY 2025 treasurer survey: 45% vs 35% high 13-week accuracy (via erp.io)"
+    },
+    {
+      "id": "c8",
+      "url": "https://www.venasolutions.com/blog/month-end-close-benchmarks-survey",
+      "title": "Vena 2026, 624 US finance professionals: 78% restated close numbers, 92% at 7-8 systems (via erp.io)"
+    }
+  ],
+  "titleOptions": [
+    "How to Build a 13-Week Cash Flow Forecast From Live AR and AP Data",
+    "The 13-Week Cash Forecast, Built From Live Receivables and Payables",
+    "Stop Rebuilding Your 13-Week Cash Forecast Every Monday"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "82 percent of business failures trace back to cash flow mismanagement. That's research U.S. Bank cites, and it's why the 13-week cash forecast runs weekly, not monthly. I'm Tim Carter from ERP.io. Here's how to build one from live receivables and payables, instead of rebuilding a spreadsheet every Monday.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "method",
+      "text": "The direct method asks a narrower question than the P&L: what will clear the operating account each week, net of what lands in it. Each line comes from the sub-ledger closest to the money. AR for collections, approved AP for vendor payments, the HRIS calendar for payroll, loan tapes for debt service, and approved POs for capex. No step touches the general ledger. The forecast sits beside it, versioned, so the controller can roll back to any snapshot and see what the agent believed, and when.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "rolling",
+      "text": "A static spreadsheet does this once, and then it rots. A rolling forecast swaps last week's column for actuals, slides the horizon forward one week, and republishes. Weekly, because the numbers that matter, a payroll run, a tax wire, a big customer check landing late, move inside a week, not inside a month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "horizon",
+      "text": "And confidence isn't flat across those thirteen weeks. In week one, payroll, debt service and approved AP are locked. By week two, discounted invoices clear and AR aging drives collections. Week four ends the high-confidence window on receivables. From week eight, pattern-based projection takes over from booked data, and by week thirteen it's trajectory extrapolation. The layers overlap where booked data meets the pattern.",
+      "citationIds": [
+        "c2",
+        "c6"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "ar",
+      "text": "Start with receivables. Open invoices don't pay on the day they're due. The AR agent takes the aging bucket, each invoice's status, and each customer's payment pattern over the trailing twelve months, and places the expected receipt in the right week. If a customer averages eight days delinquent, an invoice due in week two projects into week three. That matters, because about 70 percent of US companies still face late B2B payments, with an average of 22 percent of receivables hit by delays.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "dso",
+      "text": "So the controller sees a collection curve bent toward how each customer actually pays, not a straight line from DSO. Where that curve lands depends on your customers. In 2025 data from Billtrust, top performers collected in 28 days, the average was 39, and the industry median was 46.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "ap",
+      "text": "On the other side, the AP agent files approved invoices by payment-term due date, not invoice date. Early-payment discounts, like 2/10 net 30, attach to the discount week with a flag for the controller. Disputed invoices slide out, marked as excluded rather than deleted. Payroll comes straight from the HRIS calendar. Debt service is the easiest to automate and the most unforgiving to miss: interest and principal from the loan tape, draws and prepayments from the loan documents. Capex follows the approved PO schedule.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "variance",
+      "text": "Each week, the forecast for the week just ended is scored line by line against what actually cleared. The bank feed is the source of truth: Plaid or a direct bank API, or BAI2 files over SFTP. The agent matches cleared items, calculates the signed variance, and labels the miss: timing, amount, missed item, or surprise item. Most mid-market treasuries target a single-week variance below 5 percent. And MAPE over the trailing eight weeks shows whether the forecast is drifting, or just noisy.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "ai",
+      "text": "Does AI actually help? In 2025, EY found that 45 percent of treasurers who use AI and machine learning very frequently report high accuracy on their 13-week forecast, against 35 percent of treasurers overall.",
+      "citationIds": [
+        "c7"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "spreadsheet",
+      "text": "So where does the spreadsheet rebuild break? In 2026, Vena surveyed 624 US finance professionals. 78 percent of finance teams had restated 'final' close numbers inside the past year. Among teams pulling data from seven to eight systems, it was 92 percent. A weekly forecast gets republished fifty-two times a year, so that fragility hits it faster. The agent sidesteps the rebuild by keeping the forecast live against the sub-ledgers, with a dated snapshot each week that an auditor can read against the ledger.",
+      "citationIds": [
+        "c0",
+        "c8"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "tradeoff",
+      "text": "The trade is real. The controller gives up a familiar sheet they type themselves. In return, every change has an audit trail: which customer slipped, which vendor got paid early, which recurring item went missing. Plus the hour a week once spent republishing the file. For a mid-market team without a dedicated treasury analyst, that trade usually pays off inside a quarter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "So build the 13-week forecast once, keep it live against your sub-ledgers, and let the weekly variance tell you what changed. I'm Tim Carter. The full breakdown is on the ERP.io blog.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant cash flow spreadsheet laptop",
+          "finance team reviewing numbers office",
+          "business finance documents calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Each line from the sub-ledger closest to the money",
+        "nodes": [
+          "Collections: AR sub-ledger",
+          "Vendor payments: approved AP",
+          "Payroll: the HRIS calendar",
+          "Debt service: loan tapes",
+          "Capex: approved POs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Beside the ledger, never in it",
+        "nodes": [
+          "Extract",
+          "Code to a week",
+          "Check vs prior periods",
+          "Post to the forecast"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on computer screen",
+          "person working on spreadsheet laptop",
+          "financial spreadsheet monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Static vs rolling",
+        "nodes": [
+          "Static spreadsheet — Built once — Then it rots",
+          "Rolling forecast — Actuals replace last week — Horizon slides forward weekly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What the agent knows at each week of the horizon",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/blog/13-week-cash-forecast-ar-ap-data",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/blog · Source: Datarails, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Overlapping horizon layers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/blog/13-week-cash-forecast-ar-ap-data",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/blog · Source: PKF O'Connor Davies, 2024",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "invoices paperwork desk",
+          "stack of invoices office",
+          "paying bills paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AR aging becomes a collection curve",
+        "nodes": [
+          "Aging bucket",
+          "Invoice status",
+          "12-month payment pattern",
+          "Expected receipt week"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of US companies still face late B2B payments",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "US companies facing late B2B payments",
+            "value": 70,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Atradius, 2026, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.505,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.505,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "DSO benchmark tiers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/blog/13-week-cash-forecast-ar-ap-data",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/blog · Source: Billtrust, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accounts payable paying invoices computer",
+          "business payment online banking laptop",
+          "office worker paying bills computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.18,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The other side of the forecast",
+        "nodes": [
+          "AP by payment-term due date",
+          "Early-pay discounts flagged",
+          "Disputed invoices excluded, not deleted",
+          "Payroll from the HRIS calendar",
+          "Debt service from the loan tape",
+          "Capex from approved POs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "bank building exterior",
+          "banking finance city buildings",
+          "financial district skyscrapers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online banking transactions screen",
+          "bank statement laptop",
+          "mobile banking app transactions"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Every miss gets a type",
+        "nodes": [
+          "Timing",
+          "Amount",
+          "Missed item",
+          "Surprise item"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "single-week variance target most mid-market treasuries set",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "single-week absolute percent variance target",
+            "value": 5,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "High 13-week forecast accuracy, by AI/ML use",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Very frequent AI/ML use",
+            "value": 45,
+            "citationId": "c7"
+          },
+          {
+            "label": "All treasurers",
+            "value": 35,
+            "citationId": "c7"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: EY, 2025, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stressed accountant spreadsheet",
+          "frustrated office worker computer",
+          "finance professional working late office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.18,
+      "to": 0.47,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of finance teams restated 'final' close numbers in the past year",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "finance teams that restated final close numbers",
+            "value": 78,
+            "citationId": "c8"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Vena, 2026 (624 US finance professionals), via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.47,
+      "to": 0.7,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "among teams pulling data from 7–8 systems",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "restatement rate, teams with 7 to 8 source systems",
+            "value": 92,
+            "citationId": "c8"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Vena, 2026, via erp.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing documents office",
+          "accountant reviewing financial report",
+          "business documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What the forecast gives up, and gets",
+        "nodes": [
+          "Gives up — A familiar sheet — Inputs you typed yourself",
+          "Gets — An audit trail on every change — Plus the hour a week of republishing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.42,
+      "to": 0.71,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team meeting office",
+          "business team discussing results",
+          "office meeting laptop charts"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.71,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.71,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.71,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI ERP software that runs the work",
+        "attribution": "Full article: erp.io/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "AI ERP software that runs the work",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "How to Build a 13-Week Cash Flow Forecast From Live AR and AP Data",
+    "description": "How do you build a 13-week cash flow forecast that stays current without a weekly spreadsheet rebuild? Tim Carter of ERP.io walks through the direct method, turning AR aging into a collection curve, filing AP, payroll and debt service by week, and scoring each week's variance against the bank feed, with benchmarks from Billtrust, Atradius, EY and Vena.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/13-week-cash-forecast-ar-ap-data\n\nChapters\n0:00 Intro\n0:18 The direct method\n0:48 Rolling, not static\n1:08 Confidence across 13 weeks\n1:35 AR becomes a collection curve\n2:05 DSO benchmarks\n2:24 AP, payroll and debt service\n2:57 Scoring variance against the bank\n3:29 Does AI help accuracy?\n3:44 Where the spreadsheet breaks\n4:17 The trade-off\n4:38 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "13-week cash flow forecast",
+      "cash forecasting",
+      "accounts receivable",
+      "accounts payable",
+      "treasury",
+      "AI ERP",
+      "DSO",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The direct method"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Rolling, not static"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Confidence across 13 weeks"
+      },
+      {
+        "segmentId": "n05",
+        "label": "AR becomes a collection curve"
+      },
+      {
+        "segmentId": "n06",
+        "label": "DSO benchmarks"
+      },
+      {
+        "segmentId": "n07",
+        "label": "AP, payroll and debt service"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Scoring variance against the bank"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Does AI help accuracy?"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Where the spreadsheet breaks"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The trade-off"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "About 70% of US companies face late B2B payments",
+      "copy": {
+        "youtubeTitle": "70% of US Companies Face Late B2B Payments. Does Your Forecast Know?",
+        "youtubeDescription": "About 70% of US companies still face late B2B payments (Atradius, 2026), with an average 22% of receivables hit by delays. So a 13-week cash forecast that assumes every invoice pays on terms is wrong at the center, not the edges. Here's how an AR agent turns aging into a collection curve, customer by customer.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/13-week-cash-forecast-ar-ap-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "About 70% of US companies still face late B2B payments (Atradius, 2026), with an average 22% of receivables hit by delays. So a 13-week cash forecast that assumes every invoice pays on terms is wrong at the center, not the edges. Here's how an AR agent turns aging into a collection curve, customer by customer.",
+        "tiktokCaption": "About 70% of US companies still face late B2B payments (Atradius, 2026), with an average 22% of receivables hit by delays. So a 13-week cash forecast that assumes every invoice pays on terms is wrong at the center, not the edges. Here's how an AR agent turns aging into a collection curve, customer by customer.",
+        "facebookCaption": "About 70% of US companies still face late B2B payments (Atradius, 2026), with an average 22% of receivables hit by delays. So a 13-week cash forecast that assumes every invoice pays on terms is wrong at the center, not the edges. Here's how an AR agent turns aging into a collection curve, customer by customer.",
+        "hashtags": [
+          "#CashFlow",
+          "#AccountsReceivable",
+          "#FinanceTeams"
+        ],
+        "title": "70% of US Companies Face Late B2B Payments. Does Your Forecast Know?",
+        "text": "About 70% of US companies still face late B2B payments (Atradius, 2026), with an average 22% of receivables hit by delays. So a 13-week cash forecast that assumes every invoice pays on terms is wrong at the center, not the edges. Here's how an AR agent turns aging into a collection curve, customer by customer.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/13-week-cash-forecast-ar-ap-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "78% of finance teams restated 'final' close numbers",
+      "copy": {
+        "youtubeTitle": "78% of Finance Teams Restated Their 'Final' Close Numbers",
+        "youtubeDescription": "In a 2026 Vena survey of 624 US finance professionals, 78% of finance teams had restated 'final' close numbers inside the past year, and 92% of teams pulling data from seven to eight systems. A 13-week cash forecast gets republished 52 times a year, so the same fragility hits it faster. Here's how to keep it live against the sub-ledgers instead.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/13-week-cash-forecast-ar-ap-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In a 2026 Vena survey of 624 US finance professionals, 78% of finance teams had restated 'final' close numbers inside the past year, and 92% of teams pulling data from seven to eight systems. A 13-week cash forecast gets republished 52 times a year, so the same fragility hits it faster. Here's how to keep it live against the sub-ledgers instead.",
+        "tiktokCaption": "In a 2026 Vena survey of 624 US finance professionals, 78% of finance teams had restated 'final' close numbers inside the past year, and 92% of teams pulling data from seven to eight systems. A 13-week cash forecast gets republished 52 times a year, so the same fragility hits it faster. Here's how to keep it live against the sub-ledgers instead.",
+        "facebookCaption": "In a 2026 Vena survey of 624 US finance professionals, 78% of finance teams had restated 'final' close numbers inside the past year, and 92% of teams pulling data from seven to eight systems. A 13-week cash forecast gets republished 52 times a year, so the same fragility hits it faster. Here's how to keep it live against the sub-ledgers instead.",
+        "hashtags": [
+          "#CashFlow",
+          "#MonthEndClose",
+          "#CFO"
+        ],
+        "title": "78% of Finance Teams Restated Their 'Final' Close Numbers",
+        "text": "In a 2026 Vena survey of 624 US finance professionals, 78% of finance teams had restated 'final' close numbers inside the past year, and 92% of teams pulling data from seven to eight systems. A 13-week cash forecast gets republished 52 times a year, so the same fragility hits it faster. Here's how to keep it live against the sub-ledgers instead.\n\nERP.io: https://erp.io/\nFull article: https://erp.io/blog/13-week-cash-forecast-ar-ap-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s12",
+      "atSec": 1,
+      "crop": "800:900:525:0"
+    },
+    "master": {
+      "kicker": "Business failures tied to cash flow",
+      "figure": "82%",
+      "line": "Still forecasting by hand?",
+      "note": "Research cited by U.S. Bank · erp.io/blog"
+    },
+    "sh1": {
+      "kicker": "US companies facing late B2B payments",
+      "figure": "70%",
+      "line": "Does your forecast know?",
+      "note": "Atradius, 2026, via erp.io"
+    },
+    "sh2": {
+      "kicker": "Restated 'final' close numbers",
+      "figure": "78%",
+      "line": "Now do it weekly.",
+      "note": "Vena 2026 survey of 624 US finance pros, via erp.io"
+    }
+  }
+}
