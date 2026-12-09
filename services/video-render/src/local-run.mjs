@@ -68,7 +68,7 @@ const LOOKS = [
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)", faceCrop: "900:1000:470:0" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)", faceCrop: "760:840:580:10" },
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant", faceCrop: "760:840:700:0" },
-  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "7345954865384e9792d3111dc80e228b", setting: "office", note: "tropical shirt, office with a city view (photo avatar)" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "7345954865384e9792d3111dc80e228b", setting: "office", note: "tropical shirt, office with a city view (photo avatar)", faceCrop: "800:900:525:0" },
   { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "519369c2e0834cfd98f6350752e76669", setting: "office", note: "floral shirt, office with a city view (photo avatar)" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant", faceCrop: "760:840:660:0" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)", faceCrop: "720:800:540:0" },
@@ -252,13 +252,13 @@ const segmentWav = (seg) =>
 function displayWords(words) {
   const out = [];
   outer: for (let i = 0; i < words.length; i++) {
-    // The voice may return "twenty-four" as one word or as "twenty", "four": try both.
-    for (const said of BRAND.speak.flatMap((r) => [...new Set([r.say.split(/\s+/).join(" "), r.say.split(/[\s-]+/).join(" ")])].map((s) => Object.assign(s.split(" "), { r })))) {
-      const r = said.r;
+    // The voice's timestamps may split "twenty-five" into "twenty", "five": try both readings.
+    for (const r of BRAND.speak) for (const said of [r.say.split(/\s+/), r.say.split(/[\s-]+/)]) {
       const n = said.length;
-      const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.toLowerCase());
+      const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.replace(/[^\w]/g, "").toLowerCase());
       const last = words[i + n - 1]?.text ?? "";
-      if (head && last.toLowerCase().startsWith(said[n - 1].toLowerCase())) {
+      // Only punctuation or a possessive may follow ("a rolling" is not "A R" + "olling").
+      if (head && last.toLowerCase().startsWith(said[n - 1].toLowerCase()) && /^(?:['’]?s)?[^\p{L}\p{N}]*$/u.test(last.slice(said[n - 1].length))) {
         out.push({ text: `${r.display}${last.slice(said[n - 1].length)}`, start: words[i].start, end: words[i + n - 1].end });
         i += n - 1;
         continue outer;
