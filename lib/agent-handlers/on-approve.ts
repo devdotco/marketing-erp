@@ -44,6 +44,19 @@ import {
 } from "./social-poster-shared";
 import { publishMetaBatch, isMetaBatchSettled, type MetaStagedPost } from "./meta-poster-delivery";
 import type { MetaCredentials } from "@/lib/integrations/meta";
+import { publishStagedGbpPost, type StagedGbpPost } from "./gbp-publish";
+
+/** Local SEO / GBP "One post per run": approving is what publishes the staged post. */
+async function localSeoGbpOnApprove(
+  run: AgentRun & { agentConfig: AgentConfig },
+): Promise<Record<string, unknown> | undefined> {
+  const output = (run.output ?? {}) as Record<string, unknown>;
+  const staged = output.gbpPublish as StagedGbpPost | undefined;
+  // Content-plan runs stage nothing; approving them stays a label, as before.
+  if (!staged || staged.postName) return;
+  const published = await publishStagedGbpPost(run.agentConfig.workspaceId, staged);
+  return { ...output, gbpPublish: published };
+}
 
 export type OnApproveHandler = (
   run: AgentRun & { agentConfig: AgentConfig },
@@ -528,6 +541,7 @@ const ON_APPROVE: Partial<Record<string, OnApproveHandler>> = {
   "linkedin-poster": socialPosterOnApprove,
   "x-poster": socialPosterOnApprove,
   "meta-poster": metaPosterOnApprove,
+  "local-seo-gbp": localSeoGbpOnApprove,
 };
 
 export function getOnApprove(agentSlug: string): OnApproveHandler | undefined {

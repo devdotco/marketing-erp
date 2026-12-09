@@ -104,6 +104,7 @@ model Workspace {
   videoProjects       VideoProject[]
   walkthroughRoutes   WalkthroughRoute[]
   mediaAssets         MediaAsset[]
+  gbpPhotos           GbpPhoto[]
   videoBrandProfile   VideoBrandProfile?
   apiTokens           ApiToken[]
   /// Whether this workspace may fall back to the platform's own Anthropic key.
@@ -1270,4 +1271,34 @@ model VideoMetric {
 
   @@unique([videoProjectId, platform, day])
   @@index([workspaceId, day])
+}
+
+/// The client's own photo library for Local SEO / GBP (lib/agent-handlers/gbp-publish.ts).
+/// Real photos only: Google requires Business Profile photos to show the actual
+/// business, so posts and gallery uploads never use AI-generated images. Bytes
+/// live in Postgres like GeneratedAsset; Google fetches them through the public,
+/// unguessable /api/gbp-photo/<publicToken> route at publish time.
+model GbpPhoto {
+  id                String    @id @default(cuid())
+  workspaceId       String
+  workspace         Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  mimeType          String
+  bytes             Bytes
+  width             Int?
+  height            Int?
+  /// What the photo shows, in the client's words. The post is written around it.
+  caption           String
+  /// GBP media category for gallery uploads (EXTERIOR, INTERIOR, COMMON_AREA, ...).
+  category          String    @default("ADDITIONAL")
+  /// Random 32-byte hex: the only thing the public route accepts.
+  publicToken       String    @unique
+  postCount         Int       @default(0)
+  lastPostedAt      DateTime?
+  /// Set once this photo has been added to the profile's photo gallery.
+  galleryUploadedAt DateTime?
+  galleryMediaName  String?
+  archived          Boolean   @default(false)
+  createdAt         DateTime  @default(now())
+
+  @@index([workspaceId, archived])
 }

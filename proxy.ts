@@ -45,6 +45,8 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     // Deploy gate and uptime monitor — must answer without a session, and it
     // reports only whether the configured Claude models resolve.
     pathname.startsWith("/api/health") ||
+    // GBP photos Google fetches at publish time; keyed by a random 64-hex token.
+    pathname.startsWith("/api/gbp-photo/") ||
     pathname.startsWith("/_next") ||
     pathname.startsWith("/favicon");
 

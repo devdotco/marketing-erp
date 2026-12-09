@@ -9,6 +9,7 @@ import { textFrom } from "@/lib/ai/extract";
 import { lines, resolveInputs, str } from "@/lib/agents/inputs";
 import { resolveAnthropic } from "@/lib/ai/client";
 import { completeMessage } from "@/lib/ai/messages";
+import { runGbpOnePost } from "./gbp-one-post";
 
 interface GbpLocalPost {
   name?: string;
@@ -19,6 +20,12 @@ interface GbpLocalPost {
 
 export const localSeoGbpHandler: AgentHandler = async (run, updateStatus) => {
   await updateStatus("RUNNING");
+
+  // "One post per run" is the scheduled publishing path (gbp-one-post.ts);
+  // "Content plan" below is the original drafting-only batch.
+  if (str(resolveInputs(run), "runMode", "Content plan") === "One post per run") {
+    return runGbpOnePost(run, updateStatus);
+  }
 
   // Runs on the workspace's own Anthropic key (see lib/ai/client.ts).
   const { client } = await resolveAnthropic(run.agentConfig.workspaceId);

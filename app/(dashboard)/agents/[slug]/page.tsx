@@ -186,6 +186,19 @@ export default async function AgentDetailPage({ params }: { params: Promise<{ sl
             <ScoutIcpPanel workspaceId={workspaceId} plays={outboundPlays} isAdmin={isAdmin} />
           )}
 
+          {slug === "local-seo-gbp" && (
+            <div className="card" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
+              <div>
+                <h2 style={{ fontSize: 14, fontWeight: 600 }}>Photo library</h2>
+                <p style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 4 }}>
+                  Real photos of the business. In &ldquo;One post per run&rdquo; mode, every post uses one, and
+                  new ones are added to the profile gallery about once a week.
+                </p>
+              </div>
+              <Link href={`/agents/${slug}/photos`} className="btn btn-secondary btn-sm">Manage photos →</Link>
+            </div>
+          )}
+
           {/* Configure panel (active agents only) */}
           {isActive && isEnabled && (
             <div className="card">
