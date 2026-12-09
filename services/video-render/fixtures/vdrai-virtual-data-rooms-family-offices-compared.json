@@ -1,0 +1,1020 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "FamilyOfficer\\.com",
+        "say": "Family Officer dot com",
+        "display": "FamilyOfficer.com"
+      },
+      {
+        "match": "\\bSOC 2\\b",
+        "say": "sock two",
+        "display": "SOC 2"
+      },
+      {
+        "match": "\\bISO 27001\\b",
+        "say": "I S O twenty-seven oh oh one",
+        "display": "ISO 27001"
+      },
+      {
+        "match": "\\bISO\\b",
+        "say": "I S O",
+        "display": "ISO"
+      },
+      {
+        "match": "\\bOCR\\b",
+        "say": "O C R",
+        "display": "OCR"
+      },
+      {
+        "match": "\\bPII\\b",
+        "say": "P I I",
+        "display": "PII"
+      },
+      {
+        "match": "\\bQ&A\\b",
+        "say": "Q and A",
+        "display": "Q&A"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bSaaS\\b",
+        "say": "sass",
+        "display": "SaaS"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared",
+    "title": "Comparing Virtual Data Rooms Family Offices Actually Use",
+    "hash": "vdrai-virtual-data-rooms-family-offices-compared-2026-11-12"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared",
+      "title": "FamilyOfficer.com, Comparing Virtual Data Rooms Family Offices Actually Use, The FamilyOfficer.com Team, Nov 12, 2026"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.verizon.com/about/news/2025-data-breach-investigations-report",
+      "title": "Verizon 2025 DBIR, as cited by FamilyOfficer.com"
+    },
+    {
+      "id": "c3",
+      "url": "https://www.peony.ink/blog/soc-2-iso-27001-compliant-data-rooms",
+      "title": "Peony 2026, SOC 2 / ISO 27001 data rooms, as cited by FamilyOfficer.com"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.deloitte.com/global/en/services/deloitte-private/research/family-office-cybersecurity-report.html",
+      "title": "Deloitte 2024 family office cybersecurity report, as cited by FamilyOfficer.com"
+    }
+  ],
+  "titleOptions": [
+    "Virtual Data Rooms for Family Offices, Compared: Security, Fees and AI",
+    "Which Data Room Should a Family Office Use?",
+    "Datasite vs Intralinks vs iDeals vs Firmex: Data Rooms for Family Offices"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Deloitte found that among family offices with more than $1 billion under management, 62% reported a cyberattack in the prior 12 to 24 months. So the data room you trust with a deal matters. I'm Eric Lamanna with VDR.ai, and here's how the rooms family offices actually use compare.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "FamilyOfficer.com's comparison starts with who you'll meet. Datasite, Intralinks and iDeals dominate institutional diligence rooms. Firmex, SmartRoom and Ansarada round out the shortlist for lean teams. When a sponsor supplies the room, the choice isn't really yours. It matters most when your office sets up a sell-side or diligence room itself. That's when contract terms, audit trails and recurring costs decide the bill.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The vendors fall into four groups. Institutional platforms, Datasite and Intralinks, serve bank-led and large-sponsor M&A, with deep OCR and analytics, priced for a transaction budget. Modern SaaS rooms, iDeals and SmartRoom, offer faster setup, a cleaner interface and more predictable fees. Lean-room specialists, Firmex and DealRoom, cover mid-market and independent sponsor deals. And Ansarada is a hybrid that bundles project tracking, forecasting and room access.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Where you meet each one depends on the deal. Top-decile co-invest rooms led by general partners skew Datasite or Intralinks. Independent sponsor packages skew Firmex or iDeals. Emerging-manager fundraises often use Ansarada. And direct acquisitions typically land on iDeals, Firmex or SmartRoom, where a flat fee survives multiple parallel deals.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Now security. In the 2025 Data Breach Investigations Report, Verizon found that third-party involvement in breaches doubled in a year, from 15% to 30%. And vulnerability exploitation reached 20% as a way in. So a vendor's certifications are the starting point.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "SOC 2 Type II and ISO 27001 are the baseline. Datasite and Intralinks hold both at corporate scope. Firmex holds SOC 2 Type II, but its ISO 27001 coverage is inherited from its data centers. And certifications stop at the infrastructure. Prompt-injected documents, inference leakage and AI agents with access to the full index sit above that layer.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then the fees, and how they compound. Per-page pricing runs 40 cents to $1 a page. Per-user runs $15 to $25 per user per month. Storage plans run $60 to $77 per gigabyte per month. And flat-fee plans run $400 to $1,000 a month, usually with unlimited users and storage.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's how that adds up. A 10,000-page diligence room on the lower institutional range lands at $4,000 to $10,000 in storage, before user seats, conversions, re-uploads or extensions. So an office running deals all year usually finds flat-fee tiers at iDeals, Firmex or SmartRoom cheaper. Per-page pricing suits a one-off sell-side room.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "AI is the third test, and only a narrow set of features matters. PII redaction at scale, with an audit trail. OCR and auto-tagging without re-uploading. And Q&A clustering of late-stage buyer questions. The vendors pitch different strengths: AI-driven deal preparation at Datasite and Intralinks, AI redaction and page-level analytics at iDeals, bidder forecasting at Ansarada, and an insights dashboard at SmartRoom.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So test them in a pilot. Run the same 50-document folder through two vendors. Measure redaction recall against a known set of personal data, and check how well each one clusters a seeded duplicate question thread. The pressure is real: 43% of family offices worldwide reported a cyberattack in the prior 12 to 24 months, and 57% in North America.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Then choose the room for the mandate. If you're a passive co-investor in sponsor-supplied rooms, the choice isn't yours, so invest in a diligence workspace that reads any room. If you do one or two direct acquisitions a year with a sell-side mandate, a per-page vendor with full corporate certifications, like Datasite, Intralinks or iDeals, is defensible on institutional grounds. And with a rolling pipeline of parallel rooms, a flat-fee vendor with SOC 2 Type II at corporate scope will outpace per-page pricing within the first full cycle.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "And plan for a bad day. In Deloitte's survey, 31% of family offices had no incident response plan, and only 26% called theirs robust. So pick the room for the mandate, check certifications at corporate scope, and pilot the AI before you trust it. If you want AI built into a secure data room, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1",
+        "c4"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting documents table",
+          "financial advisors meeting office",
+          "business people reviewing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.28,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The rooms family offices meet",
+        "nodes": [
+          "Institutional diligence — Datasite · Intralinks · iDeals — dominate",
+          "Lean teams — Firmex · SmartRoom · Ansarada — round out the shortlist"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When the choice is yours",
+        "nodes": [
+          "Sponsor-supplied room: the sponsor already chose",
+          "Your own sell-side or diligence room: you choose",
+          "What decides it: contract terms, audit trails, recurring costs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop spreadsheet office",
+          "financial analyst laptop office",
+          "businessman working laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Four kinds of data room",
+        "nodes": [
+          "Institutional — Datasite, Intralinks — bank-led and large-sponsor M&A; deep OCR, analytics",
+          "Modern SaaS — iDeals, SmartRoom — faster setup, predictable fees",
+          "Lean-room — Firmex, DealRoom — mid-market, independent sponsors",
+          "Hybrid — Ansarada — project tracking, forecasting, room access"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake meeting",
+          "business deal handshake office",
+          "signing contract business meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where each one shows up",
+        "nodes": [
+          "Top-decile GP-led co-invest — Datasite or Intralinks",
+          "Independent sponsor packages — Firmex or iDeals",
+          "Emerging-manager fundraises — Ansarada — often",
+          "Direct acquisitions — iDeals, Firmex, SmartRoom — a flat fee across parallel deals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security code screen",
+          "hacker computer screen code",
+          "computer security network data"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Breaches with third-party involvement",
+        "nodes": [
+          "Prior year — 15% — of breaches",
+          "2025 — 30% — doubled year over year"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Verizon DBIR 2025, via FamilyOfficer.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Share of 2025 breaches, by vector",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Ransomware present",
+            "value": 44,
+            "citationId": "c2"
+          },
+          {
+            "label": "Third-party involvement",
+            "value": 30,
+            "citationId": "c2"
+          },
+          {
+            "label": "Credential abuse",
+            "value": 22,
+            "citationId": "c2"
+          },
+          {
+            "label": "Vulnerability exploitation",
+            "value": 20,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Verizon DBIR 2025, via FamilyOfficer.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Corporate-scope certifications, by vendor",
+        "nodes": [
+          "SOC 2 Type II only — Firmex, DealRoom",
+          "Both — Datasite, Intralinks, iDeals",
+          "ISO 27001 only — Ansarada"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Peony 2026, via FamilyOfficer.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.4,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Corporate-scope certifications",
+        "nodes": [
+          "Datasite, Intralinks: SOC 2 Type II + ISO 27001",
+          "Firmex: SOC 2 Type II; ISO 27001 inherited from its data centers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Above the infrastructure layer",
+        "nodes": [
+          "Prompt-injected documents",
+          "Inference leakage",
+          "Agent access to the full index"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Four pricing models",
+        "nodes": [
+          "Per-page — $0.40–$1.00 — per page",
+          "Per-user — $15–$25 — per user per month",
+          "Storage — $60–$77 — per GB per month",
+          "Flat fee — $400–$1,000 — per month, usually unlimited users and storage"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office folders documents desk",
+          "businesswoman reading documents office",
+          "accountant documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A 10,000-page diligence room",
+        "nodes": [
+          "Storage alone — $4,000–$10,000 — lower institutional range",
+          "Not yet counted — Seats & more — conversions, re-uploads, extensions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Which model fits",
+        "nodes": [
+          "Deals all year — Flat fee — iDeals, Firmex, SmartRoom",
+          "One-off sell-side room — Per-page"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3993,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.3993,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "AI features worth testing",
+        "nodes": [
+          "PII redaction at scale, with an audit trail",
+          "OCR and auto-tagging without re-uploading",
+          "Q&A clustering of late-stage buyer questions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What each vendor pitches",
+        "nodes": [
+          "Datasite, Intralinks — Deal prep — AI-driven, institutional tier",
+          "iDeals — Redaction — and page-level analytics",
+          "Ansarada — Forecasting — AI tied to bidders",
+          "SmartRoom — Insights — a dashboard over room activity"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Vendor claims, via FamilyOfficer.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Run a two-vendor pilot",
+        "nodes": [
+          "The same 50-document folder through two vendors",
+          "Redaction recall against a known PII set",
+          "Q&A clustering on a seeded duplicate thread"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Family offices reporting a cyberattack",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared",
+        "queries": [],
+        "text": "",
+        "attribution": "Deloitte 2024, via FamilyOfficer.com",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting boardroom",
+          "executive meeting conference room",
+          "boardroom meeting discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Choose the room for the mandate",
+        "nodes": [
+          "Passive co-investor — Not your call — use a workspace that reads any room",
+          "1–2 direct deals a year — Per-page — full corporate certifications",
+          "Rolling pipeline — Flat fee — SOC 2 Type II at corporate scope"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: FamilyOfficer.com, Nov 2026"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.4679,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Incident response plans",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared",
+        "queries": [],
+        "text": "",
+        "attribution": "Deloitte 2024, via FamilyOfficer.com",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.4679,
+      "to": 0.8633,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.8633,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI built into a secure data room",
+        "attribution": "Read the comparison: familyofficer.com"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07",
+        "n08"
+      ],
+      "hook": "A 10,000-page room: $4,000–$10,000 in storage alone",
+      "copy": {
+        "title": "What a 10,000-Page Data Room Really Costs",
+        "text": "Virtual data rooms price four ways: per page, per user, per gigabyte or a flat monthly fee. A 10,000-page diligence room on the lower institutional per-page range lands at $4,000 to $10,000 in storage, before seats, conversions, re-uploads or extensions. Offices running deals all year usually find flat-fee tiers cheaper.\n\nRead the comparison: https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#FamilyOffice",
+          "#VirtualDataRoom",
+          "#DueDiligence"
+        ],
+        "youtubeTitle": "What a 10,000-Page Data Room Really Costs",
+        "youtubeDescription": "Virtual data rooms price four ways: per page, per user, per gigabyte or a flat monthly fee. A 10,000-page diligence room on the lower institutional per-page range lands at $4,000 to $10,000 in storage, before seats, conversions, re-uploads or extensions. Offices running deals all year usually find flat-fee tiers cheaper.\n\nRead the comparison: https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Virtual data rooms price four ways: per page, per user, per gigabyte or a flat monthly fee. A 10,000-page diligence room on the lower institutional per-page range lands at $4,000 to $10,000 in storage, before seats, conversions, re-uploads or extensions. Offices running deals all year usually find flat-fee tiers cheaper.",
+        "tiktokCaption": "Virtual data rooms price four ways: per page, per user, per gigabyte or a flat monthly fee. A 10,000-page diligence room on the lower institutional per-page range lands at $4,000 to $10,000 in storage, before seats, conversions, re-uploads or extensions. Offices running deals all year usually find flat-fee tiers cheaper.",
+        "facebookCaption": "Virtual data rooms price four ways: per page, per user, per gigabyte or a flat monthly fee. A 10,000-page diligence room on the lower institutional per-page range lands at $4,000 to $10,000 in storage, before seats, conversions, re-uploads or extensions. Offices running deals all year usually find flat-fee tiers cheaper."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05",
+        "n06"
+      ],
+      "hook": "Breaches with a third party involved: 15% to 30% in a year",
+      "copy": {
+        "title": "Third-Party Breaches Doubled. What Data Room Certifications Cover",
+        "text": "Verizon's 2025 Data Breach Investigations Report found third-party involvement in breaches doubled from 15% to 30% year over year. SOC 2 Type II and ISO 27001 at corporate scope are the baseline for a data room, but AI risks like prompt-injected documents and inference leakage sit above the infrastructure those certifications cover.\n\nRead the comparison: https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#FamilyOffice",
+          "#Cybersecurity",
+          "#VirtualDataRoom"
+        ],
+        "youtubeTitle": "Third-Party Breaches Doubled. What Data Room Certifications Cover",
+        "youtubeDescription": "Verizon's 2025 Data Breach Investigations Report found third-party involvement in breaches doubled from 15% to 30% year over year. SOC 2 Type II and ISO 27001 at corporate scope are the baseline for a data room, but AI risks like prompt-injected documents and inference leakage sit above the infrastructure those certifications cover.\n\nRead the comparison: https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared\nVDR.ai: https://vdr.ai/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Verizon's 2025 Data Breach Investigations Report found third-party involvement in breaches doubled from 15% to 30% year over year. SOC 2 Type II and ISO 27001 at corporate scope are the baseline for a data room, but AI risks like prompt-injected documents and inference leakage sit above the infrastructure those certifications cover.",
+        "tiktokCaption": "Verizon's 2025 Data Breach Investigations Report found third-party involvement in breaches doubled from 15% to 30% year over year. SOC 2 Type II and ISO 27001 at corporate scope are the baseline for a data room, but AI risks like prompt-injected documents and inference leakage sit above the infrastructure those certifications cover.",
+        "facebookCaption": "Verizon's 2025 Data Breach Investigations Report found third-party involvement in breaches doubled from 15% to 30% year over year. SOC 2 Type II and ISO 27001 at corporate scope are the baseline for a data room, but AI risks like prompt-injected documents and inference leakage sit above the infrastructure those certifications cover."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI built into a secure data room",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "description": "Which virtual data rooms do family offices actually use, and how should you choose one? Eric Lamanna walks through FamilyOfficer.com's comparison of Datasite, Intralinks, iDeals, Firmex, SmartRoom, DealRoom and Ansarada: who you'll meet on which deals, SOC 2 Type II and ISO 27001 coverage at corporate scope, four pricing models and how fees compound, and the AI features worth testing in a pilot. With Deloitte finding that 62% of family offices over $1 billion in AUM reported a cyberattack in the prior 12 to 24 months, the room you pick matters.\n\nVDR.ai: https://vdr.ai/\nRead the comparison: https://familyofficer.com/blog/virtual-data-rooms-family-offices-compared\n\nChapters\n0:00 Intro\n0:17 Who you'll meet\n0:40 Four kinds of data room\n1:09 Where each one shows up\n1:30 Third-party breaches doubled\n1:47 Certifications and where they stop\n2:11 Four pricing models\n2:31 How fees compound\n2:52 AI features worth testing\n3:18 Run a pilot\n3:39 Choose for the mandate\n4:09 Plan for a bad day\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "virtual data room",
+      "family office",
+      "data room comparison",
+      "due diligence",
+      "SOC 2",
+      "VDR pricing",
+      "Datasite vs Intralinks",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Who you'll meet"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Four kinds of data room"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where each one shows up"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Third-party breaches doubled"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Certifications and where they stop"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Four pricing models"
+      },
+      {
+        "segmentId": "n08",
+        "label": "How fees compound"
+      },
+      {
+        "segmentId": "n09",
+        "label": "AI features worth testing"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Run a pilot"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Choose for the mandate"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Plan for a bad day"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "760:840:580:10"
+    },
+    "master": {
+      "kicker": "$1B+ family offices hit by cyberattacks",
+      "figure": "62%",
+      "line": "Pick the right data room",
+      "note": "Deloitte, 2024, via FamilyOfficer.com"
+    },
+    "sh1": {
+      "kicker": "10,000-page room, storage only",
+      "figure": "$4K–$10K",
+      "line": "Before a single seat",
+      "note": "FamilyOfficer.com, Nov 2026"
+    },
+    "sh2": {
+      "kicker": "Breaches with a third party involved",
+      "from": "15%",
+      "figure": "30%",
+      "line": "Where certifications stop",
+      "note": "Verizon DBIR 2025, via FamilyOfficer.com"
+    }
+  },
+  "thumbnailText": "62%",
+  "title": "Virtual Data Rooms for Family Offices, Compared: Security, Fees and AI"
+}
