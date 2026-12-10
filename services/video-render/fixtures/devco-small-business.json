@@ -1,0 +1,847 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bHR\\b",
+        "say": "H R",
+        "display": "HR"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/small-business",
+    "title": "Small Business Software Development Services | DEV.co",
+    "hash": "devco-small-business-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/small-business",
+      "title": "DEV.co /small-business: small business software development (read Dec 10, 2026): why custom software, the cost of off-the-shelf, benefits, four-layer stack, common software types, growth from 5 to 50, onboarding automation example, five-step process, freelancer vs big agency vs DEV.co, ways to engage (focused build 4–8 weeks, business platform 3–6 months), FAQ"
+    }
+  ],
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "cta": {
+    "text": "Software built around your business",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most small businesses pick their software first, then change the way they work to fit it. Custom software flips that. I'm Tim Carter with DEV.co, and in the next few minutes I'll show you when building your own makes sense, what it looks like, and how long it really takes.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the usual pattern. A small business finds a tool it likes, then bends its business model or strategy around the platform. Custom software is built around how you actually operate, so the software adjusts to you. You're not paying for features you'll never use, you're not constrained by a vendor's roadmap, and you're not bending your processes to fit a tool designed for a generic company.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Off-the-shelf software has a real cost, and it shows up in three ways. First, you adapt to the tool. It assumes a generic business, and yours isn't one. Second, subscriptions stack up. One tool for CRM, another for HR, another for time tracking. Each one is a silo, and the total monthly cost adds up fast. Third, vendors control your roadmap. When their software changes, you change with it, on their release cycle. Custom software evolves on your terms instead.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So what do you get instead? Automation of the repetitive work your team does the same way every day. Streamlined processes, without the workarounds and data re-entry. Room to scale without worrying about vendor relationships. Better communication, inside the team and with customers. And ownership: no per-seat fees that balloon with headcount, no forced migrations, and no vendor sunsetting the product you depend on.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Custom software doesn't have to replace everything at once. Think of the stack in four layers. The customer layer is what your customers see: a portal, a mobile app, booking and scheduling. Business operations is how your team works: CRM, onboarding, time tracking. Automation and integrations are the connective tissue: workflow triggers, notifications, accounting sync and reporting. Underneath sits the foundation: database, storage, user sign-in, backups and access control. Start where the pain is greatest, and expand from there.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "What do small businesses actually ask for? Customer-facing apps come first, because they strengthen loyalty and can add a stream of revenue. Then HR software for hiring, onboarding and less paperwork. Communication tools, from chat to secure video calls. CRM systems built for your own sales process. Time management, for hours and deadlines. And business automation for invoicing, inventory and approvals.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's what that automation looks like in practice. When a new customer signs up, one small workflow trigger sends a personalized welcome email, alerts the account manager in the team's chat, and logs the event for reporting. The manual work drops to zero. Tailored to your tools and your process, that's what frees your team to focus on the work that actually moves the business forward.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Growth is where it pays off. When your team grows from 5 to 50 people, the software grows with you. No per-seat pricing cliffs, no forced tier upgrades, no losing features you depend on. Build with scale in mind from the start: clean data models, modular features, and integrations that don't break when you add users or volume.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "How does a project run? Five steps. Understand the business: your workflows, your team, your tools, and where the friction is. Define what to build: the features that matter most, the integrations you need, and a realistic timeline. Design the data model, user flows and integration points before a line of code is written. Build in short iterations, so you see working software early. Then launch, train your team, and keep improving as the business grows.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Who should build it? There are plenty of freelancers online, and massive corporations that build software, but not much in between. A freelancer is one person: low cost up front, but risky. What if they disappear? A big agency is large but junior-heavy, slow and process-heavy, with account managers between you and the engineers, and it needs an enterprise budget. DEV.co fills that gap: a senior, in-house team, direct access to the people building it, and a real understanding of small business, because we are one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "And how long does it take? A focused build, meaning a single feature or a workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, an HR system or a customer portal, with multiple integrations and user roles, typically runs 3 to 6 months. Or there's an ongoing partnership, with continuous feature development and a team that scales up or down as needed. Either way, you see working software early, and you can adjust course as you learn.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Generic software is fine until your business outgrows it. You don't need an enterprise budget to get software built for the way you work. Tell DEV.co what you need, and a senior engineer will reply within one business day. I'm Tim Carter. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business owner laptop shop",
+          "shop owner working on laptop counter",
+          "small business owner using computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who adapts to whom?",
+        "nodes": [
+          "Off-the-shelf — You adapt — bend your business model around the platform",
+          "Custom — It adapts — built around how you actually operate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated woman at laptop office",
+          "stressed small business owner paperwork",
+          "frustrated man computer desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The real cost of off-the-shelf",
+        "nodes": [
+          "You adapt to the tool",
+          "Subscriptions stack up: CRM, HR, time tracking",
+          "Each tool is a silo",
+          "Vendors control your roadmap"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team working together small office",
+          "coworkers small office laptops",
+          "small team meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Benefits of custom software",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A stack that works as one",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer coding laptop office",
+          "programmer writing code monitor",
+          "software developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.315,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.315,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What small businesses ask for",
+        "nodes": [
+          "Customer-facing apps",
+          "HR and onboarding",
+          "Communication tools",
+          "CRM systems",
+          "Time management",
+          "Business automation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Automation in practice",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "New customer signs up",
+        "nodes": [
+          "Welcome email sent",
+          "Account manager alerted",
+          "Event logged for reporting",
+          "Manual work: zero"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "growing team office collaboration",
+          "busy office team working",
+          "startup team office desks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "From 5 to 50 people",
+        "nodes": [
+          "No per-seat pricing cliffs",
+          "No forced tier upgrades",
+          "No losing features you depend on",
+          "Clean data models, modular features"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "How a project runs",
+        "nodes": [
+          "1 · Understand your business",
+          "2 · Define what to build",
+          "3 · Design and architect",
+          "4 · Build in iterations",
+          "5 · Launch and support"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developers whiteboard planning",
+          "team planning sticky notes",
+          "software team planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "freelancer working laptop cafe",
+          "man working laptop coffee shop",
+          "remote worker laptop home"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Freelancer vs. big agency vs. DEV.co",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 9
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer laptop code office",
+          "engineer reviewing code screen",
+          "developer testing app laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How long it takes",
+        "nodes": [
+          "Focused build — 4–8 weeks — one feature or workflow, 1–2 integrations",
+          "Business platform — 3–6 months — CRM, HR or customer portal, multiple integrations and roles"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/small-business (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.835,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.835,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Software built around your business",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "The real cost of off-the-shelf",
+      "copy": {
+        "youtubeTitle": "The Hidden Cost of Off-the-Shelf Software",
+        "youtubeDescription": "Off-the-shelf software assumes a generic business, so you adapt to the tool. Subscriptions stack up, one for CRM, another for HR, another for time tracking, each a silo. And vendors control your roadmap.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Off-the-shelf software assumes a generic business, so you adapt to the tool. Subscriptions stack up, one for CRM, another for HR, another for time tracking, each a silo. And vendors control your roadmap.",
+        "tiktokCaption": "Off-the-shelf software assumes a generic business, so you adapt to the tool. Subscriptions stack up, one for CRM, another for HR, another for time tracking, each a silo. And vendors control your roadmap.",
+        "facebookCaption": "Off-the-shelf software assumes a generic business, so you adapt to the tool. Subscriptions stack up, one for CRM, another for HR, another for time tracking, each a silo. And vendors control your roadmap.",
+        "title": "The Hidden Cost of Off-the-Shelf Software",
+        "text": "Off-the-shelf software assumes a generic business, so you adapt to the tool. Subscriptions stack up, one for CRM, another for HR, another for time tracking, each a silo. And vendors control your roadmap.",
+        "hashtags": [
+          "#SmallBusiness",
+          "#CustomSoftware",
+          "#SaaS"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Custom software in 4–8 weeks?",
+      "copy": {
+        "youtubeTitle": "How Long Does Custom Software Take?",
+        "youtubeDescription": "A focused build, one feature or workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, HR system or customer portal, typically runs 3 to 6 months.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A focused build, one feature or workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, HR system or customer portal, typically runs 3 to 6 months.",
+        "tiktokCaption": "A focused build, one feature or workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, HR system or customer portal, typically runs 3 to 6 months.",
+        "facebookCaption": "A focused build, one feature or workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, HR system or customer portal, typically runs 3 to 6 months.",
+        "title": "How Long Does Custom Software Take?",
+        "text": "A focused build, one feature or workflow automation with one or two integrations, ships in 4 to 8 weeks. A business platform, like a custom CRM, HR system or customer portal, typically runs 3 to 6 months.",
+        "hashtags": [
+          "#SmallBusiness",
+          "#CustomSoftware",
+          "#SoftwareDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Freelancer or big agency?",
+      "copy": {
+        "youtubeTitle": "Freelancer vs Big Agency: Who Should Build Your Software?",
+        "youtubeDescription": "A freelancer is one person: low cost up front, but risky. A big agency is junior-heavy, slow and built for enterprise budgets. DEV.co fills the gap with a senior, in-house team you talk to directly.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A freelancer is one person: low cost up front, but risky. A big agency is junior-heavy, slow and built for enterprise budgets. DEV.co fills the gap with a senior, in-house team you talk to directly.",
+        "tiktokCaption": "A freelancer is one person: low cost up front, but risky. A big agency is junior-heavy, slow and built for enterprise budgets. DEV.co fills the gap with a senior, in-house team you talk to directly.",
+        "facebookCaption": "A freelancer is one person: low cost up front, but risky. A big agency is junior-heavy, slow and built for enterprise budgets. DEV.co fills the gap with a senior, in-house team you talk to directly.",
+        "title": "Freelancer vs Big Agency: Who Should Build Your Software?",
+        "text": "A freelancer is one person: low cost up front, but risky. A big agency is junior-heavy, slow and built for enterprise budgets. DEV.co fills the gap with a senior, in-house team you talk to directly.",
+        "hashtags": [
+          "#SmallBusiness",
+          "#SoftwareDevelopment",
+          "#Freelancer"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "Custom Software for Small Business: When It Beats Off-the-Shelf",
+    "Small Business Software: Stop Bending Your Business to Fit It",
+    "Custom Software for Small Business, Built Around How You Work"
+  ],
+  "youtube": {
+    "title": "Custom Software for Small Business: When It Beats Off-the-Shelf",
+    "description": "Off-the-shelf software assumes a generic business, so most small businesses end up bending their processes to fit it. Tim Carter of DEV.co walks through when custom software is the smarter choice: the real cost of stacked subscriptions, what you get instead, a four-layer small business stack, the software small businesses ask for most, an onboarding automation example, and how a project runs. Plus freelancer vs. big agency vs. DEV.co, and how long it takes: 4–8 weeks for a focused build, 3–6 months for a business platform.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/small-business\n\nChapters\n0:00 Intro\n0:14 Who adapts to whom?\n0:36 The real cost of off-the-shelf\n1:07 What you get instead\n1:31 A stack in four layers\n2:04 What small businesses ask for\n2:30 Automation in practice\n2:51 Growing from 5 to 50\n3:12 How a project runs\n3:40 Freelancer vs. agency vs. DEV.co\n4:12 How long it takes\n4:43 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#SmallBusiness",
+      "#CustomSoftware",
+      "#SoftwareDevelopment",
+      "#BusinessAutomation",
+      "#CRM",
+      "#SmallBusinessTips"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Who adapts to whom?"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The real cost of off-the-shelf"
+      },
+      {
+        "segmentId": "n04",
+        "label": "What you get instead"
+      },
+      {
+        "segmentId": "n05",
+        "label": "A stack in four layers"
+      },
+      {
+        "segmentId": "n06",
+        "label": "What small businesses ask for"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Automation in practice"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Growing from 5 to 50"
+      },
+      {
+        "segmentId": "n09",
+        "label": "How a project runs"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Freelancer vs. agency vs. DEV.co"
+      },
+      {
+        "segmentId": "n11",
+        "label": "How long it takes"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnailText": "software built around you",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Small business software",
+      "figure": "4–8 wks",
+      "line": "to software that fits",
+      "note": "Focused build: one feature or workflow · dev.co/small-business"
+    },
+    "sh1": {
+      "kicker": "Off-the-shelf software",
+      "figure": "Stacked up?",
+      "line": "Subscriptions add up fast",
+      "note": "CRM, HR, time tracking: each a silo · dev.co/small-business"
+    },
+    "sh2": {
+      "kicker": "How long does custom take?",
+      "figure": "4–8 wks",
+      "line": "for a focused build",
+      "note": "Business platform: 3–6 months · dev.co/small-business"
+    },
+    "sh3": {
+      "kicker": "Freelancer or big agency?",
+      "figure": "The gap",
+      "line": "A senior team in between",
+      "note": "dev.co/small-business"
+    }
+  }
+}
