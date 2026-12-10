@@ -1,0 +1,929 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bGA4\\b",
+        "say": "G A 4",
+        "display": "GA4"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bGEO\\b",
+        "say": "G E O",
+        "display": "GEO"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/ai-marketing",
+    "title": "AI Marketing Services — Predictive, Personalized & Automated | Digital.Marketing",
+    "hash": "digitalmarketing-ai-marketing-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/ai-marketing",
+      "title": "Digital.Marketing /ai-marketing: AI marketing services (personalization, predictive analytics, automation, NLP, lead scoring, GEO, reporting), the five-stage process, signals, KPIs, bolted-on vs integrated, FAQ (read Dec 10, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "AI Marketing That Works: Built In, Not Bolted On",
+    "Why Most AI Marketing Tools Quietly Fail",
+    "AI Marketing Services, Explained: What Actually Works"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Buying an AI tool and doing AI marketing are two different things. One sits in a dashboard nobody checks. The other is wired into the way your team already works. I'm Samuel Edwards with Digital.Marketing, and here's what AI marketing looks like when it's built in, not bolted on.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the problem. Most marketing teams are sitting on data they can't act on. Segments are built by hand, email goes out batch and blast, and budgets move on gut feel. Every one of those leaves performance on the table. The fix isn't another tool. It's AI built around your unit economics: personalization, predictive scoring and automated orchestration that improve with every campaign cycle. The team behind it pairs machine learning engineers with performance strategists and martech integration specialists.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's the honest contrast. Bolted-on AI is a point tool added on top of a workflow that never changed. Its output lands in its own dashboard that nobody checks. Nobody tests its predictions against real CRM outcomes, and with no retraining, performance quietly decays after launch. Built-in AI lives inside the campaign and CRM workflow your team already uses. Predictions are checked against real outcomes before spend scales, and models are retrained as new data comes in. Personalization, scoring and automation stop being separate projects, and run as one connected system. That's the whole difference.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So what's in the stack? First, personalization: messaging that adapts in real time to each customer's behavior and purchase history, so generic outreach becomes one-to-one at scale. Second, predictive analytics: models trained on your own historical data to forecast demand, flag at-risk accounts and surface the best opportunities early. Your team acts on leading indicators, like churn risk and demand signals, instead of lagging reports.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Third, automated campaign management: email sequences, social scheduling and ad placements that self-optimize, so your team can focus on strategy. Fourth, lead scoring. Models rank leads by how likely they are to convert, using firmographic, behavioral and intent signals, so sales works the right accounts instead of whatever came in last. And because the models collect more signal each cycle, campaigns keep improving over time.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Then there's language. Natural language processing reads your reviews, social posts and support tickets, and flags shifts in sentiment and emerging issues before they hit your pipeline. Content intelligence uses topic modeling and gap analysis to plan content that matches search intent and buyer stage. And reporting pulls GA4, CRM attribution and anomaly detection into one place, so budget and channel decisions get clearer.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The newest piece is generative engine optimization, or GEO. Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations, and you may have no idea whether your brand gets mentioned at all. GEO is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines. As more research moves into those tools, being the brand an AI recommends is becoming its own channel. It depends on the same entity and content work AI marketing already touches, which is why it belongs inside the program, not beside it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "AI marketing fails most often when a model is built in isolation and never checked against reality. So every engagement runs through five stages. A data and martech audit, to confirm there's enough clean history to learn from. Model and automation design that fits your stack. Build and integrate, so output lands where your team already works. Deploy and validate. Then monitor and retrain, so performance improves instead of decaying.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "How do you know it's time? Watch for four signals. Your segments and lead scores are still built by hand, in spreadsheets or basic CRM rules. Sales works cold leads first, because nothing ranks them by how likely they are to convert. You've tried AI tools that didn't stick: bought, used briefly and abandoned, because nobody wired them into the workflow. And your buyers research inside AI answer engines, but you can't see whether your brand comes up. If those sound familiar, the behavioral signal your platforms already capture is sitting there, and it isn't being put to work yet.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "A model is only valuable if it holds up against reality, so it gets measured. Lead score accuracy, checked against what actually closes. Personalization lift, against generic versions of the same campaign. Automation coverage, forecast error and sentiment accuracy. And AI citation share: how often your brand is cited in ChatGPT, Perplexity and AI Overviews, compared with named competitors.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Three questions come up a lot. Isn't this just rebranded marketing automation? No. Traditional automation runs fixed if-this-then-that rules. This layers predictive models on top, so scoring, personalization and sentiment adapt as new data comes in. Do you need a lot of data? You need enough clean history for a model to learn a real pattern, and if it isn't there yet, the audit will say so. And what if a model is wrong? Validation is there to catch it before spend scales, and models are retrained when accuracy slips.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Buying AI is easy. Making it work inside your marketing is the hard part. To put AI behind campaigns that actually move the needle, start at Digital.Marketing.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team spreadsheet laptop office",
+          "business woman spreadsheet computer",
+          "analyst working on spreadsheet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Data you can't act on",
+        "nodes": [
+          "Segments built by hand",
+          "Batch-and-blast email",
+          "Budgets moved on gut feel",
+          "The fix: AI built around your unit economics"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Bolted on vs built in",
+        "nodes": [
+          "Bolted on — Its own dashboard — predictions never checked, no retraining, quietly decays",
+          "Built in — Your workflow — validated against real outcomes, retrained on new data"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI integrated, not bolted on",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai-marketing",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 8
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman shopping online phone",
+          "person browsing online store laptop",
+          "online shopping laptop credit card"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The full intelligence stack",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai-marketing",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Predictive analytics",
+        "nodes": [
+          "Trained on your own historical data",
+          "Forecasts demand",
+          "Flags at-risk accounts",
+          "Surfaces the best opportunities early"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Automated campaign management",
+        "nodes": [
+          "Email sequences",
+          "Social scheduling",
+          "Ad placements",
+          "Self-optimizing, so your team focuses on strategy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Lead scoring",
+        "nodes": [
+          "Firmographic, behavioral and intent signals",
+          "Likelihood to convert",
+          "Sales works the right accounts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.37,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.37,
+      "to": 0.645,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "content writer planning notes laptop",
+          "woman writing notes laptop desk",
+          "person planning content calendar"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.645,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman analyzing charts on laptop office",
+          "business report charts laptop meeting",
+          "marketing team analytics laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing question chatbot laptop",
+          "using ai chatbot laptop",
+          "typing on laptop night"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Generative engine optimization",
+        "nodes": [
+          "Buyers ask AI answer engines for recommendations",
+          "Content and entity work that earns citations",
+          "AI Overviews · ChatGPT · Perplexity",
+          "Being the brand an AI recommends"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting laptop discussion",
+          "woman researching on laptop",
+          "man reading laptop coffee"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman working on laptop in office",
+          "engineer working laptop office",
+          "team working computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Five stages, end to end",
+        "nodes": [
+          "Data & martech audit",
+          "Model & automation design",
+          "Build & integrate",
+          "Deploy & validate",
+          "Monitor & retrain"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Signals it's time",
+        "nodes": [
+          "Segments and lead scores built by hand",
+          "Sales works cold leads first",
+          "AI tools that didn't stick",
+          "Buyers research inside AI answer engines"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated businessman laptop office",
+          "stressed worker computer office",
+          "tired man working laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "KPIs that prove the models work",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/ai-marketing",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)",
+        "selector": "section",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What gets measured",
+        "nodes": [
+          "Lead score accuracy",
+          "Personalization lift",
+          "Automation coverage",
+          "Forecast error",
+          "Sentiment accuracy",
+          "AI citation share"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not rebranded automation",
+        "nodes": [
+          "Traditional automation — Fixed rules — if this, then that",
+          "AI marketing — Adaptive models — scoring, personalization and sentiment learn from new data"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/ai-marketing (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing results meeting laptop",
+          "business team looking at laptop",
+          "coworkers discussing data screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.85,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI built in, not bolted on",
+        "attribution": "Learn more: digital.marketing/ai-marketing"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Why AI tools quietly fail",
+      "copy": {
+        "youtubeTitle": "Bolted-On AI vs Built-In AI Marketing",
+        "youtubeDescription": "Bolted-on AI lands in a dashboard nobody checks, its predictions are never tested against real CRM outcomes, and with no retraining it quietly decays. Built-in AI lives inside your workflow, is validated before spend scales, and is retrained as new data comes in.\n\nRead the page: https://digital.marketing/ai-marketing\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nAI SEO agents: https://seo.co/ai/\nAI PPC management: https://ppc.co/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Bolted-on AI lands in a dashboard nobody checks, its predictions are never tested against real CRM outcomes, and with no retraining it quietly decays. Built-in AI lives inside your workflow, is validated before spend scales, and is retrained as new data comes in.",
+        "tiktokCaption": "Bolted-on AI lands in a dashboard nobody checks, its predictions are never tested against real CRM outcomes, and with no retraining it quietly decays. Built-in AI lives inside your workflow, is validated before spend scales, and is retrained as new data comes in.",
+        "facebookCaption": "Bolted-on AI lands in a dashboard nobody checks, its predictions are never tested against real CRM outcomes, and with no retraining it quietly decays. Built-in AI lives inside your workflow, is validated before spend scales, and is retrained as new data comes in.",
+        "title": "Bolted-On AI vs Built-In AI Marketing",
+        "text": "Bolted-on AI lands in a dashboard nobody checks, its predictions are never tested against real CRM outcomes, and with no retraining it quietly decays. Built-in AI lives inside your workflow, is validated before spend scales, and is retrained as new data comes in.",
+        "hashtags": [
+          "#AIMarketing",
+          "#MarketingAutomation",
+          "#DigitalMarketing"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Time to bring in AI marketing?",
+      "copy": {
+        "youtubeTitle": "4 Signals It's Time for AI Marketing",
+        "youtubeDescription": "Segments built by hand, sales working cold leads first, AI tools that didn't stick, and buyers researching inside AI answer engines you can't see into. Here's what each signal means.\n\nRead the page: https://digital.marketing/ai-marketing\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nAI SEO agents: https://seo.co/ai/\nAI PPC management: https://ppc.co/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Segments built by hand, sales working cold leads first, AI tools that didn't stick, and buyers researching inside AI answer engines you can't see into. Here's what each signal means.",
+        "tiktokCaption": "Segments built by hand, sales working cold leads first, AI tools that didn't stick, and buyers researching inside AI answer engines you can't see into. Here's what each signal means.",
+        "facebookCaption": "Segments built by hand, sales working cold leads first, AI tools that didn't stick, and buyers researching inside AI answer engines you can't see into. Here's what each signal means.",
+        "title": "4 Signals It's Time for AI Marketing",
+        "text": "Segments built by hand, sales working cold leads first, AI tools that didn't stick, and buyers researching inside AI answer engines you can't see into. Here's what each signal means.",
+        "hashtags": [
+          "#AIMarketing",
+          "#LeadScoring",
+          "#MarketingStrategy"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Does AI recommend your brand?",
+      "copy": {
+        "youtubeTitle": "What Is GEO? Getting Cited by AI Answer Engines",
+        "youtubeDescription": "Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations. Generative engine optimization is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines.\n\nRead the page: https://digital.marketing/ai-marketing\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nAI SEO agents: https://seo.co/ai/\nAI PPC management: https://ppc.co/ai\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations. Generative engine optimization is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines.",
+        "tiktokCaption": "Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations. Generative engine optimization is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines.",
+        "facebookCaption": "Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations. Generative engine optimization is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines.",
+        "title": "What Is GEO? Getting Cited by AI Answer Engines",
+        "text": "Buyers are increasingly asking ChatGPT and Google's AI Overviews for recommendations. Generative engine optimization is the content and entity work that earns citations in AI Overviews, ChatGPT, Perplexity and other answer engines.",
+        "hashtags": [
+          "#GEO",
+          "#AISearch",
+          "#AIMarketing"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI built in, not bolted on",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "youtube": {
+    "title": "AI Marketing That Works: Built In, Not Bolted On",
+    "description": "Buying an AI tool and doing AI marketing are different things. Samuel Edwards walks through Digital.Marketing's AI marketing services: personalization, predictive analytics, automated campaigns, lead scoring, sentiment analysis and generative engine optimization (GEO), plus the five-stage process that validates and retrains models so performance improves instead of decaying.\n\nRead the page: https://digital.marketing/ai-marketing\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nAI SEO agents: https://seo.co/ai/\nAI PPC management: https://ppc.co/ai\n\nChapters\n0:00 Intro\n0:15 Data you can't act on\n0:43 Bolted on vs built in\n1:19 Personalization and predictive analytics\n1:44 Automation and lead scoring\n2:08 Sentiment, content and reporting\n2:33 GEO: getting cited by AI\n3:06 Five stages, end to end\n3:30 Signals it's time\n4:01 What gets measured\n4:24 Not just rebranded automation\n4:54 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIMarketing",
+      "#AIMarketingAgency",
+      "#PredictiveAnalytics",
+      "#LeadScoring",
+      "#GEO",
+      "#MarketingAutomation",
+      "#DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Data you can't act on"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Bolted on vs built in"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Personalization and predictive analytics"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Automation and lead scoring"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Sentiment, content and reporting"
+      },
+      {
+        "segmentId": "n07",
+        "label": "GEO: getting cited by AI"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Five stages, end to end"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Signals it's time"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What gets measured"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Not just rebranded automation"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5.8,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "AI marketing",
+      "figure": "Built in",
+      "line": "or bolted on top?",
+      "note": "digital.marketing/ai-marketing"
+    },
+    "sh1": {
+      "kicker": "Why AI tools fail",
+      "figure": "Bolted on",
+      "line": "and quietly decaying",
+      "note": "digital.marketing/ai-marketing"
+    },
+    "sh2": {
+      "kicker": "Time for AI marketing?",
+      "figure": "Still manual?",
+      "line": "Segments built by hand",
+      "note": "digital.marketing/ai-marketing"
+    },
+    "sh3": {
+      "kicker": "AI search · GEO",
+      "figure": "Cited by AI?",
+      "line": "The new front door",
+      "note": "ChatGPT · Perplexity · AI Overviews"
+    }
+  },
+  "thumbnailText": "built in, not bolted on"
+}
