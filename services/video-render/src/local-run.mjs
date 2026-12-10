@@ -62,7 +62,7 @@ const LOOKS = [
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)", faceCrop: "860:960:530:0" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "0253e001d06a44d19e50d718e01f8e16", setting: "suit", note: "navy suit and tie (photo avatar, PORTRAIT image: check the 16:9 framing)", portrait: true },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)", faceCrop: "900:1000:470:0" },

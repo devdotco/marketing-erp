@@ -1,0 +1,892 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "\\bFX\\b",
+        "say": "F X",
+        "display": "FX"
+      },
+      {
+        "match": "Adyen",
+        "say": "Add-yen",
+        "display": "Adyen"
+      },
+      {
+        "match": "\\bPO\\b",
+        "say": "P O",
+        "display": "PO"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "blue-shirt",
+    "lookId": "63330e9788834eb487234336263860fa"
+  },
+  "source": {
+    "url": "https://erp.io/services/integration/banking",
+    "title": "Banking and payments integration — erp.io"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/services/integration/banking",
+      "title": "ERP.io, Banking and payments integration: Every dollar in, traced to what caused it"
+    }
+  ],
+  "titleOptions": [
+    "Bank Reconciliation Integration: How 93% of Bank Lines Match Automatically",
+    "Why Your Stripe Payouts Don't Reconcile (and How to Fix It)",
+    "Every Dollar In, Traced to What Caused It: Banking and Payments Integration"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A bank feed tells you money arrived. It doesn't tell you which invoices it settled, what was netted out of it, or why the deposit is $84 short. I'm Nate Nead from ERP.io. That gap is where reconciliation time goes, and almost all of it is mechanical.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "connected",
+      "text": "Feeds are the easy part. Bank feeds from most US and UK institutions come in through Plaid, or through direct connections where a bank offers them, across operating, payroll, savings and foreign currency accounts, refreshed daily. Card and spend programs like Ramp, Brex, Amex, Expensify and Navan arrive with the receipt, the merchant, the cardholder and the coding together, not as three separate feeds. The real work is decomposing settlement, and matching it to what it paid for.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "net",
+      "text": "Start with the payment processor. Stripe, Adyen, Shopify Payments or PayPal deposits a single figure. That figure is dozens of charges, minus refunds, minus fees, minus a dispute, plus a rolling reserve release. Booked as one line against revenue, it's unreconcilable by construction. And that's how most companies book it, because the alternative is manual.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "fees",
+      "text": "The most common processor mistake ERP.io finds is fees netted against revenue, instead of posted as expense. That understates both revenue and cost, and it distorts gross margin. Investors notice it during diligence. A netted payout booked as one revenue line isn't a shortcut. It's a decision to never be able to reconcile that month again.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "decompose",
+      "text": "So the integration reads settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each read separately and posted to its own account. Fees never net against revenue. That's the whole idea: every dollar in, traced to what caused it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "hardcase",
+      "text": "Then comes matching, and this is where the hours actually go. An exact-amount, single-invoice match is trivial. What takes the time is a customer paying eleven invoices with one wire, $340 short because of a disputed line, referencing a purchase order number that doesn't appear in your system.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "match",
+      "text": "Bank matching runs on amount, reference, customer, date proximity, and a combination search across open invoices. That covers partial payments, batched payments that cover many invoices, and short payments where a deduction needs investigating. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "exceptions",
+      "text": "The remaining 7% is judgment, and it stays with a person. Exact and split matches happen automatically. A fuzzy match proposes, and waits. An unmatched line never guesses: it goes to an exception queue, with the candidates and why each one was rejected. That's far more useful than a match rate on its own.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "cards",
+      "text": "Cards are a different problem. Card spend fails on coding, not matching. The transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists. Bringing the receipt, the cardholder and the merchant history together is what makes coding automatable. That's why the spend platform gets connected, not just the card feed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "fx",
+      "text": "Multi-currency is the same story. Applying a month-end rate to everything is simpler, and wrong. Doing it properly means rates at the transaction date, realized gain on settlement, and unrealized gain on revaluation, each posted to its own account. That's more setup, and it's the difference between an FX line you can explain, and one that absorbs errors.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "engagement",
+      "text": "Here's how the engagement runs. First, inventory every money path: each account, card program and processor, with its volume and the effort it takes today. Some are usually forgotten until this exercise. Second, connect and back-load 12 to 24 months of history, decomposing settlement retrospectively, so prior periods become reconcilable too. Third, tune the matching rules against your actual payment behavior, with the exception queue reviewed weekly for the first month. Fourth, publish the match rate per account, including where it's poor, and why. Where a rate is lower, it's usually payment behavior rather than the matching, and you'll be told which. A rate you can't see is a rate that could quietly be overstated.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "Does any of this post to your ledger? Only if you want it to, and only after the reconciliation has been clean for a period. Read-only is the default. So stop reconciling deposits by hand. I'm Nate Nead. Send ERP.io a list of your accounts, cards and processors, and we'll scope it, estimate your match rate, and confirm your banks before quoting.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "bank statement highlighting",
+          "checking bank statement",
+          "online banking laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What gets connected",
+        "nodes": [
+          "Bank feeds: operating, payroll, savings, foreign currency",
+          "Card and spend programs, with receipts",
+          "Processor settlement, decomposed",
+          "Deposits matched to invoices",
+          "Multi-currency at the right rate",
+          "Exceptions surfaced"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.31,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "card payment terminal store",
+          "customer paying with card at checkout",
+          "contactless payment terminal"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.31,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One deposit, many parts",
+        "nodes": [
+          "Charges",
+          "− Refunds",
+          "− Fees",
+          "− A dispute",
+          "+ Reserve release",
+          "= One net payout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the processor fee goes",
+        "nodes": [
+          "Netted against revenue — Understates revenue and cost — Distorts gross margin",
+          "Posted as expense — Fees in their own account — The month stays reconcilable"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Settlement, read apart",
+        "nodes": [
+          "Charges",
+          "Refunds",
+          "Disputes",
+          "Fees",
+          "Adjustments",
+          "Reserves"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant checking invoices calculator",
+          "woman doing accounting paperwork",
+          "bookkeeping calculator documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Exact, split, fuzzy, unmatched",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/integration/banking",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/integration/banking",
+        "selector": "div.graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10b",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The match that takes the time",
+        "nodes": [
+          "Eleven invoices, one wire",
+          "$340 short: a disputed line",
+          "A PO number your system doesn't have"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What the match runs on",
+        "nodes": [
+          "Amount",
+          "Reference",
+          "Customer",
+          "Date proximity",
+          "Combination search"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of bank lines match automatically in a typical account, after a few weeks",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "bank lines matched automatically, typical account",
+            "value": 93,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where matching stops",
+        "nodes": [
+          "Exact: matched automatically",
+          "Split: matched automatically",
+          "Fuzzy: proposes and waits",
+          "Unmatched: held for a person"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant working at computer office",
+          "finance professional reviewing data screen",
+          "woman working on laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business credit card online purchase",
+          "paying with credit card laptop",
+          "receipt and credit card desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What a card line is missing",
+        "nodes": [
+          "Which project",
+          "Which department",
+          "Whether a receipt exists"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "euro and dollar banknotes",
+          "foreign currency money",
+          "different currencies banknotes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Multi-currency, done properly",
+        "nodes": [
+          "Month-end rate on everything — Simpler — Wrong",
+          "Rate at transaction date — Realized gain on settlement — Unrealized gain on revaluation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting laptop",
+          "finance team discussing project office",
+          "colleagues planning whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How the engagement runs",
+        "nodes": [
+          "Inventory the money paths",
+          "Connect and back-load 12–24 months",
+          "Match and tune",
+          "Publish the rate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.385,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing financial report",
+          "person reviewing documents laptop office",
+          "business documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0.385,
+      "to": 0.775,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.775,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI ERP software that runs the work",
+        "attribution": "erp.io/services/integration/banking"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "AI ERP software that runs the work",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Bank Reconciliation Automation: Matching Every Deposit to What Caused It",
+    "description": "A bank feed tells you money arrived, not which invoices it settled, what was netted out of it, or why the deposit is short. Nate Nead of ERP.io walks through banking and payments integration: decomposing Stripe, Adyen, Shopify Payments and PayPal settlement instead of booking one net payout, matching deposits to invoices (around 93% of bank lines match automatically in a typical account after a few weeks of tuning), and handling card spend and multi-currency properly.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nChapters\n0:00 Intro\n0:16 What gets connected\n0:46 Net deposits hide everything\n1:10 Fees netted against revenue\n1:31 Settlement, read apart\n1:48 Where matching gets hard\n2:07 How matching works\n2:29 The other 7%\n2:49 Cards fail on coding\n3:10 Multi-currency, done properly\n3:32 How the engagement runs\n4:16 Does it post to your ledger?\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "bank reconciliation",
+      "bank feeds",
+      "payment reconciliation",
+      "Stripe payouts",
+      "cash application",
+      "accounts receivable",
+      "multi-currency accounting",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What gets connected"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Net deposits hide everything"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Fees netted against revenue"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Settlement, read apart"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Where matching gets hard"
+      },
+      {
+        "segmentId": "n07",
+        "label": "How matching works"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The other 7%"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Cards fail on coding"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Multi-currency, done properly"
+      },
+      {
+        "segmentId": "n11",
+        "label": "How the engagement runs"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Does it post to your ledger?"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07",
+        "n08"
+      ],
+      "hook": "Around 93% of bank lines match automatically",
+      "copy": {
+        "youtubeTitle": "Around 93% of Bank Lines Match Automatically. Who Handles the Other 7%?",
+        "youtubeDescription": "Bank matching runs on amount, reference, customer, date proximity and a combination search across open invoices. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically. The remaining 7% is judgment, and it stays with a person: fuzzy matches propose and wait, and unmatched lines go to an exception queue instead of guessing.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Bank matching runs on amount, reference, customer, date proximity and a combination search across open invoices. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically. The remaining 7% is judgment, and it stays with a person: fuzzy matches propose and wait, and unmatched lines go to an exception queue instead of guessing.",
+        "tiktokCaption": "Bank matching runs on amount, reference, customer, date proximity and a combination search across open invoices. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically. The remaining 7% is judgment, and it stays with a person: fuzzy matches propose and wait, and unmatched lines go to an exception queue instead of guessing.",
+        "facebookCaption": "Bank matching runs on amount, reference, customer, date proximity and a combination search across open invoices. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically. The remaining 7% is judgment, and it stays with a person: fuzzy matches propose and wait, and unmatched lines go to an exception queue instead of guessing.",
+        "hashtags": [
+          "#BankReconciliation",
+          "#Accounting",
+          "#FinanceOps"
+        ],
+        "title": "Around 93% of Bank Lines Match Automatically. Who Handles the Other 7%?",
+        "text": "Bank matching runs on amount, reference, customer, date proximity and a combination search across open invoices. In a typical account, after a few weeks of tuning, around 93% of bank lines match automatically. The remaining 7% is judgment, and it stays with a person: fuzzy matches propose and wait, and unmatched lines go to an exception queue instead of guessing.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04",
+        "n05"
+      ],
+      "hook": "The most common processor mistake we find",
+      "copy": {
+        "youtubeTitle": "The Most Common Payment Processor Mistake in Your Books",
+        "youtubeDescription": "The most common processor mistake ERP.io finds: fees netted against revenue instead of posted as expense. It understates both revenue and cost, distorts gross margin, and investors notice it during diligence. The fix is reading settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each posted to its own account.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The most common processor mistake ERP.io finds: fees netted against revenue instead of posted as expense. It understates both revenue and cost, distorts gross margin, and investors notice it during diligence. The fix is reading settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each posted to its own account.",
+        "tiktokCaption": "The most common processor mistake ERP.io finds: fees netted against revenue instead of posted as expense. It understates both revenue and cost, distorts gross margin, and investors notice it during diligence. The fix is reading settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each posted to its own account.",
+        "facebookCaption": "The most common processor mistake ERP.io finds: fees netted against revenue instead of posted as expense. It understates both revenue and cost, distorts gross margin, and investors notice it during diligence. The fix is reading settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each posted to its own account.",
+        "hashtags": [
+          "#Accounting",
+          "#Payments",
+          "#GrossMargin"
+        ],
+        "title": "The Most Common Payment Processor Mistake in Your Books",
+        "text": "The most common processor mistake ERP.io finds: fees netted against revenue instead of posted as expense. It understates both revenue and cost, distorts gross margin, and investors notice it during diligence. The fix is reading settlement apart: charges, refunds, disputes, fees, adjustments and reserves, each posted to its own account.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09",
+        "n10"
+      ],
+      "hook": "Card spend fails on coding, not matching",
+      "copy": {
+        "youtubeTitle": "Card Spend Fails on Coding, Not Matching",
+        "youtubeDescription": "A card transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists, which is why the spend platform gets connected, not just the card feed. Multi-currency is the same story: rates at the transaction date, realized and unrealized gains posted to their own accounts, not one month-end rate on everything.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A card transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists, which is why the spend platform gets connected, not just the card feed. Multi-currency is the same story: rates at the transaction date, realized and unrealized gains posted to their own accounts, not one month-end rate on everything.",
+        "tiktokCaption": "A card transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists, which is why the spend platform gets connected, not just the card feed. Multi-currency is the same story: rates at the transaction date, realized and unrealized gains posted to their own accounts, not one month-end rate on everything.",
+        "facebookCaption": "A card transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists, which is why the spend platform gets connected, not just the card feed. Multi-currency is the same story: rates at the transaction date, realized and unrealized gains posted to their own accounts, not one month-end rate on everything.",
+        "hashtags": [
+          "#Accounting",
+          "#ExpenseManagement",
+          "#MultiCurrency"
+        ],
+        "title": "Card Spend Fails on Coding, Not Matching",
+        "text": "A card transaction is unambiguous. What's missing is which project, which department, and whether a receipt exists, which is why the spend platform gets connected, not just the card feed. Multi-currency is the same story: rates at the transaction date, realized and unrealized gains posted to their own accounts, not one month-end rate on everything.\n\nERP.io: https://erp.io/\nBanking and payments integration: https://erp.io/services/integration/banking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.6,
+      "crop": "860:960:530:0"
+    },
+    "master": {
+      "kicker": "Bank lines matched automatically",
+      "figure": "93%",
+      "line": "Who handles the other 7%?",
+      "note": "Typical account, after tuning · erp.io"
+    },
+    "sh1": {
+      "kicker": "Bank lines left for a person",
+      "figure": "7%",
+      "line": "Judgment, not guesswork",
+      "note": "Typical account, after tuning · erp.io"
+    },
+    "sh2": {
+      "kicker": "Net processor payouts",
+      "figure": "Netted fees",
+      "line": "The #1 processor mistake",
+      "note": "Most common processor error ERP.io finds"
+    },
+    "sh3": {
+      "kicker": "Card spend fails on",
+      "figure": "Coding",
+      "line": "Not matching. Here's why.",
+      "note": "erp.io/services/integration/banking"
+    }
+  }
+}
