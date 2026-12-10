@@ -1,0 +1,964 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "MergersandAcquisitions\\.net",
+        "say": "Mergers and Acquisitions dot net",
+        "display": "MergersandAcquisitions.net"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      },
+      {
+        "match": "\\bCIM\\b",
+        "say": "C I M",
+        "display": "CIM"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bEU\\b",
+        "say": "E U",
+        "display": "EU"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "studio",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "source": {
+    "url": "https://mergersandacquisitions.net/sell",
+    "title": "Sell-Side M&A Advisory",
+    "hash": "vdrai-sell-side-ma-data-room-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://mergersandacquisitions.net/sell",
+      "title": "MergersandAcquisitions.net, Sell-Side M&A Advisory (retrieved Dec 10, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Selling a Business? Your Data Room Sets the Timeline",
+    "Sell-Side M&A: Why the Data Room Decides the Process",
+    "How a Sell-Side M&A Process Works, Stage by Stage"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A sell-side process is judged, in large part, on its virtual data room. That's how MergersandAcquisitions.net puts it on its sell-side advisory page. I'm Nate Nead with VDR.ai, and here's where the data room fits when you sell a business, and why building it early matters.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The page is written for owners of private middle-market companies. The focus is businesses with $10 million or more in revenue and $1 million or more in EBITDA, at enterprise values from $10 million to more than $100 million. It's industry agnostic, with experience in software, technology, healthcare, business services and manufacturing. It covers cross-border deals with the EU, Asia and Latin America, and deals that include debt, equity, minority or majority stakes, and full buyouts.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Its first point is simple. Selling a business is a process, not an event. The page lays that process out in six stages: initial discovery, positioning the opportunity, buyer outreach, negotiating with target buyers, due diligence and transaction closing. The data room is named in stage five. But as you'll see, it shapes the stages around it too.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Discovery is pre-deal strategy. It cements the value proposition and the messaging, and runs the financial analysis that establishes a valuation and validates market timing. Positioning turns that work into materials: an executive summary, a pitch deck and other marketing documents. It also builds a targeted investor list and a custom CRM for direct outreach, so the right buyers hear about the opportunity.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Buyer outreach runs as a confidential process. The opportunity goes to potential acquirers, and every interaction with an interested party is managed, tracked and reported. Then come negotiations with selected buyers on deal terms, structure and conditions to closing, with the focus kept on value drivers and strategic fit.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Stage five is due diligence, and this is where the data room appears by name. The advisor creates the virtual data room and populates it with due diligence information. Then the advisor provides protected access to it, and oversees the diligence process from there. On the page, that's two short lines in a list of six stages. But the page's own section on data rooms explains why those two lines carry so much weight.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "insight",
+      "text": "So why would a whole sale be judged on one room? Timing. In a sell-side process, the data room opens after the teaser and the CIM have done their work. The teaser gets a buyer interested. The CIM makes the case. And the data room is where the buyer checks it. By then, it has to answer the questions those documents raise, in a structure a buyer can navigate without a call. That's the bar the page sets: not just a pile of files, but answers, organized so a buyer can find them alone. A room that can't do that sends the buyer back to you with questions.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "insight",
+      "text": "Here's the choice every seller makes, whether they notice it or not. Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. The documents may be the same. What changes is who sets the order of work. One seller builds the room alongside the valuation work and the marketing materials. The other builds it after the buyer's request list arrives, one item at a time. Building early doesn't change what a buyer will ask for. It changes whether you're ready when they ask.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "insight",
+      "text": "There's one more reason to plan the room early: staged release. Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the room. Early in the process, more parties see less of the room. As the field narrows toward the buyers you're negotiating with, deeper financial sections open to them. And the structure everyone has been navigating stays the same, so no one has to relearn the room halfway through a deal. Planned up front, the release follows the process instead of interrupting it. That's how a seller keeps control of what each buyer sees, and when.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Closing is the last stage. The advisor coordinates communications across the deal team, including legal and accounting, and handles the distribution of contracts for signature and the transfer of funds for closing. By then, the room has carried the diligence that got the deal there.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "takeaway",
+      "text": "So what does this mean if you're preparing to sell? First, build the data room during preparation, not after the first request list arrives. Second, structure it around the questions the teaser and the CIM will raise, so a buyer can navigate it without a call. And third, plan a staged release, so financial detail opens as the buyer set narrows, with protected access the whole way through.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "The page links a business sale preparation checklist and a guide to preparing for due diligence, if you want the detail. I'm Nate Nead with VDR.ai. If you're building a data room for a sale, start at VDR.ai, and build it before the buyers ask.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.112,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business owner office desk",
+          "businessman office desk documents",
+          "company owner office window"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.112,
+      "to": 0.46,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Who the page is written for",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/sell",
+        "queries": [],
+        "text": "",
+        "attribution": "MergersandAcquisitions.net, Sell-Side M&A",
+        "selector": "section.bg-paper-2",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.46,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deal types covered",
+        "nodes": [
+          "Industry agnostic: software, technology, healthcare, business services, manufacturing",
+          "Cross-border: EU, Asia, Latin America",
+          "Debt, equity, minority or majority, 100% buyouts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting documents table",
+          "executives reviewing documents meeting",
+          "business meeting conference table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Six stages of a sell-side process",
+        "nodes": [
+          "1 · Initial discovery",
+          "2 · Position the opportunity",
+          "3 · Buyer outreach",
+          "4 · Negotiate with target buyers",
+          "5 · Due diligence: the data room",
+          "6 · Transaction closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 1: Initial discovery",
+        "nodes": [
+          "Pre-deal strategy to cement value proposition and messaging",
+          "Financial analysis to establish valuation and validate market timing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 2: Position the opportunity",
+        "nodes": [
+          "Executive summaries, pitch decks and other marketing materials",
+          "A targeted investor list and custom CRM for direct outreach"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business negotiation meeting",
+          "business people negotiating table",
+          "contract negotiation office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 3: Buyer outreach",
+        "nodes": [
+          "A confidential process to present the opportunity to potential acquirers",
+          "Manage, track and report interactions with interested parties"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 4: Negotiate with target buyers",
+        "nodes": [
+          "Deal terms, structure and conditions to closing",
+          "Focus on value drivers and strategic fit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 5: Due diligence",
+        "nodes": [
+          "Create the virtual data room and populate it with diligence information",
+          "Provide protected access and oversee the diligence process"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop secure documents folder",
+          "person reviewing documents laptop",
+          "financial documents laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.288,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.288,
+      "to": 0.65,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Virtual data rooms in this process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/sell",
+        "queries": [],
+        "text": "",
+        "attribution": "MergersandAcquisitions.net, Sell-Side M&A",
+        "selector": "div[class=\"border-t border-line pt-8 first:border-0 first:pt-0\"]",
+        "selectorIndex": 8
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "When the data room opens",
+        "nodes": [
+          "Teaser",
+          "CIM",
+          "Data room: answers the questions they raise"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business owner working late office documents",
+          "businessman stressed paperwork office",
+          "office desk paperwork stack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who controls the timeline",
+        "nodes": [
+          "Built during preparation — Seller — controls the timeline",
+          "Assembled reactively — Buyer — the request list dictates it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Same documents, different order of work",
+        "nodes": [
+          "Proactive: room built alongside valuation and marketing materials",
+          "Reactive: room built after the request list, one item at a time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Staged, section-level release",
+        "nodes": [
+          "Wide buyer set: less detail",
+          "Narrowing set: more financial detail",
+          "Final buyers: deeper financial sections"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.45,
+      "to": 0.72,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman laptop documents office",
+          "person laptop office documents folder",
+          "laptop office documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21b",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Planned up front",
+        "nodes": [
+          "The room's structure stays the same",
+          "No reorganizing halfway through a deal",
+          "The seller decides what each buyer sees, and when"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 6: Transaction closing",
+        "nodes": [
+          "Coordinate the deal team, including legal and accounting",
+          "Distribute contracts for signature and transfer funds for closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract business",
+          "business contract signature pen",
+          "handshake business deal office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "If you're preparing to sell",
+        "nodes": [
+          "Build the data room during preparation",
+          "Structure it around the questions the teaser and CIM raise",
+          "Plan a staged release as the buyer set narrows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net, Sell-Side M&A"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.711,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.711,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI built into a secure data room",
+        "attribution": "Read the page: mergersandacquisitions.net/sell"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Who sets your deal's timeline?",
+      "copy": {
+        "title": "Build the Data Room Before Buyers Ask",
+        "text": "Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. Same documents, different order of work.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#VirtualDataRoom",
+          "#SellABusiness"
+        ],
+        "youtubeTitle": "Build the Data Room Before Buyers Ask",
+        "youtubeDescription": "Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. Same documents, different order of work.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. Same documents, different order of work.",
+        "tiktokCaption": "Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. Same documents, different order of work.",
+        "facebookCaption": "Sellers who build the data room during preparation control the timeline. Sellers who assemble it reactively let the buyer's request list dictate it. Same documents, different order of work."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Open financials as buyers narrow",
+      "copy": {
+        "title": "Staged Release: Open Financials as Buyers Narrow",
+        "text": "Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the data room. More parties see less early on; deeper financial sections open as the field narrows.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#VirtualDataRoom",
+          "#DueDiligence"
+        ],
+        "youtubeTitle": "Staged Release: Open Financials as Buyers Narrow",
+        "youtubeDescription": "Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the data room. More parties see less early on; deeper financial sections open as the field narrows.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the data room. More parties see less early on; deeper financial sections open as the field narrows.",
+        "tiktokCaption": "Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the data room. More parties see less early on; deeper financial sections open as the field narrows.",
+        "facebookCaption": "Section-level release lets a seller open financial detail to a narrowing buyer set without reorganizing the data room. More parties see less early on; deeper financial sections open as the field narrows."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "A sale is judged on its data room",
+      "copy": {
+        "title": "Why a Sale Is Judged on Its Data Room",
+        "text": "The data room opens after the teaser and CIM have done their work. By then it has to answer the questions those documents raise, in a structure a buyer can navigate without a call.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#VirtualDataRoom",
+          "#SellSide"
+        ],
+        "youtubeTitle": "Why a Sale Is Judged on Its Data Room",
+        "youtubeDescription": "The data room opens after the teaser and CIM have done their work. By then it has to answer the questions those documents raise, in a structure a buyer can navigate without a call.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The data room opens after the teaser and CIM have done their work. By then it has to answer the questions those documents raise, in a structure a buyer can navigate without a call.",
+        "tiktokCaption": "The data room opens after the teaser and CIM have done their work. By then it has to answer the questions those documents raise, in a structure a buyer can navigate without a call.",
+        "facebookCaption": "The data room opens after the teaser and CIM have done their work. By then it has to answer the questions those documents raise, in a structure a buyer can navigate without a call."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI built into a secure data room",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "description": "A sell-side process is judged, in large part, on its virtual data room. Nate Nead of VDR.ai walks through the six-stage sell-side M&A process described on MergersandAcquisitions.net, from initial discovery to closing, and why sellers who build the data room during preparation control the timeline, while sellers who assemble it reactively let the buyer's request list dictate it. Plus how staged, section-level release opens financial detail as the buyer set narrows.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://mergersandacquisitions.net/sell\n\nChapters\n0:00 Intro\n0:17 Who the page is for\n0:50 Six stages\n1:13 Discovery and positioning\n1:39 Outreach and negotiation\n2:00 Due diligence\n2:25 Judged on the data room\n2:57 Who controls the timeline\n3:29 Staged release\n4:03 Closing\n4:19 If you're preparing to sell\n4:42 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "virtual data room",
+      "sell-side M&A",
+      "selling a business",
+      "due diligence",
+      "data room",
+      "M&A process",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Who the page is for"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Six stages"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Discovery and positioning"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Outreach and negotiation"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Due diligence"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Judged on the data room"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Who controls the timeline"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Staged release"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Closing"
+      },
+      {
+        "segmentId": "n11",
+        "label": "If you're preparing to sell"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8,
+      "crop": "760:840:550:0"
+    },
+    "master": {
+      "kicker": "Selling a business?",
+      "figure": "VDR first",
+      "line": "Or buyers set the timeline",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh1": {
+      "kicker": "Selling a business?",
+      "figure": "Build early",
+      "line": "Or buyers set the timeline",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh2": {
+      "kicker": "Data room release",
+      "figure": "Stage it",
+      "line": "Open financials as buyers narrow",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh3": {
+      "kicker": "A sell-side process is",
+      "figure": "Judged",
+      "line": "on its data room",
+      "note": "MergersandAcquisitions.net"
+    }
+  },
+  "thumbnailText": "VDR first",
+  "title": "Selling a Business? Your Data Room Sets the Timeline"
+}
