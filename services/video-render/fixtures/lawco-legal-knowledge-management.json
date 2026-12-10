@@ -1,0 +1,960 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "\\bLLMs\\b",
+        "say": "L L Ms",
+        "display": "LLMs"
+      },
+      {
+        "match": "\\bRAG\\b",
+        "say": "rag",
+        "display": "RAG"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://law.co/legal-knowledge-management",
+    "title": "Legal Knowledge Management | Law.co"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/legal-knowledge-management",
+      "title": "Law.co, Legal Knowledge Management: Make your firm's institutional knowledge usable by AI"
+    }
+  ],
+  "titleOptions": [
+    "Legal Knowledge Management: Turning Firm Memory Into AI-Ready Knowledge",
+    "Your Firm's Best Work Is Buried. Here's How AI Can Use It.",
+    "Why Legal AI Is Only as Good as Your Firm's Knowledge"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Your firm already knows how to draft that clause. Somebody wrote it, negotiated it, and refined it. The problem is finding it again. I'm Eric Lamanna from Law.co, and this is how a firm turns its institutional memory into knowledge that AI can actually use.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "scattered",
+      "text": "Most law firms already have valuable knowledge. The problem is that it's scattered: across documents, inboxes, drives, matters, templates, and individual attorney memory. Knowledge that lives in one partner's head, or one associate's inbox, isn't really the firm's yet. Legal knowledge management is the process of organizing, governing, retrieving, and reusing all of it: precedents, templates, clauses, policies, playbooks, work product, and institutional knowledge.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "vault",
+      "text": "Think of it as a firm knowledge vault, with six parts. Precedents: prior work product, briefs, clauses, contracts, and memos. Templates: approved forms, drafting standards, and reusable language. Playbooks: firm policies, review rules, negotiation positions, and standards. Matter insights: facts, timelines, decisions, and lessons learned. Permissions, which control who can access which knowledge, by role and matter. And AI retrieval, which makes approved knowledge available to private legal AI workflows.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "why",
+      "text": "Why does this matter now? Because legal AI needs trusted source material. The strongest AI systems are only as good as the knowledge they can safely retrieve and reuse. A knowledge management system gives private LLMs, legal RAG, and workflow systems access to curated, permissioned, and approved firm knowledge, instead of whatever happens to be sitting in a shared drive.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "usecases",
+      "text": "In practice, that knowledge goes to work. Precedent libraries organize contracts, briefs, memos, clauses, motions, and prior work product into searchable collections. Template systems centralize approved templates, drafting standards, fallback language, and firm-approved clauses. Semantic search finds internal knowledge by concept, matter type, clause, issue, entity, risk, or legal meaning. And workflow retrieval delivers the right precedent, playbook, template, or policy inside drafting, review, intake, and research.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "onboarding",
+      "text": "Two more use cases round it out. Attorney onboarding: helping attorneys and staff find firm standards, examples, policies, and preferred work product faster. And permissioned knowledge: controlling access to sensitive matter materials, practice-specific content, and confidential client knowledge.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "architecture",
+      "text": "AI-ready knowledge requires structure, permissions, and source quality. Law.co's knowledge architecture has five layers. A knowledge audit identifies the precedents, templates, playbooks, policies, matter data, and high-value work product. Source curation approves, tags, cleans, deduplicates, archives, or excludes firm materials. A permissioned index structures access by user, role, matter, client, department, and practice area. An AI retrieval layer connects that knowledge to legal RAG, private LLMs, and workflow systems. And usage and governance tracks retrieval, outputs, approvals, feedback, source quality, and updates.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "controls",
+      "text": "A knowledge system needs rules, not just storage. The firm needs confidence that its AI is retrieving current, approved, permissioned, and useful knowledge. Approved sources define which collections are approved for AI retrieval and reuse. Access controls restrict retrieval by role, matter, client, practice group, team, and workflow. Version control avoids stale precedents, outdated templates, superseded policies, and conflicting firm language. And feedback loops capture attorney feedback, to improve source quality, tagging, retrieval, and approved language.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "process",
+      "text": "Law.co builds these systems around a firm's actual documents, practice groups, workflows, and governance standards, in four steps. First, a knowledge inventory: high-value work product, templates, precedents, policies, playbooks, and repositories. Second, curation and governance design: source standards, access rules, tagging, version control, retention, and approval workflows. Third, the AI-ready buildout, connecting curated knowledge to legal RAG, private LLMs, document intelligence, and workflow orchestration. And fourth, testing, rollout, and improvement: validating retrieval quality, permission behavior, source grounding, and attorney usability.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "start",
+      "text": "So where should a firm start? With high-value, frequently reused materials: templates, approved clauses, playbooks, precedent work product, policies, and matter materials tied to repeatable workflows. Curate those first, and AI-assisted drafting and review have approved firm material to work from, not whatever turns up in a search.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "close",
+      "text": "Your firm's best work shouldn't stay buried in a drive, or in one attorney's memory. I'm Eric Lamanna. Law.co helps firms turn it into searchable, governed, AI-ready firm memory. Visit Law.co to schedule a consultation. This is general information, not legal advice.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer searching files office",
+          "filing cabinet documents office",
+          "stack of documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.13,
+      "to": 0.555,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where firm knowledge lives today",
+        "nodes": [
+          "Documents",
+          "Inboxes",
+          "Drives",
+          "Matters",
+          "Templates",
+          "Individual attorney memory"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.555,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Legal knowledge management",
+        "nodes": [
+          "Organize",
+          "Govern",
+          "Retrieve",
+          "Reuse"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.085,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library bookshelf",
+          "legal books shelf",
+          "archive shelves binders"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.085,
+      "to": 0.56,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The firm knowledge vault",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-knowledge-management",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-knowledge-management",
+        "selector": ".lkm-vault",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.56,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six parts of the vault",
+        "nodes": [
+          "Precedents: briefs, clauses, contracts, memos",
+          "Templates: approved forms and language",
+          "Playbooks: policies, review rules, positions",
+          "Matter insights: facts, timelines, lessons",
+          "Permissions: by role and matter",
+          "AI retrieval: approved knowledge only"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "person typing laptop dark office",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What legal AI retrieves",
+        "nodes": [
+          "A shared drive — whatever happens to be there — no approval, no permissions",
+          "Managed firm knowledge — curated, permissioned, approved — for private LLMs, legal RAG, workflows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.075,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading contract desk",
+          "attorney reviewing documents",
+          "woman reading documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.075,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Knowledge management use cases",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-knowledge-management",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-knowledge-management",
+        "selector": ".lkm-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Knowledge that goes to work",
+        "nodes": [
+          "Precedent libraries",
+          "Template systems",
+          "Semantic search by concept, clause, issue, risk",
+          "Workflow retrieval inside drafting, review, intake, research"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.545,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.545,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two more use cases",
+        "nodes": [
+          "Attorney onboarding — firm standards, examples, policies — found faster",
+          "Permissioned knowledge — sensitive matter materials — confidential client knowledge"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.175,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyers meeting conference table documents",
+          "lawyers discussing case office",
+          "business meeting documents table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.175,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Five layers of knowledge architecture",
+        "nodes": [
+          "1 · Knowledge audit",
+          "2 · Source curation",
+          "3 · Permissioned index",
+          "4 · AI retrieval layer",
+          "5 · Usage + governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From audit to governance",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-knowledge-management",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-knowledge-management",
+        "selector": ".lkm-system",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.095,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "locked file cabinet",
+          "security lock computer",
+          "padlock keyboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.095,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Rules, not just storage",
+        "nodes": [
+          "Approved sources",
+          "Access controls by role, matter, client",
+          "Version control: no stale precedents",
+          "Feedback loops from attorneys"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Knowledge controls",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-knowledge-management",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-knowledge-management",
+        "selector": ".lkm-control-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.195,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyers discussing documents office",
+          "colleagues reviewing documents table",
+          "business people discussing papers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.195,
+      "to": 0.785,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From scattered files to AI-ready firm memory",
+        "nodes": [
+          "1 · Knowledge inventory",
+          "2 · Curation and governance design",
+          "3 · AI-ready system buildout",
+          "4 · Testing, rollout, improvement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.785,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-knowledge-management",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-knowledge-management",
+        "selector": ".lkm-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.085,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents office",
+          "attorney reading file desk",
+          "woman reading documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.085,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What to include first",
+        "nodes": [
+          "Templates",
+          "Approved clauses",
+          "Playbooks",
+          "Precedent work product",
+          "Policies",
+          "Matter materials tied to repeatable workflows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Knowledge Management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25b",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer writing notes desk",
+          "attorney drafting document laptop",
+          "person writing notes office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Make your firm's knowledge usable by AI",
+        "attribution": "law.co/legal-knowledge-management"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "Make your firm's knowledge usable by AI",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Legal Knowledge Management: Turning Firm Memory Into AI-Ready Knowledge",
+    "description": "Most law firms already have valuable knowledge, but it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Eric Lamanna of Law.co walks through legal knowledge management: the firm knowledge vault, the use cases, a five-layer knowledge architecture, the controls that keep AI retrieval current, approved and permissioned, and the four steps Law.co uses to build these systems.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nChapters\n0:00 Intro\n0:15 Scattered firm knowledge\n0:44 The firm knowledge vault\n1:17 Why legal AI needs it\n1:39 Use cases at work\n2:13 Onboarding and permissions\n2:31 Five-layer knowledge architecture\n3:12 Rules, not just storage\n3:46 Four implementation steps\n4:29 What to include first\n4:48 Build firm memory\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal knowledge management",
+      "law firm knowledge management",
+      "legal AI",
+      "legal RAG",
+      "private LLM",
+      "precedent library",
+      "law firm technology",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Scattered firm knowledge"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The firm knowledge vault"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Why legal AI needs it"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Use cases at work"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Onboarding and permissions"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Five-layer knowledge architecture"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Rules, not just storage"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four implementation steps"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What to include first"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Build firm memory"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "A knowledge system needs rules, not just storage",
+      "copy": {
+        "youtubeTitle": "Legal AI Knowledge Needs Rules, Not Just Storage",
+        "youtubeDescription": "A firm needs confidence that its AI is retrieving current, approved, permissioned and useful knowledge. That takes approved sources, access controls by role, matter and client, version control against stale precedents and outdated templates, and feedback loops from attorneys.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A firm needs confidence that its AI is retrieving current, approved, permissioned and useful knowledge. That takes approved sources, access controls by role, matter and client, version control against stale precedents and outdated templates, and feedback loops from attorneys.\n\nGeneral information, not legal advice.",
+        "tiktokCaption": "A firm needs confidence that its AI is retrieving current, approved, permissioned and useful knowledge. That takes approved sources, access controls by role, matter and client, version control against stale precedents and outdated templates, and feedback loops from attorneys.\n\nGeneral information, not legal advice.",
+        "facebookCaption": "A firm needs confidence that its AI is retrieving current, approved, permissioned and useful knowledge. That takes approved sources, access controls by role, matter and client, version control against stale precedents and outdated templates, and feedback loops from attorneys.\n\nGeneral information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirm"
+        ],
+        "title": "Legal AI Knowledge Needs Rules, Not Just Storage",
+        "text": "A firm needs confidence that its AI is retrieving current, approved, permissioned and useful knowledge. That takes approved sources, access controls by role, matter and client, version control against stale precedents and outdated templates, and feedback loops from attorneys.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Your firm's knowledge is scattered",
+      "copy": {
+        "youtubeTitle": "Your Law Firm's Knowledge Is Scattered. Here's What That Costs AI.",
+        "youtubeDescription": "Most law firms already have valuable knowledge. The problem is that it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Legal knowledge management is the process of organizing, governing, retrieving and reusing it.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Most law firms already have valuable knowledge. The problem is that it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Legal knowledge management is the process of organizing, governing, retrieving and reusing it.\n\nGeneral information, not legal advice.",
+        "tiktokCaption": "Most law firms already have valuable knowledge. The problem is that it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Legal knowledge management is the process of organizing, governing, retrieving and reusing it.\n\nGeneral information, not legal advice.",
+        "facebookCaption": "Most law firms already have valuable knowledge. The problem is that it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Legal knowledge management is the process of organizing, governing, retrieving and reusing it.\n\nGeneral information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#KnowledgeManagement",
+          "#LawFirm"
+        ],
+        "title": "Your Law Firm's Knowledge Is Scattered. Here's What That Costs AI.",
+        "text": "Most law firms already have valuable knowledge. The problem is that it's scattered across documents, inboxes, drives, matters, templates and individual attorney memory. Legal knowledge management is the process of organizing, governing, retrieving and reusing it.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "What goes in a firm knowledge vault?",
+      "copy": {
+        "youtubeTitle": "What Goes in a Law Firm Knowledge Vault?",
+        "youtubeDescription": "Precedents, templates, playbooks and matter insights, plus permissions that control who can access which knowledge by role and matter, and AI retrieval that makes approved knowledge available to private legal AI workflows.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Precedents, templates, playbooks and matter insights, plus permissions that control who can access which knowledge by role and matter, and AI retrieval that makes approved knowledge available to private legal AI workflows.\n\nGeneral information, not legal advice.",
+        "tiktokCaption": "Precedents, templates, playbooks and matter insights, plus permissions that control who can access which knowledge by role and matter, and AI retrieval that makes approved knowledge available to private legal AI workflows.\n\nGeneral information, not legal advice.",
+        "facebookCaption": "Precedents, templates, playbooks and matter insights, plus permissions that control who can access which knowledge by role and matter, and AI retrieval that makes approved knowledge available to private legal AI workflows.\n\nGeneral information, not legal advice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#KnowledgeManagement"
+        ],
+        "title": "What Goes in a Law Firm Knowledge Vault?",
+        "text": "Precedents, templates, playbooks and matter insights, plus permissions that control who can access which knowledge by role and matter, and AI retrieval that makes approved knowledge available to private legal AI workflows.\n\nLaw.co: https://law.co/\nLegal Knowledge Management: https://law.co/legal-knowledge-management\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Firm memory",
+      "line": "Buried in one inbox?",
+      "note": "Law.co · Legal Knowledge Management"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "Rules, not storage",
+      "line": "What's your AI retrieving?",
+      "note": "Law.co · Legal Knowledge Management"
+    },
+    "sh2": {
+      "kicker": "Law firm knowledge",
+      "figure": "Scattered",
+      "line": "Inboxes, drives, memory",
+      "note": "Law.co · Legal Knowledge Management"
+    },
+    "sh3": {
+      "kicker": "Law firm AI",
+      "figure": "Knowledge vault",
+      "line": "What goes inside?",
+      "note": "Law.co · Legal Knowledge Management"
+    }
+  }
+}

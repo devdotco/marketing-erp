@@ -521,7 +521,7 @@ async function images() {
             if (!e) return null;
             e.classList.add("__vr-keep");
             const st = document.createElement("style");
-            st.textContent = "body * { visibility: hidden !important; } .__vr-keep, .__vr-keep * { visibility: visible !important; }";
+            st.textContent = "body * { visibility: hidden !important; } .__vr-keep, .__vr-keep * { visibility: visible !important; opacity: 1 !important; transition: none !important; animation: none !important; }";
             document.head.appendChild(st);
             e.scrollIntoView({ block: "start" });
             const b = e.getBoundingClientRect();
