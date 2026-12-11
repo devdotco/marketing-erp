@@ -1,0 +1,973 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digital.marketing/blog/search-visibility-diagnostic",
+    "title": "The Search Visibility Diagnostic | Digital.Marketing",
+    "hash": "digitalmarketing-search-visibility-diagnostic-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/blog/search-visibility-diagnostic",
+      "title": "Digital.Marketing blog: The Search Visibility Diagnostic (Timothy Carter, updated Dec 3, 2026): buyer intent, the 10-minute check, eight diagnostics, the scorecard, what to fix first (read Dec 10, 2026). Its two gap charts use illustrative scores."
+    }
+  ],
+  "titleOptions": [
+    "Can the Right Buyers Find You? A Search Visibility Diagnostic",
+    "Traffic Isn't Visibility: A Search Visibility Diagnostic",
+    "Search Visibility Diagnostic: 8 Checks and a Scorecard"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most companies don't have a traffic problem. They have a visibility problem. I'm Nate Nead with Digital.Marketing, and today I'll walk you through a search visibility diagnostic you can run yourself. It answers one question: can qualified buyers find you before they already know your name?",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the difference. Traffic tells you how many people reach your website. Visibility tells you whether the right people can find you while they research a problem, compare providers, or get ready to buy. A business can get thousands of visits and still be invisible in the searches that matter most, ranking for broad topics, but not for the services it actually sells.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "And visibility is bigger than rankings. Before a buyer reaches your site, they may see organic results, paid ads, map listings, review sites, directories, videos, news coverage, comparison articles and AI-generated answers. So don't only ask what position you rank in Google. Ask where your company appears, how often, in which kinds of results, and which competitors seem to show up everywhere.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Start with buyer intent, because not every search has the same value. Informational searches are people learning. Problem-aware searches mean they know something is wrong. Solution-aware searches name the kind of help they need. Comparison searches, like best agencies or pricing, shape who makes the shortlist. And branded searches show what people see once they know you. You can be strong at one stage and invisible at another.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "You can learn a lot in about 10 minutes, with no special software. Pick searches that reflect real buying intent: your main service, your service plus your industry or location, and the problem your best customers are trying to solve. Then look at the whole results page, not just your position. Who appears? Which competitor shows up most? Are there maps, ads, videos or AI answers? Write it down in a simple spreadsheet: the search, whether you appear, the top competitors, and the opportunity. The point isn't a full SEO audit. It's seeing the search landscape through a buyer's eyes.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Once you've seen the landscape, work through eight diagnostics. Each one has warning signs, questions to ask, and what may need attention. One: can buyers find your core services? If blog posts rank but service pages don't, more blog content may not fix it. Two: are you visible for the problems you solve? Buyers often search the symptom first, and whoever answers it first gets to frame the solution.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Three: do you appear in local search? Inconsistent listings, few recent reviews and thin location pages can lose local demand, even with a good website. Local SEO is not just adding a city name to a page. Four: are competitors capturing topics you ignore? A competitor gap isn't only a keyword list. It's a map of the questions, services and buyer stages they cover better than you do.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Five: are you visible beyond your own website? Buyers may trust third-party sources more than a company describing itself: industry publications, review sites, podcasts, comparison articles and partner websites. If the results show only your own pages, while competitors appear in trusted publications, they can look more established before anyone visits either website. So ask which websites influence your buyers, whether you're listed there, and whether your experts add commentary. Being credible starts before the click.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Six: does your search result earn the click? Generic titles, vague descriptions and old dates can sink even a strong ranking. Seven: are you visible in AI-generated answers? That usually comes back to clear service pages, credible third-party mentions and consistent brand details, not a separate shortcut. And eight: are you too dependent on one channel? If one source brings most of your leads, what happens when it declines?",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Now score it. Rate each of the eight areas from 1 to 5, for a total out of 40. Be honest: a 1 means you're largely absent, and a 5 means your visibility is broad, intentional and consistently measured. From 8 to 15 is a major visibility constraint: buyers may struggle to find you unless they already know your name. 16 to 24 is limited and inconsistent. 25 to 32 is a strong foundation with gaps. 33 to 40 is broad visibility. The total gives you context. The lowest score tells you where to look first, before you invest in more content or promotion.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Not sure what to fix first? Use this order. Technical accessibility. Core commercial pages. Search intent. Content gaps. Authority. Search-result appeal. Then distribution, into publications, video, reviews, partnerships and AI-influenced discovery. The goal isn't to appear everywhere. It's to appear in the places that influence qualified buyers, and to make sure that visibility leads somewhere.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Visibility fills the top of the system. The rest of the system decides what that attention becomes. Send us your website, the service you want buyers to find, your market, and the competitor you see most, and we'll tell you which area we'd investigate first. Find us at Digital.Marketing.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.54,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Traffic vs. visibility",
+        "nodes": [
+          "Traffic — How many people reach your website",
+          "Visibility — Whether the right buyers can find you while they research, compare and buy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.54,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Thousands of visits, still invisible",
+        "nodes": [
+          "Ranks for broad informational topics",
+          "Missing from searches for the services it sells",
+          "Found by name, not by the problem it solves"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where buyers find you",
+        "nodes": [
+          "Organic results and paid ads",
+          "Map listings",
+          "Review sites and directories",
+          "Videos and news coverage",
+          "Comparison articles",
+          "AI-generated answers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person searching on smartphone",
+          "woman using phone search",
+          "scrolling phone close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman researching on laptop",
+          "person reading laptop home office",
+          "typing search laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.12,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Five levels of buyer intent",
+        "nodes": [
+          "Informational",
+          "Problem-aware",
+          "Solution-aware",
+          "Provider comparison",
+          "Branded"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard",
+          "hands typing laptop office",
+          "person using laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.12,
+      "to": 0.67,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The 10-minute visibility check",
+        "nodes": [
+          "Your main service",
+          "Your service + industry or location",
+          "The problem your best customers want solved",
+          "Who appears, and who appears most",
+          "Maps, ads, videos, AI answers?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.67,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Record it in a simple spreadsheet",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/search-visibility-diagnostic",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)",
+        "selector": "table",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.325,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.325,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diagnostic 1 · Core services",
+        "nodes": [
+          "Blog posts rank, but service pages don't",
+          "Competitors dominate high-intent searches",
+          "Several services crammed onto one vague page"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Diagnostic 2 · The problems you solve",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/search-visibility-diagnostic",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative scores, from digital.marketing/blog/search-visibility-diagnostic",
+        "selector": ".problem-query-visibility-gap-widget",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diagnostic 3 · Local search",
+        "nodes": [
+          "Inconsistent business information",
+          "Few recent reviews",
+          "Thin or duplicated location pages",
+          "Incomplete Google Business Profile"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person using map on smartphone",
+          "map navigation phone hand",
+          "woman looking at map on phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diagnostic 4 · Competitor gaps",
+        "nodes": [
+          "More complete service pages",
+          "Better comparison content",
+          "Stronger local pages",
+          "More third-party mentions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "podcast recording studio microphone",
+          "man reading newspaper office",
+          "person reading news on tablet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.24,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Diagnostic 5 · Beyond your own website",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/search-visibility-diagnostic",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative scores, from digital.marketing/blog/search-visibility-diagnostic",
+        "selector": ".external-visibility-gap-widget-v1",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18b",
+      "segmentId": "n08",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Questions to ask",
+        "nodes": [
+          "Which websites influence your buyers?",
+          "Are you listed or mentioned there?",
+          "Do your experts add commentary?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diagnostic 6 · Earn the click",
+        "nodes": [
+          "Generic titles",
+          "Vague descriptions",
+          "Old dates",
+          "No proof or differentiation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Diagnostic 7 · AI-generated answers",
+        "nodes": [
+          "Clear service pages",
+          "Credible third-party mentions",
+          "Consistent brand details",
+          "Useful answers to common questions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business owner worried laptop",
+          "man thinking at desk laptop",
+          "woman looking at phone worried"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.37,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Rate each area from 1 to 5",
+        "nodes": [
+          "Core service visibility",
+          "Problem-based visibility",
+          "Local visibility",
+          "Competitor coverage",
+          "Third-party visibility",
+          "Search-result appeal",
+          "AI-answer visibility",
+          "Channel diversification"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.37,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Your total, out of 40",
+        "nodes": [
+          "8–15 — Major constraint — buyers struggle to find you",
+          "16–24 — Limited — inconsistent visibility",
+          "25–32 — Strong foundation — with gaps",
+          "33–40 — Broad visibility — check it turns into business"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What to fix first",
+        "nodes": [
+          "Technical accessibility",
+          "Core commercial pages",
+          "Search intent",
+          "Content gaps",
+          "Authority",
+          "Search-result appeal",
+          "Distribution"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digital.marketing/blog/search-visibility-diagnostic (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting whiteboard planning",
+          "marketing team planning office",
+          "coworkers discussing strategy"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Can the right buyers find you?",
+        "attribution": "Run the diagnostic: digital.marketing/blog/search-visibility-diagnostic"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Score your search visibility out of 40",
+      "copy": {
+        "youtubeTitle": "Score Your Search Visibility Out of 40",
+        "youtubeDescription": "Rate eight visibility areas from 1 to 5. A total of 8 to 15 means buyers may struggle to find you unless they already know your name. The lowest score tells you where to look first.\n\nRead the page: https://digital.marketing/blog/search-visibility-diagnostic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSEO audit services: https://seo.co/audit/\nCompetitor analysis: https://seo.co/competitor-analysis/\nGenerative engine optimization (GEO): https://seo.co/geo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Rate eight visibility areas from 1 to 5. A total of 8 to 15 means buyers may struggle to find you unless they already know your name. The lowest score tells you where to look first.",
+        "tiktokCaption": "Rate eight visibility areas from 1 to 5. A total of 8 to 15 means buyers may struggle to find you unless they already know your name. The lowest score tells you where to look first.",
+        "facebookCaption": "Rate eight visibility areas from 1 to 5. A total of 8 to 15 means buyers may struggle to find you unless they already know your name. The lowest score tells you where to look first.",
+        "title": "Score Your Search Visibility Out of 40",
+        "text": "Rate eight visibility areas from 1 to 5. A total of 8 to 15 means buyers may struggle to find you unless they already know your name. The lowest score tells you where to look first.",
+        "hashtags": [
+          "#SEO",
+          "#SearchVisibility",
+          "#DigitalMarketing"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "A 10-minute search visibility check",
+      "copy": {
+        "youtubeTitle": "The 10-Minute Search Visibility Check",
+        "youtubeDescription": "Pick searches that reflect real buying intent, then look at the whole results page, not just your position: who appears, which competitor shows up most, and whether there are maps, ads, videos or AI answers.\n\nRead the page: https://digital.marketing/blog/search-visibility-diagnostic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSEO audit services: https://seo.co/audit/\nCompetitor analysis: https://seo.co/competitor-analysis/\nGenerative engine optimization (GEO): https://seo.co/geo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Pick searches that reflect real buying intent, then look at the whole results page, not just your position: who appears, which competitor shows up most, and whether there are maps, ads, videos or AI answers.",
+        "tiktokCaption": "Pick searches that reflect real buying intent, then look at the whole results page, not just your position: who appears, which competitor shows up most, and whether there are maps, ads, videos or AI answers.",
+        "facebookCaption": "Pick searches that reflect real buying intent, then look at the whole results page, not just your position: who appears, which competitor shows up most, and whether there are maps, ads, videos or AI answers.",
+        "title": "The 10-Minute Search Visibility Check",
+        "text": "Pick searches that reflect real buying intent, then look at the whole results page, not just your position: who appears, which competitor shows up most, and whether there are maps, ads, videos or AI answers.",
+        "hashtags": [
+          "#SEO",
+          "#CompetitorAnalysis",
+          "#SearchVisibility"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Are you visible beyond your own website?",
+      "copy": {
+        "youtubeTitle": "Are You Visible Beyond Your Own Website?",
+        "youtubeDescription": "Buyers may trust publications, review sites, podcasts and comparison articles more than a company describing itself. If competitors show up there and you don't, they can look more established before anyone visits either website.\n\nRead the page: https://digital.marketing/blog/search-visibility-diagnostic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSEO audit services: https://seo.co/audit/\nCompetitor analysis: https://seo.co/competitor-analysis/\nGenerative engine optimization (GEO): https://seo.co/geo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Buyers may trust publications, review sites, podcasts and comparison articles more than a company describing itself. If competitors show up there and you don't, they can look more established before anyone visits either website.",
+        "tiktokCaption": "Buyers may trust publications, review sites, podcasts and comparison articles more than a company describing itself. If competitors show up there and you don't, they can look more established before anyone visits either website.",
+        "facebookCaption": "Buyers may trust publications, review sites, podcasts and comparison articles more than a company describing itself. If competitors show up there and you don't, they can look more established before anyone visits either website.",
+        "title": "Are You Visible Beyond Your Own Website?",
+        "text": "Buyers may trust publications, review sites, podcasts and comparison articles more than a company describing itself. If competitors show up there and you don't, they can look more established before anyone visits either website.",
+        "hashtags": [
+          "#DigitalPR",
+          "#SEO",
+          "#BrandVisibility"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Can the right buyers find you?",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "nate",
+    "lookId": "a682aa18ba024f2ea86c9be662d3caea"
+  },
+  "youtube": {
+    "title": "Can the Right Buyers Find You? A Search Visibility Diagnostic",
+    "description": "Most companies don't have a traffic problem; they have a visibility problem. Nate Nead walks through Digital.Marketing's search visibility diagnostic: buyer intent, a 10-minute check you can run without special software, eight diagnostics from core services to AI-generated answers, a scorecard out of 40, and the order to fix things in.\n\nRead the page: https://digital.marketing/blog/search-visibility-diagnostic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nSEO audit services: https://seo.co/audit/\nCompetitor analysis: https://seo.co/competitor-analysis/\nGenerative engine optimization (GEO): https://seo.co/geo/\n\nChapters\n0:00 Intro\n0:16 Traffic vs. visibility\n0:36 Bigger than rankings\n1:02 Buyer intent\n1:25 The 10-minute check\n2:01 Core services and problems\n2:26 Local search and competitor gaps\n2:51 Beyond your own website\n3:22 Clicks, AI answers and channels\n3:48 The scorecard\n4:25 What to fix first\n4:52 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#SearchVisibility",
+      "#SEO",
+      "#LocalSEO",
+      "#CompetitorAnalysis",
+      "#DigitalPR",
+      "#AISearch",
+      "#DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Traffic vs. visibility"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Bigger than rankings"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Buyer intent"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The 10-minute check"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Core services and problems"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Local search and competitor gaps"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Beyond your own website"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Clicks, AI answers and channels"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The scorecard"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What to fix first"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.5,
+      "crop": "700:780:670:100"
+    },
+    "master": {
+      "kicker": "Traffic isn't visibility",
+      "figure": "Invisible?",
+      "line": "Can buyers find you?",
+      "note": "digital.marketing · search visibility diagnostic"
+    },
+    "sh1": {
+      "kicker": "Score your search visibility",
+      "figure": "Out of 40",
+      "line": "How visible are you?",
+      "note": "8 areas · 1 to 5 each · digital.marketing"
+    },
+    "sh2": {
+      "kicker": "No special software",
+      "figure": "10 min",
+      "line": "to spot visibility gaps",
+      "note": "The 10-minute check · digital.marketing"
+    },
+    "sh3": {
+      "kicker": "Beyond your website",
+      "figure": "Only your site?",
+      "line": "Buyers trust third parties",
+      "note": "Publications · reviews · comparisons · digital.marketing"
+    }
+  },
+  "thumbnailText": "Can buyers find you?"
+}
