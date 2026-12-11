@@ -1,0 +1,1144 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "P&L",
+        "say": "P and L",
+        "display": "P&L"
+      },
+      {
+        "match": "\\bAP\\b",
+        "say": "A P",
+        "display": "AP"
+      },
+      {
+        "match": "\\bKPI\\b",
+        "say": "K P I",
+        "display": "KPI"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate"
+  },
+  "source": {
+    "url": "https://erp.io/solutions/cfo",
+    "title": "ERP for CFOs — erp.io",
+    "hash": "erpio-solutions-cfo-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/solutions/cfo",
+      "title": "ERP.io, ERP for CFOs (solutions/cfo): the six things, first-quarter sequence, diligence, first ninety days, FAQ"
+    }
+  ],
+  "titleOptions": [
+    "ERP for CFOs: What Actually Changes in the First 90 Days",
+    "Month-End Numbers on Day 5, Not the 20th",
+    "Stop Assembling the Answer: An ERP Playbook for CFOs"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "If your month-end numbers land on the twentieth, every operational decision in the three weeks before was made on instinct. I'm Nate Nead with ERP.io. Here's what actually changes for a CFO when you stop assembling the answer, and when we'll tell you not to buy a new ledger at all.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The recurring frustration in this job usually isn't that the numbers are wrong. It's that producing them consumes the team, they arrive late enough to be historical, and nobody can interrogate them in the meeting where it matters. That's a systems problem. And it's solvable without a nine-month implementation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "context",
+      "text": "Our CFO page lists six things that occupy a mid-market CFO. Numbers arrive too late to act on. Variance explanation takes two days a month. The cash forecast is a haircut. The board pack is assembly work. Diligence readiness turns into a project. And the team itself becomes the constraint.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Take variance. Someone exports two trial balances, sorts by magnitude, and opens transactions one at a time, re-derived from scratch every period. The board pack is the same story: two days of collecting statements, rebuilding KPI movement, and writing commentary from a blank page, every quarter. So you hire into finance to keep up with volume, not to add capability, knowing it will happen again at the next growth step.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Then there's the cash forecast. Too often it's terms-based ageing with a blanket 15-day slip applied to every customer. That's three wrong assumptions wearing one number. The fix is a behaviour-weighted cash forecast, built on how customers actually pay. But it needs history to be useful, so it comes later in the sequence, once there are three clean periods to reason across. Attempting it earlier produces confident noise.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So what actually changes in the first quarter? The honest sequence is unglamorous. Month one is connection and reporting. The dimensional P&L you've been rebuilding in Excel becomes a query, and the AP agent starts drafting. No workflow changes, and no risk. And it establishes whether your data supports what you want.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Month two is where the close moves, because reconciliation runs daily instead of at period end, and the close checklist starts chasing its own blockers. Most customers see close duration fall by a third in the second cycle, and roughly halve by the fourth. Month three is when the analytical work starts being worth something, because there are finally three clean periods to reason across. That's when variance decomposition and cash forecasting pay off.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Close duration is the metric that degrades quietly. Nobody notices the month it went from eight days to eleven, because it happened across four quarters. What the board sees differently is simple. Numbers arriving on day five or six rather than the twentieth. Variance commentary that explains movement down to specific transactions. And a cash forecast whose assumptions are labelled rather than buried.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "If a raise, a sale, or a lender review is anywhere in the next two years, weight this part heavily. Diligence teams pull three things, in order: the deferred revenue rollforward, a sample of contracts traced to recognised revenue, and the treatment of modifications. When schedules are driven from contract records, all three are answerable in minutes. When they're not, it's a week of spreadsheet archaeology. Reviewers price that uncertainty as a discount, and that discount is usually larger than the entire cost of fixing the systems. If you're about to raise, start with revenue recognition and the deferred revenue rollforward, before anything else.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "And your audit? Auditors get a read-only role, with drill-down from any balance to its source. The bigger change is timing. The close file they ask for in March already exists in February.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Here's the first ninety days. Weeks one and two: connect and report, read-only. Weeks three to six: accounts payable at draft, agent-drafted and human-reviewed. It's the largest block of manual work, and where the team feels the difference first. Weeks six to ten: daily reconciliation and a structured close checklist. From week ten: behaviour-weighted cash and decomposed variance. Budget roughly half a day a week from your controller for the first six weeks. Understating that is how projects slip.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "Do you have to replace your ledger? No, and most CFOs shouldn't at first. Reporting, AP automation and reconciliation all run on top of your existing system. And if your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger at all. Roughly a third of the assessments we run for CFOs conclude exactly that. Saying so is the reason the other two thirds are worth taking seriously.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So send us the thing that annoys you most. Three questions, and a written answer within a business day, including the answer that says change nothing. I'm Nate Nead. Start at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business executive reviewing financial reports office",
+          "cfo looking at financial charts laptop",
+          "finance manager reading report office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "For CFOs who are tired of assembling the answer",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/cfo",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/solutions/cfo",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six things that occupy a mid-market CFO",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/cfo",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/solutions/cfo",
+        "selector": "#situation .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six things that occupy a mid-market CFO",
+        "nodes": [
+          "Numbers arrive too late to act on",
+          "Variance explanation: two days a month",
+          "The cash forecast is a haircut",
+          "The board pack is assembly work",
+          "Diligence readiness is a project",
+          "The team is the constraint"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant spreadsheet computer numbers",
+          "financial spreadsheet on monitor",
+          "person working on spreadsheet office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Re-derived from scratch",
+        "nodes": [
+          "Variance — 2 days — every month",
+          "Board pack — 2 days — every quarter",
+          "Hiring — For volume — not capability"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting boardroom presentation",
+          "board meeting conference room",
+          "executives meeting conference table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "invoices paperwork desk",
+          "stack of invoices office",
+          "paying bills paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 0.45,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "blanket slip applied to every customer",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Blanket slip",
+            "value": 15,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " days",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Three wrong assumptions, one number",
+        "nodes": [
+          "Terms-based haircut — One blanket slip — for every customer",
+          "Behaviour-weighted — How customers actually pay — once three clean periods exist"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cash flow forecast chart laptop",
+          "financial charts on computer screen",
+          "finance analyst charts monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team laptop dashboard office",
+          "financial dashboard on laptop",
+          "analyst looking at data on screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.3,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Month one: connection and reporting",
+        "nodes": [
+          "Connect, read-only",
+          "P&L becomes a query",
+          "AP agent drafts",
+          "No workflow change"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Straight-through processing rate by week",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/cfo",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/solutions/cfo",
+        "selector": ".graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reconciling bank statements",
+          "bank statement laptop",
+          "accounting reconciliation computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Close duration, by cycle",
+        "nodes": [
+          "Second cycle — Down by a third — daily reconciliation",
+          "Fourth cycle — Roughly halved — most customers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Month one: connect and report",
+          "2 · Month two: the close moves",
+          "3 · Month three: three clean periods"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.39,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.39,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What the board sees differently",
+        "nodes": [
+          "Numbers — Day 5 or 6 — not the twentieth",
+          "Variance — Tied to transactions — not re-derived",
+          "Cash forecast — Labelled — not buried"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting boardroom presentation",
+          "board meeting conference room",
+          "executives meeting conference table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people reviewing documents meeting",
+          "lawyers reviewing contracts table",
+          "due diligence documents meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.18,
+      "to": 0.48,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What diligence pulls first, in order",
+        "nodes": [
+          "The deferred revenue rollforward",
+          "Contracts traced to recognised revenue",
+          "The treatment of modifications"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.48,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Same three questions",
+        "nodes": [
+          "Schedules from contract records — Minutes — to answer",
+          "Schedules in spreadsheets — A week — of archaeology"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake signing contract office",
+          "investors meeting startup office",
+          "business people signing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing financial documents",
+          "accountant reviewing financial report",
+          "business documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How this affects your audit",
+        "nodes": [
+          "Auditors — Read-only role — drill down from any balance to source",
+          "The close file — Ready in February — for the March request"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What we would do in your first ninety days",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/cfo",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/solutions/cfo",
+        "selector": "#steps",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.35,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accounts payable invoices computer",
+          "office worker paying bills computer",
+          "accountant typing on computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1–2 · Connect and report",
+          "3–6 · Accounts payable at draft",
+          "6–10 · Close and reconciliation",
+          "10+ · Forecasting and variance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant working ledger office",
+          "accounting books desk calculator",
+          "bookkeeper working at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0.25,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Runs on top of your existing system",
+        "nodes": [
+          "Reporting",
+          "AP automation",
+          "Reconciliation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "CFO assessments we run",
+        "nodes": [
+          "Roughly 1 in 3 — No new ledger — a reporting engagement",
+          "The other 2 in 3 — Worth taking seriously — because we say so"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/solutions/cfo"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.82,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n13",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI ERP software that runs the work",
+        "attribution": "erp.io/solutions/cfo"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "A blanket 15-day slip on every customer",
+      "copy": {
+        "youtubeTitle": "Your Cash Forecast Is a Haircut: One 15-Day Slip for Every Customer",
+        "youtubeDescription": "A lot of cash forecasts are terms-based ageing with one blanket 15-day slip applied to every customer: three wrong assumptions wearing one number. The fix is a behaviour-weighted forecast built on how customers actually pay, once there are three clean periods of history to reason across.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A lot of cash forecasts are terms-based ageing with one blanket 15-day slip applied to every customer: three wrong assumptions wearing one number. The fix is a behaviour-weighted forecast built on how customers actually pay, once there are three clean periods of history to reason across.",
+        "tiktokCaption": "A lot of cash forecasts are terms-based ageing with one blanket 15-day slip applied to every customer: three wrong assumptions wearing one number. The fix is a behaviour-weighted forecast built on how customers actually pay, once there are three clean periods of history to reason across.",
+        "facebookCaption": "A lot of cash forecasts are terms-based ageing with one blanket 15-day slip applied to every customer: three wrong assumptions wearing one number. The fix is a behaviour-weighted forecast built on how customers actually pay, once there are three clean periods of history to reason across.",
+        "hashtags": [
+          "#CashFlow",
+          "#CFO",
+          "#FinanceTeams"
+        ],
+        "title": "Your Cash Forecast Is a Haircut: One 15-Day Slip for Every Customer",
+        "text": "A lot of cash forecasts are terms-based ageing with one blanket 15-day slip applied to every customer: three wrong assumptions wearing one number. The fix is a behaviour-weighted forecast built on how customers actually pay, once there are three clean periods of history to reason across.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "How the month-end close gets roughly halved",
+      "copy": {
+        "youtubeTitle": "How the Month-End Close Gets Roughly Halved",
+        "youtubeDescription": "Month two is where the close moves: reconciliation runs daily instead of at period end, and the close checklist chases its own blockers. Most ERP.io customers see close duration fall by a third in the second cycle and roughly halve by the fourth.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Month two is where the close moves: reconciliation runs daily instead of at period end, and the close checklist chases its own blockers. Most ERP.io customers see close duration fall by a third in the second cycle and roughly halve by the fourth.",
+        "tiktokCaption": "Month two is where the close moves: reconciliation runs daily instead of at period end, and the close checklist chases its own blockers. Most ERP.io customers see close duration fall by a third in the second cycle and roughly halve by the fourth.",
+        "facebookCaption": "Month two is where the close moves: reconciliation runs daily instead of at period end, and the close checklist chases its own blockers. Most ERP.io customers see close duration fall by a third in the second cycle and roughly halve by the fourth.",
+        "hashtags": [
+          "#MonthEndClose",
+          "#CFO",
+          "#Accounting"
+        ],
+        "title": "How the Month-End Close Gets Roughly Halved",
+        "text": "Month two is where the close moves: reconciliation runs daily instead of at period end, and the close checklist chases its own blockers. Most ERP.io customers see close duration fall by a third in the second cycle and roughly halve by the fourth.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n12"
+      ],
+      "hook": "Roughly 1 in 3 CFOs we assess don't need a new ledger",
+      "copy": {
+        "youtubeTitle": "1 in 3 CFOs We Assess Don't Need a New Ledger",
+        "youtubeDescription": "If your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger. Roughly a third of the CFO assessments ERP.io runs conclude exactly that. Reporting, AP automation and reconciliation can all run on top of your existing system.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "If your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger. Roughly a third of the CFO assessments ERP.io runs conclude exactly that. Reporting, AP automation and reconciliation can all run on top of your existing system.",
+        "tiktokCaption": "If your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger. Roughly a third of the CFO assessments ERP.io runs conclude exactly that. Reporting, AP automation and reconciliation can all run on top of your existing system.",
+        "facebookCaption": "If your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger. Roughly a third of the CFO assessments ERP.io runs conclude exactly that. Reporting, AP automation and reconciliation can all run on top of your existing system.",
+        "hashtags": [
+          "#CFO",
+          "#ERP",
+          "#FinanceLeaders"
+        ],
+        "title": "1 in 3 CFOs We Assess Don't Need a New Ledger",
+        "text": "If your close works, you have one entity, and the pain is a reporting gap, you don't need a new ledger. Roughly a third of the CFO assessments ERP.io runs conclude exactly that. Reporting, AP automation and reconciliation can all run on top of your existing system.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI ERP software that runs the work",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Day 5, not day 20",
+  "youtube": {
+    "title": "ERP for CFOs: What Actually Changes in the First 90 Days",
+    "description": "",
+    "tags": [
+      "ERP for CFOs",
+      "CFO",
+      "month-end close",
+      "cash forecasting",
+      "financial due diligence",
+      "AI ERP",
+      "board reporting",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The real problem"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Six things on a CFO's plate"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Assembly work"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The cash forecast haircut"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Month one"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Month two: the close moves"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What the board sees"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The diligence argument"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The first ninety days"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Do you need a new ledger?"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2
+    },
+    "master": {
+      "kicker": "Month-end numbers land on",
+      "from": "Day 20",
+      "figure": "Day 5",
+      "line": "What changes for CFOs?",
+      "note": "erp.io/solutions/cfo"
+    },
+    "sh1": {
+      "kicker": "Cash forecast haircut",
+      "figure": "15 days",
+      "line": "Same slip, every customer?",
+      "note": "erp.io/solutions/cfo"
+    },
+    "sh2": {
+      "kicker": "Month-end close, by the 4th cycle",
+      "figure": "Halved",
+      "line": "What moves in month two",
+      "note": "Most customers · erp.io/solutions/cfo"
+    },
+    "sh3": {
+      "kicker": "CFO assessments we run",
+      "figure": "1 in 3",
+      "line": "Keep your ledger",
+      "note": "erp.io/solutions/cfo"
+    }
+  }
+}
