@@ -1,0 +1,901 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bRBAC\\b",
+        "say": "R back",
+        "display": "RBAC"
+      },
+      {
+        "match": "\\bSCIM\\b",
+        "say": "skim",
+        "display": "SCIM"
+      },
+      {
+        "match": "\\bMCP\\b",
+        "say": "M C P",
+        "display": "MCP"
+      },
+      {
+        "match": "\\bRPC\\b",
+        "say": "R P C",
+        "display": "RPC"
+      },
+      {
+        "match": "\\bSDK\\b",
+        "say": "S D K",
+        "display": "SDK"
+      },
+      {
+        "match": "\\bAPIs\\b",
+        "say": "A P Is",
+        "display": "APIs"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "\\bUI\\b",
+        "say": "U I",
+        "display": "UI"
+      },
+      {
+        "match": "\\bIT\\b",
+        "say": "I T",
+        "display": "IT"
+      },
+      {
+        "match": "\\bSaaS\\b",
+        "say": "sass",
+        "display": "SaaS"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/retrofit-saas-ai-agents-without-rewrite",
+    "title": "Retrofitting Your SaaS With AI Agents Without a Rewrite | DEV.co",
+    "hash": "devco-retrofit-saas-ai-agents-without-rewrite-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/retrofit-saas-ai-agents-without-rewrite",
+      "title": "DEV.co blog, Retrofitting Your SaaS With AI Agents Without a Rewrite (Samuel Edwards, 11/23/2026; read Dec 10, 2026): Gartner >40% of agentic AI projects canceled by end of 2027; event bus, tenancy, flags; Anthropic 2026 agent report 46% integration top barrier, 57% multi-stage workflows; MCP milestones chart (Ginger Labs, 2026: OpenAI Agents SDK 4 mo, Google DeepMind 5, MCP Registry 10, AWS Bedrock AgentCore Gateway 11, Linux Foundation 13, from Nov 2024); RBAC/SCIM; per-tenant blast radius; Cloud Security Alliance Jan 2026 survey of 418: 82% found unknown agents, 65% incidents, 21% formal decommissioning; LangChain 2025: 89% observability, 52% evaluations; shadow/assisted/unattended; strangler-fig cohorts; Gartner 75% of API gateway vendors MCP by end of 2026; 8–12 weeks in shadow mode"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "lookId": "171050d5b0b5419f9eca2ed6f3b09ac0"
+  },
+  "cta": {
+    "text": "Add AI agents without a rewrite",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. If you run a SaaS product with paying customers, that number says the model isn't the hard part. I'm Nate Nead with DEV.co, and here's how to add AI agents without a rewrite.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The goal isn't a new product. It's agent features that plug into the schema you already have, inherit the permissions you already enforce, and roll out without destabilizing the customers you already bill. Three things decide whether that works: your event bus, your tenancy model, and your flag system. Where those three are solid, a retrofit ships in months. Where any one is weak, the retrofit exposes it first.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start at the event bus, not the UI. The temptation is to bolt an agent onto a page: a sidebar, a chat panel, a button labeled ask. But the useful work lives behind the bus. Events like invoice created, ticket escalated or deal stage moved already publish to topics your handlers subscribe to. Agents belong on those topics, reading the same stream and publishing proposed actions back as new events your current handlers accept.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "insight",
+      "text": "That matters, because Anthropic's agent report from 2026 found that 46% of organizations cite system integration as the top barrier to deploying agents, and 57% already run multi-stage workflows. When agents consume and emit the same schema as everything else, there's no new RPC surface and no bespoke queue. And rollback stays cheap: shut off the subscription, and the feature disappears without touching the write path.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "insight",
+      "text": "The tool surface is standardizing, too. Counted from Anthropic's MCP release in November 2024, OpenAI's Agents SDK adopted it within four months, Google DeepMind followed at five, the MCP Registry launched at ten, and governance moved to the Linux Foundation at thirteen. Gartner projects 75% of API gateway vendors will integrate MCP features by the end of 2026. So keep your agent-facing tool surface small, versioned, and owned by the team that owns the API.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, permissions. Agents inherit RBAC; they don't invent it. Every agent action should be a request on behalf of a specific user, in a specific tenant, with that user's role, scope and row-level policies. So an agent runs as a principal, not a daemon: a service user per tenant, or a delegated token from the same auth server your API uses. And provision it with SCIM, so it's created at signup and removed at offboarding, like any human user.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then scope the blast radius per tenant. Use per-tenant rate limits on tool calls, write caps per action class, and a kill switch keyed to the agent's identity, not the whole feature. Route outbound actions through an allowlisted tool layer, never straight to the database. And treat token spend as a tenant-level budget: cap it, log every tool call with the tenant and principal, and alert on anomalies against last week's baseline.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "insight",
+      "text": "Why so strict? In a survey of 418 IT and security professionals in January 2026, the Cloud Security Alliance found that 82% had found unknown AI agents in the past year. 65% had experienced agent-related incidents. And only 21% have a formal process for decommissioning agents. Skip the lifecycle work, and agent identities outlive the humans who created them. That's how unauthorized agents end up in production.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "insight",
+      "text": "Before an agent touches a tenant's data, run it in shadow mode. It gets full context and full planning, and proposes the full action, but the final write is suppressed and compared with what a human or the existing system did. LangChain's practitioner survey from 2025 found that 89% of teams have observability, but only 52% run evaluations. Observability shows what the agent did. Evaluation tells you whether it was right.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then promote it step by step. In assisted mode, the agent proposes, a human approves, and the write executes. Unattended writes come last, and only for actions with a bounded downside, like a status change or a tag. Roll it out like a strangler fig: route a small share of tenants to the agent path behind a feature flag, by cohort. Internal tenants first, then design partners, then free-tier accounts, then the long tail. Retire the old path only when the new one is boring.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "takeaway",
+      "text": "So where do you start? If you already have a mature event bus, strong RBAC and tenant-scoped flags, start in shadow mode on one workflow, and give it eight to twelve weeks before promoting anything to assisted writes. Expect the hard part to be evaluation, not models. If one of the three is missing, fix that first. And if you can't tell whether agents already call your APIs, start with an inventory of what runs under which service accounts.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "You don't need a rewrite to add AI agents. You need the event bus, permissions and flags you already have, used well. DEV.co's senior engineers can help you scope the retrofit. I'm Nate Nead. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software engineers office monitors code",
+          "developer team working laptops office",
+          "programmer looking at code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three things decide a retrofit",
+        "nodes": [
+          "Your event bus",
+          "Your tenancy model",
+          "Your flag system",
+          "Solid? A retrofit ships in months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer typing code dark screen",
+          "software code on monitor close up",
+          "engineer coding laptop night"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Agents on the event bus",
+        "nodes": [
+          "Tenant event: invoice created",
+          "Agent reads the same stream",
+          "Publishes a proposed action",
+          "Existing handlers accept it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of organizations cite system integration as the top barrier to agent deployment",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Integration is the top barrier",
+            "value": 46,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Anthropic agent report, 2026, via dev.co/retrofit-saas-ai-agents-without-rewrite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Same schema, same bus",
+        "nodes": [
+          "No new RPC surface",
+          "No bespoke queue",
+          "Rollback: shut off the subscription",
+          "The write path is untouched"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Months after MCP's release (Nov. 2024)",
+        "nodes": [
+          "0 · Anthropic releases MCP",
+          "4 · OpenAI Agents SDK adopts it",
+          "5 · Google DeepMind support",
+          "10 · MCP Registry launches",
+          "13 · Linux Foundation governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ginger Labs, 2026, via dev.co/retrofit-saas-ai-agents-without-rewrite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of API gateway vendors projected to integrate MCP features by end of 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "API gateway vendors with MCP",
+            "value": 75,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Gartner projection, via dev.co/retrofit-saas-ai-agents-without-rewrite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer working laptop office",
+          "software engineer at desk monitors",
+          "developer reviewing code office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Agents inherit RBAC",
+        "nodes": [
+          "Acts for a specific user in a specific tenant",
+          "Same role, scope and row-level policies",
+          "Runs as a principal, not a daemon",
+          "SCIM: created at signup, removed at offboarding"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Scope the blast radius per tenant",
+        "nodes": [
+          "Per-tenant rate limits on tool calls",
+          "Write caps per action class",
+          "Kill switch keyed to the agent's identity",
+          "Token spend as a tenant-level budget"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center racks",
+          "data center server lights",
+          "network servers blinking lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of IT and security professionals found unknown AI agents in the past year",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Found unknown AI agents",
+            "value": 82,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Cloud Security Alliance survey of 418 professionals, Jan. 2026, via dev.co/retrofit-saas-ai-agents-without-rewrite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What enterprises know (and don't) about their AI agents",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/retrofit-saas-ai-agents-without-rewrite",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Cloud Security Alliance, 2026, via dev.co/retrofit-saas-ai-agents-without-rewrite",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.365,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.365,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Shadow mode supplies the missing layer",
+        "nodes": [
+          "Observability — 89% of teams — shows what the agent did",
+          "Evaluation — 52% of teams — tells you whether it was right"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LangChain practitioner survey, 2025, via dev.co/retrofit-saas-ai-agents-without-rewrite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From shadow to unattended",
+        "nodes": [
+          "1 · Shadow: the write is suppressed",
+          "2 · Assisted: a human approves",
+          "3 · Unattended: bounded downside only"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Roll out by tenant cohort",
+        "nodes": [
+          "Internal tenants",
+          "Design partners",
+          "Free-tier accounts",
+          "The long tail"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where to start",
+        "nodes": [
+          "Bus, RBAC and flags solid: shadow one workflow for 8–12 weeks",
+          "One of the three missing: fix it first",
+          "Can't tell what calls your APIs: take inventory"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/retrofit-saas-ai-agents-without-rewrite (read Dec 10, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineers planning whiteboard architecture",
+          "software team meeting whiteboard",
+          "developers discussing diagram office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.84,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Add AI agents without a rewrite",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "82% found AI agents they didn't know about",
+      "copy": {
+        "youtubeTitle": "82% Found Unknown AI Agents in Their Systems",
+        "youtubeDescription": "In a January 2026 Cloud Security Alliance survey of 418 IT and security professionals, 82% had found unknown AI agents in the past year, 65% had agent-related incidents, and only 21% have a formal way to decommission agents.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/retrofit-saas-ai-agents-without-rewrite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In a January 2026 Cloud Security Alliance survey of 418 IT and security professionals, 82% had found unknown AI agents in the past year, 65% had agent-related incidents, and only 21% have a formal way to decommission agents.",
+        "tiktokCaption": "In a January 2026 Cloud Security Alliance survey of 418 IT and security professionals, 82% had found unknown AI agents in the past year, 65% had agent-related incidents, and only 21% have a formal way to decommission agents.",
+        "facebookCaption": "In a January 2026 Cloud Security Alliance survey of 418 IT and security professionals, 82% had found unknown AI agents in the past year, 65% had agent-related incidents, and only 21% have a formal way to decommission agents.",
+        "title": "82% Found Unknown AI Agents in Their Systems",
+        "text": "In a January 2026 Cloud Security Alliance survey of 418 IT and security professionals, 82% had found unknown AI agents in the past year, 65% had agent-related incidents, and only 21% have a formal way to decommission agents.",
+        "hashtags": [
+          "#AIAgents",
+          "#SaaS",
+          "#Cybersecurity"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Do you test what your agent does?",
+      "copy": {
+        "youtubeTitle": "Shadow Mode: Test AI Agents Before They Write",
+        "youtubeDescription": "Shadow mode gives an agent full context and planning, but suppresses the final write and compares it with what a human did. LangChain's 2025 survey: 89% of teams have observability, only 52% run evaluations.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/retrofit-saas-ai-agents-without-rewrite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Shadow mode gives an agent full context and planning, but suppresses the final write and compares it with what a human did. LangChain's 2025 survey: 89% of teams have observability, only 52% run evaluations.",
+        "tiktokCaption": "Shadow mode gives an agent full context and planning, but suppresses the final write and compares it with what a human did. LangChain's 2025 survey: 89% of teams have observability, only 52% run evaluations.",
+        "facebookCaption": "Shadow mode gives an agent full context and planning, but suppresses the final write and compares it with what a human did. LangChain's 2025 survey: 89% of teams have observability, only 52% run evaluations.",
+        "title": "Shadow Mode: Test AI Agents Before They Write",
+        "text": "Shadow mode gives an agent full context and planning, but suppresses the final write and compares it with what a human did. LangChain's 2025 survey: 89% of teams have observability, only 52% run evaluations.",
+        "hashtags": [
+          "#AIAgents",
+          "#SaaS",
+          "#SoftwareEngineering"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n01",
+        "n02"
+      ],
+      "hook": "40%+ of agentic AI projects canceled?",
+      "copy": {
+        "youtubeTitle": "Why Agentic AI Projects Get Canceled",
+        "youtubeDescription": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. For a SaaS product, three things decide whether an AI agent retrofit works: your event bus, your tenancy model and your flag system.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/retrofit-saas-ai-agents-without-rewrite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. For a SaaS product, three things decide whether an AI agent retrofit works: your event bus, your tenancy model and your flag system.",
+        "tiktokCaption": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. For a SaaS product, three things decide whether an AI agent retrofit works: your event bus, your tenancy model and your flag system.",
+        "facebookCaption": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. For a SaaS product, three things decide whether an AI agent retrofit works: your event bus, your tenancy model and your flag system.",
+        "title": "Why Agentic AI Projects Get Canceled",
+        "text": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027. For a SaaS product, three things decide whether an AI agent retrofit works: your event bus, your tenancy model and your flag system.",
+        "hashtags": [
+          "#AIAgents",
+          "#SaaS",
+          "#AgenticAI"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "Add AI Agents to Your SaaS Without a Rewrite",
+    "Retrofitting SaaS With AI Agents: Event Bus, RBAC and Shadow Mode",
+    "Why 40% of Agentic AI Projects Fail, and How to Retrofit Yours"
+  ],
+  "youtube": {
+    "title": "Add AI Agents to Your SaaS Without a Rewrite",
+    "description": "Gartner projects more than 40% of agentic AI projects will be canceled by the end of 2027, and for a SaaS product the model isn't the hard part. Nate Nead of DEV.co walks through how to retrofit AI agents onto the platform you already run, without a rewrite: agents on your event bus, permissions inherited from your existing RBAC, a per-tenant blast radius, shadow mode before any write, and a strangler-fig rollout by tenant cohort.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/retrofit-saas-ai-agents-without-rewrite\n\nChapters\n0:00 Intro\n0:16 Three things that decide it\n0:41 Start at the event bus\n1:09 Integration is the top barrier\n1:36 MCP and the tool surface\n2:10 Agents inherit RBAC\n2:38 Scope the blast radius\n3:04 82% found unknown agents\n3:33 Shadow mode\n4:01 Assisted mode and strangler-fig rollout\n4:32 Where to start\n4:58 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIAgents",
+      "#SaaS",
+      "#AgenticAI",
+      "#SoftwareArchitecture",
+      "#MCP",
+      "#RBAC",
+      "#SoftwareDevelopment"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Three things that decide it"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Start at the event bus"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Integration is the top barrier"
+      },
+      {
+        "segmentId": "n05",
+        "label": "MCP and the tool surface"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Agents inherit RBAC"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Scope the blast radius"
+      },
+      {
+        "segmentId": "n08",
+        "label": "82% found unknown agents"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Shadow mode"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Assisted mode and strangler-fig rollout"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Where to start"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnailText": "AI agents without a rewrite",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4,
+      "crop": "600:660:718:40"
+    },
+    "master": {
+      "kicker": "Agentic AI projects",
+      "figure": "40%+",
+      "line": "canceled by 2027?",
+      "note": "Gartner projection, via dev.co"
+    },
+    "sh1": {
+      "kicker": "AI agents in your systems",
+      "figure": "82%",
+      "line": "found ones they didn't know",
+      "note": "CSA survey of 418 IT and security pros, Jan. 2026, via dev.co"
+    },
+    "sh2": {
+      "kicker": "Teams evaluating AI agents",
+      "figure": "52%",
+      "line": "Is your agent right?",
+      "note": "vs. 89% with observability · LangChain survey, 2025, via dev.co"
+    },
+    "sh3": {
+      "kicker": "Agentic AI projects",
+      "figure": "40%+",
+      "line": "canceled. Will yours be?",
+      "note": "Gartner projection, by end of 2027, via dev.co"
+    }
+  }
+}

@@ -51,7 +51,7 @@ const HEYGEN_ENGINE = "avatar_v";
  */
 const LOOKS = [
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "17bdbe4034844962ae2ccb8390a5f68f", setting: "couch", note: "blue shirt, leaning on the couch", faceCrop: "560:620:690:50" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch", faceCrop: "600:660:718:40" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island", faceCrop: "520:580:820:30" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
