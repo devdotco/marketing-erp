@@ -1,0 +1,992 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      },
+      {
+        "match": "\\bQoE\\b",
+        "say": "Q of E",
+        "display": "QoE"
+      },
+      {
+        "match": "\\bCIM\\b",
+        "say": "C I M",
+        "display": "CIM"
+      },
+      {
+        "match": "\\bAR\\b",
+        "say": "A R",
+        "display": "AR"
+      },
+      {
+        "match": "\\bAP\\b",
+        "say": "A P",
+        "display": "AP"
+      },
+      {
+        "match": "\\bIC\\b",
+        "say": "I C",
+        "display": "IC"
+      },
+      {
+        "match": "\\bGAAP\\b",
+        "say": "gap",
+        "display": "GAAP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "f31d768fed9246bbadbd821345e4ca63"
+  },
+  "source": {
+    "url": "https://vdr.ai/ai-diligence/financial-diligence-agent",
+    "title": "AI Financial Diligence for Deal Teams",
+    "hash": "vdrai-financial-diligence-agent-2026-12-10"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/ai-diligence/financial-diligence-agent",
+      "title": "VDR.ai, Financial Diligence Agent: AI Financial Diligence for Deal Teams (retrieved Dec 10, 2026; figures are the page's example findings)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "AI Financial Due Diligence: How an Agent Cross-Checks EBITDA Add-Backs",
+    "Do the Add-Backs Hold Up? AI Financial Diligence for Deal Teams",
+    "AI Financial Diligence Agent: EBITDA, Revenue Quality and Working Capital"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Say a management model shows trailing-twelve-month EBITDA of $3.2 million. Does the add-back schedule actually support that? Finding out usually means days of spreadsheet work. I'm Nate Nead with VDR.ai, and this is how our Financial Diligence Agent cross-checks the numbers before you rely on them.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Financial diligence sits at the center of every deal. But the source material is scattered: a management model, audited or reviewed financial statements, general ledger exports, AR and AP aging reports, and customer-level revenue schedules. None of them were built to reconcile with one another. So analysts can spend days tracing a single EBITDA add-back, or a working capital swing, back to its origin, before they can even judge whether it holds up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The page names four places this breaks down. Add-backs and normalizations are asserted in the model, but not traced to supporting schedules. Revenue recognition in the data room narrative differs from what the financial statements show. AR aging and customer concentration sit in spreadsheets that rarely get cross-checked against the CIM. And working capital trends mean building a multi-period view by hand, from exports that don't line up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The Financial Diligence Agent reads those documents together: the financial model, the statements, general ledger detail, AR and AP aging, and customer revenue data. Then it cross-checks the figures the model asserts against what the underlying schedules actually support. Each flag is tied to the tab, page or line item it came from. And each output stays a draft until someone on the deal team signs off.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Start with EBITDA add-backs. Each add-back in the model, like owner compensation, one-time items or related-party adjustments, is checked against supporting documents in the data room: payroll records, legal settlement agreements and lease terms. Add-backs without a traceable source are flagged, not accepted. In the page's example, trailing-twelve-month EBITDA in the model includes a $180,000 owner compensation add-back and a $95,000 one-time legal settlement add-back that aren't reflected in the audited financial statements.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "insight",
+      "text": "The example bridge runs from $3.2 million reported to $3.42 million draft-adjusted, itemized add-back by add-back. It also flags related-party rent that appears roughly $60,000 a year above comparable market lease rates. And the same cross-checking reaches past the model. In another example, the model implies higher taxable income than the filed tax return, and that mismatch comes back flagged as high severity.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then there's revenue. The agent looks at how revenue is classified, as recurring, one-time or non-operating, and flags where the model's label doesn't match the contract terms, the billing history or the financial statements. In the page's example, one customer contract renews month to month, yet the model counts it as recurring revenue. The agent surfaces that for review. It doesn't render an opinion on GAAP compliance.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "insight",
+      "text": "Customer concentration is next. The agent adds up revenue by customer across the schedules, and compares each account's share of trailing-twelve-month revenue against thresholds you configure. In the example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit. So it's flagged for review against the contract renewal terms, with its supporting contract detail. The next three customers sit at 14%, 9% and 7%.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "insight",
+      "text": "AR aging gets reconciled against that same customer schedule. The example shows $210,000 more than 90 days past due, concentrated in two accounts that aren't disclosed in the CIM. For working capital, the agent builds a trailing multi-period view, so unusual swings show up early. In the example, net working capital increased in the two quarters before the marketing process. That's a pattern that matters for the working capital peg. The aim is to catch these issues early, before they come up in negotiation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "It also surfaces items a quality-of-earnings review would typically probe: pull-forward revenue, channel stuffing indicators, deferred maintenance and understated liabilities. To be clear, it doesn't replace a QoE engagement by an accounting firm. It speeds up the mechanical tracing across the model, the statements and the schedules, and it points your advisors at what's worth probing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "takeaway",
+      "text": "So who uses it? Sell-side teams pressure-test their own numbers and schedules before they launch a process. Buy-side teams use it to validate a seller's model and financial statements during diligence. Either way, the findings should be reviewed by the deal team's finance lead, and where it applies, by outside accounting or QoE advisors, before they're cited in an IC memo, a letter of intent or a purchase agreement.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Your data room should do more than store files. I'm Nate Nead with VDR.ai. To see the Financial Diligence Agent work through your own deal's numbers, start at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead \u00b7 VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial analyst spreadsheet laptop",
+          "accountant spreadsheet computer office",
+          "financial report spreadsheet screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the numbers live",
+        "nodes": [
+          "Management model",
+          "Audited or reviewed financial statements",
+          "General ledger exports",
+          "AR/AP aging reports",
+          "Customer-level revenue schedules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing documents calculator",
+          "financial documents desk calculator",
+          "analyst working late office paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why financial review slows diligence",
+        "nodes": [
+          "Add-backs asserted in the model, not traced to schedules",
+          "Revenue recognition: narrative vs. financial statements",
+          "AR aging and concentration rarely cross-checked against the CIM",
+          "Working capital: multi-period views built by hand"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A review that reconciles as it reads",
+        "nodes": [
+          "Model asserts a figure",
+          "Cross-check: statements, GL, schedules",
+          "Source-cited flag, marked draft"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team reviewing report laptop",
+          "finance team meeting laptop",
+          "colleagues reviewing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "EBITDA add-backs, checked against",
+        "nodes": [
+          "Payroll records",
+          "Legal settlement agreements",
+          "Lease terms",
+          "No traceable source: flagged, not accepted"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The agent's draft finding",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/financial-diligence-agent",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page",
+        "selector": "div[class*=\"border-l-2\"][class*=\"radius-card\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Example EBITDA bridge",
+        "nodes": [
+          "Reported \u2014 $3.20M \u2014 trailing twelve months",
+          "Draft-adjusted \u2014 $3.42M \u2014 itemized by add-back"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.42,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office building lease",
+          "empty office space interior",
+          "commercial real estate office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Cross-document reconciliation",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/financial-diligence-agent",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page",
+        "selector": "div[class*=\"overflow-hidden\"][class*=\"radius-card\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.414,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.414,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Revenue classification",
+        "nodes": [
+          "Model says \u2014 Recurring \u2014 one customer contract",
+          "Contract says \u2014 Month to month \u2014 flagged for review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business contract document reading",
+          "contract papers desk",
+          "reviewing contract pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing invoices laptop office",
+          "businesswoman analyzing spreadsheet laptop",
+          "financial analyst computer data office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.72,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Top customer's share of trailing-twelve-month revenue, above the model's stated limit (example)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Customer A",
+            "value": 28,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "Share of trailing-twelve-month revenue (example)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Customer A",
+            "value": 28,
+            "citationId": "c0"
+          },
+          {
+            "label": "Customer B",
+            "value": 14,
+            "citationId": "c0"
+          },
+          {
+            "label": "Customer C",
+            "value": 9,
+            "citationId": "c0"
+          },
+          {
+            "label": "Customer D",
+            "value": 7,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AR aging, example finding",
+        "nodes": [
+          "Over 90 days past due \u2014 $210K \u2014 in two accounts",
+          "Disclosed in the CIM \u2014 No \u2014 flagged"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.45,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Example extracted findings",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/financial-diligence-agent",
+        "queries": [],
+        "text": "",
+        "attribution": "Example from VDR.ai, Financial Diligence Agent page",
+        "selector": "div[class*=\"radius-card\"][class*=\"p-6\"][class*=\"surface-2\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business negotiation meeting table",
+          "executives negotiating contract",
+          "business meeting handshake deal"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Quality-of-earnings flags, for advisor follow-up",
+        "nodes": [
+          "Pull-forward revenue",
+          "Channel stuffing indicators",
+          "Deferred maintenance",
+          "Understated liabilities"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What it is, and isn't",
+        "nodes": [
+          "It does \u2014 Speed up tracing \u2014 model, statements, schedules",
+          "It doesn't \u2014 Replace a QoE \u2014 by an accounting firm"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who uses it",
+        "nodes": [
+          "Sell-side \u2014 Pressure-test \u2014 own numbers before launch",
+          "Buy-side \u2014 Validate \u2014 the seller's model and statements"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Review before it's cited",
+        "nodes": [
+          "Deal team's internal finance lead",
+          "Outside accounting or QoE advisors, where applicable",
+          "Then: IC memo, LOI or purchase agreement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Financial Diligence Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.79,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.79,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI financial diligence, source-cited",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Does every add-back hold up?",
+      "copy": {
+        "title": "Do These EBITDA Add-Backs Hold Up?",
+        "text": "In VDR.ai's example, the model's trailing-twelve-month EBITDA includes a $180K owner compensation add-back and a $95K one-time legal settlement add-back that aren't reflected in the audited financial statements. The Financial Diligence Agent flags add-backs without a traceable source instead of accepting them.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#EBITDA",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "Do These EBITDA Add-Backs Hold Up?",
+        "youtubeDescription": "In VDR.ai's example, the model's trailing-twelve-month EBITDA includes a $180K owner compensation add-back and a $95K one-time legal settlement add-back that aren't reflected in the audited financial statements. The Financial Diligence Agent flags add-backs without a traceable source instead of accepting them.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In VDR.ai's example, the model's trailing-twelve-month EBITDA includes a $180K owner compensation add-back and a $95K one-time legal settlement add-back that aren't reflected in the audited financial statements. The Financial Diligence Agent flags add-backs without a traceable source instead of accepting them.",
+        "tiktokCaption": "In VDR.ai's example, the model's trailing-twelve-month EBITDA includes a $180K owner compensation add-back and a $95K one-time legal settlement add-back that aren't reflected in the audited financial statements. The Financial Diligence Agent flags add-backs without a traceable source instead of accepting them.",
+        "facebookCaption": "In VDR.ai's example, the model's trailing-twelve-month EBITDA includes a $180K owner compensation add-back and a $95K one-time legal settlement add-back that aren't reflected in the audited financial statements. The Financial Diligence Agent flags add-backs without a traceable source instead of accepting them."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "One customer, 28% of revenue",
+      "copy": {
+        "title": "One Customer, 28% of Revenue: Concentration Flag",
+        "text": "In VDR.ai's example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit, so the Financial Diligence Agent flags it for review against the contract renewal terms.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#CustomerConcentration",
+          "#PrivateEquity"
+        ],
+        "youtubeTitle": "One Customer, 28% of Revenue: Concentration Flag",
+        "youtubeDescription": "In VDR.ai's example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit, so the Financial Diligence Agent flags it for review against the contract renewal terms.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In VDR.ai's example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit, so the Financial Diligence Agent flags it for review against the contract renewal terms.",
+        "tiktokCaption": "In VDR.ai's example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit, so the Financial Diligence Agent flags it for review against the contract renewal terms.",
+        "facebookCaption": "In VDR.ai's example, the top customer is 28% of trailing-twelve-month revenue, above the model's own stated concentration limit, so the Financial Diligence Agent flags it for review against the contract renewal terms."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "$210K past due, not in the CIM",
+      "copy": {
+        "title": "$210K Past Due and Not in the CIM",
+        "text": "In VDR.ai's example, AR aging shows $210K more than 90 days past due, concentrated in two accounts not disclosed in the CIM, and net working capital rose in the two quarters before the marketing process.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#WorkingCapital",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "$210K Past Due and Not in the CIM",
+        "youtubeDescription": "In VDR.ai's example, AR aging shows $210K more than 90 days past due, concentrated in two accounts not disclosed in the CIM, and net working capital rose in the two quarters before the marketing process.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In VDR.ai's example, AR aging shows $210K more than 90 days past due, concentrated in two accounts not disclosed in the CIM, and net working capital rose in the two quarters before the marketing process.",
+        "tiktokCaption": "In VDR.ai's example, AR aging shows $210K more than 90 days past due, concentrated in two accounts not disclosed in the CIM, and net working capital rose in the two quarters before the marketing process.",
+        "facebookCaption": "In VDR.ai's example, AR aging shows $210K more than 90 days past due, concentrated in two accounts not disclosed in the CIM, and net working capital rose in the two quarters before the marketing process."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI financial diligence, source-cited",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "description": "Financial diligence slows down when the management model, the financial statements, the general ledger and the AR aging were never built to reconcile. Nate Nead of VDR.ai walks through the Financial Diligence Agent: how it cross-checks EBITDA add-backs, revenue classification, customer concentration, AR aging and working capital against the supporting schedules, using the example findings on the VDR.ai page. It doesn't replace a quality-of-earnings review, and its outputs stay drafts until the deal team signs off.\n\nVDR.ai: https://vdr.ai/\nRead the page: https://vdr.ai/ai-diligence/financial-diligence-agent\n\nChapters\n0:00 Intro\n0:19 Why financial review is slow\n0:46 Four places it breaks down\n1:12 How the agent reads\n1:37 EBITDA add-backs\n2:12 The EBITDA bridge\n2:40 Revenue classification\n3:05 Customer concentration\n3:35 AR aging and working capital\n4:07 Quality-of-earnings flags\n4:30 Who uses it\n4:53 Wrap-up\n\nFigures shown are example findings from the VDR.ai page, not results from a real deal. AI-generated diligence outputs may be incomplete or inaccurate and should be verified against source documents and reviewed by qualified professionals.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "financial due diligence",
+      "AI due diligence",
+      "EBITDA add-backs",
+      "quality of earnings",
+      "virtual data room",
+      "M&A due diligence",
+      "customer concentration",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why financial review is slow"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Four places it breaks down"
+      },
+      {
+        "segmentId": "n04",
+        "label": "How the agent reads"
+      },
+      {
+        "segmentId": "n05",
+        "label": "EBITDA add-backs"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The EBITDA bridge"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Revenue classification"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Customer concentration"
+      },
+      {
+        "segmentId": "n09",
+        "label": "AR aging and working capital"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Quality-of-earnings flags"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Who uses it"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "500:556:770:40"
+    },
+    "master": {
+      "kicker": "Example EBITDA bridge",
+      "from": "$3.20M",
+      "figure": "$3.42M",
+      "line": "Do the add-backs hold up?",
+      "note": "VDR.ai Financial Diligence Agent, example"
+    },
+    "sh1": {
+      "kicker": "Owner comp add-back",
+      "figure": "$180K",
+      "line": "Not in the audited FS",
+      "note": "VDR.ai Financial Diligence Agent, example"
+    },
+    "sh2": {
+      "kicker": "Top customer",
+      "figure": "28%",
+      "line": "of trailing revenue",
+      "note": "VDR.ai Financial Diligence Agent, example"
+    },
+    "sh3": {
+      "kicker": "90+ days past due",
+      "figure": "$210K",
+      "line": "Not in the CIM",
+      "note": "VDR.ai Financial Diligence Agent, example"
+    }
+  },
+  "thumbnailText": "$3.42M",
+  "title": "AI Financial Due Diligence: How an Agent Cross-Checks EBITDA Add-Backs"
+}
