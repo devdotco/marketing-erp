@@ -1,0 +1,918 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "6f6de147824b45cd9617257032065b5f"
+  },
+  "source": {
+    "url": "https://law.co/private-llms-for-law-firms",
+    "title": "Private LLMs for Law Firms",
+    "hash": "lawco-private-llms-for-law-firms-2026-12-11"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/private-llms-for-law-firms",
+      "title": "Law.co, Private LLMs for Law Firms"
+    }
+  ],
+  "titleOptions": [
+    "Private LLMs for Law Firms: What They Are and How to Deploy One",
+    "Why Law Firms Need Private AI, Not a Public Chatbot",
+    "Private Legal AI: Cloud, Hybrid or Isolated?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Pasting a client memo into a public AI chatbot is easy. Knowing where that memo goes next is the hard part. I'm Nate Nead with Law.co. Today: what a private LLM for a law firm actually is, and how to deploy one your firm can trust.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Public AI tools can be useful for low-risk tasks. But they often don't provide what sensitive legal work needs: workflow controls, access restrictions, retrieval architecture, data retention control, auditability, and governance. Law firms need controlled AI infrastructure that respects privilege, confidentiality, matter-level access, and the firm's own knowledge systems.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So what is a private LLM for a law firm? It's an AI environment configured around confidential legal use cases: firm data controls, secure access, internal knowledge retrieval, and governance requirements. What it is not is public chatbot access under a legal brand. The difference is the system around the model: who can use it, which documents it can reach, where the data is processed and retained, and who reviews the output before it leaves the firm. That's what makes it private. Not another AI chatbot, but a private legal AI system.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Law.co builds it as a stack of five layers. At the top, an attorney interface: secure access for attorneys, staff, and legal operators. Below that, workflow orchestration for intake, review, drafting, routing, and approval. Then the private LLM layer, with controlled model access aligned to the firm's security requirements. Under it, legal RAG and knowledge retrieval. And at the base, governance and cybersecurity controls: permissions, logging, retention, review gates, and oversight of AI activity.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Here's the part firms underestimate. The model is only one layer. The real risk sits in data movement, permissions, retention, prompt exposure, document access, output review, and system governance. So a private LLM needs cybersecurity architecture, not just model access. Four controls do the heavy lifting. Data controls decide where legal data is accessed, processed, retained, and exposed. Access governance restricts AI by user, department, matter, or permission level. Audit logging traces prompts, outputs, and approvals. And human review routes sensitive outputs through attorney approval gates before release.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Does a private LLM have to be fully on-prem? Not always. Some firms need isolated or on-prem environments. Others can use private cloud or hybrid architecture. Private cloud means a controlled environment with governance, access policies, logging, and firm-specific workflows. Hybrid combines private infrastructure with selected model providers, your document repositories, and secure workflow layers. And for higher-sensitivity work, isolated environments add tighter controls over access, retention, and system exposure. The right choice depends on sensitivity, budget, integration needs, regulatory requirements, and risk tolerance.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Next, knowledge. A private LLM becomes more valuable when it can retrieve and reason across your firm's internal knowledge. That's legal RAG: retrieval that connects AI workflows to precedents, policies, matter files, templates, and institutional knowledge. Semantic retrieval finds materials by meaning, matter context, and legal concept, not just keyword. And document grounding ties responses to approved documents and sources, rather than general model knowledge alone.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Put together, it's a private legal AI system, built around how legal work actually happens. Four things define it. Controlled infrastructure, designed around legal confidentiality. Firm knowledge, connected from your own precedents, templates, and matter materials. Custom workflows, built on your existing approvals and routing. And audit visibility across prompts, outputs, workflow steps, and approvals.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "apply",
+      "text": "How does it get deployed? Law.co treats it as an architecture and operations project, not a generic software setup. Step one: a workflow and risk assessment, to find where private AI creates leverage. Step two: architecture and deployment design: infrastructure, model access, retrieval, data controls, integrations, and governance. Step three: building the workflows. And step four: testing, governance, and iteration, before usage expands across the firm.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "So before you deploy, evaluate any private legal AI system on five things: security, governance, usability, retrieval quality, and workflow fit. Ask where your data is processed and retained. Ask who can reach which matters. Ask whether prompts and outputs are logged. And ask where an attorney approves the work before it goes out. If an answer is vague, keep asking.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "A private LLM your firm can actually use, and trust, is an architecture project, not a chatbot subscription. If you want to map one out for your firm, start at Law.co. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer typing laptop office",
+          "attorney working computer desk",
+          "lawyer laptop documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Public AI tools vs. a private legal AI system",
+        "nodes": [
+          "Public AI tools — fine for low-risk tasks — few workflow, access or retention controls",
+          "Private legal AI — controlled infrastructure — privilege, confidentiality, matter-level access, audit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Private model access, firm data, governed outputs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/private-llms-for-law-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/private-llms-for-law-firms",
+        "selector": ".pll-hero-panel",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The system around the model decides",
+        "nodes": [
+          "Who can use it",
+          "Which documents it can reach",
+          "Where data is processed and retained",
+          "Who reviews the output before it leaves"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server racks network"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A private legal AI stack, five layers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/private-llms-for-law-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/private-llms-for-law-firms",
+        "selector": ".pll-stack-visual",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five layers",
+        "nodes": [
+          "Attorney interface",
+          "Workflow orchestration",
+          "Private LLM layer",
+          "Legal RAG + knowledge retrieval",
+          "Governance + cybersecurity controls"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security data lock",
+          "data security network",
+          "computer security code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.16,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The model is only one layer",
+        "nodes": [
+          "Model access — one layer — not where most of the risk sits",
+          "Everything around it — data movement, permissions, retention — prompt exposure, document access, output review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four security controls",
+        "nodes": [
+          "Data controls: where data is accessed, processed, retained",
+          "Access governance: by user, department, matter, permission",
+          "Audit logging: prompts, outputs, approvals",
+          "Human review: attorney approval gates before release"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.253,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.253,
+      "to": 0.48,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Three deployment options",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/private-llms-for-law-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/private-llms-for-law-firms",
+        "selector": ".pll-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.48,
+      "to": 0.86,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Private does not mean one-size-fits-all",
+        "nodes": [
+          "Private cloud — controlled environment — governance, access policies, logging",
+          "Hybrid — private infrastructure + selected model providers — secure workflow layers",
+          "Isolated — higher-sensitivity work — tighter control of access, retention, exposure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center servers technology",
+          "computer server room",
+          "server racks data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library books shelf",
+          "legal books bookshelf",
+          "library bookshelf books"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Turning firm knowledge into private legal intelligence",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/private-llms-for-law-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/private-llms-for-law-firms",
+        "selector": ".pll-knowledge-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How legal RAG works",
+        "nodes": [
+          "Precedents, policies, matters",
+          "Legal RAG layer",
+          "Grounded in approved sources",
+          "Drafts, summaries, memos"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyers meeting conference room",
+          "business team meeting office",
+          "colleagues discussing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Not another AI chatbot",
+        "nodes": [
+          "Controlled infrastructure",
+          "Firm knowledge",
+          "Custom workflows",
+          "Audit visibility"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard office",
+          "business planning meeting",
+          "strategy meeting whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Four implementation steps",
+        "nodes": [
+          "1 · Workflow and risk assessment",
+          "2 · Architecture and deployment design",
+          "3 · Private AI workflow buildout",
+          "4 · Testing, governance, iteration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A private legal AI system should be evaluated through security, governance, usability, retrieval quality, and workflow fit.",
+        "attribution": "Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.36,
+      "to": 0.86,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Questions to ask before you deploy",
+        "nodes": [
+          "Where is our data processed and retained?",
+          "Who can reach which matters?",
+          "Are prompts and outputs logged?",
+          "Where does an attorney approve the work?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Private LLMs for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents desk",
+          "person reading paperwork office",
+          "attorney reviewing contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.902,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.902,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Private legal AI your firm can trust",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "What makes an LLM private?",
+      "copy": {
+        "youtubeTitle": "What Makes a Law Firm's LLM Private?",
+        "youtubeDescription": "A private LLM for a law firm isn't public chatbot access under a legal brand. It's the system around the model: who can use it, which documents it can reach, where data is processed and retained, and who reviews the output.\n\nPrivate LLMs for Law Firms: https://law.co/private-llms-for-law-firms\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A private LLM for a law firm isn't public chatbot access under a legal brand. It's the system around the model: who can use it, which documents it can reach, where data is processed and retained, and who reviews the output. General information, not legal advice.",
+        "tiktokCaption": "A private LLM for a law firm isn't public chatbot access under a legal brand. It's the system around the model: who can use it, which documents it can reach, where data is processed and retained, and who reviews the output. General information, not legal advice.",
+        "facebookCaption": "A private LLM for a law firm isn't public chatbot access under a legal brand. It's the system around the model: who can use it, which documents it can reach, where data is processed and retained, and who reviews the output. General information, not legal advice.",
+        "title": "What Makes a Law Firm's LLM Private?",
+        "text": "A private LLM for a law firm isn't public chatbot access under a legal brand. It's the system around the model: who can use it, which documents it can reach, where data is processed and retained, and who reviews the output.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#PrivateLLM"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "The model is only one layer",
+      "copy": {
+        "youtubeTitle": "Private Legal AI: The Model Is Only One Layer",
+        "youtubeDescription": "With a private LLM, the real risk sits around the model: data movement, permissions, retention, prompt exposure and output review. Four controls: data controls, access governance, audit logging and attorney review.\n\nPrivate LLMs for Law Firms: https://law.co/private-llms-for-law-firms\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "With a private LLM, the real risk sits around the model: data movement, permissions, retention, prompt exposure and output review. Four controls: data controls, access governance, audit logging and attorney review. General information, not legal advice.",
+        "tiktokCaption": "With a private LLM, the real risk sits around the model: data movement, permissions, retention, prompt exposure and output review. Four controls: data controls, access governance, audit logging and attorney review. General information, not legal advice.",
+        "facebookCaption": "With a private LLM, the real risk sits around the model: data movement, permissions, retention, prompt exposure and output review. Four controls: data controls, access governance, audit logging and attorney review. General information, not legal advice.",
+        "title": "Private Legal AI: The Model Is Only One Layer",
+        "text": "With a private LLM, the real risk sits around the model: data movement, permissions, retention, prompt exposure and output review. Four controls: data controls, access governance, audit logging and attorney review.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#AISecurity"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Does private AI mean on-prem?",
+      "copy": {
+        "youtubeTitle": "Does a Law Firm's Private LLM Have to Be On-Prem?",
+        "youtubeDescription": "Not always. Some firms need isolated or on-prem environments; others can use private cloud or hybrid architecture. The right choice depends on sensitivity, budget, integration needs, regulatory requirements and risk tolerance.\n\nPrivate LLMs for Law Firms: https://law.co/private-llms-for-law-firms\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Not always. Some firms need isolated or on-prem environments; others can use private cloud or hybrid architecture. The right choice depends on sensitivity, budget, integration needs, regulatory requirements and risk tolerance. General information, not legal advice.",
+        "tiktokCaption": "Not always. Some firms need isolated or on-prem environments; others can use private cloud or hybrid architecture. The right choice depends on sensitivity, budget, integration needs, regulatory requirements and risk tolerance. General information, not legal advice.",
+        "facebookCaption": "Not always. Some firms need isolated or on-prem environments; others can use private cloud or hybrid architecture. The right choice depends on sensitivity, budget, integration needs, regulatory requirements and risk tolerance. General information, not legal advice.",
+        "title": "Does a Law Firm's Private LLM Have to Be On-Prem?",
+        "text": "Not always. Some firms need isolated or on-prem environments; others can use private cloud or hybrid architecture. The right choice depends on sensitivity, budget, integration needs, regulatory requirements and risk tolerance.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#PrivateLLM"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Private legal AI your firm can trust",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Private AI for law firms",
+  "youtube": {
+    "title": "Private LLMs for Law Firms: What They Are and How to Deploy One",
+    "description": "Public AI tools can help with low-risk tasks, but confidential legal work needs more: controlled infrastructure, matter-level access, legal RAG grounded in firm knowledge, audit logging and attorney review gates. This video walks through what a private LLM for a law firm actually is, the five-layer stack, private cloud vs. hybrid vs. isolated deployment, and the questions to ask before you deploy.\n\nPrivate LLMs for Law Firms: https://law.co/private-llms-for-law-firms\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:16 Public AI vs. private AI\n0:40 What a private LLM is\n1:14 The five-layer stack\n1:48 Security beyond the model\n2:29 Cloud, hybrid or isolated\n3:10 Legal RAG\n3:41 What defines the system\n4:06 Four deployment steps\n4:39 Questions to ask first\n5:04 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private LLM",
+      "private LLM for law firms",
+      "legal AI",
+      "legal RAG",
+      "legal AI security",
+      "AI governance",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Public AI vs. private AI"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What a private LLM is"
+      },
+      {
+        "segmentId": "n04",
+        "label": "The five-layer stack"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Security beyond the model"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Cloud, hybrid or isolated"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Legal RAG"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What defines the system"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four deployment steps"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Questions to ask first"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 9.0,
+      "crop": "700:780:632:40"
+    },
+    "master": {
+      "kicker": "Law firm AI",
+      "figure": "Private LLM",
+      "line": "Who sees client data?",
+      "note": "Law.co · Private LLMs for Law Firms"
+    },
+    "sh1": {
+      "kicker": "Law firm AI",
+      "figure": "Private LLM?",
+      "line": "The system, not the model",
+      "note": "Law.co · Private LLMs for Law Firms"
+    },
+    "sh2": {
+      "kicker": "Private legal AI",
+      "figure": "Beyond the model",
+      "line": "Where the real risk sits",
+      "note": "Law.co · Private LLMs for Law Firms"
+    },
+    "sh3": {
+      "kicker": "Private legal AI",
+      "figure": "On-prem?",
+      "line": "Not always",
+      "note": "Law.co · Private LLMs for Law Firms"
+    }
+  }
+}
