@@ -30,7 +30,8 @@
     "forbidMoney": false
   },
   "presenter": {
-    "person": "nate"
+    "person": "nate",
+    "lookId": "07a2263134194301b443d940b1eb2bcc"
   },
   "source": {
     "url": "https://erp.io/solutions/cfo",
@@ -85,7 +86,7 @@
     {
       "id": "n05",
       "role": "explain",
-      "text": "Then there's the cash forecast. Too often it's terms-based ageing with a blanket 15-day slip applied to every customer. That's three wrong assumptions wearing one number. The fix is a behaviour-weighted cash forecast, built on how customers actually pay. But it needs history to be useful, so it comes later in the sequence, once there are three clean periods to reason across. Attempting it earlier produces confident noise.",
+      "text": "Then there's the cash forecast. Too often it's terms-based ageing with a blanket 15-day slip applied to every customer. That's three wrong assumptions wearing one number. The fix is a behaviour-weighted cash forecast, built on how customers actually pay. But it needs history to be useful, so it comes later in the sequence, once there are three clean periods to reason across. Attempting it earlier produces confident noise. Done in that order, the board gets a cash forecast whose assumptions are labelled rather than buried.",
       "citationIds": [
         "c0"
       ]
@@ -101,7 +102,7 @@
     {
       "id": "n07",
       "role": "explain",
-      "text": "Month two is where the close moves, because reconciliation runs daily instead of at period end, and the close checklist starts chasing its own blockers. Most customers see close duration fall by a third in the second cycle, and roughly halve by the fourth. Month three is when the analytical work starts being worth something, because there are finally three clean periods to reason across. That's when variance decomposition and cash forecasting pay off.",
+      "text": "Month two is where the close moves. Reconciliation runs daily instead of at period end, and the close checklist starts chasing its own blockers. Most customers see close duration fall by a third in the second cycle, and roughly halve by the fourth. Month three is when the analytical work starts being worth something, because there are finally three clean periods to reason across. Variance decomposition and behaviour-weighted cash forecasting both need that history to be useful, so that's when they start to pay off.",
       "citationIds": [
         "c0"
       ]
@@ -848,10 +849,10 @@
         "template": "timeline",
         "title": "",
         "nodes": [
-          "1–2 · Connect and report",
-          "3–6 · Accounts payable at draft",
-          "6–10 · Close and reconciliation",
-          "10+ · Forecasting and variance"
+          "1 · Weeks 1–2: connect and report",
+          "2 · Weeks 3–6: accounts payable at draft",
+          "3 · Weeks 6–10: close and reconciliation",
+          "4 · Weeks 10+: forecasting and variance"
         ],
         "edges": [],
         "series": [],
@@ -1021,7 +1022,8 @@
     {
       "id": "sh3",
       "segmentIds": [
-        "n12"
+        "n12",
+        "n13"
       ],
       "hook": "Roughly 1 in 3 CFOs we assess don't need a new ledger",
       "copy": {
@@ -1048,7 +1050,7 @@
   "thumbnailText": "Day 5, not day 20",
   "youtube": {
     "title": "ERP for CFOs: What Actually Changes in the First 90 Days",
-    "description": "",
+    "description": "If your month-end numbers land on the twentieth, every decision in the three weeks before was made on instinct. Nate Nead walks through what actually changes for a CFO in the first quarter on ERP.io: numbers arriving on day five or six instead of the twentieth, a cash forecast built on how customers actually pay, diligence-ready revenue schedules, and when you don't need a new ledger at all.\n\nERP.io: https://erp.io/\nERP for CFOs: https://erp.io/solutions/cfo\n\nChapters\n0:00 Intro\n0:16 The real problem\n0:34 Six things on a CFO's plate\n0:52 Assembly work\n1:19 The cash forecast haircut\n1:50 Month one\n2:10 Month two: the close moves\n2:40 What the board sees\n3:03 The diligence argument\n3:53 The first ninety days\n4:25 Do you need a new ledger?\n4:49 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
     "tags": [
       "ERP for CFOs",
       "CFO",
@@ -1113,7 +1115,8 @@
   "thumbnails": {
     "face": {
       "scene": "s01",
-      "atSec": 2
+      "atSec": 6.5,
+      "crop": "780:860:570:20"
     },
     "master": {
       "kicker": "Month-end numbers land on",
