@@ -14,6 +14,12 @@ export const MODELS = {
   standard: "claude-sonnet-5",
   /** Classification, extraction, summarisation, high-volume monitoring. */
   fast: "claude-haiku-4-5",
+  /**
+   * High-volume yes/no screening where a cheap mistake is fine (Opportunity
+   * Radar). Measured 2026-12-10 on 55 past radar posts: agreed with Sonnet 5
+   * on 50, caught every lead Sonnet did, at ~5% of the cost.
+   */
+  screening: "claude-haiku-5-5",
 } as const;
 
 export type ModelId = (typeof MODELS)[keyof typeof MODELS];
@@ -22,6 +28,7 @@ export type ModelId = (typeof MODELS)[keyof typeof MODELS];
 const PRICING: Record<ModelId, { input: number; output: number; cacheWrite: number; cacheRead: number }> = {
   "claude-sonnet-5": { input: 2, output: 10, cacheWrite: 2.5, cacheRead: 0.2 },
   "claude-haiku-4-5": { input: 1, output: 5, cacheWrite: 1.25, cacheRead: 0.1 },
+  "claude-haiku-5-5": { input: 0.1, output: 0.5, cacheWrite: 0.125, cacheRead: 0.01 },
 };
 
 type UsageLike = {

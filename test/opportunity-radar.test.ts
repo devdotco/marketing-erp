@@ -4,6 +4,7 @@
  */
 import { aliasKeys, formatAge, ownAlias, linkedinIdToDate, parsePostPage, parsePostUrl, parseRelativeDate } from "@/lib/opportunity-radar/posts";
 import { esc, renderLeadsEmail, subjectFor } from "@/lib/opportunity-radar/email";
+import { failureStreak, shouldAlert } from "@/lib/opportunity-radar/streak";
 
 let failures = 0;
 const check = (name: string, cond: boolean, got?: unknown) => {
@@ -95,6 +96,13 @@ check("email keeps DM line breaks", html.includes("Hi Ezra,<br>Saw your post."))
 check("text part has the post URL", text.includes(canonical));
 check("subject names the poster", subjectFor([lead]).startsWith("Opportunity: Ezra Allen Gould — Custom CRM"), subjectFor([lead]));
 check("subject counts extras", subjectFor([lead, lead]).endsWith("(+1 more)"));
+
+check("streak counts consecutive failures", failureStreak(["FAILED", "RUNNING", "FAILED", "COMPLETED", "FAILED"]) === 2);
+check("streak is 0 after a success", failureStreak(["COMPLETED", "FAILED", "FAILED"]) === 0);
+check("no alert under 3", !shouldAlert(1) && !shouldAlert(2));
+check("alert at 3", shouldAlert(3));
+check("no repeat at 4..10", [4, 5, 6, 7, 8, 9, 10].every((n) => !shouldAlert(n)));
+check("daily repeat at 11", shouldAlert(11));
 
 if (failures) {
   console.error(`\n${failures} check(s) failed`);

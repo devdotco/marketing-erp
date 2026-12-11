@@ -8,6 +8,7 @@ import { describeRunError } from "@/lib/ai/errors";
 import { checkModelsAvailable } from "@/lib/ai/models";
 import { checkOutput, normalizeOutput, OutputIncompleteError, outputPreview } from "@/lib/agents/integrity";
 import { startScheduler } from "@/lib/scheduler";
+import { alertOnRepeatedFailures } from "@/lib/opportunity-radar/failure-alert";
 
 const worker = new Worker(
   "agent-runs",
@@ -128,6 +129,12 @@ const worker = new Worker(
           ...(typeof (err as { costUsd?: unknown })?.costUsd === "number" ? { costUsd: (err as { costUsd: number }).costUsd } : {}),
         },
       });
+
+      if (run.agentConfig.agentSlug === "opportunity-radar") {
+        await alertOnRepeatedFailures(run.agentConfigId).catch((alertErr) =>
+          console.error(`[worker] run ${runId}: failure alert could not be sent:`, alertErr),
+        );
+      }
 
       // A stale model id or a bad key will fail identically on every retry —
       // burning attempts on it only delays the error reaching the user.

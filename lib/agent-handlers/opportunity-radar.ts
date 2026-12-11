@@ -84,7 +84,8 @@ async function serperSearch(apiKey: string, q: string, tbs: string): Promise<Ser
   const res = await fetch(SERPER_URL, {
     method: "POST",
     headers: { "X-API-KEY": apiKey, "Content-Type": "application/json" },
-    body: JSON.stringify({ q, num: 20, tbs }),
+    // Above 10 results Serper charges 2 credits per search; 10 keeps it at 1.
+    body: JSON.stringify({ q, num: 10, tbs }),
     signal: AbortSignal.timeout(20_000),
   });
   if (res.status === 401 || res.status === 403) {
@@ -290,7 +291,7 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
 
   // ── 4. Judge + draft ────────────────────────────────────────────────────
   const { client } = await resolveAnthropic(run.agentConfig.workspaceId);
-  const model = MODELS.standard;
+  const model = MODELS.screening;
 
   const candidatesBlock = batch
     .map((c) => {
