@@ -1,0 +1,977 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "digitalmarketers\\.ai",
+        "say": "digital marketers dot A I",
+        "display": "digitalmarketers.ai"
+      },
+      {
+        "match": "\\bPMax\\b",
+        "say": "P Max",
+        "display": "PMax"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digitalmarketers.ai/agents/google-ads/",
+    "title": "Google Ads — AI marketing agent | digitalmarketers.ai",
+    "hash": "digitalmarketing-agents-google-ads-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://digitalmarketers.ai/agents/google-ads/",
+      "title": "digitalmarketers.ai, Google Ads agent page (status: Coming Soon; read Dec 14, 2026): runs daily, approval on every output; search terms report takes twenty minutes a week almost no small advertiser spends; three headlines where fifteen belong; what a run does (4 steps); the bar (negatives with wasted spend, assets that vary in claim, anomalies flagged in a day vs own baselines); review queue, auto-publish off; FAQ on PMax and agencies; better-together agents (all Soon)"
+    }
+  ],
+  "titleOptions": [
+    "The Google Ads Chore Nobody Does (and the Agent Built for It)",
+    "Google Ads Waste Is Automatic. The Fix Is a Weekly Chore",
+    "A Google Ads Agent That Asks Before It Changes Anything"
+  ],
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Google Ads punishes neglect faster than any other channel, because the waste is automatic. Broad match keeps finding new ways to spend your money on queries you would never have chosen. I'm Samuel Edwards with Digital.Marketing. Here's the Google Ads agent coming to digitalmarketers.ai, and the boring maintenance it's built to do.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The page puts it bluntly: broad match is a spending machine you have to supervise. The only defence is reading the search terms report and adding negatives. It's a weekly chore that is genuinely boring, and genuinely the highest-return work in the account. Left alone, a broad match campaign finds queries that are technically related and commercially useless, and it keeps doing it. Reading that report takes twenty minutes a week, and almost no small advertiser spends them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The page names three quiet drains. Unread search terms: twenty minutes nobody spends, while broad match finds new categories of irrelevant query. Thin asset sets: three headlines where fifteen belong, so Google's rotation has nothing good to combine. Google rotates the combinations, and with a thin or repetitive asset set, it rotates through combinations that make no sense. That shows up as a poor quality score, and a higher cost per click you never diagnosed. And budget found out late: an anomaly discovered at month end, after the money is spent, instead of on the day the pattern changed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So what will the agent do? It reads the account directly, through your Google Ads connection: spend, search terms, conversions and quality signals. It writes responsive search ad copy against the assets that are actually pulling. It mines the search terms for keywords to add, and for the negatives that stop the waste. And it alerts on spend anomalies the same day, rather than at month end. It's built to run daily.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04b",
+      "role": "explain",
+      "text": "Each run is meant to hand you three things: responsive search ad copy sets, keyword and negative lists, and spend anomaly alerts. What it needs is access to Google Ads, through the same Google connection used for Analytics and Search Console. You grant it through Google's consent flow, and you can revoke it there.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Just as important is what it won't do. It does not restructure your account. It does the maintenance that decides whether the structure matters. The page calls mining the search terms report dull, mechanical, and worth more than most campaign restructures. The site describes itself as an agent workbench for the operator running marketing alone, the small advertiser who doesn't spend those twenty minutes a week.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the bar it's held to on every run. First, negatives before spend compounds. The search terms report is mined every run, and each proposed negative comes with the wasted spend attached, so you can see what it's worth before you approve it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Second, ad assets that vary meaningfully. Headlines and descriptions differ in claim, not just phrasing, so Google's rotation has real alternatives to test, rather than fifteen versions of one sentence. And the copy is written against the assets that are actually pulling.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Third, anomalies flagged in a day. Spend, conversion rate and cost per acquisition are checked against their own baselines, so an alert means something changed, not that a Tuesday was quiet. The point is to catch a problem before it has consumed the month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "And nothing ships on its own. Output lands in your review queue. Approve it, edit it inline, schedule it, or reject it with a reason, and the reason feeds into the next run. Auto-publish is off until you turn it on. Negatives and new keywords come with their evidence, and bid and budget changes are recommendations, not actions. As the page puts it, an agent with unsupervised write access to a live ad account is a bad idea. And if you want to know why it proposed something, the answer is usually in the agent's own run log. Every run shows its steps.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Two straight answers from the page. Performance Max: the agent handles the asset and audience signal side, and reports on it. But PMax deliberately exposes less than search campaigns, and the agent won't pretend to insight the API doesn't provide. And is it a replacement for an agency? For a small account doing the basics badly, it removes most of the gap. For a large account with complex structure, it's maintenance, and the strategy is still a person's job.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "It's designed to work alongside other agents, too. Landing page copy, because the ad and the landing page have to make the same promise, and most quality score problems are that mismatch. Anomaly watch, which watches spend alongside traffic and rankings. And keyword research, because search terms that convert are organic targets already validated with money. Like the Google Ads agent, all three are marked coming soon. So is the rest of the paid media suite: agents for Meta Ads, LinkedIn Ads, ad creative, and conversion experiments.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "The Google Ads agent isn't live yet, but you can get notified at launch on digitalmarketers.ai, linked below. And if you want help with paid search today, start at Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man working laptop night office",
+          "person reviewing spreadsheet laptop",
+          "woman working late laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The highest-return work in the account.",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "a week to read the search terms report, and almost no small advertiser spends them",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "minutes",
+            "value": 20,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " min",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Why this is hard by hand",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digitalmarketers.ai/agents/google-ads/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads",
+        "selector": ".hand"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three quiet drains",
+        "nodes": [
+          "Unread search terms",
+          "Thin asset sets: 3 headlines where 15 belong",
+          "Budget found out late"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "worried businessman laptop",
+          "man stressed looking at laptop",
+          "woman frustrated at computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What a run does",
+        "nodes": [
+          "Read the account",
+          "Write ad copy",
+          "Mine search terms",
+          "Alert same day"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Google Ads agent · coming soon",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digitalmarketers.ai/agents/google-ads/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads",
+        "selector": ".run-steps"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04b",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What each run hands you",
+        "nodes": [
+          "Responsive search ad copy sets",
+          "Keyword and negative lists",
+          "Spend anomaly alerts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04b",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman working on laptop office",
+          "person using laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.63,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.63,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Search terms: what the agent did",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digitalmarketers.ai/agents/google-ads/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads",
+        "selector": ".fig-frame"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What good looks like",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digitalmarketers.ai/agents/google-ads/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads",
+        "selector": ".bar-list"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Negatives before spend compounds",
+        "nodes": [
+          "Mine search terms every run",
+          "Propose negatives + wasted spend",
+          "You approve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ad assets that vary meaningfully",
+        "nodes": [
+          "Thin set — 3 headlines where 15 belong — nothing good to combine",
+          "Varied set — Different claims — real alternatives to test"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "copywriter writing on laptop",
+          "person typing laptop close up",
+          "writing notes desk laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Checked against their own baselines",
+        "nodes": [
+          "Spend",
+          "Conversion rate",
+          "Cost per acquisition"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman analyzing data laptop",
+          "business analytics charts laptop",
+          "man looking at charts on laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Nothing ships on its own",
+        "nodes": [
+          "Agent run",
+          "Your review queue",
+          "Approve, edit, schedule or reject",
+          "Reason feeds the next run"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.45,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Changes vs. recommendations",
+        "nodes": [
+          "Negatives and keywords — Proposed — with their evidence",
+          "Bids and budgets — Recommendations — not actions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 0.88,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "An agent with unsupervised write access to a live ad account is a bad idea.",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man reading laptop screen office",
+          "woman reading computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Performance Max",
+        "nodes": [
+          "Handles — Asset and audience signals — and reports on them",
+          "Won't pretend — PMax exposes less — than search campaigns"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business owner working laptop small office",
+          "small business owner computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A replacement for an agency?",
+        "nodes": [
+          "Small account — Removes most of the gap — on the basics",
+          "Large account — Maintenance — strategy is still a person's job"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Better together (all coming soon)",
+        "nodes": [
+          "Landing Page Copy: the same promise as the ad",
+          "Anomaly Watch: spend, traffic and rankings",
+          "Keyword Research: terms validated with money"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai/agents/google-ads"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team working laptops",
+          "team working computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.905,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.905,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Help with paid search today",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Where Google Ads budget quietly leaks",
+      "copy": {
+        "title": "3 Quiet Drains in a Neglected Google Ads Account",
+        "text": "Unread search terms, thin ad asset sets (three headlines where fifteen belong), and budget anomalies found at month end. From the Google Ads agent page on digitalmarketers.ai, an agent marked coming soon.",
+        "hashtags": [
+          "#GoogleAds",
+          "#PPC",
+          "#NegativeKeywords"
+        ],
+        "youtubeTitle": "3 Quiet Drains in a Neglected Google Ads Account",
+        "youtubeDescription": "Unread search terms, thin ad asset sets (three headlines where fifteen belong), and budget anomalies found at month end. From the Google Ads agent page on digitalmarketers.ai, an agent marked coming soon.\n\nThe page: https://digitalmarketers.ai/agents/google-ads/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nNegative keywords: https://ppc.co/blog/negative-keywords\nBroad match: https://ppc.co/blog/broad-match\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Unread search terms, thin ad asset sets (three headlines where fifteen belong), and budget anomalies found at month end. From the Google Ads agent page on digitalmarketers.ai, an agent marked coming soon.",
+        "tiktokCaption": "Unread search terms, thin ad asset sets (three headlines where fifteen belong), and budget anomalies found at month end. From the Google Ads agent page on digitalmarketers.ai, an agent marked coming soon.",
+        "facebookCaption": "Unread search terms, thin ad asset sets (three headlines where fifteen belong), and budget anomalies found at month end. From the Google Ads agent page on digitalmarketers.ai, an agent marked coming soon."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Should an AI agent edit your ads?",
+      "copy": {
+        "title": "Should an AI Agent Change Your Google Ads on Its Own?",
+        "text": "The Google Ads agent coming to digitalmarketers.ai sends every output to your review queue. Auto-publish is off until you turn it on, and bid and budget changes are recommendations, not actions.",
+        "hashtags": [
+          "#GoogleAds",
+          "#AIAgents",
+          "#PPC"
+        ],
+        "youtubeTitle": "Should an AI Agent Change Your Google Ads on Its Own?",
+        "youtubeDescription": "The Google Ads agent coming to digitalmarketers.ai sends every output to your review queue. Auto-publish is off until you turn it on, and bid and budget changes are recommendations, not actions.\n\nThe page: https://digitalmarketers.ai/agents/google-ads/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nNegative keywords: https://ppc.co/blog/negative-keywords\nBroad match: https://ppc.co/blog/broad-match\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The Google Ads agent coming to digitalmarketers.ai sends every output to your review queue. Auto-publish is off until you turn it on, and bid and budget changes are recommendations, not actions.",
+        "tiktokCaption": "The Google Ads agent coming to digitalmarketers.ai sends every output to your review queue. Auto-publish is off until you turn it on, and bid and budget changes are recommendations, not actions.",
+        "facebookCaption": "The Google Ads agent coming to digitalmarketers.ai sends every output to your review queue. Auto-publish is off until you turn it on, and bid and budget changes are recommendations, not actions."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Help with paid search today",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 10.6,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Google Ads",
+      "figure": "20 min/week",
+      "line": "that nobody spends",
+      "note": "Search terms report · digitalmarketers.ai"
+    },
+    "sh1": {
+      "kicker": "Ad headlines",
+      "from": "3",
+      "figure": "15",
+      "line": "Thin sets, higher CPC",
+      "note": "Where fifteen belong · digitalmarketers.ai"
+    },
+    "sh2": {
+      "kicker": "Google Ads agent",
+      "figure": "You approve",
+      "line": "every output first",
+      "note": "Auto-publish off until you turn it on · digitalmarketers.ai"
+    }
+  },
+  "thumbnailText": "20 min a week",
+  "youtube": {
+    "title": "The Google Ads Chore Nobody Does (and the Agent Built for It)",
+    "description": "Broad match keeps finding new ways to spend your Google Ads budget, and the defence is a weekly chore almost nobody does: reading the search terms report and adding negatives. This video walks through the Google Ads agent coming soon to digitalmarketers.ai, built by the team behind Digital.Marketing: what it will do on each run, the bar it's held to, and why every change waits for your approval.\n\nThe page: https://digitalmarketers.ai/agents/google-ads/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nNegative keywords: https://ppc.co/blog/negative-keywords\nBroad match: https://ppc.co/blog/broad-match\nAutomating Google Ads with AI without losing control: https://ppc.co/blog/automate-google-ads-ai-control\n\nChapters\n0:00 Intro\n0:17 The search terms report\n0:42 Three quiet drains\n1:15 What the agent does\n1:37 What it needs\n1:54 What it won't do\n2:15 Negatives before spend\n2:28 Assets that vary\n2:44 Anomalies in a day\n2:59 Nothing ships on its own\n3:28 Performance Max and agencies\n3:54 Better together\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "GoogleAds",
+      "PPC",
+      "NegativeKeywords",
+      "SearchTermsReport",
+      "AIAgents",
+      "PaidSearch",
+      "DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The search terms report"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Three quiet drains"
+      },
+      {
+        "segmentId": "n04",
+        "label": "What the agent does"
+      },
+      {
+        "segmentId": "n04b",
+        "label": "What it needs"
+      },
+      {
+        "segmentId": "n05",
+        "label": "What it won't do"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Negatives before spend"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Assets that vary"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Anomalies in a day"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Nothing ships on its own"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Performance Max and agencies"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Better together"
+      }
+    ]
+  }
+}
