@@ -1,0 +1,903 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bCI\\b",
+        "say": "C I",
+        "display": "CI"
+      },
+      {
+        "match": "\\b40%",
+        "say": "40 percent",
+        "display": "40%"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/code-review-cleanup",
+    "title": "Code Review & Cleanup | Tame the Codebase, Stop the Bleeding | DEV.co",
+    "hash": "devco-code-review-cleanup-2026-12-13"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/code-review-cleanup",
+      "title": "DEV.co Code Review & Cleanup service page (read Dec 13, 2026): untested/AI-generated codebases; AI code lacks tests, types, structure; cleanup not rewrite; cleanup.diff example (calc loop → typed double map; after cleanup: typed + unit-tested, CI blocks regressions, readable, ~40% less code); five steps Audit, Triage, Stabilize, Harden, Guardrail; engagements Code Audit 3–5 days, Cleanup Sprint 2–4 weeks, Ongoing Care monthly; FAQ: rewrite almost never, AI code a common reason, works with existing team, audit = prioritized findings report + remediation plan"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "lookId": "63330e9788834eb487234336263860fa"
+  },
+  "cta": {
+    "text": "Get a code audit",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Inherited a tangled, untested, or AI-generated codebase? Every change feels risky, and nobody is sure what the code even does. I'm Nate Nead with DEV.co, and here's how to turn a scary codebase back into an asset, without a rewrite.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Velocity hides in code quality. Every team eventually slows to a crawl on a codebase nobody trusts, where each change risks breaking something. AI-generated code makes this worse. It ships fast and looks plausible, but it often lacks tests, types, and structure. So the cost isn't just the bugs. It's a team that can't move.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The answer usually isn't a rewrite. A full rewrite is slow, it's risky, and it throws away working behavior. Targeted cleanup improves the codebase in place, where it counts. It reduces risk, restores velocity, and makes the next feature safe to ship. You keep shipping while the foundation gets stronger underneath you, instead of freezing for a months-long rebuild.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "insight",
+      "text": "Here's what that looks like on one small function. Before: a loop called calc, with a one-letter parameter, no types, and a var counter, pushing doubled values into an array. After: a typed function called double that maps each number times two. Then come unit tests, types, and a CI gate, so it can't regress. Same behavior, far less to read, and a test that proves it. In the page's example, the result is typed, unit-tested, protected by CI, and about 40% less code.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "But the goal isn't prettier code. It's code your team can change quickly and confidently, without fear. Tidy formatting doesn't get you there. Types, tests and CI gates do, because they keep quality from sliding back once the cleanup is done. Here's how a cleanup engagement runs, in five steps.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Step one is the audit. We assess structure, test coverage, security, dependencies, and the riskiest areas of the code. Step two is triage: a prioritized findings report that sorts what's dangerous, what's slowing you down, and what can wait. That order matters, because you fix what's dangerous before what's merely untidy.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Step three is to stabilize. Fix the high-risk issues first: security holes, broken error handling, and footguns, the code that's easy to misuse and hard to spot until it fails. Broken error handling is a good example: a failure that's swallowed quietly, instead of surfacing where someone can fix it. A security pass is part of the work, so the first changes reduce risk instead of just moving code around.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Step four is to harden. Add tests, types, and structure to the parts of the code you change most often. That's where the payoff is, because the files your team touches every week are where a missing test hurts most. Code nobody touches can wait its turn. It's targeted cleanup, applied where it counts, not a tidy-up of everything at once.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Step five is the guardrail. CI checks, linting, and review standards, so quality doesn't slide back. Without guardrails, a cleanup is a one-time tidy. With them, the pipeline blocks regressions before they merge, and the codebase stays clean as you build. With ongoing care, that becomes reviews on your team's pull requests and standards enforcement, month after month.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "insight",
+      "text": "Can this work on AI-generated code? Yes. It's a common reason teams call DEV.co. AI code ships fast, but often lacks tests, types, and structure, and cleanup adds what it's missing. It also works alongside your existing team: reviewing their pull requests, setting standards, and leveling the codebase up with them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "There are three ways to engage. A code audit takes three to five days: a full codebase assessment, a prioritized findings report, and a clear remediation plan. A cleanup sprint runs two to four weeks: fix the high-risk issues, add tests and types where it matters, and put CI guardrails in place. And ongoing care is monthly: continuous improvement, reviews on your team's pull requests, and standards enforcement.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "insight",
+      "text": "So, should you just rewrite it? Almost never. Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost. You fix what you have, instead of restarting the clock. And the audit gives you a prioritized findings report on risk, quality and security, with a concrete remediation plan you can act on with or without us.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Stop being afraid of your own codebase. If your team hesitates before every merge, start with an audit. Point DEV.co at the repo, and we'll tell you honestly what shape it's in and what it takes to fix. I'm Nate Nead. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated programmer looking at code",
+          "stressed developer laptop night",
+          "software developer debugging code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "AI-generated code ships fast, but often lacks",
+        "nodes": [
+          "Tests",
+          "Types",
+          "Structure",
+          "→ Every change risks breaking something"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cleanup, not rewrite",
+        "nodes": [
+          "Full rewrite — Slow — risky, throws away working behavior",
+          "Targeted cleanup — In place — you keep shipping"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team working laptops office",
+          "developers collaborating office computers",
+          "programmers team meeting code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From fragile to defensible",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/code-review-cleanup",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup",
+        "selector": ".sp-section--dark",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "After cleanup (the page's example)",
+        "nodes": [
+          "Typed + unit-tested",
+          "CI blocks regressions",
+          "Readable, ~40% less code"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.475,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.475,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How a cleanup engagement runs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/code-review-cleanup",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup",
+        "selector": ".sp-steps",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Know before you touch",
+        "nodes": [
+          "01 · Audit: structure, tests, security, dependencies",
+          "02 · Triage: dangerous, slowing you, can wait"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code review on computer screen",
+          "programmer reading code monitor",
+          "developer analyzing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "03 · Stabilize: high-risk first",
+        "nodes": [
+          "Security holes",
+          "Broken error handling",
+          "Footguns"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security code screen",
+          "computer security programming",
+          "hacker code screen dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "04 · Harden what you change most",
+        "nodes": [
+          "Tests",
+          "Types",
+          "Structure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer typing code close up",
+          "programmer keyboard coding",
+          "software engineer writing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "05 · Guardrail",
+        "nodes": [
+          "CI checks",
+          "Linting",
+          "Review standards",
+          "→ Quality doesn't slide back"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer terminal code running",
+          "laptop code compiling screen",
+          "server monitoring screen code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Cleaning up AI-generated code",
+        "nodes": [
+          "AI code ships fast",
+          "Missing tests, types, structure",
+          "Cleanup adds what's missing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team reviewing code together",
+          "developers pair programming",
+          "software engineers discussing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Ways to engage",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/code-review-cleanup",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup",
+        "selector": ".sp-pricing",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Three ways to engage",
+        "nodes": [
+          "1 · Code audit: 3–5 days",
+          "2 · Cleanup sprint: 2–4 weeks",
+          "3 · Ongoing care: monthly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Should we just rewrite it? Almost never.",
+        "attribution": "dev.co/code-review-cleanup"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the audit gives you",
+        "nodes": [
+          "Prioritized findings report",
+          "Risk, quality and security",
+          "A concrete remediation plan",
+          "→ Act on it with or without us"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/code-review-cleanup (read Dec 13, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.81,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n13",
+      "from": 0.81,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get a code audit",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n12",
+        "n13"
+      ],
+      "hook": "Should you just rewrite it?",
+      "copy": {
+        "youtubeTitle": "Should You Rewrite Your Codebase? Almost Never",
+        "youtubeDescription": "Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/code-review-cleanup\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost.",
+        "tiktokCaption": "Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost.",
+        "facebookCaption": "Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost.",
+        "title": "Should You Rewrite Your Codebase? Almost Never",
+        "text": "Rewrites are slow and risky, and they discard hard-won working behavior. Targeted cleanup gets you most of the benefit at a fraction of the risk and cost.",
+        "hashtags": [
+          "#CodeReview",
+          "#Refactoring",
+          "#SoftwareEngineering"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Same function. ~40% less code.",
+      "copy": {
+        "youtubeTitle": "One Function, Before and After a Code Cleanup",
+        "youtubeDescription": "A loop with no types becomes a typed one-liner, plus unit tests and a CI gate so it can't regress. In this example: typed, unit-tested, and about 40% less code.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/code-review-cleanup\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A loop with no types becomes a typed one-liner, plus unit tests and a CI gate so it can't regress. In this example: typed, unit-tested, and about 40% less code.",
+        "tiktokCaption": "A loop with no types becomes a typed one-liner, plus unit tests and a CI gate so it can't regress. In this example: typed, unit-tested, and about 40% less code.",
+        "facebookCaption": "A loop with no types becomes a typed one-liner, plus unit tests and a CI gate so it can't regress. In this example: typed, unit-tested, and about 40% less code.",
+        "title": "One Function, Before and After a Code Cleanup",
+        "text": "A loop with no types becomes a typed one-liner, plus unit tests and a CI gate so it can't regress. In this example: typed, unit-tested, and about 40% less code.",
+        "hashtags": [
+          "#CleanCode",
+          "#TypeScript",
+          "#Refactoring"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n01",
+        "n02"
+      ],
+      "hook": "AI code ships fast. Then what?",
+      "copy": {
+        "youtubeTitle": "The Hidden Cost of AI-Generated Code",
+        "youtubeDescription": "AI-generated code ships fast and looks plausible, but it often lacks tests, types, and structure. On a codebase nobody trusts, every change risks breaking something.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/code-review-cleanup\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI-generated code ships fast and looks plausible, but it often lacks tests, types, and structure. On a codebase nobody trusts, every change risks breaking something.",
+        "tiktokCaption": "AI-generated code ships fast and looks plausible, but it often lacks tests, types, and structure. On a codebase nobody trusts, every change risks breaking something.",
+        "facebookCaption": "AI-generated code ships fast and looks plausible, but it often lacks tests, types, and structure. On a codebase nobody trusts, every change risks breaking something.",
+        "title": "The Hidden Cost of AI-Generated Code",
+        "text": "AI-generated code ships fast and looks plausible, but it often lacks tests, types, and structure. On a codebase nobody trusts, every change risks breaking something.",
+        "hashtags": [
+          "#AICode",
+          "#CodeReview",
+          "#SoftwareDevelopment"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "Code Review and Cleanup: Fix Your Codebase Without a Rewrite",
+    "How to Clean Up an AI-Generated Codebase",
+    "Stop Being Afraid of Your Own Codebase"
+  ],
+  "youtube": {
+    "title": "Code Review and Cleanup: Fix Your Codebase Without a Rewrite",
+    "description": "Inherited a tangled, untested or AI-generated codebase? Nate Nead of DEV.co walks through how code review and cleanup turns it back into an asset without a rewrite: an audit, a prioritized triage, stabilizing the high-risk issues first, hardening the code you change most with tests and types, and CI guardrails so quality doesn't slide back. Plus a before-and-after on one function, and the three ways to engage.\n\nDEV.co: https://dev.co/\nRead the page: https://dev.co/code-review-cleanup\n\nChapters\n0:00 Intro\n0:16 Velocity hides in code quality\n0:38 Cleanup, not rewrite\n1:00 One function, before and after\n1:32 Code you can change without fear\n1:51 Audit and triage\n2:12 Stabilize\n2:36 Harden\n2:57 Guardrail\n3:21 AI-generated code\n3:42 Ways to engage\n4:08 Should you rewrite it?\n4:33 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#CodeReview",
+      "#Refactoring",
+      "#TechnicalDebt",
+      "#CleanCode",
+      "#AIGeneratedCode",
+      "#SoftwareEngineering",
+      "#SoftwareDevelopment"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Velocity hides in code quality"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Cleanup, not rewrite"
+      },
+      {
+        "segmentId": "n04",
+        "label": "One function, before and after"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Code you can change without fear"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Audit and triage"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Stabilize"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Harden"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Guardrail"
+      },
+      {
+        "segmentId": "n10",
+        "label": "AI-generated code"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Ways to engage"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Should you rewrite it?"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnailText": "Clean up, don't rewrite",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12,
+      "crop": "860:960:530:0"
+    },
+    "master": {
+      "kicker": "Scary codebase?",
+      "from": "Rewrite",
+      "figure": "Clean up",
+      "line": "Don't restart the clock",
+      "note": "via dev.co/code-review-cleanup"
+    },
+    "sh1": {
+      "kicker": "Rewrite your codebase?",
+      "figure": "Almost never",
+      "line": "Clean it up instead",
+      "note": "via dev.co/code-review-cleanup"
+    },
+    "sh2": {
+      "kicker": "One function, cleaned up",
+      "figure": "~40%",
+      "line": "less code, same job",
+      "note": "dev.co example: typed, unit-tested, CI-gated"
+    },
+    "sh3": {
+      "kicker": "AI-generated code",
+      "figure": "No tests?",
+      "line": "It ships fast. Then what?",
+      "note": "via dev.co/code-review-cleanup"
+    }
+  }
+}
