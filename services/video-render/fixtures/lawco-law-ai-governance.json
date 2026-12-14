@@ -1,0 +1,967 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "5ed0782079604caab2ca3f65631c7501"
+  },
+  "source": {
+    "url": "https://law.co/law-ai-governance",
+    "title": "AI Governance for Law Firms",
+    "hash": "lawco-law-ai-governance-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/law-ai-governance",
+      "title": "Law.co, AI Governance for Law Firms"
+    }
+  ],
+  "titleOptions": [
+    "AI Governance for Law Firms: Turn Policy Into Workflow Controls",
+    "Legal AI Governance: The 6 Controls Every Law Firm Needs",
+    "Your AI Policy Isn't Enough: Legal AI Governance Explained"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "An AI policy that only lives in a binder doesn't review a single draft. Governance has to live inside the workflow itself. I'm Nate Nead with Law.co. Today: what legal AI governance actually is, the six controls every program needs, and how to turn policy into system behavior.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Legal AI governance is the operating discipline that decides who can use AI, what data it can access, how outputs are reviewed, and how the firm monitors risk over time. Why does legal AI need it? Because it can touch privileged documents, client data, matter files and legal analysis. Governance controls access, monitors use, and preserves attorney oversight.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here are the six pillars. One, user permissions: which users, teams, practice groups and roles can reach which AI systems and documents. Two, data access rules: which knowledge sources, matter files and templates AI can retrieve. Three, human review: attorney approval gates on sensitive, client-facing or high-risk outputs. Four, prompt and output logs. Five, retention policies for inputs, outputs, logs and embeddings. And six, workflow guardrails: where AI may act on its own, and where it has to escalate to a person.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The big idea: AI policy has to become workflow logic. A governance program only means something when policies turn into system behavior, like permissions, retrieval boundaries, required approvals, retention rules, logging, escalation and monitoring. Law.co frames it as three moves. Policy translation turns legal, compliance and security requirements into enforceable controls. Operational enforcement embeds those rules into AI actions, routing and approvals. And continuous visibility monitors how AI is used, what it retrieves, and where outputs go.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "In practice, that becomes a stack of five layers. Approved use cases: where AI can be used across drafting, intake, review, research and operations. Access and identity controls, mapped to users, teams, matters and roles. Retrieval and data policies for the documents AI can reach. Approval and escalation rules before anything sensitive is shared, filed or sent. And logging, so prompts, outputs, retrieval, approvals and exceptions all leave a history.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, the right scope isn't one-size-fits-all. It depends on your use cases, practice areas, client obligations, data sensitivity and deployment model. Most programs cover six policy areas: acceptable use, user roles, knowledge access, data handling, review standards, and monitoring, which tracks usage, output quality, exceptions, risky prompts and workflow failures.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's what governance looks like on a single output. The AI drafts from approved sources and workflow context. A risk check flags legal, factual, confidentiality and source-quality issues. Then the attorney review gate: human approval stays central to sensitive legal decisions. The attorney edits, comments, rejects, or sends it back for refinement, and only approved material moves to the next step. Along the way, the source record keeps retrieved documents visible, and the audit log tracks prompts, outputs, approvals and actions.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "That's the point of human-in-the-loop governance. The goal isn't to let AI operate without accountability. It's to let AI speed up repetitive legal and operational work while preserving review, supervision, privilege and professional judgment. Two things make that real: review gates for sensitive, client-facing, filing or high-impact outputs, and traceable decisions, a record of who reviewed, approved, edited, rejected or escalated each one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "apply",
+      "text": "So how do you get from policy to governed operations? Law.co works in four steps. First, a use-case and risk assessment: how AI will be used, what documents it touches, who uses it, and where risk arises. Second, governance framework design: acceptable use, permissions, retention, review standards, logging and escalation. Third, workflow control implementation, where policy becomes system behavior. And fourth, training, monitoring and iteration, refining controls as adoption expands.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "One question comes up a lot: how does this relate to private LLMs and RAG? Directly. Private models and retrieval systems still need governance to define who can access them, what knowledge can be retrieved, how outputs are reviewed, how data is retained, and how AI activity is audited.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "The goal is AI your firm can supervise, audit and defend. If you're putting AI to work across matters, start with the controls, not the model. Learn more at Law.co. And remember, this is general information, not legal advice.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working laptop office",
+          "attorney reading documents desk",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal AI governance operating layer",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-ops-layer",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why legal AI needs governance",
+        "nodes": [
+          "Control access",
+          "Monitor use",
+          "Preserve attorney oversight",
+          "Manage retention",
+          "Reduce operational risk"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "computer security lock screen",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.12,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six governance pillars",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pillars 1–3",
+        "nodes": [
+          "User permissions",
+          "Data access rules",
+          "Human review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pillars 4–6",
+        "nodes": [
+          "Prompt and output logs",
+          "Retention policies",
+          "Workflow guardrails"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI policy has to become workflow logic",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-operating",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.4,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI policy has to become workflow logic",
+        "nodes": [
+          "Legal, compliance, security requirements",
+          "Policy translation",
+          "Operational enforcement",
+          "Continuous visibility"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting conference room",
+          "team meeting office table",
+          "colleagues discussing documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing laptop close up",
+          "hands typing keyboard office",
+          "working on computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.15,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Policy becomes system behavior",
+        "nodes": [
+          "Approved use cases",
+          "Access + identity",
+          "Retrieval + data",
+          "Approval + escalation",
+          "Logging"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five layers",
+        "nodes": [
+          "Approved use cases: drafting, intake, review, research",
+          "Access + identity: users, teams, matters, roles",
+          "Retrieval + data: which documents AI can reach",
+          "Approval + escalation: before sharing, filing, sending",
+          "Logging: prompts, outputs, approvals, exceptions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.387,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.387,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What a governance program should cover",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-policy-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract",
+          "person reading paperwork office",
+          "signing documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.12,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Attorney review stays central",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-review-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One governed output",
+        "nodes": [
+          "AI draft",
+          "Risk check",
+          "Attorney review gate",
+          "Approved output"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyers meeting conference room",
+          "colleagues discussing documents office",
+          "business team meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The goal is to let AI accelerate repetitive legal and operational work while preserving review, supervision, privilege, and professional judgment.",
+        "attribution": "Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Human-in-the-loop governance",
+        "nodes": [
+          "Review gates — sensitive, client-facing, filing — high-impact outputs need approval",
+          "Traceable decisions — who reviewed, approved, edited — rejected or escalated"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard office",
+          "business planning meeting",
+          "strategy meeting whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From AI policy to governed operations",
+        "nodes": [
+          "1 · Use-case and risk assessment",
+          "2 · Governance framework design",
+          "3 · Workflow control implementation",
+          "4 · Training, monitoring, iteration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/law-ai-governance",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/law-ai-governance",
+        "selector": ".gov-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server racks network",
+          "data center servers lights",
+          "computer server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Private LLMs and RAG still need governance",
+        "nodes": [
+          "Who can access the system",
+          "What knowledge can be retrieved",
+          "How outputs are reviewed",
+          "How data is retained",
+          "How AI activity is audited"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Governance for Law Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.752,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.752,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Govern legal AI before it governs your workflow",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "6 controls legal AI needs",
+      "copy": {
+        "youtubeTitle": "The 6 Controls Every Legal AI Program Needs",
+        "youtubeDescription": "The core controls every legal AI program needs, in six pillars: user permissions, data access rules, human review, prompt and output logs, retention policies, and workflow guardrails that decide where AI must escalate to a person.\n\nLaw.co: https://law.co/\nAI Governance for Law Firms: https://law.co/law-ai-governance\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The core controls every legal AI program needs, in six pillars: user permissions, data access rules, human review, prompt and output logs, retention policies, and workflow guardrails that decide where AI must escalate to a person. General information, not legal advice.",
+        "tiktokCaption": "The core controls every legal AI program needs, in six pillars: user permissions, data access rules, human review, prompt and output logs, retention policies, and workflow guardrails that decide where AI must escalate to a person. General information, not legal advice.",
+        "facebookCaption": "The core controls every legal AI program needs, in six pillars: user permissions, data access rules, human review, prompt and output logs, retention policies, and workflow guardrails that decide where AI must escalate to a person. General information, not legal advice.",
+        "title": "The 6 Controls Every Legal AI Program Needs",
+        "text": "The core controls every legal AI program needs, in six pillars: user permissions, data access rules, human review, prompt and output logs, retention policies, and workflow guardrails that decide where AI must escalate to a person.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#AIGovernance"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Who approves the AI draft?",
+      "copy": {
+        "youtubeTitle": "Who Approves the AI Draft? Legal AI Review Gates",
+        "youtubeDescription": "On a governed legal AI workflow, the AI drafts from approved sources, a risk check flags issues, and an attorney review gate decides. Only approved material moves forward, and the audit log tracks every step.\n\nLaw.co: https://law.co/\nAI Governance for Law Firms: https://law.co/law-ai-governance\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "On a governed legal AI workflow, the AI drafts from approved sources, a risk check flags issues, and an attorney review gate decides. Only approved material moves forward, and the audit log tracks every step. General information, not legal advice.",
+        "tiktokCaption": "On a governed legal AI workflow, the AI drafts from approved sources, a risk check flags issues, and an attorney review gate decides. Only approved material moves forward, and the audit log tracks every step. General information, not legal advice.",
+        "facebookCaption": "On a governed legal AI workflow, the AI drafts from approved sources, a risk check flags issues, and an attorney review gate decides. Only approved material moves forward, and the audit log tracks every step. General information, not legal advice.",
+        "title": "Who Approves the AI Draft? Legal AI Review Gates",
+        "text": "On a governed legal AI workflow, the AI drafts from approved sources, a risk check flags issues, and an attorney review gate decides. Only approved material moves forward, and the audit log tracks every step.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Your AI policy isn't enough",
+      "copy": {
+        "youtubeTitle": "An AI Policy Isn't Enough: Make It Workflow Logic",
+        "youtubeDescription": "A legal AI policy only means something when it becomes system behavior: permissions, retrieval boundaries, approvals, retention, logging, escalation and monitoring. Translate it, enforce it, and keep it visible.\n\nLaw.co: https://law.co/\nAI Governance for Law Firms: https://law.co/law-ai-governance\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A legal AI policy only means something when it becomes system behavior: permissions, retrieval boundaries, approvals, retention, logging, escalation and monitoring. Translate it, enforce it, and keep it visible. General information, not legal advice.",
+        "tiktokCaption": "A legal AI policy only means something when it becomes system behavior: permissions, retrieval boundaries, approvals, retention, logging, escalation and monitoring. Translate it, enforce it, and keep it visible. General information, not legal advice.",
+        "facebookCaption": "A legal AI policy only means something when it becomes system behavior: permissions, retrieval boundaries, approvals, retention, logging, escalation and monitoring. Translate it, enforce it, and keep it visible. General information, not legal advice.",
+        "title": "An AI Policy Isn't Enough: Make It Workflow Logic",
+        "text": "A legal AI policy only means something when it becomes system behavior: permissions, retrieval boundaries, approvals, retention, logging, escalation and monitoring. Translate it, enforce it, and keep it visible.",
+        "hashtags": [
+          "#LegalTech",
+          "#AIGovernance",
+          "#LawFirms"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Govern legal AI before it governs your workflow",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "AI governance for law firms",
+  "youtube": {
+    "title": "AI Governance for Law Firms: Turn Policy Into Workflow Controls",
+    "description": "Legal AI governance decides who can use AI, what data it can reach, how outputs are reviewed, and how the firm monitors risk. This video walks through the six governance pillars, how policy becomes workflow logic, the policy areas a program should cover, what an attorney review gate looks like on a single output, and four steps from AI policy to governed AI operations.\n\nLaw.co: https://law.co/\nAI Governance for Law Firms: https://law.co/law-ai-governance\n\nChapters\n0:00 Intro\n0:18 What legal AI governance is\n0:42 The six pillars\n1:19 Policy becomes workflow logic\n1:57 The five-layer operating model\n2:29 Policy areas to cover\n2:56 One governed output\n3:29 Human in the loop\n3:57 Four implementation steps\n4:33 Private LLMs and RAG\n4:50 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI governance",
+      "legal AI governance",
+      "law firm AI policy",
+      "legal AI",
+      "human in the loop",
+      "AI audit trails",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What legal AI governance is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The six pillars"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Policy becomes workflow logic"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The five-layer operating model"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Policy areas to cover"
+      },
+      {
+        "segmentId": "n07",
+        "label": "One governed output"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Human in the loop"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four implementation steps"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Private LLMs and RAG"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4.8,
+      "crop": "560:620:632:150"
+    },
+    "master": {
+      "kicker": "Legal AI governance",
+      "from": "Binder",
+      "figure": "Workflow",
+      "line": "Where AI policy belongs",
+      "note": "Law.co · AI Governance for Law Firms"
+    },
+    "sh1": {
+      "kicker": "Law firm AI",
+      "figure": "Guardrails",
+      "line": "6 controls every firm needs",
+      "note": "Law.co · AI Governance for Law Firms"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Human review",
+      "line": "Before AI output moves",
+      "note": "Law.co · AI Governance for Law Firms"
+    },
+    "sh3": {
+      "kicker": "Legal AI governance",
+      "figure": "Enforce it",
+      "line": "Turn policy into workflow",
+      "note": "Law.co · AI Governance for Law Firms"
+    }
+  }
+}
