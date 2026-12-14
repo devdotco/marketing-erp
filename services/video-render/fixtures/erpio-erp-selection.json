@@ -1,0 +1,1010 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://erp.io/services/erp-selection",
+    "title": "ERP selection advisory: Choosing well, including choosing someone else",
+    "hash": "erpio-erp-selection-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/services/erp-selection",
+      "title": "ERP.io, ERP selection advisory (retrieved Dec 14, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "titleOptions": [
+    "How to Choose an ERP: Requirements, Scenario Demos and References",
+    "Choosing an ERP? Don't Pick Whoever Demoed Best",
+    "ERP Selection in Four Weeks: How to Choose on Evidence"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most ERP selections go wrong long before anyone signs a contract. They go wrong in the requirements, in the demos, and in who's paying the adviser. I'm Eric Lamanna with ERP.io. Here's how we run an ERP selection in four weeks, and why the answer is sometimes a competitor.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Let's start with the obvious problem. We sell an ERP, and we also sell advice about buying one. That's a conflict, and we say so. The way ERP.io handles it is simple. We're paid for the advice, we take no referral fees from anybody, ever, and when the right answer is a competitor, we write that down. If the conclusion is NetSuite, or Sage Intacct, or keeping what you already have, that's what the report says.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "And the standard version of this in the industry is worse than it looks. Most independent selection consultancies take referral fees from the vendors they recommend. That's a conflict with no disclosure at all. An independent adviser paid by the vendor they recommend is not independent. So before the first meeting, ask any adviser one question: how are you compensated? It's also why our advice is priced to be worth doing on its own.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Here's where the weeks go in a typical ERP buying process. Most companies spend six to eighteen months tolerating the old system before they even start looking. Then about three weeks building requirements, two weeks shortlisting, four weeks of demos and scenarios, two weeks of references, and three weeks of negotiation. Then roughly twenty weeks of implementation, which is where the decision is actually tested. Requirements, demos and references are the phases where buyers under-invest.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Requirements are where projects are lost. Nearly a third of the stalled implementations we're brought into failed because requirements never settled. Not because the software couldn't do it. That's the rarest cause, by some distance. They failed because scope kept moving, as people discovered what they hadn't specified. A requirements list nobody can trace to a real workflow is where selection projects go wrong. So requirements should come from your actual transactions and processes, not from a template. Building them takes about three weeks of a typical selection, and it's the phase that determines everything.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "That's why the first two weeks go to analysing transactions and mapping processes, not just interviewing people. Interviews alone aren't enough. What people say they need and what their data shows they do diverge more than anyone expects, and that divergence is where the surprises live. Then the requirements are weighted with your team, and the weights are agreed and written down before any vendor is scored. Because weights set after the demos are weights chosen to justify a preference.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Next comes the shortlist. Three products, not ten, scanned against your weighted requirements, with the reasons the others were excluded written down. And we're scored on the same sheet as everyone else. Including us, or excluding us, on the same criteria, with our own weaknesses named.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then the demos. A vendor demo is a rehearsed path through a clean dataset. It tells you nothing about how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. A standard demo tests the vendor's ability to demo. A scenario demo tests the product. So we write scenarios from your real transactions, send them to every candidate in advance, and attend the demos. The vendors who prepare properly, and the ones who deflect, become obvious within twenty minutes. And that itself tells you something about the implementation ahead.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then references. Vendor-supplied references are selected. So we ask for two customers who left, and we call them. Some vendors refuse, which is an answer. The ones who provide them are usually the ones worth shortlisting, and those conversations are more useful than any number of happy customers. References take about two weeks, and they're one of the phases where buyers under-invest. So ask for two customers who left, not just two who stayed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "The last week produces the report and the decision: a scored comparison, a three-year total cost, the risks named for each candidate, and a recommendation with its reasoning. That total cost covers license, implementation, integration and internal time. The last one is usually the largest, and it's almost never in a vendor proposal. And a selection report with no downside on the recommended option is not a report. So the risks are named for every candidate, including us.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Sometimes the answer is nobody. A meaningful share of these engagements conclude that the existing system is adequate, and that the real problem is a process, a data quality issue, or one missing integration. That's a legitimate outcome, and it saves considerably more than the fee. We treat it as a normal result, not a failure of the engagement.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "The engagement itself runs four weeks, at a fixed fee. That fee is the only compensation. It's credited against implementation if you choose us, which doesn't change what the report concludes. And we write the scenarios and attend the demos, because a demo of your edge cases is worth ten demos of the vendor's standard path. And yes, sometimes we recommend ourselves, on the same scoring sheet as everyone else, with our own weaknesses named. If we're not the right answer, the report says so.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So whether you land on ERP.io, on a competitor, or on the system you already have, the goal is the same: a defensible decision with the reasoning written down, rather than a shortlist built from whoever demoed best. Choose on evidence, not on demos. Tell us what you're evaluating, and we'll tell you honestly whether we can advise without a conflict.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Choosing well, including choosing someone else",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/erp-selection",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/erp-selection",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How we handle the conflict",
+        "nodes": [
+          "Paid for the advice",
+          "No referral fees from anybody, ever",
+          "A competitor? The report says so"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people reading report meeting",
+          "finance team reviewing documents office",
+          "colleagues reviewing report table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake office",
+          "businessmen shaking hands meeting",
+          "handshake deal office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Ask how they are compensated",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/erp-selection",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/erp-selection",
+        "selector": ".pullquote",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "overwhelmed office worker paperwork",
+          "stressed businessman spreadsheet laptop",
+          "frustrated man laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where the weeks go in an ERP buying process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/erp-selection",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/erp-selection",
+        "selector": ".graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nearly a third of the stalled implementations we are brought into failed because requirements never settled.",
+        "attribution": "ERP.io · erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.36,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Why they stalled",
+        "nodes": [
+          "Rarest cause — The software — couldn't do it",
+          "The usual story — Moving scope — requirements never settled"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing invoices",
+          "financial spreadsheet laptop accountant",
+          "accounting documents calculator desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Requirements from your data",
+        "nodes": [
+          "Analyse transactions",
+          "Map processes",
+          "Weight with your team"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "When the weights are set",
+        "nodes": [
+          "Before any vendor is scored — Agreed — and written down",
+          "After the demos — Chosen — to justify a preference"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.354,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Four weeks",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/erp-selection",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/erp-selection",
+        "selector": "#steps",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.354,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team watching laptop presentation",
+          "business meeting laptop screen",
+          "colleagues looking at computer screen office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What a rehearsed demo won't show you",
+        "nodes": [
+          "Your intercompany elimination",
+          "Your revenue allocation",
+          "Eleven invoices paid with one short wire"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.52,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Scenario demos",
+        "nodes": [
+          "Written from your transactions",
+          "Sent to every candidate in advance",
+          "Attended and scored live"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting laptop discussion office",
+          "business team discussion laptop",
+          "colleagues discussing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "References worth taking",
+        "nodes": [
+          "Vendor-supplied — Selected — happy customers",
+          "Ours — Two who left — and we call them"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businessman phone call office",
+          "business phone call desk",
+          "woman phone call office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Week four: the report",
+        "nodes": [
+          "Scored comparison",
+          "Three-year total cost",
+          "Named risks per candidate",
+          "A recommendation with its reasoning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.36,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three-year total cost",
+        "nodes": [
+          "License",
+          "Implementation",
+          "Integration",
+          "Internal time → usually the largest"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What the engagement produces",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/erp-selection",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/erp-selection",
+        "selector": "#situation .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office team whiteboard process planning",
+          "business process planning whiteboard",
+          "team planning sticky notes office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.38,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When the answer is nobody, the real problem is",
+        "nodes": [
+          "A process",
+          "A data quality issue",
+          "One missing integration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The engagement",
+        "nodes": [
+          "Length — Four weeks — fixed fee",
+          "Paid by — You only — no referral fees",
+          "If you choose us — Credited — against implementation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop spreadsheet data analysis office",
+          "analyst working data laptop",
+          "business data dashboard laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A defensible decision",
+        "nodes": [
+          "Not — Whoever demoed best — a shortlist by impression",
+          "Instead — Evidence — the reasoning written down"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/erp-selection"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0.27,
+      "to": 0.745,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0.745,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Choose on evidence, not on demos",
+        "attribution": "erp.io/services/erp-selection"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Why do ERP projects stall?",
+      "copy": {
+        "title": "Why ERP Projects Stall: It's Rarely the Software",
+        "text": "Nearly a third of the stalled ERP implementations ERP.io is brought into failed because requirements never settled, not because the software couldn't do it. Scope kept moving as people discovered what they hadn't specified. Requirements should come from your actual transactions and processes, not from a template.\n\nERP.io: https://erp.io/\nERP selection advisory: https://erp.io/services/erp-selection\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#FinanceLeaders"
+        ],
+        "youtubeTitle": "Why ERP Projects Stall: It's Rarely the Software",
+        "youtubeDescription": "Nearly a third of the stalled ERP implementations ERP.io is brought into failed because requirements never settled, not because the software couldn't do it. Scope kept moving as people discovered what they hadn't specified. Requirements should come from your actual transactions and processes, not from a template.\n\nERP.io: https://erp.io/\nERP selection advisory: https://erp.io/services/erp-selection\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Nearly a third of the stalled ERP implementations ERP.io is brought into failed because requirements never settled, not because the software couldn't do it. Scope kept moving as people discovered what they hadn't specified. Requirements should come from your actual transactions and processes, not from a template.",
+        "tiktokCaption": "Nearly a third of the stalled ERP implementations ERP.io is brought into failed because requirements never settled, not because the software couldn't do it. Scope kept moving as people discovered what they hadn't specified. Requirements should come from your actual transactions and processes, not from a template.",
+        "facebookCaption": "Nearly a third of the stalled ERP implementations ERP.io is brought into failed because requirements never settled, not because the software couldn't do it. Scope kept moving as people discovered what they hadn't specified. Requirements should come from your actual transactions and processes, not from a template."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "What an ERP demo won't show you",
+      "copy": {
+        "title": "ERP Demos: Test the Product, Not the Pitch",
+        "text": "A vendor demo is a rehearsed path through a clean dataset. It won't show how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. Scenario demos are written from your real transactions and sent to every candidate in advance.\n\nERP.io: https://erp.io/\nERP selection advisory: https://erp.io/services/erp-selection\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPSelection",
+          "#CFO"
+        ],
+        "youtubeTitle": "ERP Demos: Test the Product, Not the Pitch",
+        "youtubeDescription": "A vendor demo is a rehearsed path through a clean dataset. It won't show how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. Scenario demos are written from your real transactions and sent to every candidate in advance.\n\nERP.io: https://erp.io/\nERP selection advisory: https://erp.io/services/erp-selection\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A vendor demo is a rehearsed path through a clean dataset. It won't show how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. Scenario demos are written from your real transactions and sent to every candidate in advance.",
+        "tiktokCaption": "A vendor demo is a rehearsed path through a clean dataset. It won't show how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. Scenario demos are written from your real transactions and sent to every candidate in advance.",
+        "facebookCaption": "A vendor demo is a rehearsed path through a clean dataset. It won't show how the product handles your intercompany elimination, your revenue allocation, or the customer who pays eleven invoices with one short wire. Scenario demos are written from your real transactions and sent to every candidate in advance."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Choose on evidence, not on demos",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "title": "How to Choose an ERP: Requirements, Scenario Demos and References",
+  "youtube": {
+    "title": "How to Choose an ERP: Requirements, Scenario Demos and References",
+    "description": "How do you choose an ERP without picking whoever demoed best? Eric Lamanna of ERP.io walks through a four-week ERP selection: requirements derived from your own transactions, a three-product shortlist, scenario demos built from your data, references from customers who left, and a report with a three-year total cost and named risks, including when the answer is a competitor or no change at all.\n\nERP.io: https://erp.io/\nERP selection advisory: https://erp.io/services/erp-selection\n\nChapters\n0:00 Intro\n0:16 The conflict, addressed\n0:39 Ask how advisers are paid\n1:02 Where the weeks go\n1:29 Why projects stall\n2:01 Requirements from your data\n2:26 A real shortlist\n2:42 Scenario demos\n3:14 References who left\n3:38 The report and three-year cost\n4:05 When the answer is nobody\n4:24 How the engagement works\n4:50 Choose on evidence\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP selection",
+      "how to choose an ERP",
+      "ERP selection process",
+      "ERP vendor demos",
+      "ERP requirements",
+      "ERP selection consultant",
+      "ERP total cost of ownership",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The conflict, addressed"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Ask how advisers are paid"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where the weeks go"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Why projects stall"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Requirements from your data"
+      },
+      {
+        "segmentId": "n07",
+        "label": "A real shortlist"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Scenario demos"
+      },
+      {
+        "segmentId": "n09",
+        "label": "References who left"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The report and three-year cost"
+      },
+      {
+        "segmentId": "n11",
+        "label": "When the answer is nobody"
+      },
+      {
+        "segmentId": "n12",
+        "label": "How the engagement works"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Choose on evidence"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3,
+      "crop": "800:900:540:0"
+    },
+    "master": {
+      "kicker": "Stalled ERP projects",
+      "figure": "Nearly 1 in 3",
+      "line": "Lost at requirements",
+      "note": "Stalled implementations ERP.io takes over · erp.io"
+    },
+    "sh1": {
+      "kicker": "Why ERP projects stall",
+      "figure": "Not the software",
+      "line": "So what is it?",
+      "note": "erp.io/services/erp-selection"
+    },
+    "sh2": {
+      "kicker": "ERP vendor demos",
+      "figure": "20 min",
+      "line": "to spot who deflects",
+      "note": "erp.io/services/erp-selection"
+    }
+  },
+  "thumbnailText": "Nearly 1 in 3"
+}
