@@ -1,0 +1,1049 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bUCC\\b",
+        "say": "U C C",
+        "display": "UCC"
+      },
+      {
+        "match": "\\bHR\\b",
+        "say": "H R",
+        "display": "HR"
+      },
+      {
+        "match": "\\bIP\\b",
+        "say": "I P",
+        "display": "IP"
+      },
+      {
+        "match": "\\bCSV\\b",
+        "say": "C S V",
+        "display": "CSV"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "8b6f9da2580e42feb9ca43476265bae9"
+  },
+  "source": {
+    "url": "https://vdr.ai/tools/due-diligence-request-list-generator",
+    "title": "Due Diligence Request List Generator",
+    "hash": "vdrai-due-diligence-request-list-generator-2026-12-13"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/tools/due-diligence-request-list-generator",
+      "title": "VDR.ai, Due Diligence Request List Generator (retrieved Dec 13, 2026; counts read from the generator's list for each deal type)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Due Diligence Request List: Which Requests Come First?",
+    "Free Due Diligence Request List Generator: 26 Requests, Ranked by Priority",
+    "Due Diligence Checklist by Deal Type: What to Request First"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A due diligence request list can run to dozens of items. The hard part is knowing which ones to chase first. I'm Nate Nead with VDR.ai. Let's walk through our free Due Diligence Request List Generator, and how it ranks every request by priority.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Every deal starts with the same question: what do we ask for? Pick a deal type in the generator, and it builds a request list across 10 categories: legal, financial, tax, HR, IP, customer, operational, debt, real estate and compliance. There are 13 deal types to choose from, from sell-side and buy-side M&A to capital raises, debt financing and distressed transactions.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Take a sell-side M&A deal. The list comes back with 26 request items: 10 marked High priority, 12 Medium and 4 Low. Each row names a category, the request itself and its priority. So instead of a flat checklist, the deal team gets an order to work in: what to request first, and what can follow.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So how is priority assigned? Each item carries a High, Medium or Low rating that reflects how commonly it drives deal terms or blocks closing. Items like organizational documents, audited financials, material contracts and debt schedules are typically High across most deal types. The page is clear that this is a general guide, not a substitute for your own diligence plan. It also differs from VDR.ai's Data Room Checklist Generator, which lists documents to request by transaction type, role and industry. This tool adds the priority column, so a diligence team can sequence its review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "insight",
+      "text": "Here's what lands in High priority for a sell-side deal. On the legal side: corporate organizational documents and the cap table, material contracts and change-of-control provisions, and pending litigation and regulatory correspondence. On the numbers side: three years of audited financial statements, quality of earnings adjustments and add-backs, and three years of federal and state tax returns. Then the employee census with compensation, IP registrations, the top 20 customer contracts and concentration, and loan agreements with the debt schedule and covenants.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "insight",
+      "text": "Change the deal type, and the list re-weights. Choose debt financing, and guarantees, liens and UCC filings move up from Medium to High, alongside the loan agreements and covenants that were already there. That takes the list to 11 High-priority items. Choose a real estate acquisition instead, and it's leases, title reports and property condition that move up to High. Again, 11 in total. Same 26 requests, a different order. And you can switch back and forth: changing the deal type regenerates the list and re-orders the priorities immediately.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "insight",
+      "text": "Distressed transactions go further. Permits and licenses move up to High, and so do guarantees, liens and UCC filings, for 12 High-priority items. As the page puts it, distressed deals elevate the legal and debt categories. A capital raise also reaches 12, but for a different reason: accounts receivable and payable aging, and budget-to-actual variance analysis, both move up to High.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "A lower priority changes when an item comes up, not whether it's on the list. And the list isn't a complete diligence checklist. Actual scope depends on deal size, industry, jurisdiction and buyer requirements, and it should be reviewed with counsel or your diligence advisor.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The same categories and items apply to buy-side and sell-side diligence. The page suggests adjusting priority in your own copy, based on which side you represent. Nothing is saved until you export it, either as a CSV to sort or load into a project tracker, or as plain text for an email. Export unlocks with a work email.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "insight",
+      "text": "Here's the catch with any request list, including this one. But a static list only answers one question: what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow, not a spreadsheet. Most teams start with a list like this one, then move it into a data room, where each request becomes a trackable item tied to an uploaded document, an assigned owner and a status the whole deal team can see. That's the gap between a checklist and diligence you can actually track.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "takeaway",
+      "text": "That's the next step on the page. Create a diligence room, and the list becomes trackable requests with owners, status and due dates. From there, a VDR.ai deal room adds AI diligence, reconciliation and source-cited outputs. Any AI output should still be reviewed by your deal team and advisors before anyone relies on it.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Ask for the right documents, in the right order. I'm Nate Nead with VDR.ai. Try the free Due Diligence Request List Generator at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting documents office",
+          "lawyers reviewing documents conference table",
+          "business people reviewing paperwork meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "10 request categories",
+        "nodes": [
+          "Legal · Financial · Tax",
+          "HR · IP · Customer",
+          "Operational · Debt",
+          "Real estate · Compliance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "13 deal types, including",
+        "nodes": [
+          "Sell-side and buy-side M&A",
+          "Add-on and platform acquisitions",
+          "Capital raise and debt financing",
+          "Distressed transaction and joint venture"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The generated list: sell-side M&A",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/tools/due-diligence-request-list-generator",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Due Diligence Request List Generator",
+        "selector": "div[class*=\"overflow-x-auto\"][class*=\"radius-card\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "Sell-side M&A request list, 26 items by priority",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "High",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Medium",
+            "value": 12,
+            "citationId": "c0"
+          },
+          {
+            "label": "Low",
+            "value": 4,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How priority is assigned",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/tools/due-diligence-request-list-generator",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Due Diligence Request List Generator",
+        "selector": "div[class=\"mb-8 last:mb-0\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.38,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Typically High across most deal types",
+        "nodes": [
+          "Organizational documents",
+          "Audited financials",
+          "Material contracts",
+          "Debt schedules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two free VDR.ai tools",
+        "nodes": [
+          "Data Room Checklist — What — documents by deal, role, industry",
+          "Request List Generator — When — adds a priority column"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "legal documents signing desk",
+          "contract documents folder office",
+          "business documents stack desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "High priority, sell-side M&A (1 of 2)",
+        "nodes": [
+          "Organizational documents and cap table",
+          "Material contracts, change-of-control",
+          "Pending litigation, regulatory correspondence",
+          "Audited financial statements (3 years)",
+          "Quality of earnings adjustments and add-backs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "High priority, sell-side M&A (2 of 2)",
+        "nodes": [
+          "Federal and state tax returns (3 years)",
+          "Employee census with compensation",
+          "Patent, trademark and copyright registrations",
+          "Top-20 customer contracts and concentration",
+          "Loan agreements, debt schedule, covenants"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Debt financing re-weights the list",
+        "nodes": [
+          "Sell-side M&A — Medium — guarantees, liens, UCC filings",
+          "Debt financing — High — 11 High-priority items"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "commercial building exterior",
+          "office building real estate exterior",
+          "warehouse property exterior"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Real estate acquisition",
+        "nodes": [
+          "Sell-side M&A — Medium — leases, title, property condition",
+          "Real estate — High — 11 High-priority items"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "bars",
+        "title": "High-priority items out of 26, by deal type",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Sell-side M&A",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Debt financing",
+            "value": 11,
+            "citationId": "c0"
+          },
+          {
+            "label": "Real estate",
+            "value": 11,
+            "citationId": "c0"
+          },
+          {
+            "label": "Capital raise",
+            "value": 12,
+            "citationId": "c0"
+          },
+          {
+            "label": "Distressed",
+            "value": 12,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Capital raise: moved up to High",
+        "nodes": [
+          "Accounts receivable / payable aging",
+          "Budget-to-actual variance analysis"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Scope depends on",
+        "nodes": [
+          "Deal size",
+          "Industry",
+          "Jurisdiction",
+          "Buyer requirements",
+          "Review with counsel or your diligence advisor"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Buy-side or sell-side",
+        "nodes": [
+          "Same list — Both sides — same categories and items",
+          "Your copy — Adjust — priority for your side"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing laptop spreadsheet",
+          "project management board laptop",
+          "businessman email laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Export the list",
+        "nodes": [
+          "Choose deal type",
+          "Unlock with work email",
+          "CSV or plain text"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A static list vs. tracked diligence",
+        "nodes": [
+          "Static list — What — to ask for",
+          "Workflow — Who, when — owner, received, follow-up"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.35,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From request list to tracked diligence",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/tools/due-diligence-request-list-generator",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Due Diligence Request List Generator",
+        "selector": "div[class=\"mb-8 last:mb-0\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team collaboration laptop office",
+          "coworkers discussing project laptop",
+          "business team planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Create diligence room",
+        "nodes": [
+          "Request list",
+          "Trackable requests",
+          "Owners, status, due dates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Due Diligence Request List Generator"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "In a VDR.ai deal room",
+        "nodes": [
+          "AI diligence",
+          "Reconciliation",
+          "Source-cited outputs",
+          "Reviewed by your deal team and advisors"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.79,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.79,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Free due diligence request list generator",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Which requests come first?",
+      "copy": {
+        "title": "10 Diligence Requests to Make First (Sell-Side M&A)",
+        "text": "For a sell-side M&A deal, VDR.ai's free Due Diligence Request List Generator marks 10 of its 26 request items High priority: organizational documents and cap table, material contracts, litigation, audited financials, quality of earnings, tax returns, the employee census, IP registrations, top-20 customer contracts and the debt schedule.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#MergersAndAcquisitions",
+          "#PrivateEquity"
+        ],
+        "youtubeTitle": "10 Diligence Requests to Make First (Sell-Side M&A)",
+        "youtubeDescription": "For a sell-side M&A deal, VDR.ai's free Due Diligence Request List Generator marks 10 of its 26 request items High priority: organizational documents and cap table, material contracts, litigation, audited financials, quality of earnings, tax returns, the employee census, IP registrations, top-20 customer contracts and the debt schedule.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "For a sell-side M&A deal, VDR.ai's free Due Diligence Request List Generator marks 10 of its 26 request items High priority: organizational documents and cap table, material contracts, litigation, audited financials, quality of earnings, tax returns, the employee census, IP registrations, top-20 customer contracts and the debt schedule.",
+        "tiktokCaption": "For a sell-side M&A deal, VDR.ai's free Due Diligence Request List Generator marks 10 of its 26 request items High priority: organizational documents and cap table, material contracts, litigation, audited financials, quality of earnings, tax returns, the employee census, IP registrations, top-20 customer contracts and the debt schedule.",
+        "facebookCaption": "For a sell-side M&A deal, VDR.ai's free Due Diligence Request List Generator marks 10 of its 26 request items High priority: organizational documents and cap table, material contracts, litigation, audited financials, quality of earnings, tax returns, the employee census, IP registrations, top-20 customer contracts and the debt schedule."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Debt deals re-rank the list",
+      "copy": {
+        "title": "Debt Financing Re-Ranks Your Diligence List",
+        "text": "Switch the deal type to debt financing in VDR.ai's Due Diligence Request List Generator, and guarantees, liens and UCC filings move up from Medium to High: 11 High-priority items out of 26. A real estate acquisition moves leases, title reports and property condition up instead.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#DebtFinancing",
+          "#RealEstateInvesting"
+        ],
+        "youtubeTitle": "Debt Financing Re-Ranks Your Diligence List",
+        "youtubeDescription": "Switch the deal type to debt financing in VDR.ai's Due Diligence Request List Generator, and guarantees, liens and UCC filings move up from Medium to High: 11 High-priority items out of 26. A real estate acquisition moves leases, title reports and property condition up instead.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Switch the deal type to debt financing in VDR.ai's Due Diligence Request List Generator, and guarantees, liens and UCC filings move up from Medium to High: 11 High-priority items out of 26. A real estate acquisition moves leases, title reports and property condition up instead.",
+        "tiktokCaption": "Switch the deal type to debt financing in VDR.ai's Due Diligence Request List Generator, and guarantees, liens and UCC filings move up from Medium to High: 11 High-priority items out of 26. A real estate acquisition moves leases, title reports and property condition up instead.",
+        "facebookCaption": "Switch the deal type to debt financing in VDR.ai's Due Diligence Request List Generator, and guarantees, liens and UCC filings move up from Medium to High: 11 High-priority items out of 26. A real estate acquisition moves leases, title reports and property condition up instead."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Who owns each request?",
+      "copy": {
+        "title": "Your Diligence Request List Can't Do This",
+        "text": "A static diligence request list answers what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow in a data room.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#VirtualDataRoom",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "Your Diligence Request List Can't Do This",
+        "youtubeDescription": "A static diligence request list answers what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow in a data room.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A static diligence request list answers what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow in a data room.",
+        "tiktokCaption": "A static diligence request list answers what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow in a data room.",
+        "facebookCaption": "A static diligence request list answers what to ask for. It doesn't track who owns each request, whether the document has come in, or whether it still needs follow-up. That takes a structured workflow in a data room."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Free due diligence request list generator",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "description": "Which diligence requests should a deal team chase first? Nate Nead of VDR.ai walks through the free Due Diligence Request List Generator: 26 request items across 10 categories, each ranked High, Medium or Low, and how the ranking shifts for debt financing, real estate acquisitions, capital raises and distressed transactions. Plus why a static list stops at what to ask for, and how teams move it into a data room to track owners and status.\n\nVDR.ai: https://vdr.ai/\nTry the generator: https://vdr.ai/tools/due-diligence-request-list-generator\n\nChapters\n0:00 Intro\n0:16 Categories and deal types\n0:42 A sell-side list\n1:02 How priority is assigned\n1:40 The 10 High-priority requests\n2:14 Debt and real estate deals\n2:47 Distressed deals and capital raises\n3:13 Not a complete checklist\n3:30 Buy-side, sell-side and export\n3:51 From list to tracked diligence\n4:25 Into a diligence room\n4:46 Wrap-up\n\nThe list is a general starting point, not a complete diligence checklist, and not legal, tax or accounting advice. Counts are from the generator's lists as retrieved on Dec 13, 2026.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "due diligence request list",
+      "due diligence checklist",
+      "M&A due diligence",
+      "virtual data room",
+      "debt financing due diligence",
+      "sell-side due diligence",
+      "diligence request tracker",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Categories and deal types"
+      },
+      {
+        "segmentId": "n03",
+        "label": "A sell-side list"
+      },
+      {
+        "segmentId": "n04",
+        "label": "How priority is assigned"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The 10 High-priority requests"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Debt and real estate deals"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Distressed deals and capital raises"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Not a complete checklist"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Buy-side, sell-side and export"
+      },
+      {
+        "segmentId": "n10",
+        "label": "From list to tracked diligence"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Into a diligence room"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2.5,
+      "crop": "520:580:730:40"
+    },
+    "master": {
+      "kicker": "Due diligence request list",
+      "figure": "High first",
+      "line": "Which requests block closing?",
+      "note": "VDR.ai Due Diligence Request List Generator"
+    },
+    "sh1": {
+      "kicker": "Sell-side M&A",
+      "figure": "Ask first",
+      "line": "The High-priority requests",
+      "note": "VDR.ai Due Diligence Request List Generator"
+    },
+    "sh2": {
+      "kicker": "Debt financing",
+      "figure": "Liens first",
+      "line": "The list re-ranks",
+      "note": "VDR.ai Due Diligence Request List Generator"
+    },
+    "sh3": {
+      "kicker": "Your request list",
+      "figure": "Who owns it?",
+      "line": "A static list can't say",
+      "note": "VDR.ai Due Diligence Request List Generator"
+    }
+  },
+  "thumbnailText": "High first",
+  "title": "Due Diligence Request List: Which Requests Come First?"
+}
