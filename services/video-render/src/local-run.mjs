@@ -55,14 +55,14 @@ const LOOKS = [
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island", faceCrop: "520:580:820:30" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close", faceCrop: "800:880:560:0" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall", faceCrop: "560:620:632:150" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K", faceCrop: "700:780:632:40" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)", faceCrop: "780:860:570:20" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)", faceCrop: "860:960:530:0" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "0253e001d06a44d19e50d718e01f8e16", setting: "suit", note: "navy suit and tie (photo avatar, PORTRAIT image: check the 16:9 framing)", portrait: true },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)" },
@@ -512,7 +512,7 @@ async function images() {
             if (!e) return null;
             e.classList.add("__vr-keep");
             const st = document.createElement("style");
-            st.textContent = "body * { visibility: hidden !important; } .__vr-keep, .__vr-keep * { visibility: visible !important; }";
+            st.textContent = "body * { visibility: hidden !important; } .__vr-keep, .__vr-keep * { visibility: visible !important; opacity: 1 !important; transition: none !important; animation: none !important; }";
             document.head.appendChild(st);
             e.scrollIntoView({ block: "start" });
             const b = e.getBoundingClientRect();
