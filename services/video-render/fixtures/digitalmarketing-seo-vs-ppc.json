@@ -1,0 +1,977 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "PPC\\.co",
+        "say": "P P C dot co",
+        "display": "PPC.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://ppc.co/blog/seo-vs-ppc",
+    "title": "SEO vs. PPC: 21 Best Practices for Organic & Paid Marketing",
+    "hash": "digitalmarketing-seo-vs-ppc-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://ppc.co/blog/seo-vs-ppc",
+      "title": "PPC.co, SEO vs. PPC: 21 Best Practices for Organic & Paid Marketing (Timothy Carter, March 7, 2025; read Dec 14, 2026), text and in-article graphics; the 15% branded-keyword figure is the graphic's 'some experts say', and 0.2% to 1.2% is its landing-page illustration"
+    }
+  ],
+  "titleOptions": [
+    "SEO vs. PPC: How to Run Organic and Paid Search Together",
+    "SEO or PPC? Stop Picking One",
+    "SEO vs. PPC: 21 Best Practices, the Ones That Matter"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Ask ten marketers whether to put your budget into SEO or pay-per-click ads, and you'll hear two camps. One says rank organically. The other says buy the clicks. Picking only one leaves part of the results page to someone else. I'm Nate Nead with Digital.Marketing. Here's how to run organic and paid search together.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the basics, from PPC.co's guide, SEO versus PPC: 21 best practices. SEO is about climbing the organic rankings: content on your site, technical factors like load time and security, and links from other sites. It's a long-term strategy that takes many months, sometimes years, to fully develop. PPC means bidding on ads in Google Ads and similar platforms. You choose the keywords, the audience and the spend, and you pay only when someone clicks. But the cost climbs with competition.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Their strengths are complementary. SEO is cost-effective, but slow and time-intensive. PPC is fast and reliable, but more expensive. What they don't do is feed each other directly. Paying for an ad on a keyword won't raise your organic ranking for it, and ranking well organically won't directly help your ad campaign. The gains come from running them as one plan.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So here's the first play. Use PPC as a shortcut to immediate visibility. Even if you publish great content and build links every week, SEO may take weeks or months to show ranking progress, and longer to bring a steady stream of traffic. Ads can start sending visitors right now, for as long as you keep paying. And that's the catch: the moment you stop paying, the ads disappear. So point SEO at evergreen keywords, the pages you want to keep working for the foreseeable future.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Second, make your ad account a testing ground. In paid search you control every variable, split tests are easy, and the reporting shows exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions. If one keyword converts far better than another, build organic content around it. That only works if your SEO and PPC teams share their data instead of working in silos.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Think of it as one goal, not two: covering as much of the search results page as you can. Ads can win more visibility in some places. Organic pages cover the keywords that are too expensive to justify a bid.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Next, get specific. At least in the beginning, target niche audiences rather than everyone. The guide's example: optimizing for young men in college beats optimizing for everyone in the country. Less competition means cheaper ads and faster rankings, and more relevance means more conversions. Local terms work the same way. Local ads are cheaper than national ones, and local pages rank faster. Give those visitors localized landing pages.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then look for hidden keywords in the buyer journey. Before people know products like yours exist, they search for the problem, in phrases like slow air leak, or why nobody is applying for a job. Those searches reveal intent, and fewer competitors chase them. And avoid keyword traps: terms with high volume and low competition that look good on paper, but have nothing to do with your business or your buyers.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Watch your competitors closely, too. Competitors can be brutal. Some will pay to show up for your branded keywords, or take over a niche you thought was yours. Those moves are easy to spot, but only if you're paying attention to recent changes in the results pages that matter to you. So make competitor monitoring a routine, take notice of any major activity, and respond. On budget, the guide's graphic notes that some experts suggest dedicating about 15% of your ad budget to branded keywords.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then make every click count. Send organic and paid visitors to landing pages built for their segment. The same page can serve both channels. In the guide's illustration, an optimized landing page lifts conversion from 0.2% to 1.2%. On the organic side, optimize for click-through rate, clicks divided by impressions, with titles and descriptions that match search intent. And on your ads, use extensions, like your location or a button to call you directly.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "A few more from the 21. Think beyond Google: Bing, DuckDuckGo, Facebook and YouTube are worth a look, and Google attracts the most competitors. Use ads to promote your best content, so hundreds or even thousands of people see it, and links come easier. Keep one brand voice across your ads and your organic pages. And automate whatever you can, because both channels can eat your week.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So don't pick a side. Run SEO and PPC as one search plan. The full guide is linked below, and if you want help with both, start at Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "google search laptop typing",
+          "person searching internet laptop",
+          "typing search engine computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "SEO vs. PPC: the basics",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/seo-vs-ppc",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc",
+        "selector": "img[alt=\"SEO vs. PPC: The Basics\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Complementary strengths",
+        "nodes": [
+          "SEO — Cost-effective — but slow and time-intensive",
+          "PPC — Fast and reliable — but more expensive"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What they don't do for each other",
+        "nodes": [
+          "Ads → organic rank — No direct effect — no lift to domain authority or ranking potential",
+          "Organic rank → ads — No direct benefit — to your PPC campaign"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team planning meeting",
+          "business team meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "SEO vs. PPC results over time",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/seo-vs-ppc",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc",
+        "selector": "img[alt=\"PPC-SEO Overlap\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing blog laptop",
+          "person typing on laptop at desk",
+          "woman working on laptop home"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ads for now, SEO for keeps",
+        "nodes": [
+          "PPC — Traffic right now — gone when you stop paying",
+          "SEO — Evergreen keywords — a lasting impact"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "people analyzing data laptop office",
+          "woman looking at charts laptop",
+          "marketing team laptop meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test in ads, then use it in organic",
+        "nodes": [
+          "Headlines",
+          "Keyword selection",
+          "Descriptions",
+          "Audience positioning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "colleagues discussing laptop office",
+          "team collaborating office computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.647,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.647,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "One goal: cover the results page",
+        "nodes": [
+          "Paid ads — More visibility — in some contexts",
+          "Organic pages — Keywords — too expensive to justify a bid"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "college students campus laptop",
+          "students studying laptop library"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.28,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Get specific",
+        "nodes": [
+          "Niche audiences → less competition",
+          "More relevance → more conversions",
+          "Local ads → cheaper than national",
+          "Localized landing pages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business owner shop",
+          "local coffee shop owner"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Hidden keywords along the buyer journey",
+        "nodes": [
+          "1 · Unaware of a problem",
+          "2 · Aware of the problem",
+          "3 · Aware of solutions",
+          "4 · Aware of your product",
+          "5 · Aware of your brand"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.5,
+      "to": 0.66,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing search engine smartphone",
+          "person searching on phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Avoid keyword traps",
+        "nodes": [
+          "On paper — High volume, low competition — looks like a win",
+          "Ask first — Is it relevant? — to your business and your buyers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man working on computer office",
+          "businessman using laptop desk",
+          "person browsing website computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.32,
+      "to": 0.714,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Keep watching for",
+        "nodes": [
+          "Bids on your branded keywords",
+          "Takeovers of your niche",
+          "Recent changes in your results pages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.714,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "About 15% of ad budget to branded keywords",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/seo-vs-ppc",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc",
+        "selector": "img[alt=\"ad budget to branded keywords\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Illustration: an optimized landing page",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/seo-vs-ppc",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc",
+        "selector": "img[alt=\"Landing Page Optimization\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 0.82,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Click-through rate = clicks ÷ impressions",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/seo-vs-ppc",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc",
+        "selector": "img[alt=\"Click-Through Rate (CTR)\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person calling on smartphone",
+          "man making phone call"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "More from the 21",
+        "nodes": [
+          "Think beyond Google",
+          "Promote your best content with ads",
+          "One brand voice everywhere",
+          "Automate what you can"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/seo-vs-ppc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team working laptops",
+          "people working on computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.915,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.915,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Organic and paid search, one plan",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Ads stop when you stop paying",
+      "copy": {
+        "youtubeTitle": "PPC Is Fast, SEO Lasts: Use Both",
+        "youtubeDescription": "PPC can send visitors right now, but the ads disappear the moment you stop paying. SEO takes weeks or months to show ranking progress, so point it at evergreen keywords. From PPC.co's guide, SEO vs. PPC: 21 best practices.\n\nFull guide: https://ppc.co/blog/seo-vs-ppc\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAligning paid and organic search: https://seo.co/align-paid-and-organic-search/\nSEO vs. SEM: https://seo.co/seo-vs-sem/\nBidding on branded keywords: https://ppc.co/blog/branded-keywords\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "PPC can send visitors right now, but the ads disappear the moment you stop paying. SEO takes weeks or months to show ranking progress, so point it at evergreen keywords. From PPC.co's guide, SEO vs. PPC: 21 best practices.",
+        "tiktokCaption": "PPC can send visitors right now, but the ads disappear the moment you stop paying. SEO takes weeks or months to show ranking progress, so point it at evergreen keywords. From PPC.co's guide, SEO vs. PPC: 21 best practices.",
+        "facebookCaption": "PPC can send visitors right now, but the ads disappear the moment you stop paying. SEO takes weeks or months to show ranking progress, so point it at evergreen keywords. From PPC.co's guide, SEO vs. PPC: 21 best practices.",
+        "hashtags": [
+          "#SEO",
+          "#PPC",
+          "#SearchMarketing"
+        ],
+        "title": "PPC Is Fast, SEO Lasts: Use Both",
+        "text": "PPC can send visitors right now, but the ads disappear the moment you stop paying. SEO takes weeks or months to show ranking progress, so point it at evergreen keywords. From PPC.co's guide, SEO vs. PPC: 21 best practices."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Test your titles in ads first",
+      "copy": {
+        "youtubeTitle": "Use Your Ad Account as an SEO Testing Ground",
+        "youtubeDescription": "In paid search you control every variable and see exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions.\n\nFull guide: https://ppc.co/blog/seo-vs-ppc\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAligning paid and organic search: https://seo.co/align-paid-and-organic-search/\nSEO vs. SEM: https://seo.co/seo-vs-sem/\nBidding on branded keywords: https://ppc.co/blog/branded-keywords\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In paid search you control every variable and see exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions.",
+        "tiktokCaption": "In paid search you control every variable and see exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions.",
+        "facebookCaption": "In paid search you control every variable and see exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions.",
+        "hashtags": [
+          "#SEO",
+          "#PPC",
+          "#GoogleAds"
+        ],
+        "title": "Use Your Ad Account as an SEO Testing Ground",
+        "text": "In paid search you control every variable and see exactly how each ad performed. Test headlines, keywords, descriptions and audience positioning in ads, then carry the winners into your organic titles and descriptions."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Who's bidding on your brand name?",
+      "copy": {
+        "youtubeTitle": "Who's Bidding on Your Brand Name?",
+        "youtubeDescription": "Competitors may pay to show up for your branded keywords. You'll only spot it if you check the results pages regularly. Some experts suggest dedicating about 15% of your ad budget to branded keywords.\n\nFull guide: https://ppc.co/blog/seo-vs-ppc\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAligning paid and organic search: https://seo.co/align-paid-and-organic-search/\nSEO vs. SEM: https://seo.co/seo-vs-sem/\nBidding on branded keywords: https://ppc.co/blog/branded-keywords\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Competitors may pay to show up for your branded keywords. You'll only spot it if you check the results pages regularly. Some experts suggest dedicating about 15% of your ad budget to branded keywords.",
+        "tiktokCaption": "Competitors may pay to show up for your branded keywords. You'll only spot it if you check the results pages regularly. Some experts suggest dedicating about 15% of your ad budget to branded keywords.",
+        "facebookCaption": "Competitors may pay to show up for your branded keywords. You'll only spot it if you check the results pages regularly. Some experts suggest dedicating about 15% of your ad budget to branded keywords.",
+        "hashtags": [
+          "#PPC",
+          "#GoogleAds",
+          "#BrandedSearch"
+        ],
+        "title": "Who's Bidding on Your Brand Name?",
+        "text": "Competitors may pay to show up for your branded keywords. You'll only spot it if you check the results pages regularly. Some experts suggest dedicating about 15% of your ad budget to branded keywords."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Organic and paid search, one plan",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4
+    },
+    "master": {
+      "kicker": "Organic vs. paid",
+      "figure": "SEO + PPC",
+      "line": "Stop picking one",
+      "note": "21 best practices · PPC.co"
+    },
+    "sh1": {
+      "kicker": "Stop paying, and",
+      "figure": "Ads vanish",
+      "line": "SEO lasts",
+      "note": "SEO vs. PPC · PPC.co"
+    },
+    "sh2": {
+      "kicker": "Before you write titles",
+      "figure": "Test in ads",
+      "line": "then rank the winner",
+      "note": "SEO vs. PPC · PPC.co"
+    },
+    "sh3": {
+      "kicker": "Branded keywords",
+      "figure": "15%",
+      "line": "of your ad budget?",
+      "note": "What some experts suggest · PPC.co"
+    }
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "47b81c68d29647bbabac433fa13e1633"
+  },
+  "thumbnailText": "SEO + PPC",
+  "youtube": {
+    "description": "SEO or PPC? Organic rankings are cost-effective but slow; paid search is fast and reliable, but costs more and disappears when you stop paying. This video walks through PPC.co's guide, SEO vs. PPC: 21 Best Practices for Organic & Paid Marketing: what each channel does well, what they don't do for each other, and how to run them as one search plan.\n\nFull guide: https://ppc.co/blog/seo-vs-ppc\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nAligning paid and organic search: https://seo.co/align-paid-and-organic-search/\nSEO vs. SEM: https://seo.co/seo-vs-sem/\nBidding on branded keywords: https://ppc.co/blog/branded-keywords\n\nChapters\n0:00 Intro\n0:18 SEO vs. PPC: the basics\n0:51 How they work together\n1:14 PPC for speed, SEO for keeps\n1:43 Ads as a testing ground\n2:25 Niche and local\n2:52 Hidden keywords and traps\n3:16 Watch your competitors\n3:45 Make every click count\n4:15 More from the 21\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "SEO",
+      "PPC",
+      "SEOvsPPC",
+      "OrganicSearch",
+      "PaidSearch",
+      "GoogleAds",
+      "SearchMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "SEO vs. PPC: the basics"
+      },
+      {
+        "segmentId": "n03",
+        "label": "How they work together"
+      },
+      {
+        "segmentId": "n04",
+        "label": "PPC for speed, SEO for keeps"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Ads as a testing ground"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Niche and local"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Hidden keywords and traps"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Watch your competitors"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Make every click count"
+      },
+      {
+        "segmentId": "n11",
+        "label": "More from the 21"
+      }
+    ],
+    "title": "SEO vs. PPC: How to Run Organic and Paid Search Together"
+  }
+}

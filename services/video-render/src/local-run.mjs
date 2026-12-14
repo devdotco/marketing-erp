@@ -376,7 +376,8 @@ async function avatar() {
     let v;
     for (;;) {
       await sleep(15000);
-      v = await heygen("GET", `/v3/videos/${created.video_id}`);
+      // A dropped connection while polling is not a failed render: try again next round.
+      try { v = await heygen("GET", `/v3/videos/${created.video_id}`); } catch (e) { if (!/fetch failed/.test(String(e?.message))) throw e; log(`avatar ${scene.id}: poll failed (${e.cause?.code ?? e.message}), retrying`); continue; }
       if (v.status === "completed") break;
       if (v.status === "failed") throw new Error(`avatar render failed: ${JSON.stringify(v).slice(0, 300)}`);
     }
