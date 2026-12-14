@@ -1,0 +1,977 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://law.co/custom-legal-ai-workflows",
+    "title": "Custom Legal AI Workflows",
+    "hash": "lawco-custom-legal-ai-workflows-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/custom-legal-ai-workflows",
+      "title": "Law.co, Custom Legal AI Workflows"
+    }
+  ],
+  "titleOptions": [
+    "Custom Legal AI Workflows: Build AI Around How Your Firm Works",
+    "Stop Bending Your Firm Around Legal AI: Custom Workflows Explained",
+    "What Gets Customized in a Legal AI Workflow (and How It Rolls Out)"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most legal AI tools hand your firm a fixed workflow and ask your attorneys to bend around it. Custom workflows flip that: the AI is built around how your firm already works. I'm Tim Carter with Law.co. Today: what gets customized, and how a build goes from audit to rollout.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "So what is a custom legal AI workflow? It's an AI-assisted process built around a firm's specific operations, documents, systems, approval requirements and governance needs. It can cover intake, review, drafting, knowledge retrieval, routing, approvals and reporting. How is that different from buying a legal AI platform? A platform usually gives you fixed features. A custom workflow is designed around your firm's actual processes, and it can connect multiple systems, documents, data sources, approvals and AI models into one tailored operational system.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Picture it as a legal workflow command center. Intake captures details and routes matters. Review analyzes documents and risks. An orchestration layer coordinates systems, agents and approvals. Knowledge retrieves firm-specific context. The output is drafts, summaries and reports. And before anything is released, an attorney gate puts human review in the path. Underneath it all sits a governance layer: permissions, audit logs, human review, retention controls and workflow visibility.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Law.co groups the work into six workflow categories, aimed at the work that slows firms down. First, client intake: lead capture, intake forms, matter qualification, scheduling, routing and follow-up. Second, document review: contracts, discovery files, evidence, clauses, obligations and risk signals. Third, drafting and approval chains, which route AI-generated drafts through structured review, redlining, attorney approval and release.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Fourth, knowledge retrieval, connecting precedents, templates, matter history, policies and firm knowledge to AI workflows. Fifth, multi-agent coordination: specialized AI agents working across research, drafting, review, routing and internal operations. And sixth, governed AI operations, where approval gates, logging, permissions, escalation logic and policy controls are built into the workflow itself.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the step most firms skip. The build doesn't start with software. It starts by mapping how matters actually move through your firm. Who touches the work: attorneys, paralegals, intake teams and operations staff. Which documents: contracts, pleadings, templates, discovery and matter files. And which systems: practice management, CRM, storage, email and document management.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then the map connects the pieces. Your existing process, meaning how work moves today. Your data sources, where documents, knowledge and matter context live. The custom AI workflow sits in the middle. Around it go approval gates for attorney review before final action, system outputs like drafts, reports, summaries and tasks, and governance: permissions, retention, logging and escalation rules. The aim is to find where AI can reduce repetitive drag without compromising legal judgment.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "So what actually gets customized? It's not just branding. Workflow logic: triggers, routing rules, task sequences, conditional paths and attorney approval points. Knowledge sources: precedents, templates, policies and matter files. Output formats: briefs, memos, summaries, contract markups or risk reports. Security rules: permissions, retention, access control and audit logging. Integrations with practice management, CRM, document management and email. And agent behavior: which specialized agents handle intake, research, drafting, review and retrieval.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Custom workflows work best when they're built as systems, not disconnected automations. Law.co describes five layers. A firm interface, where attorneys and staff work with AI. Workflow orchestration, which routes tasks, triggers actions and manages approvals. An AI and agent layer. A firm knowledge layer, so documents, precedents and matter data ground the workflows. And a governance layer, with permissions, logging, retention, human review and cybersecurity controls. These workflows can also connect to private LLM infrastructure and secure retrieval systems.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Can a workflow include attorney approval gates? Yes, and for legal work, human oversight is central. A workflow can require attorney review before an output is sent, saved, filed, shared, or moved to the next step. In practice, an AI draft goes through structured review and redlining, an attorney approves it, and only then is it released. Approval gates preserve legal judgment and oversight, and the governance layer adds permissions, audit logs and escalation rules around them. It's the same principle that runs through the whole build: AI assists, and the attorney stays in control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "How does a build actually roll out? Law.co starts with operations, not software, in four steps. One, workflow discovery: mapping your processes, bottlenecks, users, documents, systems and security constraints. Two, use-case prioritization: picking workflows where AI can create leverage without unnecessary operational, legal or cybersecurity risk. Three, system design and buildout: workflow logic, integrations, retrieval layers, review gates and governance controls. And four, testing and controlled rollout: test outputs, add controls, train users, and expand adoption in stages.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Your legal AI system should reflect your workflows, not someone else's product roadmap. Start with the map, keep attorneys at the gate, and build the system around your firm. Learn more at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working laptop office",
+          "attorney reading documents desk",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.18,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Legal AI platform vs custom workflow",
+        "nodes": [
+          "Legal AI platform — fixed features — your firm adapts to the product",
+          "Custom legal AI workflow — built around your processes — connects systems, documents, approvals and models"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Legal AI should not force your firm into a rigid product workflow.",
+        "attribution": "Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Legal workflow command center",
+        "nodes": [
+          "Intake",
+          "Review",
+          "AI orchestration",
+          "Knowledge",
+          "Output",
+          "Attorney gate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Underneath it all: the governance layer",
+        "nodes": [
+          "Permissions",
+          "Audit logs",
+          "Human review",
+          "Retention controls",
+          "Workflow visibility"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law office documents desk",
+          "lawyer reading files office",
+          "paperwork desk office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.15,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six workflow categories",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/custom-legal-ai-workflows",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/custom-legal-ai-workflows",
+        "selector": ".cw-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Workflow categories 1–3",
+        "nodes": [
+          "Client intake: capture, qualify, route, follow up",
+          "Document review: contracts, discovery, evidence, risk",
+          "Drafting & approval chains: review, redline, approve, release"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Workflow categories 4–6",
+        "nodes": [
+          "Knowledge retrieval: precedents, templates, matter history",
+          "Multi-agent coordination: research, drafting, review, routing",
+          "Governed AI operations: gates, logging, permissions, escalation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people discussing documents laptop",
+          "colleagues working laptops office",
+          "team meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.349,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.349,
+      "to": 0.52,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office colleagues discussing documents",
+          "business people meeting documents table",
+          "coworkers reviewing papers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Map the real operating model",
+        "nodes": [
+          "People: attorneys, paralegals, intake, operations",
+          "Documents: contracts, pleadings, templates, discovery",
+          "Systems: practice management, CRM, storage, email"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "From your process to a custom AI workflow",
+        "nodes": [
+          "Existing process",
+          "Data sources",
+          "Custom AI workflow",
+          "Approval gates",
+          "System outputs",
+          "Governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the map connects",
+        "nodes": [
+          "Existing process: how work moves today",
+          "Data sources: documents, knowledge, matter context",
+          "Approval gates: attorney review before final action",
+          "System outputs: drafts, reports, summaries, tasks",
+          "Governance: permissions, retention, logging, escalation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What gets customized",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/custom-legal-ai-workflows",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/custom-legal-ai-workflows",
+        "selector": ".cw-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.38,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What gets customized (1/2)",
+        "nodes": [
+          "Workflow logic",
+          "Knowledge sources",
+          "Output formats"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What gets customized (2/2)",
+        "nodes": [
+          "Security rules",
+          "System integrations",
+          "Agent behavior"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers",
+          "network server racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.58,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Built as a system",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/custom-legal-ai-workflows",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/custom-legal-ai-workflows",
+        "selector": ".cw-systems-stack",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five layers",
+        "nodes": [
+          "Firm interface",
+          "Workflow orchestration",
+          "AI + agent layer",
+          "Firm knowledge layer",
+          "Governance layer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract",
+          "person reading paperwork office",
+          "signing documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One AI draft, one attorney gate",
+        "nodes": [
+          "AI draft",
+          "Structured review",
+          "Attorney approval",
+          "Release"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Attorney review before an output is…",
+        "nodes": [
+          "Sent",
+          "Saved",
+          "Filed",
+          "Shared",
+          "Moved to the next step"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard office",
+          "business planning meeting",
+          "strategy meeting whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.12,
+      "to": 0.52,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/custom-legal-ai-workflows",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/custom-legal-ai-workflows",
+        "selector": ".cw-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From workflow audit to deployed system",
+        "nodes": [
+          "1 · Workflow discovery",
+          "2 · Use-case prioritization",
+          "3 · System design and buildout",
+          "4 · Testing and controlled rollout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Custom Legal AI Workflows"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.808,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.808,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build legal AI around your firm",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Legal AI platform or custom?",
+      "copy": {
+        "youtubeTitle": "Legal AI Platform or Custom Workflow? The Difference",
+        "youtubeDescription": "A legal AI platform usually gives you fixed features. A custom legal AI workflow is designed around your firm's actual processes and can connect systems, documents, data sources, approvals and AI models into one tailored operational system.\n\nLaw.co: https://law.co/\nCustom Legal AI Workflows: https://law.co/custom-legal-ai-workflows\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A legal AI platform usually gives you fixed features. A custom legal AI workflow is designed around your firm's actual processes and can connect systems, documents, data sources, approvals and AI models into one tailored operational system. General information, not legal advice.",
+        "tiktokCaption": "A legal AI platform usually gives you fixed features. A custom legal AI workflow is designed around your firm's actual processes and can connect systems, documents, data sources, approvals and AI models into one tailored operational system. General information, not legal advice.",
+        "facebookCaption": "A legal AI platform usually gives you fixed features. A custom legal AI workflow is designed around your firm's actual processes and can connect systems, documents, data sources, approvals and AI models into one tailored operational system. General information, not legal advice.",
+        "title": "Legal AI Platform or Custom Workflow? The Difference",
+        "text": "A legal AI platform usually gives you fixed features. A custom legal AI workflow is designed around your firm's actual processes and can connect systems, documents, data sources, approvals and AI models into one tailored operational system.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "AI drafts. Attorneys approve.",
+      "copy": {
+        "youtubeTitle": "Attorney Approval Gates in Legal AI Workflows",
+        "youtubeDescription": "A custom legal AI workflow can require attorney review before an output is sent, saved, filed, shared or moved to the next step. The AI drafts, the draft goes through review and redlining, an attorney approves, and only then is it released.\n\nLaw.co: https://law.co/\nCustom Legal AI Workflows: https://law.co/custom-legal-ai-workflows\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A custom legal AI workflow can require attorney review before an output is sent, saved, filed, shared or moved to the next step. The AI drafts, the draft goes through review and redlining, an attorney approves, and only then is it released. General information, not legal advice.",
+        "tiktokCaption": "A custom legal AI workflow can require attorney review before an output is sent, saved, filed, shared or moved to the next step. The AI drafts, the draft goes through review and redlining, an attorney approves, and only then is it released. General information, not legal advice.",
+        "facebookCaption": "A custom legal AI workflow can require attorney review before an output is sent, saved, filed, shared or moved to the next step. The AI drafts, the draft goes through review and redlining, an attorney approves, and only then is it released. General information, not legal advice.",
+        "title": "Attorney Approval Gates in Legal AI Workflows",
+        "text": "A custom legal AI workflow can require attorney review before an output is sent, saved, filed, shared or moved to the next step. The AI drafts, the draft goes through review and redlining, an attorney approves, and only then is it released.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build legal AI around your firm",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Custom legal AI workflows",
+  "youtube": {
+    "title": "Custom Legal AI Workflows: Build AI Around How Your Firm Works",
+    "description": "A legal AI platform usually gives a firm fixed features; a custom legal AI workflow is built around the firm's own processes, documents, systems and approvals. This video walks through the six workflow categories, how a build maps the firm's real operating model, what actually gets customized, the five-layer system architecture, attorney approval gates, and the four-step rollout from workflow discovery to controlled deployment.\n\nLaw.co: https://law.co/\nCustom Legal AI Workflows: https://law.co/custom-legal-ai-workflows\n\nChapters\n0:00 Intro\n0:17 What a custom legal AI workflow is\n0:52 The workflow command center\n1:23 Six workflow categories\n2:21 Mapping the operating model\n3:17 What gets customized\n3:56 Built as a system\n4:31 Attorney approval gates\n5:06 Four-step rollout\n5:47 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "custom legal AI",
+      "legal AI workflows",
+      "law firm AI",
+      "legal automation",
+      "attorney approval gates",
+      "legal tech",
+      "AI for law firms",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What a custom legal AI workflow is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The workflow command center"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six workflow categories"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Mapping the operating model"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What gets customized"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Built as a system"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Attorney approval gates"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Four-step rollout"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 13.6,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Your workflow",
+      "line": "Not their roadmap",
+      "note": "Law.co · Custom Legal AI Workflows"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "Custom fit",
+      "line": "Or a fixed platform?",
+      "note": "Law.co · Custom Legal AI Workflows"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Attorney gate",
+      "line": "Before it's sent",
+      "note": "Law.co · Custom Legal AI Workflows"
+    }
+  }
+}
