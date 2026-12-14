@@ -1,0 +1,887 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "Dynamics 365",
+        "say": "Dynamics three sixty five",
+        "display": "Dynamics 365"
+      },
+      {
+        "match": "70%",
+        "say": "seventy percent",
+        "display": "70%"
+      },
+      {
+        "match": "\\$15,000",
+        "say": "fifteen thousand dollars",
+        "display": "$15,000"
+      },
+      {
+        "match": "\\$40,000",
+        "say": "forty thousand dollars",
+        "display": "$40,000"
+      },
+      {
+        "match": "SAP Business One",
+        "say": "S A P Business One",
+        "display": "SAP Business One"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "source": {
+    "url": "https://erp.io/services/implementation-rescue",
+    "title": "ERP implementation rescue — erp.io",
+    "hash": "erpio-implementation-rescue-2026-12-13"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/services/implementation-rescue",
+      "title": "ERP.io, ERP implementation rescue: Gartner business-case figure, six warning signs, how we work, what it costs, when we tell you not to hire us, FAQ"
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/pricing",
+      "title": "ERP.io pricing: Implementation rescue $15,000 – $40,000, scoped after a free diagnostic"
+    }
+  ],
+  "titleOptions": [
+    "Your ERP Project Stalled. Here's How a Rescue Actually Works",
+    "ERP Implementation Rescue: 6 Warning Signs and What Happens Next",
+    "Why 70% of ERP Projects Miss the Business Case, and How to Recover Yours"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Gartner expects more than 70% of recent ERP implementations to miss their original business case. So if your project has stalled, you're not unusual. I'm Nate Nead with ERP.io. Here's how to tell whether it will recover on its own, and what a rescue actually looks like.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A stalled ERP project rarely looks like one big failure. It looks like a go-live date that keeps moving, a budget with no end date, and a team still living in the old system. Our implementation rescue page lists six warning signs, and they rarely arrive alone. If three or more of them are true, the project will not recover on its current trajectory without an intervention.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with the date. If go-live has moved twice, the cause is rarely engineering. It's usually unresolved decisions about the chart of accounts, the entity structure, or who owns a process nobody wants to own. Next, the budget. Time-and-materials work with an open scope doesn't converge on its own. Somebody has to redraw the line. And if everyone is still in the old system, the new one isn't trusted. That's a data-integrity problem wearing a change-management costume.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The other three are just as telling. The numbers don't tie: balances disagree with the legacy system, sub-ledgers won't reconcile to control accounts, and nobody can explain the trial balance. The partner has rotated staff twice, so the memory of your configuration decisions has left the building, and nobody left knows why anything was set up the way it was. And customisation has become the plan, with every gap closed by a script that turns into a future upgrade blocker.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So what does a rescue look like? Diagnostic first, always. Week zero is a free, two-day diagnostic on your configuration, your data and your open issue list. You get a written assessment whether or not you hire us, including when the assessment says your current partner should finish the job.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Weeks one and two are about stopping the bleeding. Freeze scope. Triage the issue list into blocking and deferrable. And get a reconciliation running between the new system and your legacy records, so you can see whether the numbers are actually right. That comes before anything else, because there's no point completing a configuration on top of data that doesn't tie.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Weeks three to eight close the gaps. Fixed scope, fixed price, and a demo every week. The blocking list gets worked in the order that gets you to a clean close, not the order that maximises hours. Then, from week nine, prove and hand over: one clean month-end closed in the new system, documented configuration, and trained staff. We would rather leave than become a dependency.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "So what does an ERP rescue cost? The diagnostic is free, and you own the written assessment outright. Rescue engagements run $15,000 to $40,000, depending on the state of the configuration and how much data needs remediation. It's quoted as a fixed scope after the diagnostic, never hourly. Why? Because hourly billing on a rescue recreates exactly the incentive that got you here. If the work takes longer than we estimated, that's our estimate to have got right. Fixed scope, fixed price, and a demo every week while the blocking list gets worked.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Here's the part most vendors won't tell you. Every rescue starts with a free, two-day diagnostic on your configuration, your data and your open issue list, and the written assessment is yours whether or not you hire us. Roughly a fifth of our diagnostics conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that the right move is to stop and reconsider the system entirely. We put that in writing too. Because a rescue we talk you out of costs us a fee, and earns a reference.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Do you have to fire your current partner? No, and often you shouldn't. We frequently work alongside an incumbent, taking the workstream that has stalled while they continue the rest. Replacing a partner mid-project destroys context and usually adds months. And we won't try to move you onto our platform. Not during a rescue, and never as a condition of one. The job is to make the system you bought work. If a platform conversation makes sense later, it's a separate decision, made once your books are actually closing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "We rescue NetSuite, Sage Intacct, Sage 100 and 300, Acumatica, Dynamics 365 Business Central, Odoo, SAP Business One, QuickBooks Enterprise and Xero. We don't take on manufacturing or warehouse-management deployments. Those need deep vertical specialists, and we say so at the diagnostic, not after the contract. Diagnostics usually schedule within a week, and rescues start within two to three weeks of a signed scope.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "If three or more of those warning signs sound familiar, get an honest read on where it stands. Two days, a written assessment, and no fee, including the assessment that says you don't need us. I'm Nate Nead. Start at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stressed business team meeting project delay",
+          "frustrated office team discussing problem",
+          "business people worried meeting laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Your ERP project stalled",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation-rescue",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation-rescue",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six warning signs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation-rescue",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation-rescue",
+        "selector": "#signs .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Warning signs, part one",
+        "nodes": [
+          "Go-live moved twice — Unresolved decisions — not engineering",
+          "Past budget, no end date — Open scope — never converges",
+          "Still in the old system — Not trusted — a data-integrity problem"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant frustrated spreadsheet computer",
+          "financial spreadsheet on monitor",
+          "person working on spreadsheet office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Warning signs, part two",
+        "nodes": [
+          "The numbers don't tie — Sub-ledgers — won't reconcile",
+          "Partner rotated staff twice — Memory — left the building",
+          "Customisation is the plan — Every gap — closed by a script"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "consultant reviewing documents with client office",
+          "business analyst reviewing report meeting",
+          "team reviewing documents laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Diagnostic first. Always.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation-rescue",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation-rescue",
+        "selector": "#how .srow",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.35,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weeks 1–2: stabilise",
+        "nodes": [
+          "Freeze scope",
+          "Triage: blocking vs deferrable",
+          "Get a reconciliation running"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing financial report computer",
+          "accountant checking numbers calculator",
+          "financial documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Week 0: free diagnostic",
+          "2 · Weeks 1–2: stabilise",
+          "3 · Weeks 3–8: close the gaps",
+          "4 · Week 9+: prove and hand over"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business presentation team meeting office",
+          "manager explaining to team office",
+          "coworkers discussing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator invoice desk",
+          "business budget planning desk",
+          "accountant calculator paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What it costs",
+        "nodes": [
+          "Diagnostic — Free — a written assessment you own",
+          "Rescue — $15,000 to $40,000 — fixed scope, never hourly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/pricing · erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What it costs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation-rescue",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation-rescue",
+        "selector": "#how .prose",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "consultant advising client meeting",
+          "two business people talking table",
+          "business meeting discussion office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Roughly 1 in 5 diagnostics conclude",
+        "nodes": [
+          "Your current partner should finish",
+          "It's closer to done than it feels",
+          "Stop and reconsider the system"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business partners meeting handshake",
+          "team collaboration meeting office",
+          "colleagues working together office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Do we have to fire our partner?",
+        "nodes": [
+          "Your partner — Stays — we take the stalled workstream",
+          "Your system — Stays — no platform switch in a rescue"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Which systems we rescue",
+        "nodes": [
+          "We rescue — NetSuite, Sage, Acumatica — Dynamics 365 BC, Odoo, SAP B1, QuickBooks Enterprise, Xero",
+          "We don't — Manufacturing or WMS — needs vertical specialists"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How fast can you start?",
+        "nodes": [
+          "Diagnostic — Within a week — usually",
+          "Rescue — 2–3 weeks — after a signed scope"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.84,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Book a free two-day diagnostic",
+        "attribution": "erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Roughly 1 in 5 of our rescue diagnostics say: don't hire us",
+      "copy": {
+        "youtubeTitle": "Roughly 1 in 5 ERP Rescue Diagnostics Say: Don't Hire Us",
+        "youtubeDescription": "Every ERP.io implementation rescue starts with a free two-day diagnostic, and roughly a fifth of them conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that it's time to reconsider the system. That goes in writing too.\n\nERP.io: https://erp.io/\nImplementation rescue: https://erp.io/services/implementation-rescue\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Every ERP.io implementation rescue starts with a free two-day diagnostic, and roughly a fifth of them conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that it's time to reconsider the system. That goes in writing too.",
+        "tiktokCaption": "Every ERP.io implementation rescue starts with a free two-day diagnostic, and roughly a fifth of them conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that it's time to reconsider the system. That goes in writing too.",
+        "facebookCaption": "Every ERP.io implementation rescue starts with a free two-day diagnostic, and roughly a fifth of them conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that it's time to reconsider the system. That goes in writing too.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#Finance"
+        ],
+        "title": "Roughly 1 in 5 ERP Rescue Diagnostics Say: Don't Hire Us",
+        "text": "Every ERP.io implementation rescue starts with a free two-day diagnostic, and roughly a fifth of them conclude that the existing partner should finish the job, that the project is closer to done than it feels, or that it's time to reconsider the system. That goes in writing too.\n\nERP.io: https://erp.io/\nImplementation rescue: https://erp.io/services/implementation-rescue\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Why an ERP rescue should never be billed hourly",
+      "copy": {
+        "youtubeTitle": "Why an ERP Rescue Should Never Be Billed Hourly",
+        "youtubeDescription": "ERP.io's implementation rescues run $15,000 to $40,000, quoted as a fixed scope after a free diagnostic, never hourly. Hourly billing on a rescue recreates the incentive that stalled the project in the first place.\n\nERP.io: https://erp.io/\nImplementation rescue: https://erp.io/services/implementation-rescue\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "ERP.io's implementation rescues run $15,000 to $40,000, quoted as a fixed scope after a free diagnostic, never hourly. Hourly billing on a rescue recreates the incentive that stalled the project in the first place.",
+        "tiktokCaption": "ERP.io's implementation rescues run $15,000 to $40,000, quoted as a fixed scope after a free diagnostic, never hourly. Hourly billing on a rescue recreates the incentive that stalled the project in the first place.",
+        "facebookCaption": "ERP.io's implementation rescues run $15,000 to $40,000, quoted as a fixed scope after a free diagnostic, never hourly. Hourly billing on a rescue recreates the incentive that stalled the project in the first place.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#CFO"
+        ],
+        "title": "Why an ERP Rescue Should Never Be Billed Hourly",
+        "text": "ERP.io's implementation rescues run $15,000 to $40,000, quoted as a fixed scope after a free diagnostic, never hourly. Hourly billing on a rescue recreates the incentive that stalled the project in the first place.\n\nERP.io: https://erp.io/\nImplementation rescue: https://erp.io/services/implementation-rescue\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Book a free two-day diagnostic",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "70%+ miss the business case",
+  "youtube": {
+    "title": "Your ERP Project Stalled. Here's How a Rescue Actually Works",
+    "description": "Gartner expects more than 70% of recent ERP implementations to miss their original business case. Nate Nead walks through the six warning signs that a stalled ERP project won't recover on its own, and how an ERP.io implementation rescue works: a free two-day diagnostic, a fixed-scope plan instead of hourly billing, and one clean month-end close before handover, on the system you already bought.\n\nERP.io: https://erp.io/\nImplementation rescue: https://erp.io/services/implementation-rescue\n\nChapters\n0:00 Intro\n0:16 Six warning signs\n0:38 Date, budget, old system\n1:06 Numbers, staff, scripts\n1:34 Diagnostic first\n1:51 Weeks 1–2: stabilise\n2:12 Close the gaps, then hand over\n2:35 What it costs\n3:10 When we say don't hire us\n3:39 Keep your partner?\n4:09 Systems and timing\n4:39 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP implementation rescue",
+      "stalled ERP project",
+      "ERP implementation",
+      "ERP project failure",
+      "NetSuite implementation",
+      "month-end close",
+      "ERP consultant",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Six warning signs"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Date, budget, old system"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Numbers, staff, scripts"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Diagnostic first"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Weeks 1–2: stabilise"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Close the gaps, then hand over"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What it costs"
+      },
+      {
+        "segmentId": "n09",
+        "label": "When we say don't hire us"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Keep your partner?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Systems and timing"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ],
+    "hashtags": [
+      "#ERP",
+      "#ERPImplementation",
+      "#ImplementationRescue",
+      "#MonthEndClose",
+      "#FinanceLeaders"
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.5
+    },
+    "master": {
+      "kicker": "Miss the business case",
+      "figure": "70%+",
+      "line": "Is your ERP stalled?",
+      "note": "Gartner, cited on erp.io/services/implementation-rescue"
+    },
+    "sh1": {
+      "kicker": "Our ERP rescue diagnostics",
+      "figure": "1 in 5",
+      "line": "say: don't hire us",
+      "note": "Roughly · erp.io/services/implementation-rescue"
+    },
+    "sh2": {
+      "kicker": "ERP rescue billing",
+      "figure": "Never hourly",
+      "line": "Who pays for overruns?",
+      "note": "erp.io/services/implementation-rescue"
+    }
+  }
+}
