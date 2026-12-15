@@ -15,8 +15,8 @@
  * Nothing here publishes anything.
  */
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
-import { homedir } from "node:os";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, readdirSync, rmSync, statSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
@@ -562,9 +562,38 @@ function copyBrandFiles() {
   }
 }
 
+// ── Remotion bundles ───────────────────────────────────────────────────────
+// bundle() writes a 300–600 MB remotion-webpack-bundle-* dir to the OS temp dir and never deletes it;
+// they filled the Mac mini's disk (87 dirs = 20 GB by 2026-12-07). Every stage bundles through
+// withBundle(), which deletes its bundle when the stage ends, and startup sweeps bundles left by killed runs.
+const BUNDLE_PREFIX = "remotion-webpack-bundle-";
+
+function dropBundle(dir) {
+  // Only ever a direct child of the temp dir with Remotion's prefix.
+  if (path.dirname(path.resolve(dir)) !== path.resolve(tmpdir()) || !path.basename(dir).startsWith(BUNDLE_PREFIX)) return;
+  try { rmSync(dir, { recursive: true, force: true }); } catch (e) { log(`could not delete bundle ${dir}: ${e.message}`); }
+}
+
+function sweepStaleBundles(maxAgeMs = 3 * 3600_000) {
+  let freed = 0;
+  for (const name of readdirSync(tmpdir())) {
+    if (!name.startsWith(BUNDLE_PREFIX)) continue;
+    const dir = path.join(tmpdir(), name);
+    try { if (Date.now() - statSync(dir).mtimeMs < maxAgeMs) continue; } catch { continue; } // younger: another render may be using it
+    dropBundle(dir);
+    freed++;
+  }
+  if (freed) log(`deleted ${freed} stale Remotion bundle(s) from ${tmpdir()}`);
+}
+
+async function withBundle(fn) {
+  const { bundle } = await import("@remotion/bundler");
+  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  try { return await fn(serveUrl); } finally { dropBundle(serveUrl); }
+}
+
 // ── Stage 5: render ────────────────────────────────────────────────────────
 async function render() {
-  const { bundle } = await import("@remotion/bundler");
   const { renderMedia, selectComposition } = await import("@remotion/renderer");
   const timeline = readJson(path.join(WORK, "timeline.json"));
   const broll = readJson(path.join(WORK, "broll", "chosen.json"), {});
@@ -573,7 +602,7 @@ async function render() {
 
   log("bundling compositions");
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   const baseProps = { manifest, timeline, broll, avatarClips, brand: brandProps };
 
   const only = flag("only", "all");
@@ -603,11 +632,11 @@ async function render() {
     process.stdout.write("\n");
     log(`render ${job.out}: done in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
   }
+  });
 }
 
 // ── Stills: one frame from the middle of chosen scenes, to check layouts cheaply ──
 async function stills() {
-  const { bundle } = await import("@remotion/bundler");
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   const timeline = readJson(path.join(WORK, "timeline.json"));
   const props = {
@@ -617,7 +646,7 @@ async function stills() {
     brand: brandProps,
   };
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   mkdirSync(path.join(WORK, "stills"), { recursive: true });
   const ids = (flag("scenes", "") || manifest.scenes.map((s) => s.id).join(",")).split(",");
   const master = await selectComposition({ serveUrl, id: "Master", inputProps: props });
@@ -638,6 +667,7 @@ async function stills() {
       log(`still ${sh.id} ${platform} @ ${f}`);
     }
   }
+  });
 }
 
 // ── Thumbnails: one 1280×720 for the master, one 1080×1920 per Short ───────
@@ -651,7 +681,6 @@ async function stills() {
 async function thumbnails() {
   const spec = manifest.thumbnails;
   if (!spec) throw new Error("manifest has no thumbnails block");
-  const { bundle } = await import("@remotion/bundler");
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   let face = "";
   if (spec.face) {
@@ -664,7 +693,7 @@ async function thumbnails() {
     ff("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.face.atSec ?? 1), "-i", clip, "-frames:v", "1", ...crop, path.join(WORK, "public", face)]);
   }
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   const jobs = [["master", "Thumbnail"], ...manifest.shorts.map((s) => [s.id, "ThumbnailShort"])].filter(([k]) => spec[k]);
   for (const [k, id] of jobs) {
     const inputProps = { brand: brandProps, thumb: spec[k], face };
@@ -673,9 +702,11 @@ async function thumbnails() {
     await renderStill({ composition, serveUrl, inputProps, frame: 0, output, imageFormat: "png", licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
     log(`thumbnail ${path.basename(output)} ${composition.width}x${composition.height}`);
   }
+  });
 }
 
 const stages = { narration, avatar, broll, images, render, stills, thumbnails };
+sweepStaleBundles();
 const order = STAGE === "all" ? ["narration", "avatar", "broll", "images", "render"] : [STAGE];
 for (const s of order) {
   log(`── ${s}`);
