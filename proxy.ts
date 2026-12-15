@@ -39,6 +39,9 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     // Brigham → Marketing, authenticated by a signed Brigham assertion
     // (lib/auth/brigham-assertion.ts), never a session. Fails closed on its own.
     pathname.startsWith("/api/brigham") ||
+    // SalesDeveloper → Marketing, authenticated by a signed SalesDeveloper
+    // assertion (lib/auth/salesdev-assertion.ts), never a session. Fails closed.
+    pathname.startsWith("/api/salesdev") ||
     // Shell workspace-mirror: authenticated by the shell's signature (events)
     // or the shell service secret (reconcile), never by a browser session.
     pathname.startsWith("/api/shell-mirror") ||
