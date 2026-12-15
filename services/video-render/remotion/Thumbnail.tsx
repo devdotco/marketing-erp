@@ -18,6 +18,8 @@ export interface ThumbSpec {
   line: string;
   /** Tiny source line; keeps a bare number honest. */
   note?: string;
+  /** Optional red deficit chips under the line, styled like a results table's red cells (e.g. ["-6.4", "-6"]). */
+  chips?: string[];
 }
 export interface ThumbProps {
   brand: { name: string; theme?: string };
@@ -66,6 +68,13 @@ export const Thumbnail: React.FC<ThumbProps & { vertical?: boolean }> = ({ brand
         ) : null}
         <div style={{ marginTop: thumb.from ? 0 : vertical ? 30 : 16, fontSize: fig, fontWeight: 900, lineHeight: 0.92, letterSpacing: "-0.045em", fontStretch: "88%", color: "#fff", textShadow: `0 10px 60px ${glow}`, whiteSpace: "nowrap" }}>{thumb.figure}</div>
         <div style={{ marginTop: vertical ? 26 : 14, fontSize: vertical ? 92 : 58, fontWeight: 850, lineHeight: 1.02, letterSpacing: "-0.03em", color: theme.blueHi, maxWidth: vertical ? 940 : 740 }}>{thumb.line}</div>
+        {thumb.chips?.length ? (
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: vertical ? "center" : "flex-start", gap: vertical ? 14 : 10, marginTop: vertical ? 30 : 20 }}>
+            {thumb.chips.map((c, i) => (
+              <div key={i} style={{ background: "#FEE2E2", color: "#DC2626", fontWeight: 850, fontSize: vertical ? 56 : 38, lineHeight: 1, padding: vertical ? "12px 20px" : "8px 14px", borderRadius: r(12), fontVariantNumeric: "tabular-nums" }}>{c}</div>
+            ))}
+          </div>
+        ) : null}
         {thumb.note ? <div style={{ marginTop: vertical ? 22 : 14, fontSize: vertical ? 34 : 24, fontWeight: 500, color: "rgba(255,255,255,.62)" }}>{thumb.note}</div> : null}
       </div>
 

@@ -1,0 +1,1233 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "account\\.digital\\.marketing",
+        "say": "account dot digital dot marketing",
+        "display": "account.digital.marketing"
+      },
+      {
+        "match": "account\\.seo\\.co",
+        "say": "account dot S E O dot co",
+        "display": "account.seo.co"
+      },
+      {
+        "match": "account\\.link\\.build",
+        "say": "account dot link dot build",
+        "display": "account.link.build"
+      },
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bDR\\b",
+        "say": "D R",
+        "display": "DR"
+      },
+      {
+        "match": "\\bH1\\b",
+        "say": "H one",
+        "display": "H1"
+      },
+      {
+        "match": "\\bURLs\\b",
+        "say": "U R Ls",
+        "display": "URLs"
+      },
+      {
+        "match": "\\bURL\\b",
+        "say": "U R L",
+        "display": "URL"
+      },
+      {
+        "match": "dofollow",
+        "say": "do-follow",
+        "display": "dofollow"
+      }
+    ],
+    "assets": {
+      "rec-demo": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-demo.mp4",
+      "rec-keyword": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-keyword.mp4",
+      "rec-urls": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-urls.mp4",
+      "rec-dr": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-dr.mp4",
+      "rec-counts": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-counts.mp4",
+      "rec-results": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-results.mp4",
+      "rec-edit": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-edit.mp4",
+      "rec-results2": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-results2.mp4",
+      "rec-slider": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-slider.mp4",
+      "rec-checklist": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-checklist.mp4",
+      "rec-signin": "~/marketing-erp/services/video-render/.work/digitalmarketing-backlink-gap/rec/rec-signin.mp4"
+    },
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://account.digital.marketing/p/guides/backlink-gap",
+    "title": "Backlink Gap: user guide · Digital.Marketing",
+    "hash": "digitalmarketing-backlink-gap-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://account.digital.marketing/p/guides/backlink-gap",
+      "title": "Backlink Gap user guide (read Dec 15, 2026): what you need (a backlink tool; 20–30 minutes for the first keyword); seven steps (one keyword for one page + country; five outranking page URLs; DR 0–100 from the same tool; quality links per DR bracket 10–19/20–29/30–39/40–49/50–59/60–100, dofollow, in-content, linking page 50+ monthly organic visits; results table: competitor average ignores blanks and zeros, red = deficit, links to close = whole links; pace 5–10 links a month with slider and monthly plan; on-page checklist); watch-outs; demo with made-up numbers for “commercial roof repair”: DR 48/41/55/37/44 vs 33, DR 10–19 avg 11.4 vs 5 (−6.4, 7 to close), 24 quality links behind, about 3–5 months at 5–10 a month"
+    },
+    {
+      "id": "c1",
+      "url": "https://account.seo.co/p/guides/backlink-gap",
+      "title": "Same guide and tool on account.seo.co"
+    },
+    {
+      "id": "c2",
+      "url": "https://account.link.build/p/guides/backlink-gap",
+      "title": "Same guide and tool on account.link.build"
+    }
+  ],
+  "titleOptions": [
+    "How Many Backlinks Do You Need to Rank? (Backlink Gap Walkthrough)",
+    "Find Your Link Deficit: Backlink Gap, Step by Step",
+    "How Many Links Is Your Page Short? A Backlink Gap Walkthrough"
+  ],
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "How many backlinks does your page actually need to rank? Not a guess. A number, worked out from the pages already beating you. I'm Samuel Edwards with Digital.Marketing, and I'm going to walk you through the Backlink Gap tool step by step, so you can find your page's link deficit and a sensible pace to close it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Pages with more quality backlinks tend to outrank pages with fewer. The Backlink Gap tool compares your page with the five pages that rank for your keyword, one Domain Rating bracket at a time. It tells you how many links you're short, and how long closing the gap should take. All you need is access to a backlink tool, and about 20 to 30 minutes for your first keyword. It gets quicker once you know the routine.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "context",
+      "text": "You can follow along in the free demo, with no account. It's loaded with a worked example for the keyword commercial roof repair. The numbers are made up, and the example sites aren't real. Change any cell and the results update. Clear the numbers, and you can enter your own. Nothing is saved until you sign in.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "step",
+      "text": "Step one: pick one keyword for one page. Choose the search you want a specific page to rank for, and the country you're targeting. The tool compares pages, not whole websites, so keep it to one keyword, and the one page you want ranking for it. Type the keyword, pick the country, and move on.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "step",
+      "text": "Step two: list the five pages that outrank you. Search the keyword yourself, or use the Find top 5 pages button, which opens a keyword report in Ahrefs. Copy the URLs of the top five organic results, and use the page URLs, not the homepages. Skip ads, maps, and sites you could never realistically compete with, such as Wikipedia or a marketplace. Then paste your own page's URL in the last row.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "step",
+      "text": "Step three: enter each site's Domain Rating. DR is a zero to 100 score for the strength of a site's overall backlink profile. The arrow button beside each row opens that site's overview. Ahrefs is the shortcut, but any backlink tool works, because you type the numbers in. Just use the same tool for every row. In the example, the five competitors sit between 37 and 55, and your page is at 33.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "step",
+      "text": "Step four is the heart of it: count each page's quality backlinks by DR bracket. For every page, count its backlinks in six brackets: DR 10 to 19, 20 to 29, 30 to 39, 40 to 49, 50 to 59, and 60 to 100. And not every link counts. Count only links that are dofollow, placed in the body content, not in footers, sidebars or directories, and on a linking page with 50 or more monthly organic visits. That filter strips out the noise that makes raw backlink totals misleading. Count the same way for all six pages, yours included.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "step",
+      "text": "The arrow next to each cell opens that page's backlinks report for the bracket. Apply the content and traffic filters in your tool before you count, then type the number in. Work across the row, one bracket at a time, for all five competitors and then for your own page. If a page has no links in a bracket, you can leave the cell blank: the average ignores blanks and zeros. Use the same tool and the same filters for every row, so you're comparing like with like.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "step",
+      "text": "Now for the part that makes the work worth it. Step five: read the gap. The results table averages the competitors in each bracket, ignoring blanks and zeros, and subtracts that from your page. Red means a link deficit: the pages you're trying to beat have more quality links in that bracket than you do. Green means you're level or ahead. And links to close is the whole number of links you need to reach the average.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "example",
+      "text": "In the roof repair example, the competitors average 11.4 links in the DR 10 to 19 bracket. The example page has 5, so it's 6.4 behind, and that rounds up to 7 links to close. Every bracket comes up red. Add them up, and the example page is 24 quality links behind the average page ranking for commercial roof repair. Change a single cell, and the whole table recalculates.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10b",
+      "role": "example",
+      "text": "The other brackets read the same way. DR 20 to 29: the competitors average 9, the example page has 3, so that's 6 links to close. DR 30 to 39: 6 against 2, so 4 to close. And at the top, DR 60 to 100, the average is 1.3 against zero, which rounds up to 2. The Domain Rating row compares the sites themselves: the competitors average 45, and the example site sits at 33, 12 points lower. That row has no links to close. It shows your site's overall authority.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "step",
+      "text": "Step six: plan the links over time. Don't build the whole gap in one month: building every missing link at once creates an unnatural spike. Close it gradually. 5 to 10 new links a month to a single page reads as natural growth, while a sudden burst does not. Set your pace, and the tool spreads the deficit across the months, a few links from each bracket at a time. At 5 to 10 links a month, the example's 24 links work out to about 3 to 5 months of steady link building. Then order the links from the Publisher List, or have our team build them for you every month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "demo",
+      "text": "Here's the slider in the demo. At 10 links a month, the plan runs 3 months, and each month mixes brackets. Month one is 2 links each from DR 10 to 19, 20 to 29, 30 to 39 and 40 to 49, plus one each from 50 to 59 and 60 to 100. Drag it down to 5 a month, and the same gap spreads across 5 months. Pick the pace you can keep up every month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "step",
+      "text": "Step seven: make the page worth the links. Links amplify a page; they don't replace one. They work best on a page that's already well optimized for the keyword. Put the keyword in the title tag and the H1. Use it and its close variants in your subheadings. Give the page substantial, genuinely useful copy, and link to it from related pages on your own site. Work through the checklist before the first links go live.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "watchouts",
+      "text": "A few watch-outs. Don't rush the gap: building every missing link in one month creates an unnatural spike. Links aren't the only lever: if you have no deficit and still rank lower, the answer is usually on the page itself, or your site's overall authority, which is the DR row. Compare like with like: page URLs, not homepages, and the same tool and filters for every row. And re-run it quarterly, because competitors keep earning links. A saved analysis makes it quick to update the numbers.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n15",
+      "role": "where",
+      "text": "When you're ready to run it for real, sign in at account.digital.marketing. The same tool is on account.seo.co and account.link.build. Open Backlink Gap in the sidebar, enter your numbers, and save the analysis, so it's quick to update next quarter. Then close the gap your way: browse publishers and order the links yourself, or have our team build them for you every month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n16",
+      "role": "cta",
+      "text": "One keyword, five pages, six brackets, and a steady pace. That's your backlink gap. Try the free demo, then run it on the page that matters most to you.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://account.digital.marketing/p/guides/backlink-gap",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap",
+        "selector": "main > ol"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.42,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One keyword, six brackets",
+        "nodes": [
+          "Your page",
+          "vs. the top 5 pages",
+          "6 DR brackets",
+          "Links you're short"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What you need",
+        "nodes": [
+          "A backlink tool: any one",
+          "20–30 minutes for the first keyword"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-demo"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 1 · One keyword, one page",
+        "nodes": [
+          "One search",
+          "One page you want ranking",
+          "One country"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-keyword"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-urls"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 2 · The five pages that outrank you",
+        "nodes": [
+          "Page URLs, not homepages",
+          "Skip ads and maps",
+          "Skip Wikipedia and marketplaces",
+          "Your own page goes last"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Domain Rating: a 0–100 score for the strength of a site's overall backlink profile.",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-dr"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 4 · Six DR brackets",
+        "nodes": [
+          "DR 10–19",
+          "DR 20–29",
+          "DR 30–39",
+          "DR 40–49",
+          "DR 50–59",
+          "DR 60–100"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.33,
+      "to": 0.56,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://account.digital.marketing/p/guides/backlink-gap",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap",
+        "selector": "main > ol > li",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.56,
+      "to": 0.84,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Only count quality links",
+        "nodes": [
+          "Dofollow",
+          "In the body content (not footers, sidebars, directories)",
+          "Linking page has 50+ monthly organic visits"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "monthly organic visits on the linking page, or the link doesn't count",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "visits",
+            "value": 50,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-counts"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4686,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.4686,
+      "to": 0.78,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-results"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Step 5 · Read the gap",
+        "nodes": [
+          "Red — Deficit — Competitors have more",
+          "Green — Level or ahead — You match or beat them",
+          "Links to close — Whole links — To reach the average"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://account.digital.marketing/p/guides/backlink-gap#try-it",
+        "queries": [],
+        "text": "",
+        "attribution": "Demo with made-up example sites · account.digital.marketing",
+        "selector": "main section",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "quality links behind the average page, in the made-up example",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "links",
+            "value": 24,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Demo with made-up example sites · account.digital.marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-edit"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10b",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-results2"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10b",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Domain Rating row",
+        "nodes": [
+          "Competitor average — 45",
+          "Example site — 33 — 12 points lower",
+          "Links to close — None — It shows overall authority"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Demo with made-up example sites · account.digital.marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Step 6 · Pace it",
+        "nodes": [
+          "All at once — One spike — Doesn't read as natural",
+          "Steady — 5–10 a month — Reads as natural growth"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://account.digital.marketing/p/guides/backlink-gap#try-it",
+        "queries": [],
+        "text": "",
+        "attribution": "Demo with made-up example sites · account.digital.marketing",
+        "selector": "main section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "24 · links behind, in the example",
+          "10 · a month: about 3 months",
+          "5 · a month: about 5 months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Demo with made-up example sites · account.digital.marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-slider"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-checklist"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Step 7 · Make the page worth the links",
+        "nodes": [
+          "Keyword in the title tag",
+          "Keyword in the H1",
+          "Keyword and variants in subheadings",
+          "Substantial, useful copy",
+          "Internal links from related pages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Watch-outs",
+        "nodes": [
+          "Don't rush the gap",
+          "Links aren't the only lever",
+          "Compare like with like",
+          "Re-run it quarterly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: account.digital.marketing · Backlink Gap"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n14",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk laptop",
+          "person writing plan notebook laptop",
+          "woman planning calendar office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n15",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "asset:rec-signin"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n15",
+      "from": 0.38,
+      "to": 0.7126,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Run it for real",
+        "nodes": [
+          "Sign in",
+          "Backlink Gap in the sidebar",
+          "Save analysis",
+          "Browse publishers or have us build monthly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Also on account.seo.co and account.link.build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n15",
+      "from": 0.7126,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n16",
+      "from": 0,
+      "to": 0.6103,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n16",
+      "from": 0.6103,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Find your backlink gap",
+        "attribution": "Free demo · no account needed"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "Find your backlink gap",
+    "url": "https://account.digital.marketing/p/guides/backlink-gap"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "How Many Backlinks Do You Need to Rank? (Backlink Gap Walkthrough)",
+    "description": "How many quality backlinks is your page short of the pages that outrank it? Samuel Edwards walks through the Backlink Gap tool step by step: pick one keyword for one page, list the five pages that rank, enter each Domain Rating, count quality links in six DR brackets, read the gap, and pace the links at 5–10 a month. The worked example uses made-up numbers for \"commercial roof repair\"; the example sites are not real.\n\nTry the free demo: https://account.digital.marketing/p/guides/backlink-gap\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow many links it takes to reach number one: https://seo.co/how-many-links/\nTiming your link building: https://seo.co/backlink-timing/\nLink building services: https://seo.co/link-building/\n\nThe same tool on SEO.co: https://account.seo.co/p/guides/backlink-gap\nThe same tool on Link.Build: https://account.link.build/p/guides/backlink-gap\n\nChapters\n0:00 Intro\n0:15 What the tool does\n0:35 The free demo\n0:52 Step 1: One keyword, one page\n1:09 Step 2: The five pages that outrank you\n1:35 Step 3: Domain Rating\n1:58 Step 4: Quality links by DR bracket\n2:58 Step 5: Read the gap\n3:20 The worked example\n4:13 Step 6: Pace the links\n4:44 The pace slider\n5:07 Step 7: Make the page worth the links\n5:29 Watch-outs\n5:57 Where the tool lives\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "BacklinkGap",
+      "LinkBuilding",
+      "Backlinks",
+      "SEO",
+      "DomainRating",
+      "OffPageSEO",
+      "DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What the tool does"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The free demo"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Step 1: One keyword, one page"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Step 2: The five pages that outrank you"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Step 3: Domain Rating"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Step 4: Quality links by DR bracket"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Step 5: Read the gap"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The worked example"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Step 6: Pace the links"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The pace slider"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Step 7: Make the page worth the links"
+      },
+      {
+        "segmentId": "n14",
+        "label": "Watch-outs"
+      },
+      {
+        "segmentId": "n15",
+        "label": "Where the tool lives"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Not every backlink counts",
+      "copy": {
+        "title": "Not Every Backlink Counts: What to Count Instead",
+        "text": "Count a page's backlinks in six DR brackets, and only the ones that are dofollow, placed in the body content, on a linking page with 50+ monthly organic visits. That filter strips out the noise that makes raw backlink totals misleading.",
+        "hashtags": [
+          "#Backlinks",
+          "#LinkBuilding",
+          "#SEO"
+        ],
+        "youtubeTitle": "Not Every Backlink Counts: What to Count Instead",
+        "youtubeDescription": "Count a page's backlinks in six DR brackets, and only the ones that are dofollow, placed in the body content, on a linking page with 50+ monthly organic visits. That filter strips out the noise that makes raw backlink totals misleading.\n\nTry the free demo: https://account.digital.marketing/p/guides/backlink-gap\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow many links it takes to reach number one: https://seo.co/how-many-links/\nTiming your link building: https://seo.co/backlink-timing/\nLink building services: https://seo.co/link-building/\n\nThe same tool on SEO.co: https://account.seo.co/p/guides/backlink-gap\nThe same tool on Link.Build: https://account.link.build/p/guides/backlink-gap\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Don't build every link at once",
+      "copy": {
+        "title": "How Fast Should You Build Backlinks to One Page?",
+        "text": "5–10 new links a month to a single page reads as natural growth; a sudden burst does not. In a made-up example that is 24 quality links behind, that works out to about 3–5 months of steady link building.",
+        "hashtags": [
+          "#LinkBuilding",
+          "#Backlinks",
+          "#SEO"
+        ],
+        "youtubeTitle": "How Fast Should You Build Backlinks to One Page?",
+        "youtubeDescription": "5–10 new links a month to a single page reads as natural growth; a sudden burst does not. In a made-up example that is 24 quality links behind, that works out to about 3–5 months of steady link building.\n\nTry the free demo: https://account.digital.marketing/p/guides/backlink-gap\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow many links it takes to reach number one: https://seo.co/how-many-links/\nTiming your link building: https://seo.co/backlink-timing/\nLink building services: https://seo.co/link-building/\n\nThe same tool on SEO.co: https://account.seo.co/p/guides/backlink-gap\nThe same tool on Link.Build: https://account.link.build/p/guides/backlink-gap\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 7.6,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Backlink Gap",
+      "figure": "Link gap?",
+      "line": "How many links short?",
+      "chips": [
+        "-6.4",
+        "-6",
+        "-4",
+        "-2.4",
+        "-2",
+        "-1.3"
+      ],
+      "note": "Red = link deficit · made-up example"
+    },
+    "sh1": {
+      "kicker": "Quality links",
+      "figure": "50+ visits",
+      "line": "or the link doesn't count",
+      "note": "Monthly organic visits on the linking page"
+    },
+    "sh2": {
+      "kicker": "Link building pace",
+      "figure": "5–10/mo",
+      "line": "not all at once",
+      "note": "Links a month to one page"
+    }
+  },
+  "thumbnailText": "Link gap?"
+}
