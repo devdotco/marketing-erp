@@ -1,0 +1,1324 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bQLoRA\\b",
+        "say": "Q Lora",
+        "display": "QLoRA"
+      },
+      {
+        "match": "\\bLoRA\\b",
+        "say": "Lora",
+        "display": "LoRA"
+      },
+      {
+        "match": "\\bvLLM\\b",
+        "say": "V L L M",
+        "display": "vLLM"
+      },
+      {
+        "match": "\\bLLMs\\b",
+        "say": "L L Ms",
+        "display": "LLMs"
+      },
+      {
+        "match": "\\bLLM\\b",
+        "say": "L L M",
+        "display": "LLM"
+      },
+      {
+        "match": "\\bGPUs\\b",
+        "say": "G P Us",
+        "display": "GPUs"
+      },
+      {
+        "match": "\\bGPU\\b",
+        "say": "G P U",
+        "display": "GPU"
+      },
+      {
+        "match": "\\bAWS\\b",
+        "say": "A W S",
+        "display": "AWS"
+      },
+      {
+        "match": "\\bGPT-3\\b",
+        "say": "G P T three",
+        "display": "GPT-3"
+      },
+      {
+        "match": "\\bOpenAI\\b",
+        "say": "Open A I",
+        "display": "OpenAI"
+      },
+      {
+        "match": "\\b4-bit\\b",
+        "say": "four-bit",
+        "display": "4-bit"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://llm.co",
+    "title": "Private LLM & Custom AI Development",
+    "hash": "devco-llm-co-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://llm.co/",
+      "title": "LLM.co, Private LLM & Custom AI Development"
+    },
+    {
+      "id": "c1",
+      "url": "https://llm.co/blog/serverless-private-ai-fireworks-together-baseten",
+      "title": "LLM.co, Serverless Private AI: Fireworks, Together, Baseten"
+    },
+    {
+      "id": "c2",
+      "url": "https://llm.co/blog/open-weights-private-llm-training-cost",
+      "title": "LLM.co, Open Weights Private LLM Training Cost"
+    },
+    {
+      "id": "c3",
+      "url": "https://llm.co/blog/fine-tuning-open-weights-private-llm",
+      "title": "LLM.co, Fine Tuning Your Open Weights Model for Private LLMs"
+    },
+    {
+      "id": "c4",
+      "url": "https://llm.co/blog/private-ai-cost-breakdown",
+      "title": "LLM.co, Private AI Cost Breakdown"
+    },
+    {
+      "id": "c5",
+      "url": "https://llm.co/graphics/llm-fine-tuning-statistics",
+      "title": "LLM.co, LLM Fine-Tuning Statistics"
+    }
+  ],
+  "titleOptions": [
+    "What Is a Private LLM? Private LLMs Explained (Costs, Pros & Cons, LoRA)",
+    "Private LLMs Explained: Costs, Serverless and Training Your Own Model",
+    "Private AI vs Public AI APIs: What a Private LLM Costs"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Every prompt you send to a public AI model leaves your building. A private LLM keeps it home. I'm Tim Carter with DEV.co. Today: what a private LLM is, what it costs, the pros and cons, the serverless middle ground, and training your own model with LoRA.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "So what is a private LLM? It's a large language model that runs on infrastructure you control. The weights, your prompts, your documents and the logs stay on your own servers, in your own cloud account, or on an air-gapped network. Nothing goes to an outside model provider, and nothing trains someone else's model. It's built on open-weight models like Llama, Qwen and Mistral, so you hold the weights and decide when to upgrade.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "That's more than a local LLM on one laptop. Tools like Ollama and LM Studio are a great way to test an open-weight model on your own machine. But a whole organization needs a self-hosted server many people can reach, sign-in through your identity provider, permissions that match your systems, audit logs, monitoring, and a plan for upgrades.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Compare that with a public AI API. There, your prompts go to the vendor's servers, the vendor holds the weights, and the model changes on their schedule. With a private LLM, prompts stay on your network, the weights sit on your storage, and you pin a model until you choose to upgrade. Every call lands in your own audit logs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "It can run in three places. On-premises, on GPU servers in your own data center. In your own cloud account, on dedicated GPUs in AWS, Azure or Google Cloud, under your keys and network rules. Or air-gapped, with no internet route at all, taking updates on signed media. Wherever it runs, single sign-on, permissions and audit logging come before wide release.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The stack is simpler than it sounds. The model is a set of files on your storage, served with vLLM on dedicated GPUs. A gateway in front exposes one OpenAI-compatible API, with keys, quotas and audit logging, so existing tools switch over with little change. And quantization often fits a model on fewer or smaller GPUs, with no meaningful change in evaluation scores.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Now, cost. A public API charges per seat or per token, so the bill grows with every new user. A private LLM on dedicated hardware has a fixed cost that doesn't. So it makes financial sense once usage is broad and steady. And you don't need to buy GPUs on day one. Most teams start on dedicated GPUs in their own cloud account, then move on-premises once owned hardware breaks even.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "But the GPU server isn't the whole bill. In a three-year private LLM budget, it's less than half. The rest hides in power and cooling, networking, storage, the vector database, security testing, and the people who keep it running. Cooling alone adds another 25 to 40 percent on top of the servers' power bill. And training is rarely the biggest line. Data preparation, evaluation, serving and governance usually are. Approve a project on hardware alone, and you'll be explaining the variance in year two.",
+      "citationIds": [
+        "c4",
+        "c2"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "So, pros and cons. The pros: your data stays home, you own the weights, the model only changes when you approve it, it can work offline, and cost stays flat as usage grows. The cons: you're running infrastructure, with hardware to size, a new GPU generation every 18 to 24 months, and people to run it. On a fully private build, year one looks worse, and year three looks better.",
+      "citationIds": [
+        "c0",
+        "c4",
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "There's also a middle ground: serverless. Serverless doesn't mean no GPU. It's a billing model, in three tiers. A shared pool bills per token, and it wins when traffic is spiky. A dedicated endpoint rents GPUs by the hour, and it wins when a workload keeps a GPU busy. And bring-your-own-cloud installs the vendor's runtime in your own cloud account, so weights and requests stay inside it. Fireworks, Together and Baseten all offer dedicated and bring-your-own-cloud tiers. One catch: a cold start on a 70 billion parameter model commonly runs 20 to 90 seconds.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "What about training your own model? Almost never from scratch. Full pretraining is what Meta and Google do: Llama 3.1 took 39.3 million GPU-hours. Continued pretraining keeps training an open-weight model on your domain text, like years of claims notes or case law. Fine-tuning is the smallest budget and the most common answer. And before any of it, retrieval on top of a stock open-weight model solves about 70% of production use cases.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "When you do fine-tune, use LoRA. It freezes the base model and trains small adapter matrices on top. On GPT-3, it cut trainable parameters by about 10,000 times. QLoRA does the same on a 4-bit base, so a 70 billion parameter model drops from around 672 gigabytes to about 46. A good first run: QLoRA on an 8 or 14 billion parameter base, and 2,000 to 10,000 cleaned examples. Expect a measurable gain on one workflow in two to four weeks. And vLLM can batch requests for different adapters on the same GPU.",
+      "citationIds": [
+        "c3",
+        "c5"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So start small. Pick the smallest model that clears your quality bar, use the cheapest training that closes the gap, and spend the savings on evaluation and governance. Keep your data with the people responsible for it. Learn more at DEV.co.",
+      "citationIds": [
+        "c2",
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers racks",
+          "server racks blinking lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What stays on your infrastructure",
+        "nodes": [
+          "Model weights",
+          "Your prompts",
+          "Your documents",
+          "The logs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Built on open-weight models",
+        "nodes": [
+          "Llama",
+          "Qwen",
+          "Mistral",
+          "Your weights, your upgrade schedule"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer laptop code screen",
+          "programmer working laptop",
+          "software developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.36,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Local LLM vs private LLM",
+        "nodes": [
+          "Local LLM — one laptop or workstation — great for testing a model",
+          "Private LLM — one self-hosted server for the whole organization"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What an organization needs",
+        "nodes": [
+          "Shared self-hosted server",
+          "Sign-in via your identity provider",
+          "Permissions that match your systems",
+          "Audit logs and monitoring",
+          "A plan for upgrades"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office team working computers",
+          "employees working computers office",
+          "business people using computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Public API vs. private LLM",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "llm.co",
+        "selector": "table.cmp",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server",
+          "ethernet cables network switch",
+          "network server cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Pick the room it runs in",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "llm.co",
+        "selector": "div.deploy",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cyber security padlock digital",
+          "data security lock",
+          "server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer code on screen",
+          "programming code monitor",
+          "code scrolling screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.33,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The private LLM stack",
+        "nodes": [
+          "Open-weight model files",
+          "vLLM on dedicated GPUs",
+          "Gateway: one OpenAI-compatible API",
+          "Your existing tools"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer hardware circuit board",
+          "graphics card hardware",
+          "computer chip circuit"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.458,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.458,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cost shape",
+        "nodes": [
+          "Public AI API — per seat or per token — rises with every new user",
+          "Private LLM — fixed hardware or reserved GPUs — flat at scale"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cloud computing data center",
+          "data center corridor",
+          "server room aisle"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "electricity pylon",
+          "high voltage power lines",
+          "electrical transmission tower"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.27,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the rest of a 3-year budget goes",
+        "nodes": [
+          "Power and cooling",
+          "Networking and storage",
+          "The vector database",
+          "Security testing",
+          "The people who run it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, private AI cost breakdown"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "industrial cooling fans",
+          "cooling fan spinning",
+          "air conditioning units roof"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pros",
+        "nodes": [
+          "Data stays on your network",
+          "You own the weights",
+          "Changes only when you approve",
+          "Works offline",
+          "Flat cost as usage grows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting laptop",
+          "colleagues discussing laptop office",
+          "team meeting conference room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Cons",
+        "nodes": [
+          "You run the infrastructure",
+          "Hardware to size",
+          "New GPU generation every 18–24 months",
+          "People to run it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk",
+          "business planning notebook",
+          "financial planning desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cloud computing servers",
+          "data center servers lights",
+          "server room network"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.53,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Serverless: three tiers",
+        "nodes": [
+          "Shared pool: per token, wins on spiky traffic",
+          "Dedicated endpoint: GPUs by the hour, wins on steady load",
+          "Bring your own cloud: runtime in your account"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, serverless private AI"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.53,
+      "to": 0.8,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "traffic timelapse aerial",
+          "highway aerial view traffic",
+          "city intersection timelapse"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Serverless does not mean no GPU. It describes a billing model.",
+        "attribution": "LLM.co, serverless private AI"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "supercomputer data center",
+          "data center servers lights",
+          "server racks cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.28,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "GPU-hours to pretrain Llama 3.1 (8B, 70B, 405B)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "GPU-hours, Llama 3.1",
+            "value": 39.3,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "M",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, open-weights training cost"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Three training budgets",
+        "nodes": [
+          "Full pretraining",
+          "Continued pretraining",
+          "Fine-tuning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, open-weights training cost"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of production use cases solved by retrieval on a stock open-weight model",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Solved by retrieval",
+            "value": 70,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, open-weights training cost"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "fewer trainable parameters with LoRA vs. full fine-tuning of GPT-3",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Fewer trainable parameters",
+            "value": 10000,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, fine-tuning open weights"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "QLoRA vs. LoRA memory",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/embed/graphics/llm-fine-tuning-statistics?theme=light&card=qlora-vs-lora",
+        "queries": [],
+        "text": "",
+        "attribution": "llm.co/graphics/llm-fine-tuning-statistics"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.62,
+      "to": 0.76,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer typing keyboard",
+          "developer typing code night",
+          "programmer computer screens"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A good first fine-tune",
+        "nodes": [
+          "QLoRA on an 8B or 14B base",
+          "2,000–10,000 cleaned examples",
+          "A measurable gain in 2–4 weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co, fine-tuning open weights"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.817,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n13",
+      "from": 0.817,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Private AI, on infrastructure you control",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "The GPU server is under half the bill",
+      "copy": {
+        "youtubeTitle": "Private LLM Costs: The GPU Server Is Less Than Half",
+        "youtubeDescription": "In a three-year private LLM budget, the GPU server is less than half the bill. The rest hides in power and cooling, networking, storage, the vector database, security testing and the people who run it.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate LLMs: https://llm.co/\nPrivate AI cost breakdown: https://llm.co/blog/private-ai-cost-breakdown\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In a three-year private LLM budget, the GPU server is less than half the bill. The rest hides in power and cooling, networking, storage, the vector database, security testing and the people who run it.",
+        "tiktokCaption": "In a three-year private LLM budget, the GPU server is less than half the bill. The rest hides in power and cooling, networking, storage, the vector database, security testing and the people who run it.",
+        "facebookCaption": "In a three-year private LLM budget, the GPU server is less than half the bill. The rest hides in power and cooling, networking, storage, the vector database, security testing and the people who run it.",
+        "title": "Private LLM Costs: The GPU Server Is Less Than Half",
+        "text": "In a three-year private LLM budget, the GPU server is less than half the bill. The rest hides in power and cooling, networking, storage, the vector database, security testing and the people who run it.",
+        "hashtags": [
+          "#PrivateAI",
+          "#LLM",
+          "#AIInfrastructure"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Serverless AI still runs on GPUs",
+      "copy": {
+        "youtubeTitle": "Serverless LLMs Explained: Shared, Dedicated or Your Own Cloud",
+        "youtubeDescription": "Serverless doesn't mean no GPU. It's a billing model: a shared pool billed per token wins on spiky traffic, a dedicated endpoint wins on steady load, and bring-your-own-cloud keeps weights and requests in your own account.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate LLMs: https://llm.co/\nServerless private AI: https://llm.co/blog/serverless-private-ai-fireworks-together-baseten\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Serverless doesn't mean no GPU. It's a billing model: a shared pool billed per token wins on spiky traffic, a dedicated endpoint wins on steady load, and bring-your-own-cloud keeps weights and requests in your own account.",
+        "tiktokCaption": "Serverless doesn't mean no GPU. It's a billing model: a shared pool billed per token wins on spiky traffic, a dedicated endpoint wins on steady load, and bring-your-own-cloud keeps weights and requests in your own account.",
+        "facebookCaption": "Serverless doesn't mean no GPU. It's a billing model: a shared pool billed per token wins on spiky traffic, a dedicated endpoint wins on steady load, and bring-your-own-cloud keeps weights and requests in your own account.",
+        "title": "Serverless LLMs Explained: Shared, Dedicated or Your Own Cloud",
+        "text": "Serverless doesn't mean no GPU. It's a billing model: a shared pool billed per token wins on spiky traffic, a dedicated endpoint wins on steady load, and bring-your-own-cloud keeps weights and requests in your own account.",
+        "hashtags": [
+          "#PrivateAI",
+          "#Serverless",
+          "#LLM"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n12"
+      ],
+      "hook": "Fine-tune a model on one GPU",
+      "copy": {
+        "youtubeTitle": "LoRA Fine-Tuning: 10,000x Fewer Parameters to Train",
+        "youtubeDescription": "LoRA freezes the base model and trains small adapters: on GPT-3 it cut trainable parameters by about 10,000 times. QLoRA takes a 70B model from around 672 GB to about 46 GB.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate LLMs: https://llm.co/\nFine-tuning open-weight models: https://llm.co/blog/fine-tuning-open-weights-private-llm\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "LoRA freezes the base model and trains small adapters: on GPT-3 it cut trainable parameters by about 10,000 times. QLoRA takes a 70B model from around 672 GB to about 46 GB.",
+        "tiktokCaption": "LoRA freezes the base model and trains small adapters: on GPT-3 it cut trainable parameters by about 10,000 times. QLoRA takes a 70B model from around 672 GB to about 46 GB.",
+        "facebookCaption": "LoRA freezes the base model and trains small adapters: on GPT-3 it cut trainable parameters by about 10,000 times. QLoRA takes a 70B model from around 672 GB to about 46 GB.",
+        "title": "LoRA Fine-Tuning: 10,000x Fewer Parameters to Train",
+        "text": "LoRA freezes the base model and trains small adapters: on GPT-3 it cut trainable parameters by about 10,000 times. QLoRA takes a 70B model from around 672 GB to about 46 GB.",
+        "hashtags": [
+          "#LoRA",
+          "#FineTuning",
+          "#OpenSourceAI"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Private AI, on infrastructure you control",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "What is a private LLM?",
+  "youtube": {
+    "title": "What Is a Private LLM? Private LLMs Explained (Costs, Pros & Cons, LoRA)",
+    "description": "A private LLM is a large language model that runs on infrastructure you control, so your prompts, documents and weights never go to an outside model provider. Tim Carter of DEV.co covers what a private LLM is, how it compares with a public AI API, where it can run, what it costs (including the hidden costs), the pros and cons, serverless options, and training your own open-weight model with LoRA and QLoRA.\n\nDEV.co: https://dev.co/\nPrivate LLMs: https://llm.co/\n\nFurther reading:\nServerless private AI (Fireworks, Together, Baseten): https://llm.co/blog/serverless-private-ai-fireworks-together-baseten\nPrivate AI cost breakdown: https://llm.co/blog/private-ai-cost-breakdown\nOpen-weights training cost: https://llm.co/blog/open-weights-private-llm-training-cost\nFine-tuning open-weight models: https://llm.co/blog/fine-tuning-open-weights-private-llm\n\nChapters\n0:00 Intro\n0:16 What a private LLM is\n0:42 Private vs a local LLM\n1:02 Private LLM vs public API\n1:21 Where it runs\n1:45 The stack\n2:10 What it costs\n2:34 The hidden costs\n3:05 Pros and cons\n3:30 Serverless options\n4:05 Training your own model\n4:33 Fine-tuning with LoRA\n5:09 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private LLM",
+      "private AI",
+      "what is a private LLM",
+      "self-hosted LLM",
+      "open-weight models",
+      "LoRA fine-tuning",
+      "serverless LLM",
+      "on-premises AI"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What a private LLM is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Private vs a local LLM"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Private LLM vs public API"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Where it runs"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The stack"
+      },
+      {
+        "segmentId": "n07",
+        "label": "What it costs"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The hidden costs"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Pros and cons"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Serverless options"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Training your own model"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Fine-tuning with LoRA"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 13,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Private LLMs explained",
+      "figure": "0 bytes",
+      "line": "leave your network",
+      "note": "via llm.co"
+    },
+    "sh1": {
+      "kicker": "Private LLM budget",
+      "figure": "< Half",
+      "line": "goes to the GPU server",
+      "note": "via llm.co"
+    },
+    "sh2": {
+      "kicker": "Serverless AI",
+      "figure": "No GPU?",
+      "line": "Think again",
+      "note": "via llm.co"
+    },
+    "sh3": {
+      "kicker": "LoRA fine-tuning",
+      "figure": "10,000×",
+      "line": "fewer parameters to train",
+      "note": "via llm.co"
+    }
+  }
+}
