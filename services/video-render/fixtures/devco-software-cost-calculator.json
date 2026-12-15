@@ -1,0 +1,957 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bMVP\\b",
+        "say": "M V P",
+        "display": "MVP"
+      },
+      {
+        "match": "\\bCCPA\\b",
+        "say": "C C P A",
+        "display": "CCPA"
+      },
+      {
+        "match": "\\bGDPR\\b",
+        "say": "G D P R",
+        "display": "GDPR"
+      },
+      {
+        "match": "\\bSOC 2\\b",
+        "say": "sock two",
+        "display": "SOC 2"
+      },
+      {
+        "match": "\\b15% to 25%",
+        "say": "15 to 25 percent",
+        "display": "15% to 25%"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/software-cost-calculator",
+    "title": "Software Development Cost Calculator | Custom Build Estimator | DEV.co",
+    "hash": "devco-software-cost-calculator-2026-12-14"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/software-cost-calculator",
+      "title": "DEV.co Software Development Cost Calculator (read Dec 14, 2026): nine questions (project type, complexity, screens, AI features, auth, integrations, compliance, design, timeline pressure); credible range in 60 seconds from real project data with AI-assisted delivery factored in; fixed price without scoping is guessing, low to win or high for surprises; real software varies 3–5× in cost; range on purpose, Discovery narrows it to a fixed fee; estimate covers the build, not infrastructure, licenses, or post-launch maintenance (15–25% of build cost annually); Discovery call narrows estimate to a fixed-fee proposal"
+    },
+    {
+      "id": "c2",
+      "url": "https://dev.co/",
+      "title": "DEV.co homepage (scoping call: bring a spec, a wireframe, or a paragraph)"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "setting": "polo",
+    "lookId": "07a2263134194301b443d940b1eb2bcc"
+  },
+  "cta": {
+    "text": "Get your range at DEV.co",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Ask what an app will cost, and you'll hear numbers all over the map. Real software varies three to five times in cost. I'm Nate Nead with DEV.co. Here's what actually drives the number, and how to get an honest range in about a minute.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the uncomfortable truth. Anyone who quotes a fixed price for an MVP without scoping it is guessing. They guess low to win the deal, or they guess high to leave room for surprises. Either way, the number tells you more about the seller than about your software. The same word, MVP, can mean one core flow, or a product with auth, payments and dashboards, or one with heavy integrations. That's why the spread is so wide. Real software varies three to five times in cost, depending on factors most teams underestimate at the start.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So DEV.co built a software cost calculator. You answer nine questions about scope, complexity and timeline, and you get a credible range in about sixty seconds. It's built from real project data, and AI-assisted delivery is factored in. Let's walk through the nine questions, because each one is a lever on your budget, whether you use the calculator or not.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Question one is the big one: what are you building? The options run from a landing page or small marketing site, to a marketing site of 10 to 30 pages, internal tools with one feature or many, three sizes of MVP, a full SaaS product with multi-tenancy and billing, an AI application, mobile apps for one platform or both, an online store, and modernizing or re-platforming existing software.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Question two is complexity: simple, standard or complex. Simple means single purpose, with few edge cases. Complex means many states, many integrations, and many edge cases. Question three is size, in screens or pages: one to five, six to fifteen, sixteen to forty, or more than forty. Two apps with the same name can land in very different places on these two questions alone.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Question four is AI. Does the product have no AI features, light AI, meaning one feature like a chat, a generator or search, or is it AI-heavy, with agents, retrieval and multiple AI features? Be honest here. One AI feature and a system of agents are not the same build, and the calculator treats them differently.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Question five is auth and user management. None or a basic single user, standard signup, login and roles, enterprise single sign-on with role-based access, or full multi-tenancy, where separate customer organizations live in the same product. Question six is integrations: zero to two, three to six, or seven or more third-party systems the software has to talk to.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Question seven is compliance. None, privacy rules like GDPR and CCPA, a SOC 2-friendly architecture, a HIPAA architecture, or multiple frameworks at once. Compliance isn't a feature you bolt on at the end. It shapes the architecture from the start, which is why it gets its own question.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Question eight is design. You can use a sensible design system, ask for custom design, or go all the way to a full custom brand and design system. And question nine is timeline pressure. Flexible, where quality comes before speed, the usual market pace, or a rush, faster than normal. Those last two are often the easiest levers for you to pull.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Now, why does the calculator give you a range and not a single number? On purpose. No honest estimate is a single number before the work is scoped. The range is the truth at this stage. In a DEV.co engagement, the Discovery phase is what narrows that range down to a fixed fee, once the scope is actually known.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "There's one more thing to budget for, and it isn't in the estimate. The calculator's estimate covers the build. It does not cover ongoing infrastructure, it does not cover third-party licenses, and it does not cover maintenance after launch. And maintenance is not small. The page puts post-launch maintenance at 15% to 25% of the build cost, every year. So when you plan the budget, plan for the build, and then plan for keeping it running, year after year. The build is only the first line of the budget.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Here's how to use it. Pick your project type, answer the other eight questions honestly, and reveal your estimate. It goes to our team, and we follow up. If you want a precise number, a Discovery call narrows the estimate to a fixed-fee proposal. Bring a spec, a wireframe, or even a paragraph.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "And even if you never fill it in, use the nine questions as a checklist before you ask anyone for a quote. Project type, complexity, screens, AI, auth, integrations, compliance, design and timeline. If a quote doesn't ask about these, it's a guess.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "close",
+      "text": "So, the next time someone gives you one number for an MVP, ask what they assumed. Try the cost calculator at DEV.co, get your range in about a minute, and then let's scope it properly. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting reviewing contract proposal",
+          "people discussing project budget office",
+          "signing contract business meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.19,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A fixed price without scoping is a guess",
+        "nodes": [
+          "Guess low — To win — the deal",
+          "Guess high — To cover — surprises"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What \"MVP\" can mean",
+        "nodes": [
+          "Lightweight: 1 core flow",
+          "Standard: auth, payments, dashboards",
+          "Complex: heavy integrations",
+          "→ Real software varies 3–5× in cost"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "DEV.co software cost calculator",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/software-cost-calculator",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator",
+        "selector": ".sp-hero",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Nine questions, one range",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/software-cost-calculator",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator",
+        "selector": ".cc-field",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer planning app wireframe",
+          "web designer sketching website wireframe",
+          "team planning software project whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "1 · What are you building?",
+        "nodes": [
+          "Landing page or marketing site",
+          "Internal tool",
+          "MVP: light, standard or complex",
+          "Full SaaS product",
+          "AI application",
+          "Mobile app: one platform or both",
+          "Online store · Modernization"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "2 · How complex is the build?",
+        "nodes": [
+          "Simple — Single purpose — few edge cases",
+          "Complex — Many states — integrations, edge cases"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "3 · How many screens or pages?",
+        "nodes": [
+          "1–5",
+          "6–15",
+          "16–40",
+          "40+"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.43,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.43,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "4 · AI features in the product?",
+        "nodes": [
+          "No AI features",
+          "Light AI: chat, generator or search",
+          "AI-heavy: agents, retrieval, many AI features"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "5 · Auth & user management",
+        "nodes": [
+          "None / basic single-user",
+          "Standard: signup, login, roles",
+          "Enterprise SSO + RBAC",
+          "Multi-tenant: separate customer orgs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "6 · Third-party integrations",
+        "nodes": [
+          "0–2",
+          "3–6",
+          "7+"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "7 · Compliance requirements",
+        "nodes": [
+          "None",
+          "GDPR / CCPA (privacy)",
+          "SOC 2-friendly architecture",
+          "HIPAA architecture",
+          "Multiple frameworks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data security server room",
+          "cyber security lock data",
+          "secure server data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "8 · Design needs",
+        "nodes": [
+          "Sensible design system",
+          "Custom design",
+          "Full custom brand + design system"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "9 · Timeline pressure",
+        "nodes": [
+          "Flexible: quality over speed",
+          "Standard: usual market pace",
+          "Rush: faster than normal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "No honest estimate is a single number.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "From range to fixed fee",
+        "nodes": [
+          "Calculator: a credible range",
+          "Discovery phase: scope it",
+          "Fixed fee"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The estimate covers the build. Not:",
+        "nodes": [
+          "Ongoing infrastructure",
+          "Third-party licenses",
+          "Post-launch maintenance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Post-launch maintenance: 15–25% of the build cost, every year.",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Answer, then reveal your estimate",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/software-cost-calculator",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator",
+        "selector": ".cc-result-col",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "video call meeting laptop business",
+          "business people video conference laptop",
+          "remote meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask these before any quote",
+        "nodes": [
+          "Project type · Complexity · Screens",
+          "AI · Auth · Integrations",
+          "Compliance · Design · Timeline",
+          "→ No questions? It's a guess"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/software-cost-calculator (read Dec 14, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.775,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n14",
+      "from": 0.775,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get your range at DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "Why Software Quotes Vary 3–5× (9 Questions That Drive the Cost)",
+    "How Much Does Custom Software Cost? The 9 Questions That Decide It",
+    "Fixed Price for an MVP? Why It's Usually a Guess"
+  ],
+  "youtube": {
+    "title": "Why Software Quotes Vary 3–5× (9 Questions That Drive the Cost)",
+    "description": "Ask what an app will cost and you'll hear numbers all over the map: real software varies 3–5× in cost, depending on factors most teams underestimate at the start. Nate Nead of DEV.co walks through the nine questions in the DEV.co software cost calculator, from project type, complexity and screens to AI features, auth, integrations, compliance, design and timeline pressure. Plus why an honest estimate is a range, and what it leaves out: post-launch maintenance runs 15–25% of the build cost every year.\n\nDEV.co: https://dev.co/\nTry the cost calculator: https://dev.co/software-cost-calculator\n\nChapters\n0:00 Intro\n0:14 Why quotes vary 3–5×\n0:47 The cost calculator\n1:08 1. What are you building?\n1:35 2–3. Complexity and screens\n2:02 4. AI features\n2:23 5–6. Auth and integrations\n2:47 7. Compliance\n3:06 8–9. Design and timeline\n3:28 Why a range, not a number\n3:47 What the estimate leaves out\n4:18 How to use it\n4:36 A checklist for any quote\n4:53 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#SoftwareDevelopment",
+      "#SoftwareCost",
+      "#MVP",
+      "#AppDevelopment",
+      "#SaaS",
+      "#CustomSoftware",
+      "#Startups"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why quotes vary 3–5×"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The cost calculator"
+      },
+      {
+        "segmentId": "n04",
+        "label": "1. What are you building?"
+      },
+      {
+        "segmentId": "n05",
+        "label": "2–3. Complexity and screens"
+      },
+      {
+        "segmentId": "n06",
+        "label": "4. AI features"
+      },
+      {
+        "segmentId": "n07",
+        "label": "5–6. Auth and integrations"
+      },
+      {
+        "segmentId": "n08",
+        "label": "7. Compliance"
+      },
+      {
+        "segmentId": "n09",
+        "label": "8–9. Design and timeline"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Why a range, not a number"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What the estimate leaves out"
+      },
+      {
+        "segmentId": "n12",
+        "label": "How to use it"
+      },
+      {
+        "segmentId": "n13",
+        "label": "A checklist for any quote"
+      },
+      {
+        "segmentId": "n14",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Same \"MVP\", 3–5× the cost?",
+      "copy": {
+        "youtubeTitle": "Why Quotes for the Same App Vary 3–5×",
+        "youtubeDescription": "A fixed price for an MVP without scoping is a guess: low to win the deal, or high to leave room for surprises. Real software varies 3–5× in cost, depending on factors most teams underestimate at the start.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nTry the cost calculator: https://dev.co/software-cost-calculator\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A fixed price for an MVP without scoping is a guess: low to win the deal, or high to leave room for surprises. Real software varies 3–5× in cost, depending on factors most teams underestimate at the start.",
+        "tiktokCaption": "A fixed price for an MVP without scoping is a guess: low to win the deal, or high to leave room for surprises. Real software varies 3–5× in cost, depending on factors most teams underestimate at the start.",
+        "facebookCaption": "A fixed price for an MVP without scoping is a guess: low to win the deal, or high to leave room for surprises. Real software varies 3–5× in cost, depending on factors most teams underestimate at the start.",
+        "title": "Why Quotes for the Same App Vary 3–5×",
+        "text": "A fixed price for an MVP without scoping is a guess: low to win the deal, or high to leave room for surprises. Real software varies 3–5× in cost, depending on factors most teams underestimate at the start.",
+        "hashtags": [
+          "#SoftwareDevelopment",
+          "#MVP",
+          "#Startups"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "The cost after launch",
+      "copy": {
+        "youtubeTitle": "Software Maintenance: 15–25% of Build Cost, Every Year",
+        "youtubeDescription": "A build estimate covers the build. Not ongoing infrastructure, not third-party licenses, and not post-launch maintenance, which runs 15–25% of the build cost every year.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nTry the cost calculator: https://dev.co/software-cost-calculator\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A build estimate covers the build. Not ongoing infrastructure, not third-party licenses, and not post-launch maintenance, which runs 15–25% of the build cost every year.",
+        "tiktokCaption": "A build estimate covers the build. Not ongoing infrastructure, not third-party licenses, and not post-launch maintenance, which runs 15–25% of the build cost every year.",
+        "facebookCaption": "A build estimate covers the build. Not ongoing infrastructure, not third-party licenses, and not post-launch maintenance, which runs 15–25% of the build cost every year.",
+        "title": "Software Maintenance: 15–25% of Build Cost, Every Year",
+        "text": "A build estimate covers the build. Not ongoing infrastructure, not third-party licenses, and not post-launch maintenance, which runs 15–25% of the build cost every year.",
+        "hashtags": [
+          "#SoftwareDevelopment",
+          "#SoftwareCost",
+          "#SaaS"
+        ]
+      }
+    }
+  ],
+  "thumbnailText": "Why quotes vary 3–5×",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12
+    },
+    "master": {
+      "kicker": "Same app, different quotes",
+      "figure": "3–5×",
+      "line": "What drives the cost?",
+      "note": "via dev.co/software-cost-calculator"
+    },
+    "sh1": {
+      "kicker": "Fixed price for an MVP?",
+      "figure": "A guess",
+      "line": "unless it's been scoped",
+      "note": "via dev.co/software-cost-calculator"
+    },
+    "sh2": {
+      "kicker": "Maintenance after launch",
+      "figure": "15–25%",
+      "line": "of build cost, every year",
+      "note": "via dev.co/software-cost-calculator"
+    }
+  }
+}
