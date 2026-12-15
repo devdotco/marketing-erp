@@ -1,0 +1,1006 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "source": {
+    "url": "https://law.co/ai",
+    "title": "Legal AI Software for Lawyers & Law Firms",
+    "hash": "lawco-ai-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/ai",
+      "title": "Law.co, Legal AI Software for Lawyers & Law Firms"
+    }
+  ],
+  "titleOptions": [
+    "Why Law.co for Legal AI? What Makes It Different From a Chatbot",
+    "Legal AI Built for the Work Lawyers Actually Do",
+    "Legal AI That Cites Sources You Can Check: Inside Law.co"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "General-purpose AI can sound exactly like a lawyer and still cite a case that does not exist. Law.co is built the other way around. I'm Samuel Edwards with Law.co. Here's what makes our legal AI different, and how we connect custom AI workflows into the way your firm already works.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the basics. Legal AI is software that applies artificial intelligence to legal work. It combines large language models, natural language processing and semantic search, so a lawyer can ask a question about a contract, a case file or a body of case law in plain English, and get a structured, sourced answer back. The value isn't a chatbot that sounds like a lawyer. It's removing the repetitive parts of practice: first-pass contract review, clause extraction, due diligence summaries, deposition outlines, case law research and first drafts. Those are the hours that rarely make it onto a bill at full rate.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The risk is just as clear. General-purpose AI can produce confident answers with no source. Law.co works differently. Answers are grounded in your documents and in real authorities through retrieval-augmented generation. Citations are visible and checkable, and Citation Check flags authorities to verify. Search covers more than a million legal cases and source materials, by context. More than 40,000 contracts and clauses are available for drafting support. And every workflow assumes a licensed attorney reviews the output before it reaches a client or a court.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Law.co is one platform with six practical legal AI workflows. The goal isn't novelty. It's taking repetitive work off the attorney's desk, while strategy, judgment and final review stay with the legal team. One: contract review automation. Upload contracts and ask targeted questions about risk, obligations, missing terms, deadlines and inconsistencies. Two: AI contract drafting, for agreements, clauses, redlines, letters and research memos. Three: semantic legal search, by legal concept and factual pattern instead of exact-match keywords.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Four: clause extraction. Find change-of-control language, indemnities, assignment provisions, payment terms and governing law across whole document sets. Five: deposition preparation, with issue outlines, witness question paths and chronology summaries. And six: document summaries that condense long contracts, briefs, complaints, discovery files and opinions into clean, attorney-reviewable summaries.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's how it fits into a legal workflow. Step one: upload or select documents, like your own agreements, case files and template language. Step two: ask specific legal questions. Query the file, compare drafts, extract clauses, or request a summary tied to the matter. Step three: review the AI-assisted output, meaning structured findings, draft language, issue lists, and citations where available. Step four: revise, export and reuse, turning those outputs into repeatable internal workflows for contracts, research, intake, compliance and litigation support.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "That fourth step is where we stand apart. A blank chat box is not a workflow. Firms that want custom workflows, private models or integrations work directly with the Law.co team on setup. Behind the core workflows sits a full legal AI stack: research, document intelligence, document automation, intake, knowledge management, retrieval systems, private infrastructure, agents, human oversight, governance and security.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Custom legal AI workflows are purpose-built for the practice-specific processes your firm repeats every week. Client intake automation qualifies inquiries, collects facts, runs conflict-check inputs, and routes new matters to the right attorney faster. Document automation generates engagement letters, NDAs, demand letters and repeat filings from firm-approved templates and intake data. AI agents gather, compare, draft and check work across a matter, with attorney approval gates. And Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Data and confidentiality are part of the build. Private LLMs run inside infrastructure your firm controls, for matters where confidentiality is non-negotiable. Enterprise deployments add private and hybrid infrastructure, governance, audit trails, single sign-on, matter-level access and custom integrations. And governance sets usage policies, model controls and approval rules, so a firm adopts generative AI deliberately.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So how is that different from a generic chatbot? A chatbot gives you an unstructured prompt-and-response loop. Law.co gives you matter-specific review against your uploaded contracts and defined questions. A chatbot may invent cases or misstate holdings. Law.co grounds answers in case law, with citations you can open. With a chatbot, every user writes their own prompts from scratch, and there's no record of who reviewed what. With Law.co, the whole team shares workflows, and Enterprise deployments add attorney-in-the-loop review with audit trails.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "It's built around legal ethics, not around them. Model Rule 1.1 asks lawyers to understand the benefits and risks of relevant technology, so answers are grounded and sources are visible. Model Rule 1.6 calls for reasonable safeguards for client information, which is why private and hybrid deployment exists. Under Model Rules 5.1 and 5.3, AI output is treated like work from a junior team member: reviewed, corrected and approved. And ABA Formal Opinion 512, from 2024, stresses verification, confidentiality, client communication and reasonable fees.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Start small, and scale when it proves out. The Free plan includes 25 grounded AI Counsel questions, and case law search across more than a million opinions, with no card. AI Counsel is $49 per month, plus $25 per additional user, with a 14-day free trial. Enterprise is custom, for firms that need private infrastructure, governance and integrations.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Start with one repeatable workflow: contract review, clause extraction, summaries or drafting. Expand once your team sees where AI saves real time, and keep the lawyer on judgment. Learn more at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working laptop office",
+          "attorney reading documents desk",
+          "law office desk documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What is legal AI?",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-hero-panel",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The repetitive parts of practice",
+        "nodes": [
+          "First-pass contract review",
+          "Clause extraction",
+          "Due diligence summaries",
+          "Deposition outlines",
+          "Case law research",
+          "First drafts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Confident answers, or grounded ones?",
+        "nodes": [
+          "General-purpose AI — confident answers with no source — may cite cases that do not exist",
+          "Law.co — grounded in your documents and real authorities — citations visible and checkable"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Grounded in real sources",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-stats",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "legal cases and source materials, searchable by context",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "cases",
+            "value": 1,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "M+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing contract",
+          "person reading paperwork office",
+          "signing documents desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.15,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six practical legal AI workflows",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-card-grid",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Workflows 1–3",
+        "nodes": [
+          "Contract review automation",
+          "AI contract drafting",
+          "Semantic legal search"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Workflows 4–6",
+        "nodes": [
+          "Clause extraction",
+          "Deposition preparation",
+          "Document summaries"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents office",
+          "legal documents folder desk",
+          "paperwork binders office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How Law.co fits into a legal workflow",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-process",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From documents to repeatable workflows",
+        "nodes": [
+          "1 · Upload or select documents",
+          "2 · Ask specific legal questions",
+          "3 · Review AI-assisted outputs",
+          "4 · Revise, export and reuse"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.4295,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.4295,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The full legal AI stack",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-link-grid",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers working office",
+          "programmer team office computers",
+          "developer working on computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.15,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Custom workflows around your practice",
+        "nodes": [
+          "Client intake",
+          "Conflict-check inputs",
+          "Route to attorney",
+          "Template drafting",
+          "Agents",
+          "Attorney approval gate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "An operating layer, not a rebuild",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-feature-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers",
+          "network server racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Enterprise deployment",
+        "nodes": [
+          "Private and hybrid LLM infrastructure",
+          "Governance and audit trails",
+          "Single sign-on",
+          "Matter-level access",
+          "Custom integrations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Contract review: chatbot vs Law.co",
+        "nodes": [
+          "Generic chatbot — unstructured prompt-and-response — answers may not fit your documents",
+          "Law.co workflow — matter-specific review — against your uploaded contracts and defined questions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Generic chatbot vs Law.co workflow",
+        "nodes": [
+          "Generic chatbot — prompts from scratch — may invent cases — no record of who reviewed what",
+          "Law.co workflow — shared team workflows — citations you can open — attorney-in-the-loop review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law books library",
+          "courthouse columns",
+          "lawyer office books"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.15,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Built around legal ethics",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-process-ethics",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Duties AI must respect",
+        "nodes": [
+          "Competence · Model Rule 1.1",
+          "Confidentiality · Model Rule 1.6",
+          "Supervision · Model Rules 5.1 & 5.3",
+          "ABA Formal Opinion 512 (2024)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal AI Software for Lawyers"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Start small. Scale when it proves out.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai",
+        "selector": ".law-price-grid",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting laptop office",
+          "colleagues working laptops office",
+          "business people discussing documents laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.842,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0.842,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Legal AI built for the work lawyers do",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Answers you can check",
+      "copy": {
+        "youtubeTitle": "Legal AI With Citations You Can Check",
+        "youtubeDescription": "General-purpose AI can produce confident answers with no source. Law.co grounds answers in your documents and real authorities, with visible, checkable citations, search across more than a million legal cases and source materials, and a licensed attorney reviewing the output.\n\nLaw.co: https://law.co/\nLegal AI Software for Lawyers & Law Firms: https://law.co/ai\n\nGeneral information, not legal advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "General-purpose AI can produce confident answers with no source. Law.co grounds answers in your documents and real authorities, with visible, checkable citations, search across more than a million legal cases and source materials, and a licensed attorney reviewing the output. General information, not legal advice.",
+        "tiktokCaption": "General-purpose AI can produce confident answers with no source. Law.co grounds answers in your documents and real authorities, with visible, checkable citations, search across more than a million legal cases and source materials, and a licensed attorney reviewing the output. General information, not legal advice.",
+        "facebookCaption": "General-purpose AI can produce confident answers with no source. Law.co grounds answers in your documents and real authorities, with visible, checkable citations, search across more than a million legal cases and source materials, and a licensed attorney reviewing the output. General information, not legal advice.",
+        "title": "Legal AI With Citations You Can Check",
+        "text": "General-purpose AI can produce confident answers with no source. Law.co grounds answers in your documents and real authorities, with visible, checkable citations, search across more than a million legal cases and source materials, and a licensed attorney reviewing the output.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Chatbot or legal workflow?",
+      "copy": {
+        "youtubeTitle": "Generic Chatbot vs. a Legal AI Workflow",
+        "youtubeDescription": "A generic chatbot gives you prompts from scratch, may invent cases, and keeps no record of who reviewed what. Law.co gives legal teams matter-specific review, case law citations you can open, shared workflows, and attorney-in-the-loop review with audit trails on Enterprise deployments.\n\nLaw.co: https://law.co/\nLegal AI Software for Lawyers & Law Firms: https://law.co/ai\n\nGeneral information, not legal advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A generic chatbot gives you prompts from scratch, may invent cases, and keeps no record of who reviewed what. Law.co gives legal teams matter-specific review, case law citations you can open, shared workflows, and attorney-in-the-loop review with audit trails on Enterprise deployments. General information, not legal advice.",
+        "tiktokCaption": "A generic chatbot gives you prompts from scratch, may invent cases, and keeps no record of who reviewed what. Law.co gives legal teams matter-specific review, case law citations you can open, shared workflows, and attorney-in-the-loop review with audit trails on Enterprise deployments. General information, not legal advice.",
+        "facebookCaption": "A generic chatbot gives you prompts from scratch, may invent cases, and keeps no record of who reviewed what. Law.co gives legal teams matter-specific review, case law citations you can open, shared workflows, and attorney-in-the-loop review with audit trails on Enterprise deployments. General information, not legal advice.",
+        "title": "Generic Chatbot vs. a Legal AI Workflow",
+        "text": "A generic chatbot gives you prompts from scratch, may invent cases, and keeps no record of who reviewed what. Law.co gives legal teams matter-specific review, case law citations you can open, shared workflows, and attorney-in-the-loop review with audit trails on Enterprise deployments.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "AI built around your firm",
+      "copy": {
+        "youtubeTitle": "Custom Legal AI Workflows Without Rebuilding Your Stack",
+        "youtubeDescription": "Custom legal AI workflows built for the processes a firm repeats every week: intake automation, document automation from firm-approved templates, and AI agents with attorney approval gates. Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack.\n\nLaw.co: https://law.co/\nLegal AI Software for Lawyers & Law Firms: https://law.co/ai\n\nGeneral information, not legal advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Custom legal AI workflows built for the processes a firm repeats every week: intake automation, document automation from firm-approved templates, and AI agents with attorney approval gates. Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack. General information, not legal advice.",
+        "tiktokCaption": "Custom legal AI workflows built for the processes a firm repeats every week: intake automation, document automation from firm-approved templates, and AI agents with attorney approval gates. Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack. General information, not legal advice.",
+        "facebookCaption": "Custom legal AI workflows built for the processes a firm repeats every week: intake automation, document automation from firm-approved templates, and AI agents with attorney approval gates. Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack. General information, not legal advice.",
+        "title": "Custom Legal AI Workflows Without Rebuilding Your Stack",
+        "text": "Custom legal AI workflows built for the processes a firm repeats every week: intake automation, document automation from firm-approved templates, and AI agents with attorney approval gates. Law.co works as an operating layer, so a firm gets AI capability without rebuilding its entire tech stack.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Legal AI built for the work lawyers do",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Why Law.co for legal AI",
+  "youtube": {
+    "title": "Why Law.co for Legal AI? What Makes It Different From a Chatbot",
+    "description": "General-purpose AI can sound like a lawyer and still cite cases that do not exist. Law.co is legal AI built the other way around: answers grounded in your documents and real authorities, citations you can check, and workflows that assume a licensed attorney reviews the output. Samuel Edwards walks through the six core workflows, how Law.co fits into a legal workflow, the custom workflows, private infrastructure and integrations the Law.co team sets up for firms, the ethics rules it is built around, and how to start small.\n\nLaw.co: https://law.co/\nLegal AI Software for Lawyers & Law Firms: https://law.co/ai\n\nChapters\n0:00 Intro\n0:15 What legal AI is\n0:50 Grounded answers, checkable citations\n1:22 Six legal AI workflows\n2:20 How it fits a legal workflow\n2:55 Custom workflows and the full stack\n3:56 Private infrastructure and governance\n4:22 Law.co vs a generic chatbot\n4:53 Built around legal ethics\n5:29 Start small\n5:51 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal AI",
+      "AI for lawyers",
+      "law firm AI",
+      "legal tech",
+      "contract review AI",
+      "custom legal AI workflows",
+      "legal AI software",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What legal AI is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Grounded answers, checkable citations"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six legal AI workflows"
+      },
+      {
+        "segmentId": "n06",
+        "label": "How it fits a legal workflow"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Custom workflows and the full stack"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Private infrastructure and governance"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Law.co vs a generic chatbot"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Built around legal ethics"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Start small"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.0,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "1M+ cases",
+      "line": "Citations you can check",
+      "note": "Law.co · Legal AI for lawyers"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "1M+ cases",
+      "line": "Answers you can check",
+      "note": "Law.co · Legal AI for lawyers"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Chatbot?",
+      "line": "Or a legal workflow",
+      "note": "Law.co · Legal AI for lawyers"
+    },
+    "sh3": {
+      "kicker": "Custom legal AI",
+      "figure": "No rebuild",
+      "line": "AI on your current stack",
+      "note": "Law.co · Legal AI for lawyers"
+    }
+  }
+}
