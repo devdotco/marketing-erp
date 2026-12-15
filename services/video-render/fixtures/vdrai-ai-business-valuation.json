@@ -1,0 +1,1161 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bCIM\\b",
+        "say": "C I M",
+        "display": "CIM"
+      },
+      {
+        "match": "\\bIC\\b",
+        "say": "I C",
+        "display": "IC"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://vdr.ai/ai-diligence/ai-business-valuation",
+    "title": "AI Business Valuation Analysis for Deal Teams",
+    "hash": "vdrai-ai-business-valuation-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/ai-diligence/ai-business-valuation",
+      "title": "AI Business Valuation Analysis for Deal Teams, VDR.ai (retrieved Dec 15, 2026); dollar figures are the page's illustrative example"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "AI Business Valuation Analysis: A Source-Cited Working File From the Data Room",
+    "How AI Builds a Business Valuation Working File (and What It Won't Do)",
+    "AI Business Valuation: Every Input Cited, the Judgment Stays Yours"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most of a valuation week goes into finding numbers, not interpreting them. I'm Eric Lamanna with VDR.ai. Here's how AI business valuation analysis builds a source-cited working file straight from the data room, and where the analyst's judgment still sits.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "By the time an analyst opens a valuation model, most of the week is already gone. Adjusted EBITDA lives in one tab of a management model. The debt that has to come out of enterprise value is spread across a credit agreement and a debt schedule that disagree. The cap table sits in a separate file, with a preference stack nobody has read closely. And the run-rate adjustments that drive the multiple are asserted in a CIM, without a supporting schedule.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "None of that is analytical work. It's retrieval, transcription and reconciliation. And it's exactly where the errors that survive into an investment committee memo get introduced. A figure keyed by hand from a PDF carries no record of where it came from. And when a revised version of that document lands in the data room, nothing flags the model inputs it just invalidated.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "VDR.ai takes a different route. It reads the financial statements, the management model, the debt schedule, the credit agreements, the cap table and the corporate records together. Then it assembles the inputs a valuation analysis needs, and cites each one back to the exact document, page and line it was drawn from. So a reviewer can verify a figure in one click, instead of re-deriving it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "And here's the key point. The output is a working file, not a conclusion. Multiples, discount rate ranges and capital structure figures are laid out for the deal team to accept, adjust or reject. The whole file stays marked draft until a named reviewer signs off on each assumption. VDR.ai isn't a valuation firm, and it doesn't render a valuation opinion, a fairness opinion or an appraisal. Conclusions of value stay with the deal team and its qualified advisors.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So what goes into the file? It starts with a normalized earnings base. Trailing-twelve-month and forward earnings figures are assembled from the model and the statements, with each normalization itemized and linked to the schedule that supports it. That way, the denominator of each multiple is auditable. In an illustrative example, trailing-twelve-month adjusted EBITDA of $4.27 million is itemized across six normalizations, each with its own source citation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Next come the comparable company inputs. The selected comparable set is structured into a reviewable table of multiples, with the source for each figure. Precedent transactions work the same way: announced deal metrics supplied to the room or entered by the team, kept alongside the deal context that makes them comparable, with a flag wherever key terms are missing. Those figures come from documents in your data room and from data your team supplies. VDR.ai doesn't bring in third-party market pricing on its own.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Discounted cash flow gets scaffolding, not answers. Historical cash flow components, capital expenditure and working capital movements are pulled into a structured base. The discount rate, terminal growth and projection judgment stay explicitly with the analyst. The same goes for the comparable set: which companies make the cut, which multiple to apply, and where within a range to conclude are all judgment calls for the deal team. The software organizes the evidence, so those calls are made against complete, cited inputs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then there's the capital structure. The enterprise-to-equity bridge is built from the debt schedule, balance sheet, credit agreements, cap table and charter documents in the room. Funded debt, cash, capitalized leases, preferred liquidation preferences and option pool dilution are each extracted with a citation. And items that show up in one document but not another are flagged, rather than reconciled silently.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Here's how that looks in an illustrative example. Enterprise value of $37 million, the midpoint of the concluded range. Less $8.4 million of funded debt, reconciled between the debt schedule and the credit agreement, including a $340,000 capitalized lease the schedule left out. Plus $1.9 million of cash. Less a $2.5 million Series A liquidation preference, read from the certificate of incorporation. That leaves $28 million of equity value to common, with each step cited.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Two more safeguards. First, input risk flags. The items that most often move a valuation late, like undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments, are surfaced as flagged inputs, not silent omissions. In the example, $610,000 of change-of-control payments across two executive agreements is flagged as a transaction-cost input. Second, when a revised document is uploaded, the inputs it touches are flagged as stale, so an outdated figure doesn't quietly carry forward.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "It also works from an incomplete data room, and reports what's missing. If the cap table lacks board consents for two option grants, or the debt schedule omits a capitalized lease that appears in the credit agreement, those gaps become open items, not assumptions. And the concluded range, $33.5 million to $41 million in the example, is shown as the overlap of four methodologies, each with its own visible range.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "So where does this fit in AI-driven diligence? On the sell side, teams use it before launching a process, to confirm that the numbers in a CIM are supported by documents actually loaded in the room, and to pressure-test their support before a buyer's analyst finds the gap. On the buy side, teams use it to validate a seller's asserted figures against the underlying source material. It sits alongside AI quality of earnings, cross-document reconciliation and the path from data room to IC memo.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "cta",
+      "text": "Before any figure lands in an investment committee memo, a letter of intent or a purchase agreement, the deal team's finance lead and its outside advisors should review it. That's the whole idea: analysts spend their time on judgment, not retrieval. To build the valuation file from the room, not from re-keyed PDFs, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial analyst spreadsheet laptop night",
+          "analyst working late office computer",
+          "accountant working laptop documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.24,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the numbers hide",
+        "nodes": [
+          "Adjusted EBITDA: one tab of a management model",
+          "Debt: a credit agreement and a debt schedule that disagree",
+          "Cap table: a separate file, preference stack unread",
+          "Run-rate adjustments: asserted in a CIM, no schedule"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Not analytical work",
+        "nodes": [
+          "Retrieval",
+          "Transcription",
+          "Reconciliation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing numbers keyboard documents",
+          "person reading paper document desk calculator",
+          "accountant paperwork desk calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A figure keyed by hand from a PDF",
+        "nodes": [
+          "Carries — No source — no record of where it came from",
+          "When the document is revised — No flag — stale inputs stay in the model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Read together, cited back",
+        "nodes": [
+          "Statements, model, debt schedule, credit agreements, cap table, records",
+          "Assembled valuation inputs",
+          "Cited to document, page and line"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A valuation working file, marked draft",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-business-valuation",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Business Valuation Analysis (illustrative figures)",
+        "selector": "[class*=\"shadow-[var(--shadow-xs)]\"][class*=\"overflow-hidden\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.427,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.427,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A working file, not a conclusion",
+        "nodes": [
+          "Laid out — Multiples, discount rates, capital structure — for the deal team",
+          "The team decides — Accept, adjust or reject — draft until a named reviewer signs off"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What VDR.ai does not do",
+        "nodes": [
+          "Render a valuation opinion",
+          "Render a fairness opinion",
+          "Produce an appraisal",
+          "Conclude on value: that stays with the deal team and its advisors"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant calculator financial statements",
+          "analyst spreadsheet numbers computer screen",
+          "woman calculator documents office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.25,
+      "to": 0.64,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Normalized earnings base",
+        "nodes": [
+          "Trailing-twelve-month and forward earnings",
+          "Each normalization itemized",
+          "Linked to its supporting schedule",
+          "So each multiple's denominator is auditable"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.64,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Example: adjusted EBITDA",
+        "nodes": [
+          "Trailing twelve months — $4.27M — adjusted EBITDA",
+          "Normalizations — 6 — each with a source citation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures. Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Comparable set inputs, structured and cited",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-business-valuation",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Business Valuation Analysis (illustrative figures)",
+        "selector": "[class*=\"shadow-[var(--shadow-xs)]\"][class*=\"overflow-hidden\"]",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.38,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Precedent transaction inputs",
+        "nodes": [
+          "Announced deal metrics, supplied or entered",
+          "Kept with the deal context that makes them comparable",
+          "Flagged where key terms are missing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the figures come from",
+        "nodes": [
+          "Yes — Your data room — and data your team supplies",
+          "No — Third-party market pricing — not brought in on its own"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.44,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Discounted cash flow: scaffolding, not answers",
+        "nodes": [
+          "Assembled — Historical cash flows — capex, working capital",
+          "The analyst's call — Discount rate — terminal growth, projections"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.44,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Judgment calls for the deal team",
+        "nodes": [
+          "Which companies make the cut",
+          "Which multiple to apply",
+          "Where within a range to conclude"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team reviewing financial documents meeting",
+          "colleagues discussing report office",
+          "analysts meeting laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "legal contract documents signing",
+          "contract papers desk pen",
+          "documents folder office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.32,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The equity bridge, each item cited",
+        "nodes": [
+          "Funded debt",
+          "Cash",
+          "Capitalized leases",
+          "Preferred liquidation preferences",
+          "Option pool dilution"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Enterprise value to equity value",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-business-valuation",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Business Valuation Analysis (illustrative figures)",
+        "selector": "[class*=\"shadow-[var(--shadow-xs)]\"][class*=\"overflow-hidden\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Example: what the bridge reconciles",
+        "nodes": [
+          "Funded debt of $8.4M: debt schedule vs. credit agreement",
+          "Including a $340K capitalized lease the schedule left out",
+          "$2.5M Series A preference, from the certificate of incorporation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures. Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "$28.0M equity value to common, each step cited",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-business-valuation",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Business Valuation Analysis (illustrative figures)",
+        "selector": "[class*=\"shadow-[var(--shadow-xs)]\"][class*=\"overflow-hidden\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Input risk flags",
+        "nodes": [
+          "Undisclosed guarantees",
+          "Off-balance-sheet obligations",
+          "Related-party terms",
+          "Change-of-control payments"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.42,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Example: flagged, not omitted",
+        "nodes": [
+          "Change-of-control payments — $610K — across two executive agreements",
+          "Treated as — Transaction cost — a flagged input"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures. Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "When a document is revised",
+        "nodes": [
+          "Revised document uploaded",
+          "Inputs it touches flagged stale",
+          "Re-reviewed, not carried forward"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Gaps become open items, not assumptions",
+        "nodes": [
+          "Cap table missing board consents for two option grants",
+          "Debt schedule omitting a capitalized lease from the credit agreement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Concluded range: the overlap of four methodologies",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-business-valuation",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Business Valuation Analysis (illustrative figures)",
+        "selector": "[class*=\"shadow-[var(--shadow-xs)]\"][class*=\"overflow-hidden\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Both sides of the deal",
+        "nodes": [
+          "Sell side — Before launch — CIM numbers backed by documents in the room",
+          "Buy side — During diligence — a seller's figures checked against source"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Part of AI-driven diligence",
+        "nodes": [
+          "AI quality of earnings",
+          "Cross-document reconciliation",
+          "Data room to IC memo",
+          "AI business valuation analysis"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Business Valuation Analysis"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.274,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team meeting boardroom review",
+          "executives meeting conference room documents",
+          "business meeting boardroom table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n14",
+      "from": 0.274,
+      "to": 0.875,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n14",
+      "from": 0.875,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Valuation inputs, cited to source",
+        "attribution": "vdr.ai/ai-diligence/ai-business-valuation"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02",
+        "n03"
+      ],
+      "hook": "Why valuation errors start with re-keying",
+      "copy": {
+        "title": "Why Valuation Errors Start Before the Model",
+        "text": "Most valuation errors that reach an investment committee memo start as retrieval, transcription and reconciliation: a figure keyed by hand from a PDF carries no record of where it came from, and nothing flags it when a revised document lands in the data room.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#BusinessValuation",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "Why Valuation Errors Start Before the Model",
+        "youtubeDescription": "Most valuation errors that reach an investment committee memo start as retrieval, transcription and reconciliation: a figure keyed by hand from a PDF carries no record of where it came from, and nothing flags it when a revised document lands in the data room.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Most valuation errors that reach an investment committee memo start as retrieval, transcription and reconciliation: a figure keyed by hand from a PDF carries no record of where it came from, and nothing flags it when a revised document lands in the data room.",
+        "tiktokCaption": "Most valuation errors that reach an investment committee memo start as retrieval, transcription and reconciliation: a figure keyed by hand from a PDF carries no record of where it came from, and nothing flags it when a revised document lands in the data room.",
+        "facebookCaption": "Most valuation errors that reach an investment committee memo start as retrieval, transcription and reconciliation: a figure keyed by hand from a PDF carries no record of where it came from, and nothing flags it when a revised document lands in the data room."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "From enterprise value to equity, each step cited",
+      "copy": {
+        "title": "Enterprise Value to Equity Value, Each Step Cited",
+        "text": "An illustrative equity bridge: $37 million of enterprise value, less $8.4 million of funded debt (including a $340,000 capitalized lease the debt schedule left out), plus $1.9 million of cash, less a $2.5 million Series A preference, leaves $28 million of equity value to common, with each step cited to its source document.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#BusinessValuation",
+          "#PrivateEquity",
+          "#DueDiligence"
+        ],
+        "youtubeTitle": "Enterprise Value to Equity Value, Each Step Cited",
+        "youtubeDescription": "An illustrative equity bridge: $37 million of enterprise value, less $8.4 million of funded debt (including a $340,000 capitalized lease the debt schedule left out), plus $1.9 million of cash, less a $2.5 million Series A preference, leaves $28 million of equity value to common, with each step cited to its source document.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An illustrative equity bridge: $37 million of enterprise value, less $8.4 million of funded debt (including a $340,000 capitalized lease the debt schedule left out), plus $1.9 million of cash, less a $2.5 million Series A preference, leaves $28 million of equity value to common, with each step cited to its source document.",
+        "tiktokCaption": "An illustrative equity bridge: $37 million of enterprise value, less $8.4 million of funded debt (including a $340,000 capitalized lease the debt schedule left out), plus $1.9 million of cash, less a $2.5 million Series A preference, leaves $28 million of equity value to common, with each step cited to its source document.",
+        "facebookCaption": "An illustrative equity bridge: $37 million of enterprise value, less $8.4 million of funded debt (including a $340,000 capitalized lease the debt schedule left out), plus $1.9 million of cash, less a $2.5 million Series A preference, leaves $28 million of equity value to common, with each step cited to its source document."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "The inputs that move a valuation late",
+      "copy": {
+        "title": "The Inputs That Move a Valuation Late",
+        "text": "Undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments most often move a valuation late. AI business valuation analysis surfaces them as flagged inputs, and flags inputs as stale when a revised document is uploaded.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#MergersAndAcquisitions",
+          "#BusinessValuation"
+        ],
+        "youtubeTitle": "The Inputs That Move a Valuation Late",
+        "youtubeDescription": "Undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments most often move a valuation late. AI business valuation analysis surfaces them as flagged inputs, and flags inputs as stale when a revised document is uploaded.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments most often move a valuation late. AI business valuation analysis surfaces them as flagged inputs, and flags inputs as stale when a revised document is uploaded.",
+        "tiktokCaption": "Undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments most often move a valuation late. AI business valuation analysis surfaces them as flagged inputs, and flags inputs as stale when a revised document is uploaded.",
+        "facebookCaption": "Undisclosed guarantees, off-balance-sheet obligations, related-party terms and change-of-control payments most often move a valuation late. AI business valuation analysis surfaces them as flagged inputs, and flags inputs as stale when a revised document is uploaded."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Valuation inputs, cited to source",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "AI Business Valuation Analysis: A Source-Cited Working File From the Data Room",
+  "youtube": {
+    "title": "AI Business Valuation Analysis: A Source-Cited Working File From the Data Room",
+    "description": "How does AI business valuation analysis work inside a data room? Eric Lamanna of VDR.ai walks through how it assembles a source-cited valuation working file: a normalized earnings base, comparable company and precedent transaction inputs, discounted cash flow scaffolding and an enterprise-to-equity bridge, each traced back to the document it came from. The judgment calls, from the comparable set to the discount rate and the concluded range, stay with the deal team.\n\nVDR.ai: https://vdr.ai/\nAI business valuation analysis: https://vdr.ai/ai-diligence/ai-business-valuation\n\nChapters\n0:00 Intro\n0:14 Why valuation work stalls\n0:38 Errors start with re-keying\n0:58 Inputs cited to the source\n1:20 A working file, not a conclusion\n1:47 Normalized earnings base\n2:13 Comparables and precedents\n2:41 DCF and the analyst's judgment\n3:09 The equity bridge\n3:33 An example bridge\n4:03 Risk flags and stale inputs\n4:35 Gaps and the concluded range\n4:59 Where it fits in diligence\n5:27 Review before you rely on it\n\nVDR.ai is not a valuation firm and does not provide valuation opinions, fairness opinions or appraisals; the dollar figures shown are the illustrative example from vdr.ai.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI business valuation",
+      "business valuation analysis",
+      "AI due diligence",
+      "enterprise value to equity value bridge",
+      "M&A valuation",
+      "virtual data room AI",
+      "valuation working file",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why valuation work stalls"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Errors start with re-keying"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Inputs cited to the source"
+      },
+      {
+        "segmentId": "n05",
+        "label": "A working file, not a conclusion"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Normalized earnings base"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Comparables and precedents"
+      },
+      {
+        "segmentId": "n08",
+        "label": "DCF and the analyst's judgment"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The equity bridge"
+      },
+      {
+        "segmentId": "n10",
+        "label": "An example bridge"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Risk flags and stale inputs"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Gaps and the concluded range"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Where it fits in diligence"
+      },
+      {
+        "segmentId": "n14",
+        "label": "Review before you rely on it"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2,
+      "crop": "800:900:540:0"
+    },
+    "master": {
+      "kicker": "AI valuation",
+      "figure": "Every input cited",
+      "line": "From the data room",
+      "note": "vdr.ai/ai-diligence"
+    },
+    "sh1": {
+      "kicker": "Valuation",
+      "figure": "Keyed by hand?",
+      "line": "No record of the source",
+      "note": "vdr.ai/ai-diligence"
+    },
+    "sh2": {
+      "kicker": "Equity bridge",
+      "figure": "EV → equity",
+      "line": "Each step cited",
+      "note": "Illustrative example, vdr.ai"
+    },
+    "sh3": {
+      "kicker": "Valuation",
+      "figure": "Late surprises?",
+      "line": "Guarantees, change-of-control payments",
+      "note": "vdr.ai/ai-diligence"
+    }
+  },
+  "thumbnailText": "Every input cited"
+}
