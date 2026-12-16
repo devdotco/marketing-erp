@@ -1,0 +1,1074 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\b30% to 60%",
+        "say": "30 to 60 percent",
+        "display": "30% to 60%"
+      },
+      {
+        "match": "\\b30%(?! to)",
+        "say": "30 percent",
+        "display": "30%"
+      },
+      {
+        "match": "\\b60%(?! to)",
+        "say": "60 percent",
+        "display": "60%"
+      },
+      {
+        "match": "\\b80%(?! to)",
+        "say": "80 percent",
+        "display": "80%"
+      },
+      {
+        "match": "\\b20%(?! to)",
+        "say": "20 percent",
+        "display": "20%"
+      },
+      {
+        "match": "\\bLLM\\b",
+        "say": "L L M",
+        "display": "LLM"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bROI\\b",
+        "say": "R O I",
+        "display": "ROI"
+      },
+      {
+        "match": "\\bSLA\\b",
+        "say": "S L A",
+        "display": "SLA"
+      },
+      {
+        "match": "\\bSaaS\\b",
+        "say": "sass",
+        "display": "SaaS"
+      },
+      {
+        "match": "\\bn8n\\b",
+        "say": "n eight n",
+        "display": "n8n"
+      },
+      {
+        "match": "LangGraph",
+        "say": "Lang Graph",
+        "display": "LangGraph"
+      },
+      {
+        "match": "RevOps",
+        "say": "Rev Ops",
+        "display": "RevOps"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/ai/workflow-automation",
+    "title": "AI Workflow Automation Services | Custom AI Automations | DEV.co",
+    "hash": "devco-ai-workflow-automation-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/ai/workflow-automation",
+      "title": "DEV.co AI Workflow Automation (read Dec 15, 2026): workflows that complete real operational tasks with observability, human-in-the-loop checkpoints and graceful failure modes, not Zapier-with-an-LLM; LangGraph, Temporal, Inngest, n8n, custom; teams spend 30–60% of every week on automatable tasks (too custom for Zapier, too in-between for the roadmap): the automation tax; workflows by department (Sales & RevOps, Customer support, Operations, Finance, Marketing, Reliability); humans-in-the-loop matrix (stakes × reversibility); worked example: 4,200 tier-1 tickets/month, 30% auto-resolved, 60% pre-summarized, handle time 11 → 6 min, ~290 FTE hours/month, ~3,480 hours/year; engagement: audit 1–2 weeks, build 4–12 weeks, operations monthly; FAQ: first workflow, 80/20, ROI = hours saved, errors prevented, SLA improvements; Zapier vs orchestration; agents vs workflows"
+    },
+    {
+      "id": "c2",
+      "url": "https://dev.co/",
+      "title": "DEV.co homepage"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "cta": {
+    "text": "Tell us where the hours are going · DEV.co",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most of your team's work isn't the work. Operations teams spend 30% to 60% of every week on tasks that could be automated, should be automated, and aren't. I'm Nate Nead with DEV.co, and here's how AI workflow automation fixes that, properly.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Why does that work stay manual? Because the workflow is too custom for Zapier, and too in-between to make the engineering roadmap. That's the automation tax. It compounds, it scales with headcount, and it's the cheapest thing to fix, if you fix it properly. And fixing it properly starts with knowing what you're building.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "AI workflow automation means workflows that complete real operational tasks. Not a demo. Each one ships with observability, so you can see what it did, human-in-the-loop checkpoints, so a person signs off where it matters, and graceful failure modes, so a bad input doesn't become a bad outcome. In short, it's not Zapier with an LLM.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Here's the difference. Zapier handles trigger-action automations: when this happens, do that. Anything with state, branching, LLM decisions, durability, or evals needs a real orchestration platform, like LangGraph or Temporal. Inngest, n8n, and custom code round out the toolkit.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "And how is a workflow different from an agent? Agents are a primitive: a single autonomous unit. Workflows are the system around them: multiple steps, multiple decisions, multiple humans. Most workflows include agents as steps.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So where does this pay off? In sales and RevOps: inbound enrichment, outbound research, CRM hygiene, and meeting-prep briefs. In customer support: tier-one resolution, ticket routing, history summaries, and after-hours voice agents. In operations: moving data between SaaS tools, invoice processing, internal knowledge Q and A, and onboarding.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "In finance: bank-to-ledger reconciliation, expense categorization, and recurring reports with anomaly detection. In marketing: brief generation, audience research, and cross-channel attribution with explanations. And underneath all of it, reliability: retries, circuit breakers, confidence thresholds, audit logs, and dashboards your ops lead can read.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now, fully autonomous is rarely the goal. The right question is where a human's judgment justifies their cost. Think of it as two questions: how high are the stakes, and how easily can the action be reversed?",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "High stakes, high reversibility, like sending an email or issuing a refund: mandatory human approval. Low stakes, high reversibility, like tagging a ticket or updating the CRM: automatic, with a notification. High stakes, low reversibility, like deleting a record or cancelling a subscription: block and escalate. Low stakes, low reversibility, like running a forecast or summarizing: automatic, with an audit log.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Here's what that looks like in numbers, in a real worked example: tier-one customer support deflection. 4,200 tier-one tickets a month. 30% are fully auto-resolved, and 60% are pre-summarized for a human. Average handle time drops from 11 minutes to 6. That's about 290 full-time-equivalent hours saved every month, or about 3,480 hours a year. That freed capacity is the figure a build and its running costs are measured against, when the workflow is scoped.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Will it replace your team? Almost never. The AI absorbs the boring 80%, so your team does the 20% that needs judgment. Capacity expands, and headcount stays. ROI is measured in hours saved, errors prevented, and SLA improvements, with a baseline before the build and a measurement after.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11b",
+      "role": "explain",
+      "text": "And what does it plug into? Almost anything with an API: Salesforce, HubSpot, Zendesk, Slack, Microsoft 365, Google Workspace, NetSuite, QuickBooks, Stripe, and your own internal systems.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "The best first workflow is the one costing the most predictable hours per week, with the lowest-stakes decisions: usually ticket triage, lead routing, expense categorization, or report generation. At DEV.co, it starts with a process audit of one to two weeks: a process inventory, ROI sizing, a stack recommendation, and a prioritized 12-month roadmap. Then a build of four to twelve weeks, with a golden dataset, evals, and a shadow rollout, then monthly operations with ROI reports.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "close",
+      "text": "So tell us where the hours are going. Bring the process that's costing you the most time, and we'll size what automating it actually looks like, and tell you honestly if the ROI is there. Start at DEV.co.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office worker tired repetitive paperwork",
+          "employee copying data spreadsheet computer",
+          "office worker overwhelmed desk papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The automation tax: it compounds, and it scales with headcount.",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI workflow automation at DEV.co",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/workflow-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation",
+        "selector": ".sp-hero",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Built to complete real tasks",
+        "nodes": [
+          "Observability: see what it did",
+          "Human-in-the-loop checkpoints",
+          "Graceful failure modes",
+          "→ Not Zapier with an LLM"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Zapier vs. an orchestration platform",
+        "nodes": [
+          "Zapier — Trigger → action — when this happens, do that",
+          "LangGraph · Temporal — State, branching, LLM decisions — durability, evals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen closeup",
+          "programmer typing code dark",
+          "software code scrolling monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Agents are steps. Workflows are the system.",
+        "nodes": [
+          "Agent: one autonomous unit",
+          "Workflow: many steps & decisions",
+          "Humans at the checkpoints"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Workflows shipped, by department",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai/workflow-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation",
+        "selector": "section.sp-section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0.4,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "customer support agent headset computer",
+          "call center agent headset laptop",
+          "customer service representative headset"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Operations",
+        "nodes": [
+          "Data between SaaS tools",
+          "Invoice processing",
+          "Internal knowledge Q&A",
+          "Onboarding"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Finance & marketing",
+        "nodes": [
+          "Bank-to-ledger reconciliation",
+          "Expense categorization",
+          "Reports with anomaly detection",
+          "Briefs, research & attribution"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Built to be trusted",
+        "nodes": [
+          "Retries & circuit breakers",
+          "Confidence thresholds",
+          "Audit logs",
+          "Dashboards your ops lead can read"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two questions for every step",
+        "nodes": [
+          "Stakes — How much — rides on it?",
+          "Reversibility — How easily — can it be undone?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "High reversibility",
+        "nodes": [
+          "High stakes: send email, issue refund",
+          "→ Mandatory human approval",
+          "Low stakes: tag a ticket, update CRM",
+          "→ Auto, with a notification"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Low reversibility",
+        "nodes": [
+          "High stakes: delete record, cancel subscription",
+          "→ Block and escalate",
+          "Low stakes: forecast, run a report, summarize",
+          "→ Auto, with an audit log"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "tier-1 support tickets a month",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Tickets",
+            "value": 4200,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.22,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "What happens to them",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Auto-resolved",
+            "value": 30,
+            "citationId": "c1"
+          },
+          {
+            "label": "Summarized",
+            "value": 60,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Average handle time, in minutes",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Before",
+            "value": 11,
+            "citationId": "c1"
+          },
+          {
+            "label": "After",
+            "value": 6,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "FTE hours saved a year (about 290 a month)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Hours",
+            "value": 3480,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " hrs",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting office discussion whiteboard",
+          "coworkers collaborating at desk",
+          "business team brainstorming office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How ROI is measured",
+        "nodes": [
+          "Hours saved",
+          "Errors prevented",
+          "SLA improvements",
+          "Baseline before, measure after"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23b",
+      "segmentId": "n11b",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Plugs into anything with an API",
+        "nodes": [
+          "Salesforce · HubSpot · Zendesk",
+          "Slack · Microsoft 365 · Google Workspace",
+          "NetSuite · QuickBooks · Stripe",
+          "Your internal systems"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A good first workflow",
+        "nodes": [
+          "Ticket triage",
+          "Lead routing",
+          "Expense categorization",
+          "Report generation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "How the work runs",
+        "nodes": [
+          "1 · Process audit & roadmap: 1–2 weeks",
+          "2 · Workflow build & shadow rollout: 4–12 weeks",
+          "3 · Operations & ROI reports: monthly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai/workflow-automation (read Dec 15, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.82,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n13",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tell us where the hours are going · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "AI Workflow Automation That Does Real Work (Not Zapier With an LLM)",
+    "AI Workflow Automation: Tier-1 Support From 11 Minutes to 6",
+    "Where Should a Human Stay in the Loop? AI Workflow Automation, Explained"
+  ],
+  "youtube": {
+    "title": "AI Workflow Automation That Does Real Work (Not Zapier With an LLM)",
+    "description": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't. Nate Nead of DEV.co explains what AI workflow automation is (and why it isn't Zapier with an LLM), where it pays off by department, how to decide where a human stays in the loop, and a worked example: tier-1 support handle time from 11 minutes to 6, about 3,480 hours a year.\n\nDEV.co: https://dev.co/\nAI workflow automation: https://dev.co/ai/workflow-automation\n\nChapters\n0:00 Intro\n0:16 The automation tax\n0:35 What AI workflow automation is\n0:56 Not Zapier with an LLM\n1:16 Workflows vs. agents\n1:31 Sales, support and operations\n1:55 Finance, marketing, reliability\n2:19 Humans in the loop\n2:32 Stakes vs. reversibility\n3:00 Worked example: tier-1 support\n3:31 Will it replace your team?\n3:52 What it plugs into\n4:07 Where to start\n4:40 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIAutomation",
+      "#WorkflowAutomation",
+      "#AIAgents",
+      "#LangGraph",
+      "#CustomerSupport",
+      "#Operations",
+      "#SoftwareDevelopment"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The automation tax"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What AI workflow automation is"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Not Zapier with an LLM"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Workflows vs. agents"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Sales, support and operations"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Finance, marketing, reliability"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Humans in the loop"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Stakes vs. reversibility"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Worked example: tier-1 support"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Will it replace your team?"
+      },
+      {
+        "segmentId": "n11b",
+        "label": "What it plugs into"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Where to start"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Tier-1 tickets: 11 min → 6 min",
+      "copy": {
+        "youtubeTitle": "Tier-1 Support: Handle Time From 11 Minutes to 6",
+        "youtubeDescription": "A worked example of AI workflow automation in tier-1 support: 4,200 tickets a month, 30% fully auto-resolved, 60% pre-summarized for a human. Average handle time drops from 11 minutes to 6, about 3,480 hours a year.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI workflow automation: https://dev.co/ai/workflow-automation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A worked example of AI workflow automation in tier-1 support: 4,200 tickets a month, 30% fully auto-resolved, 60% pre-summarized for a human. Average handle time drops from 11 minutes to 6, about 3,480 hours a year.",
+        "tiktokCaption": "A worked example of AI workflow automation in tier-1 support: 4,200 tickets a month, 30% fully auto-resolved, 60% pre-summarized for a human. Average handle time drops from 11 minutes to 6, about 3,480 hours a year.",
+        "facebookCaption": "A worked example of AI workflow automation in tier-1 support: 4,200 tickets a month, 30% fully auto-resolved, 60% pre-summarized for a human. Average handle time drops from 11 minutes to 6, about 3,480 hours a year.",
+        "title": "Tier-1 Support: Handle Time From 11 Minutes to 6",
+        "text": "A worked example of AI workflow automation in tier-1 support: 4,200 tickets a month, 30% fully auto-resolved, 60% pre-summarized for a human. Average handle time drops from 11 minutes to 6, about 3,480 hours a year.",
+        "hashtags": [
+          "#AIAutomation",
+          "#CustomerSupport",
+          "#WorkflowAutomation"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08",
+        "n09"
+      ],
+      "hook": "Who approves what the AI does?",
+      "copy": {
+        "youtubeTitle": "When Should a Human Approve What the AI Does?",
+        "youtubeDescription": "Fully autonomous is rarely the goal. Weigh the stakes against how easily the action can be undone: human approval, auto with a notification, block and escalate, or auto with an audit log.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI workflow automation: https://dev.co/ai/workflow-automation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Fully autonomous is rarely the goal. Weigh the stakes against how easily the action can be undone: human approval, auto with a notification, block and escalate, or auto with an audit log.",
+        "tiktokCaption": "Fully autonomous is rarely the goal. Weigh the stakes against how easily the action can be undone: human approval, auto with a notification, block and escalate, or auto with an audit log.",
+        "facebookCaption": "Fully autonomous is rarely the goal. Weigh the stakes against how easily the action can be undone: human approval, auto with a notification, block and escalate, or auto with an audit log.",
+        "title": "When Should a Human Approve What the AI Does?",
+        "text": "Fully autonomous is rarely the goal. Weigh the stakes against how easily the action can be undone: human approval, auto with a notification, block and escalate, or auto with an audit log.",
+        "hashtags": [
+          "#AIAutomation",
+          "#HumanInTheLoop",
+          "#AIAgents"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n01",
+        "n02"
+      ],
+      "hook": "30–60% of the week, automatable",
+      "copy": {
+        "youtubeTitle": "The Automation Tax: 30–60% of the Week",
+        "youtubeDescription": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't: too custom for Zapier, too in-between for the engineering roadmap. That's the automation tax.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI workflow automation: https://dev.co/ai/workflow-automation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't: too custom for Zapier, too in-between for the engineering roadmap. That's the automation tax.",
+        "tiktokCaption": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't: too custom for Zapier, too in-between for the engineering roadmap. That's the automation tax.",
+        "facebookCaption": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't: too custom for Zapier, too in-between for the engineering roadmap. That's the automation tax.",
+        "title": "The Automation Tax: 30–60% of the Week",
+        "text": "Operations teams spend 30–60% of every week on tasks that could be automated and aren't: too custom for Zapier, too in-between for the engineering roadmap. That's the automation tax.",
+        "hashtags": [
+          "#AIAutomation",
+          "#Operations",
+          "#Productivity"
+        ]
+      }
+    }
+  ],
+  "thumbnailText": "11 min → 6 min",
+  "thumbnails": {
+    "face": {
+      "scene": "s26",
+      "atSec": 7,
+      "crop": "720:800:590:0"
+    },
+    "master": {
+      "kicker": "Tier-1 support handle time",
+      "from": "11 min",
+      "figure": "6 min",
+      "line": "Where did 5 minutes go?",
+      "note": "via dev.co/ai/workflow-automation"
+    },
+    "sh1": {
+      "kicker": "One support workflow",
+      "figure": "3,480 hrs",
+      "line": "freed a year",
+      "note": "via dev.co/ai/workflow-automation"
+    },
+    "sh2": {
+      "kicker": "AI workflows",
+      "figure": "Human or auto?",
+      "line": "Who approves what",
+      "note": "via dev.co/ai/workflow-automation"
+    },
+    "sh3": {
+      "kicker": "Ops teams lose",
+      "figure": "30–60%",
+      "line": "of every week. Why?",
+      "note": "via dev.co/ai/workflow-automation"
+    }
+  }
+}
