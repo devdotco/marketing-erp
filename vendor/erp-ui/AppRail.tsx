@@ -117,6 +117,8 @@ export function AppRail({
   homeHref = `${SHELL_URL}/home`,
   notificationsHref = `${SHELL_URL}/notifications`,
   signOutHref = `${SHELL_URL}/sign-out`,
+  homeLabel = 'erp.io home',
+  signOutLabel = 'Sign out of erp.io',
 }: {
   items: ErpRailItem[]
   /** The module this rail is rendering inside, or 'home' for the shell. */
@@ -127,6 +129,10 @@ export function AppRail({
   homeHref?: string
   notificationsHref?: string
   signOutHref?: string
+  /** Accessible name of the mark (home) link. A white-label host names itself. */
+  homeLabel?: string
+  /** Label of the sign-out button. */
+  signOutLabel?: string
 }) {
   // From context, so a server-component layout never has to pass a function.
   const closeDrawer = useErpChromeClose()
@@ -155,7 +161,7 @@ export function AppRail({
 
   return (
     <nav className="erp-rail" aria-label="Applications">
-      <a href={homeHref} className="erp-rail-mark" aria-label="erp.io home" onClick={onNavigate}>
+      <a href={homeHref} className="erp-rail-mark" aria-label={homeLabel} onClick={onNavigate}>
         {brandMark(brand)}
       </a>
 
@@ -192,7 +198,7 @@ export function AppRail({
       <RailButton href={notificationsHref} label="Notifications" badge={notificationCount} onNavigate={onNavigate}>
         <Bell size={17} />
       </RailButton>
-      <RailButton href={signOutHref} label="Sign out of erp.io" onNavigate={onNavigate}>
+      <RailButton href={signOutHref} label={signOutLabel} onNavigate={onNavigate}>
         <LogOut size={17} />
       </RailButton>
     </nav>

@@ -584,6 +584,7 @@
 }
 .erp-org-item:hover { background: var(--erp-sidebar-hover); }
 .erp-org-item.is-active { color: var(--erp-accent); font-weight: 600; }
+.erp-org-new { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--erp-sidebar-border); margin-top: 4px; padding-top: 8px; }
 
 /* ══ Mobile ══════════════════════════════════════════════════════════════════ */
 
@@ -640,7 +641,9 @@
   position: fixed;
   right: 20px;
   bottom: 20px;
-  z-index: 90;
+  /* Below dialogs, sheets and drawers (z-50): at 90 it sat on top of their primary buttons
+     (Apply, Create) in the bottom-right corner. The open dock itself stays above. */
+  z-index: 40;
   width: 44px;
   height: 44px;
   border: none;

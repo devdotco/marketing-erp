@@ -6,7 +6,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Building2, ChevronDown } from 'lucide-react'
+import { Building2, ChevronDown, Plus } from 'lucide-react'
 
 export type ErpOrg = { id: string; name: string }
 
@@ -18,15 +18,23 @@ export type ErpOrg = { id: string; name: string }
  * `switchEndpoint` it is handed, and a module with one organisation has nothing
  * to persist at all).
  *
- * A single organisation renders as a static label, not a dead dropdown — the
+ * A single organisation renders as a static label (unless the caller can create
+ * another, see `onCreate`), not a dead dropdown — the
  * chevron is a promise that there is somewhere else to go.
  */
 export function OrgSwitcher({
-  orgs, currentOrgId, onSwitch,
+  orgs, currentOrgId, onSwitch, onCreate,
 }: {
   orgs: ErpOrg[]
   currentOrgId: string | null
   onSwitch: (orgId: string) => void
+  /**
+   * Offers a "New organization" entry. Optional: only the shell can create
+   * organizations, so a module that passes nothing keeps the old behaviour.
+   * When present the control is live even with a single organization — that is
+   * exactly the person who needs somewhere to go.
+   */
+  onCreate?: () => void
 }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
@@ -48,7 +56,7 @@ export function OrgSwitcher({
     }
   }, [open])
 
-  const only = orgs.length <= 1
+  const only = orgs.length <= 1 && !onCreate
 
   return (
     <div className="erp-org" ref={ref}>
@@ -79,6 +87,15 @@ export function OrgSwitcher({
               {org.name}
             </button>
           ))}
+          {onCreate && (
+            <button
+              type="button"
+              className="erp-org-item erp-org-new"
+              onClick={() => { setOpen(false); onCreate() }}
+            >
+              <Plus size={13} className="erp-org-icon" /> New organization
+            </button>
+          )}
         </div>
       )}
     </div>

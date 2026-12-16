@@ -54,6 +54,12 @@ export type ErpBrand = {
   sidebarBg?: string
   /** The app rail's background. Defaults to a shade darker than the sidebar. */
   railBg?: string
+  /**
+   * The small line under the wordmark in the sidebar lockup. Defaults to "ERP";
+   * an empty string hides it — a brand that is not part of the suite has no
+   * reason to say ERP under its name.
+   */
+  lockupSub?: string
 }
 
 export const ERP_DEFAULT_BRAND: Required<Pick<ErpBrand, 'mark'>> & ErpBrand = {

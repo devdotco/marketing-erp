@@ -179,6 +179,7 @@ export function ModuleSidebar({
   orgs,
   currentOrgId,
   onSwitchOrg,
+  onCreateOrg,
   scopeSwitcher,
   primaryAction,
   scrollExtra,
@@ -210,6 +211,8 @@ export function ModuleSidebar({
   orgs?: ErpOrg[]
   currentOrgId?: string | null
   onSwitchOrg?: (orgId: string) => void
+  /** Shows "New organization" in the switcher. Shell only. */
+  onCreateOrg?: () => void
   /**
    * The second level of tenancy — which brand, domain or site inside this
    * organization. Rendered directly beneath the org switcher so the two
@@ -279,14 +282,16 @@ export function ModuleSidebar({
               {!brand?.logoUrl && <>{brand?.wordmark ?? 'erp.io'}{' '}</>}
               <span className="erp-lockup-module">{moduleLabel}</span>
             </span>
-            {!brand?.logoUrl && <span className="erp-lockup-sub">ERP</span>}
+            {!brand?.logoUrl && (brand?.lockupSub ?? 'ERP') !== '' && (
+              <span className="erp-lockup-sub">{brand?.lockupSub ?? 'ERP'}</span>
+            )}
           </span>
         </Link>
 
         {((orgs && orgs.length > 0 && onSwitchOrg) || scopeSwitcher) && (
           <div className="erp-sidebar-org">
             {orgs && orgs.length > 0 && onSwitchOrg && (
-              <OrgSwitcher orgs={orgs} currentOrgId={currentOrgId ?? null} onSwitch={onSwitchOrg} />
+              <OrgSwitcher orgs={orgs} currentOrgId={currentOrgId ?? null} onSwitch={onSwitchOrg} onCreate={onCreateOrg} />
             )}
             {scopeSwitcher}
           </div>

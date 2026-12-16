@@ -6,7 +6,7 @@
 import {
   MessageSquare, CheckSquare, Users, DollarSign, Handshake, Boxes,
   FileSignature, TrendingUp, Megaphone, PenTool, CreditCard, Scale, Phone,
-  Briefcase, GraduationCap, Wrench, Bot,
+  Briefcase, GraduationCap, Wrench, Bot, Search, Radar, Building2,
   type LucideIcon,
 } from 'lucide-react'
 import type { ErpModuleKey } from './registry'
@@ -49,4 +49,7 @@ export const ERP_MODULE_ICONS: Record<ErpModuleKey, LucideIcon> = {
   courses: GraduationCap,
   service: Wrench,
   brigham: Bot,
+  roi: Search,
+  salesdev: Radar,
+  agency: Building2,
 }
