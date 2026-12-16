@@ -1,0 +1,1195 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "A/B",
+        "say": "A B",
+        "display": "A/B"
+      },
+      {
+        "match": "SEMrush",
+        "say": "Sem rush",
+        "display": "SEMrush"
+      },
+      {
+        "match": "SpyFu",
+        "say": "Spy Foo",
+        "display": "SpyFu"
+      },
+      {
+        "match": "Gen Z",
+        "say": "Gen Zee",
+        "display": "Gen Z"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://ppc.co/blog/ultimate-guide-ppc-management",
+    "title": "The Ultimate Guide to PPC Management: Strategies for Maximizing ROI",
+    "hash": "digitalmarketing-ultimate-guide-ppc-management-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://ppc.co/blog/ultimate-guide-ppc-management",
+      "title": "PPC.co, The Ultimate Guide to PPC Management: Strategies for Maximizing ROI (Timothy Carter, August 5, 2026; read Dec 15, 2026), text and in-article charts. CPC by platform ($1 TikTok, $1.20 Meta and Amazon, $1.50 Microsoft, $2.70 Google, $12 LinkedIn; 'roughly 4–12x') is labelled 'illustrative CPC ranges advertisers commonly report'; match types (relative reach 95/60/28%, conversion rate 2.2/3.8/5.8%); load time vs. bounce takeaway (fastest between second two and four); manual vs. smart bidding (illustrative, crosses around week three); budget increase vs. ROAS (+10% 4.8x, +25% 4.2x, +50% 3.1x, +100% overnight 1.9x). The $ figures are ad-platform click costs, not prices for Digital.Marketing services."
+    }
+  ],
+  "titleOptions": [
+    "PPC Management Strategies That Maximize ROI",
+    "Stop Paying for Clicks That Don't Convert: PPC Management",
+    "PPC Management: From Goals to Scaling, Without Torching ROAS"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Paying for clicks is easy. Making sure the attention you pay for turns into conversions, and not just a pile of clicks that lead nowhere, is the hard part. I'm Nate Nead with Digital.Marketing. If you already know the basics, here's how to run PPC for return on investment, from the first goal to the day you scale.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the objective. Running ads without a goal is like throwing darts blindfolded. You might hit the board now and then, but mostly you make a mess. Before you build a campaign, decide what success looks like. Are you driving leads, pushing e-commerce sales, or building brand awareness? Tie every campaign to a measurable outcome: real revenue, leads that don't go cold, or at least a cost per acquisition your finance team can live with. If the goal is just more clicks, you're paying for traffic that doesn't convert.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Next, choose your platforms. Google Ads is the biggest player, but it's not the only one. Meta, meaning Facebook and Instagram, can still be a goldmine, if you can live with its changing rules. TikTok works if you're targeting Gen Z and have the budget to experiment. Microsoft Ads is the underdog, with cheaper clicks and a surprising number of high-intent users. And in e-commerce, Amazon Ads pays off for sellers who get their targeting right.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "What you pay for a click varies a lot from one platform to the next. Here's an illustrative range of what advertisers commonly report. TikTok is around $1 a click. Meta and Amazon, about $1.20. Microsoft, $1.50. Google, $2.70. And LinkedIn? About $12. That's roughly 4 to 12 times the cost of the other channels. LinkedIn can still win on lead quality for business-to-business, but it only makes sense once your funnel and close rate can absorb the cost.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Then the keywords. Broad match lets the algorithm figure things out, and your ad can show up for searches so unrelated to your business, it's practically performance art. Focus on high-intent keywords instead, the ones that show someone is ready to buy. Long-tail keywords often convert better, because they signal more specific intent. The goal isn't just traffic. It's people who already have their wallets half open.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "You can see the trade-off in match types. Broad match has the widest relative reach, 95%, but converts at just 2.2%. Phrase match reaches 60%, and converts at 3.8%. Exact match reaches only 28%, but it converts best, at 5.8%. Lean on broad match alone, and your ad can show up for searches that have nothing to do with your business. So broad casts the widest net, and exact converts. The right strategy blends discovery with control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "And you don't have to reinvent the wheel. Look at what your competitors bid on. Tools like SEMrush, SpyFu and Google's Auction Insights show which keywords they bid on, which ones they rank for, and where they're burning money. If a competitor keeps bidding on a high-intent keyword, either it's paying off, or it's an expensive mistake you can learn from. Either way, it's free intelligence.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now write ads that convert, not ads that just look pretty. Match the search intent, make a compelling offer, and use clear, persuasive language with a direct call to action. A vague Learn More is about as useful as a screen door on a submarine. And A/B test everything: headlines, calls to action and descriptions. Your gut instinct is probably wrong. If you're not testing, you're guessing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The click is only half the job. You have about three seconds to convince visitors they made the right choice. If the page loads slowly, looks dated, or makes them hunt for the call to action, they're gone. Bounce rate climbs fastest between second two and second four, the window where most PPC clicks are lost. So give each landing page one focus: conversion. No distractions, no extra links, no autoplay videos. And keep the promise. If your ad says 50% off running shoes, the page had better say it too.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "On bidding, manual cost per click across every campaign means working harder, not smarter. But blindly trusting the algorithm is like handing your credit card to a stranger. Smart bidding, like Target return on ad spend or Maximize Conversions, can lower your cost per acquisition, but only with conversion history to learn from, and constant monitoring. In an illustrative example, smart bidding starts out more expensive than manual, then crosses below it around week three. On a brand-new campaign, manual bidding still gives you more control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Track more than clicks: conversions, customer lifetime value and return on ad spend. Then scale gradually, because scaling too fast tanks your return. Raise spend by 10%, and return on ad spend holds at 4.8 times. Add 25%, and it's 4.2. Add 50%, and it drops to 3.1. Double the budget overnight, and it falls to 1.9, less than half. If your cost per acquisition climbs faster than your revenue, it's time to reassess.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So treat PPC like a discipline, not a slot machine. Clear goals, the right platforms, keywords that match intent, ads and landing pages that agree, and a scaling plan that protects your return. For help with all of it, start at Digital.Marketing.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team planning meeting whiteboard",
+          "marketing strategy meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Tie every campaign to a business KPI",
+        "nodes": [
+          "Revenue",
+          "Leads that don't go cold",
+          "A cost per acquisition you can live with"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team reviewing report office",
+          "colleagues reviewing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "scrolling social media smartphone",
+          "person using smartphone apps"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Choose your platforms",
+        "nodes": [
+          "Google Ads: the biggest player",
+          "Meta: Facebook and Instagram",
+          "TikTok: Gen Z, room to experiment",
+          "Microsoft Ads: cheaper clicks, high intent",
+          "Amazon Ads: e-commerce sellers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online shopping laptop packages",
+          "woman shopping online laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.235,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man paying with credit card laptop",
+          "online payment laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.235,
+      "to": 0.565,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average cost per click by ad platform (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/ultimate-guide-ppc-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management",
+        "selector": ".chart-cpc-platform"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.565,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "LinkedIn's premium",
+        "nodes": [
+          "LinkedIn — About $12 a click — roughly 4–12x other channels",
+          "Other platforms — About $1 to $2.70 — TikTok, Meta, Amazon, Microsoft, Google"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting office",
+          "sales team meeting conference room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing search engine laptop",
+          "person searching internet laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Pay for intent, not reach",
+        "nodes": [
+          "Broad match — The algorithm decides — unrelated searches slip in",
+          "High-intent, long-tail — Specific intent — people ready to buy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online shopping credit card laptop",
+          "paying online credit card"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Reach vs. conversion rate by match type",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/ultimate-guide-ppc-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management",
+        "selector": ".chart-match-types"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.4,
+      "to": 0.59,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Exact match conversion rate",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Exact match conversion rate",
+            "value": 5.8,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.59,
+      "to": 0.77,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman working laptop office",
+          "man working on computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.77,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Blend discovery with control",
+        "nodes": [
+          "Broad match — Widest net — 95% relative reach",
+          "Exact match — Best conversion rate — 5.8%"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.445,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.445,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Free intelligence from competitors",
+        "nodes": [
+          "Which keywords they bid on",
+          "Which ones they rank for",
+          "Where they're burning money"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man reading laptop office desk",
+          "woman working laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "copywriter writing laptop",
+          "person typing on laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ads that convert",
+        "nodes": [
+          "Match the search intent",
+          "Make a compelling offer",
+          "A direct call to action",
+          "A/B test headlines, CTAs, descriptions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "colleagues discussing laptop office",
+          "team collaborating office computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "To convince visitors they made the right choice",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Seconds to convince a visitor",
+            "value": 3,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " sec",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.19,
+      "to": 0.56,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Landing page load time vs. bounce rate",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/ultimate-guide-ppc-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management",
+        "selector": ".chart-load-bounce"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.56,
+      "to": 0.8,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman shopping on smartphone",
+          "person browsing website smartphone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Keep the promise",
+        "nodes": [
+          "Your ad — 50% off running shoes — the offer they clicked",
+          "Your landing page — The same offer — not a generic homepage"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man using laptop credit card",
+          "businessman working laptop night"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.32,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Smart bidding needs",
+        "nodes": [
+          "Conversion history to learn from",
+          "Constant monitoring",
+          "Manual CPC on a brand-new campaign"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Manual vs. smart bidding: cost per acquisition (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/ultimate-guide-ppc-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management",
+        "selector": ".chart-bidding"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Track more than clicks",
+        "nodes": [
+          "Conversions",
+          "Customer lifetime value",
+          "Return on ad spend (ROAS)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.19,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman reviewing charts laptop",
+          "marketing analytics laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.32,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Budget increase vs. return on ad spend",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/ultimate-guide-ppc-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management",
+        "selector": ".chart-scaling"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 0.84,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Return on ad spend after doubling the budget overnight",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "ROAS after +100% spend overnight",
+            "value": 1.9,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "x",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co/blog/ultimate-guide-ppc-management"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n11",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people analyzing charts meeting",
+          "financial charts office meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.775,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n12",
+      "from": 0.775,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "PPC that pays for itself",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "About $12 a click on LinkedIn?",
+      "copy": {
+        "title": "LinkedIn Ads at About $12 a Click: Worth It?",
+        "text": "In an illustrative range of what advertisers commonly report, LinkedIn runs about $12 a click, roughly 4 to 12 times the other channels. It can still win on B2B lead quality, once your funnel and close rate can absorb the cost.",
+        "hashtags": [
+          "#PPC",
+          "#LinkedInAds",
+          "#DigitalMarketing"
+        ],
+        "youtubeTitle": "LinkedIn Ads at About $12 a Click: Worth It?",
+        "youtubeDescription": "In an illustrative range of what advertisers commonly report, LinkedIn runs about $12 a click, roughly 4 to 12 times the other channels. It can still win on B2B lead quality, once your funnel and close rate can absorb the cost.\n\nPPC management guide: https://ppc.co/blog/ultimate-guide-ppc-management\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nPPC management best practices: https://seo.co/ppc/best-practices/\nWriting PPC ad copy: https://seo.co/ppc/write-ppc-ads/\nSmart bidding vs. manual CPC: https://ppc.co/blog/smart-bidding-vs-manual-cpc-2026\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In an illustrative range of what advertisers commonly report, LinkedIn runs about $12 a click, roughly 4 to 12 times the other channels. It can still win on B2B lead quality, once your funnel and close rate can absorb the cost.",
+        "tiktokCaption": "In an illustrative range of what advertisers commonly report, LinkedIn runs about $12 a click, roughly 4 to 12 times the other channels. It can still win on B2B lead quality, once your funnel and close rate can absorb the cost.",
+        "facebookCaption": "In an illustrative range of what advertisers commonly report, LinkedIn runs about $12 a click, roughly 4 to 12 times the other channels. It can still win on B2B lead quality, once your funnel and close rate can absorb the cost."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Broad match: 95% reach, 2.2% converts",
+      "copy": {
+        "title": "Broad vs. Exact Match: Reach or Conversions?",
+        "text": "Broad match has the widest relative reach, 95%, but converts at 2.2%. Phrase: 60% reach, 3.8%. Exact: 28% reach, but the best conversion rate, 5.8%. Blend discovery with control.",
+        "hashtags": [
+          "#PPC",
+          "#GoogleAds",
+          "#Keywords"
+        ],
+        "youtubeTitle": "Broad vs. Exact Match: Reach or Conversions?",
+        "youtubeDescription": "Broad match has the widest relative reach, 95%, but converts at 2.2%. Phrase: 60% reach, 3.8%. Exact: 28% reach, but the best conversion rate, 5.8%. Blend discovery with control.\n\nPPC management guide: https://ppc.co/blog/ultimate-guide-ppc-management\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nPPC management best practices: https://seo.co/ppc/best-practices/\nWriting PPC ad copy: https://seo.co/ppc/write-ppc-ads/\nSmart bidding vs. manual CPC: https://ppc.co/blog/smart-bidding-vs-manual-cpc-2026\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Broad match has the widest relative reach, 95%, but converts at 2.2%. Phrase: 60% reach, 3.8%. Exact: 28% reach, but the best conversion rate, 5.8%. Blend discovery with control.",
+        "tiktokCaption": "Broad match has the widest relative reach, 95%, but converts at 2.2%. Phrase: 60% reach, 3.8%. Exact: 28% reach, but the best conversion rate, 5.8%. Blend discovery with control.",
+        "facebookCaption": "Broad match has the widest relative reach, 95%, but converts at 2.2%. Phrase: 60% reach, 3.8%. Exact: 28% reach, but the best conversion rate, 5.8%. Blend discovery with control."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Double your budget, halve your ROAS?",
+      "copy": {
+        "title": "Doubling Your Ad Budget Overnight Can Halve Your ROAS",
+        "text": "Raise spend by 10%, and return on ad spend holds at 4.8x. Add 25%: 4.2x. Add 50%: 3.1x. Double the budget overnight, and it falls to 1.9x, less than half. Scale gradually.",
+        "hashtags": [
+          "#PPC",
+          "#ROAS",
+          "#GoogleAds"
+        ],
+        "youtubeTitle": "Doubling Your Ad Budget Overnight Can Halve Your ROAS",
+        "youtubeDescription": "Raise spend by 10%, and return on ad spend holds at 4.8x. Add 25%: 4.2x. Add 50%: 3.1x. Double the budget overnight, and it falls to 1.9x, less than half. Scale gradually.\n\nPPC management guide: https://ppc.co/blog/ultimate-guide-ppc-management\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nPPC management best practices: https://seo.co/ppc/best-practices/\nWriting PPC ad copy: https://seo.co/ppc/write-ppc-ads/\nSmart bidding vs. manual CPC: https://ppc.co/blog/smart-bidding-vs-manual-cpc-2026\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Raise spend by 10%, and return on ad spend holds at 4.8x. Add 25%: 4.2x. Add 50%: 3.1x. Double the budget overnight, and it falls to 1.9x, less than half. Scale gradually.",
+        "tiktokCaption": "Raise spend by 10%, and return on ad spend holds at 4.8x. Add 25%: 4.2x. Add 50%: 3.1x. Double the budget overnight, and it falls to 1.9x, less than half. Scale gradually.",
+        "facebookCaption": "Raise spend by 10%, and return on ad spend holds at 4.8x. Add 25%: 4.2x. Add 50%: 3.1x. Double the budget overnight, and it falls to 1.9x, less than half. Scale gradually."
+      }
+    }
+  ],
+  "cta": {
+    "text": "PPC that pays for itself",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "nate",
+    "lookId": "73b40d0eb5654fc3baf1e62580d0eae1"
+  },
+  "thumbnailText": "3 seconds",
+  "youtube": {
+    "description": "Paying for clicks is easy; turning them into conversions is the hard part. Nate Nead covers PPC management for return on investment: measurable objectives, choosing ad platforms and what a click costs on each, high-intent keywords and match types, competitor research, ad copy, landing pages, manual vs. smart bidding, tracking, and scaling without wrecking ROAS.\n\nPPC management guide: https://ppc.co/blog/ultimate-guide-ppc-management\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nPPC management best practices: https://seo.co/ppc/best-practices/\nWriting PPC ad copy: https://seo.co/ppc/write-ppc-ads/\nSmart bidding vs. manual CPC: https://ppc.co/blog/smart-bidding-vs-manual-cpc-2026\n\nChapters\n0:00 Intro\n0:18 Start with the objective\n0:48 Choose your platforms\n1:16 Cost per click by platform\n1:47 High-intent keywords\n2:11 Match types: reach vs. conversions\n2:42 Competitor keywords\n3:05 Ads that convert\n3:29 Landing pages: the 3-second rule\n4:00 Manual vs. smart bidding\n4:32 Tracking and scaling\n5:04 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "title": "PPC Management Strategies That Maximize ROI",
+    "summary": "Paying for clicks is easy; turning them into conversions is the hard part. Nate Nead covers PPC management for return on investment: measurable objectives, choosing ad platforms and what a click costs on each, high-intent keywords and match types, competitor research, ad copy, landing pages, manual vs. smart bidding, tracking, and scaling without wrecking ROAS.",
+    "links": "PPC management guide: https://ppc.co/blog/ultimate-guide-ppc-management\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nPPC management best practices: https://seo.co/ppc/best-practices/\nWriting PPC ad copy: https://seo.co/ppc/write-ppc-ads/\nSmart bidding vs. manual CPC: https://ppc.co/blog/smart-bidding-vs-manual-cpc-2026",
+    "tags": [
+      "PPC",
+      "PPCManagement",
+      "GoogleAds",
+      "ROAS",
+      "PaidSearch",
+      "SmartBidding",
+      "LandingPages",
+      "DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Start with the objective"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Choose your platforms"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Cost per click by platform"
+      },
+      {
+        "segmentId": "n05",
+        "label": "High-intent keywords"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Match types: reach vs. conversions"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Competitor keywords"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Ads that convert"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Landing pages: the 3-second rule"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Manual vs. smart bidding"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Tracking and scaling"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "Return on ad spend",
+      "from": "4.8x",
+      "figure": "1.9x",
+      "line": "Double the budget overnight?",
+      "note": "+10% vs. +100% spend overnight · PPC.co"
+    },
+    "sh1": {
+      "kicker": "LinkedIn Ads",
+      "figure": "$12/click",
+      "line": "Worth it for you?",
+      "note": "Illustrative CPC range advertisers report · PPC.co"
+    },
+    "sh2": {
+      "kicker": "Broad vs. exact match",
+      "from": "2.2%",
+      "figure": "5.8%",
+      "line": "Which converts better?",
+      "note": "Conversion rate by match type · PPC.co"
+    },
+    "sh3": {
+      "kicker": "Doubled the ad budget overnight?",
+      "from": "4.8x",
+      "figure": "1.9x",
+      "line": "Scale it slowly",
+      "note": "Return on ad spend · PPC.co"
+    }
+  }
+}
