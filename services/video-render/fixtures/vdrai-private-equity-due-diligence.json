@@ -1,0 +1,1047 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bLPs\\b",
+        "say": "L Ps",
+        "display": "LPs"
+      },
+      {
+        "match": "\\bDPI\\b",
+        "say": "D P I",
+        "display": "DPI"
+      },
+      {
+        "match": "\\bIOI\\b",
+        "say": "I O I",
+        "display": "IOI"
+      },
+      {
+        "match": "\\bLOI\\b",
+        "say": "L O I",
+        "display": "LOI"
+      },
+      {
+        "match": "\\bSPV\\b",
+        "say": "S P V",
+        "display": "SPV"
+      },
+      {
+        "match": "\\bIP\\b",
+        "say": "I P",
+        "display": "IP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "519369c2e0834cfd98f6350752e76669"
+  },
+  "source": {
+    "url": "https://privateequityinvestor.com/private-equity-due-diligence",
+    "title": "Private Equity Due Diligence",
+    "hash": "vdrai-private-equity-due-diligence-2026-12-16"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://privateequityinvestor.com/private-equity-due-diligence",
+      "title": "Private Equity Due Diligence, PrivateEquityInvestor.com (retrieved Dec 16, 2026), including its FAQ; the deal funnel, sponsor scorecard and weighted scorecard are the source's illustrative examples"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Private Equity Due Diligence: The Sponsor, the Earnings, the Debt and the Red Flags",
+    "How Private Equity Due Diligence Works: 1,000 Deals Sourced, 3 Closed",
+    "Private Equity Due Diligence Framework: Sponsor, Quality of Earnings, Debt, Legal"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Disciplined private equity investors review hundreds of opportunities for every deal they close. Picture a typical funnel: 1,000 sourced deals, and just 3 that close. I'm Tim Carter with VDR.ai. Here's the due diligence framework that does that filtering, from the sponsor to the earnings, the debt and the contracts.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Due diligence is the structured process of verifying an opportunity before you commit capital. It separates what a seller or sponsor claims from what is actually true. In private equity, it runs on two tracks. Diligence on the sponsor: track record, team, alignment and integrity. And diligence on the deal: quality of earnings, the financial model, the debt, the legal documents and the market.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Diligence isn't a checklist you run once at the end. It's a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence, and 3 closed. Most deals are declined at each stage, as more information surfaces. The cost of saying no to a mediocre deal is low. The cost of funding a bad one is your capital. That's how hundreds of looks become a few well-underwritten commitments.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Both tracks have to clear the bar. The first asks: can I trust the people running this? The second asks: is the business, and the structure, what it appears to be? A pristine company led by a misaligned or unproven sponsor is still a poor investment. And a superb sponsor can't rescue a fundamentally broken business bought at the wrong price.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Sponsor diligence comes first, because a private equity commitment is largely a bet on a manager's judgment over many years. Go well beyond the marketing deck. Test the realized track record: cash actually returned, measured by DPI, not just paper marks, across full cycles. Check the strategy for style drift. Then look at the depth and stability of the team, how much of the sponsor's own capital is at risk, how carry is structured, the quality of reporting, and independent references from LPs, management teams and counterparties.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Score those dimensions consistently, rather than relying on impressions. A simple radar across track record, sourcing, operating value-add, alignment, reporting and references makes strengths and gaps visible at a glance, and comparable across managers.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Once the sponsor passes, attention turns to the numbers, and the most important number is earnings. A quality of earnings analysis verifies that reported profit, usually EBITDA, is real, recurring and cash-generative. That matters, because a purchase price is typically set as a multiple of earnings. So an overstated or fragile earnings figure corrupts the valuation, the leverage and the projected return, all at once.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "The review normalizes one-time and owner-specific items. It scrutinizes revenue recognition and customer concentration, examines margin trends, and tests how much reported profit actually converts to cash after working capital and capital expenditure. And it watches for the traps that flatter a number that won't hold: aggressive add-backs, channel stuffing and deferred maintenance.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "With a trustworthy earnings base, stress-test the rest of the deal. Start with the financial model. Are the growth, margin and exit-multiple assumptions defensible, or aspirational? What happens to returns in a downside case? Then read the debt carefully: the amount, the rate and whether it floats, amortization, maturities, and especially the covenants. Aggressive or covenant-lite debt can turn a manageable downturn into a crisis.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then the legal documents: the purchase agreement, the fund or SPV documents, material contracts, litigation, IP, and the terms governing investor rights and the distribution waterfall. To keep judgments comparable rather than anecdotal, score each opportunity against weighted criteria. One illustrative scorecard weights the sponsor's track record and alignment at 25, quality of earnings at 20, market position, entry price and debt at 15 each, and legal and governance at 10.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "These are the red flags that should stop a deal. Resistance to sharing information. Customer, supplier or key-person concentration. Aggressive or unsupported projections. EBITDA propped up by large one-time add-backs. Undisclosed related-party transactions. Weak or covenant-lite debt. Frequent restatements. And misaligned or front-loaded sponsor economics. Any one of them warrants deeper investigation. Several together often warrant walking away.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "How long does it take? Confirmatory diligence on a single transaction commonly runs several weeks to a few months, while diligence on a fund and its sponsor can be ongoing. But the discipline matters more than the calendar. Most opportunities are screened out early, and only a small fraction reach full confirmatory review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "No amount of diligence makes a private investment safe. These assets stay illiquid, and they can lose value. What diligence does is make the risks you take chosen and understood, rather than discovered after the fact. This is general information, not investment advice. To keep your diligence documents organized and access controlled, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter \u00b7 VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "investor reviewing financial documents desk",
+          "businessman reading report office",
+          "analyst checking documents laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two tracks of diligence",
+        "nodes": [
+          "Track 1 \u2014 The sponsor \u2014 Track record, team, alignment, integrity",
+          "Track 2 \u2014 The deal \u2014 Earnings, model, debt, legal documents, market"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "An illustrative deal funnel",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://privateequityinvestor.com/private-equity-due-diligence",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The cost of the decision",
+        "nodes": [
+          "Saying no \u2014 Low \u2014 to a mediocre deal",
+          "Saying yes \u2014 Your capital \u2014 to a bad one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting boardroom discussion",
+          "executives meeting conference table",
+          "investors meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Both tracks must clear the bar",
+        "nodes": [
+          "Pristine company \u2014 Weak sponsor \u2014 still a poor investment",
+          "Superb sponsor \u2014 Broken business \u2014 can't be rescued at the wrong price"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "investor reading financial report",
+          "business person reviewing charts tablet",
+          "financial report paper desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Sponsor diligence",
+        "nodes": [
+          "Realized track record \u2192 DPI, not paper marks",
+          "Strategy \u2192 no style drift",
+          "Team depth and stability",
+          "Sponsor's own capital at risk",
+          "How carry is structured",
+          "Quality of reporting",
+          "Independent references"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "An illustrative sponsor scorecard",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://privateequityinvestor.com/private-equity-due-diligence",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.52,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "An overstated earnings figure corrupts",
+        "nodes": [
+          "Overstated earnings",
+          "Valuation",
+          "Leverage",
+          "Projected return"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant calculator financial statements",
+          "analyst spreadsheet numbers computer",
+          "accounting paperwork desk calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0.22,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Quality of earnings review",
+        "nodes": [
+          "Normalize one-time and owner-specific items",
+          "Revenue recognition",
+          "Customer concentration",
+          "Margin trends",
+          "Cash conversion after working capital and capex"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Traps that flatter earnings",
+        "nodes": [
+          "Trap \u2014 Add-backs \u2014 aggressive",
+          "Trap \u2014 Channel stuffing",
+          "Trap \u2014 Deferred maintenance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial model spreadsheet laptop",
+          "stock chart computer screen analysis",
+          "finance spreadsheet monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.25,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Financial model review",
+        "nodes": [
+          "Growth assumptions \u2192 defensible or aspirational?",
+          "Margin assumptions",
+          "Exit multiple",
+          "Downside case \u2192 what happens to returns?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Debt structure review",
+        "nodes": [
+          "Amount",
+          "Rate \u2192 fixed or floating?",
+          "Amortization",
+          "Maturities",
+          "Covenants \u2192 especially these"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Legal document review",
+        "nodes": [
+          "Purchase agreement",
+          "Fund or SPV documents",
+          "Material contracts",
+          "Litigation",
+          "IP",
+          "Investor rights and the distribution waterfall"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "An illustrative weighted scorecard",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Sponsor & alignment",
+            "value": 25,
+            "citationId": "c0"
+          },
+          {
+            "label": "Quality of earnings",
+            "value": 20,
+            "citationId": "c0"
+          },
+          {
+            "label": "Market position",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Entry price",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Debt & leverage",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Legal & governance",
+            "value": 10,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Weights out of 100. Illustrative, not a recommendation."
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "auditor reviewing financial documents office",
+          "businessman reading contract closely",
+          "accountant checking report desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Red flags",
+        "nodes": [
+          "1 \u00b7 Resistance to sharing information",
+          "2 \u00b7 Customer, supplier or key-person concentration",
+          "3 \u00b7 Aggressive or unsupported projections",
+          "4 \u00b7 EBITDA propped up by one-time add-backs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Red flags",
+        "nodes": [
+          "5 \u00b7 Undisclosed related-party transactions",
+          "6 \u00b7 Weak or covenant-lite debt",
+          "7 \u00b7 Frequent restatements",
+          "8 \u00b7 Misaligned or front-loaded sponsor economics"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How long diligence takes",
+        "nodes": [
+          "Single transaction \u2014 Weeks to months \u2014 confirmatory diligence",
+          "Fund and sponsor \u2014 Ongoing \u2014 diligence"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team working late office documents",
+          "business team reviewing papers",
+          "office team meeting laptops"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.285,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "investor looking at city office window",
+          "businessman thinking office window",
+          "finance professional office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n13",
+      "from": 0.285,
+      "to": 0.9,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n13",
+      "from": 0.9,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diligence documents, organized and controlled",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "1,000 deals sourced. 3 closed.",
+      "copy": {
+        "title": "1,000 Deals Sourced, 3 Closed: The Private Equity Diligence Funnel",
+        "text": "Private equity diligence is a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence and 3 closed. Saying no to a mediocre deal costs little; funding a bad one costs your capital.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#DueDiligence",
+          "#Investing"
+        ],
+        "youtubeTitle": "1,000 Deals Sourced, 3 Closed: The Private Equity Diligence Funnel",
+        "youtubeDescription": "Private equity diligence is a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence and 3 closed. Saying no to a mediocre deal costs little; funding a bad one costs your capital.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Private equity diligence is a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence and 3 closed. Saying no to a mediocre deal costs little; funding a bad one costs your capital.",
+        "tiktokCaption": "Private equity diligence is a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence and 3 closed. Saying no to a mediocre deal costs little; funding a bad one costs your capital.",
+        "facebookCaption": "Private equity diligence is a funnel, applied continuously. In an illustrative funnel, 1,000 sourced opportunities become 180 screened, 40 that reach an IOI or LOI, 12 in diligence and 3 closed. Saying no to a mediocre deal costs little; funding a bad one costs your capital."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Paper marks aren't returns",
+      "copy": {
+        "title": "Paper Marks Aren't Returns: How to Diligence a PE Sponsor",
+        "text": "A private equity commitment is largely a bet on a manager's judgment over many years. Test the realized track record, cash actually returned and measured by DPI rather than paper marks, plus style drift, team stability, the sponsor's own capital at risk, carry, reporting and independent references.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#DueDiligence",
+          "#LimitedPartners"
+        ],
+        "youtubeTitle": "Paper Marks Aren't Returns: How to Diligence a PE Sponsor",
+        "youtubeDescription": "A private equity commitment is largely a bet on a manager's judgment over many years. Test the realized track record, cash actually returned and measured by DPI rather than paper marks, plus style drift, team stability, the sponsor's own capital at risk, carry, reporting and independent references.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A private equity commitment is largely a bet on a manager's judgment over many years. Test the realized track record, cash actually returned and measured by DPI rather than paper marks, plus style drift, team stability, the sponsor's own capital at risk, carry, reporting and independent references.",
+        "tiktokCaption": "A private equity commitment is largely a bet on a manager's judgment over many years. Test the realized track record, cash actually returned and measured by DPI rather than paper marks, plus style drift, team stability, the sponsor's own capital at risk, carry, reporting and independent references.",
+        "facebookCaption": "A private equity commitment is largely a bet on a manager's judgment over many years. Test the realized track record, cash actually returned and measured by DPI rather than paper marks, plus style drift, team stability, the sponsor's own capital at risk, carry, reporting and independent references."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Red flags that should end a deal",
+      "copy": {
+        "title": "8 Red Flags That Should Stop a Private Equity Deal",
+        "text": "Any one of these warrants deeper investigation; several together often warrant walking away: resistance to sharing information, concentration, unsupported projections, EBITDA propped up by one-time add-backs, undisclosed related-party transactions, covenant-lite debt, frequent restatements and misaligned sponsor economics.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#DueDiligence",
+          "#RedFlags"
+        ],
+        "youtubeTitle": "8 Red Flags That Should Stop a Private Equity Deal",
+        "youtubeDescription": "Any one of these warrants deeper investigation; several together often warrant walking away: resistance to sharing information, concentration, unsupported projections, EBITDA propped up by one-time add-backs, undisclosed related-party transactions, covenant-lite debt, frequent restatements and misaligned sponsor economics.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Any one of these warrants deeper investigation; several together often warrant walking away: resistance to sharing information, concentration, unsupported projections, EBITDA propped up by one-time add-backs, undisclosed related-party transactions, covenant-lite debt, frequent restatements and misaligned sponsor economics.",
+        "tiktokCaption": "Any one of these warrants deeper investigation; several together often warrant walking away: resistance to sharing information, concentration, unsupported projections, EBITDA propped up by one-time add-backs, undisclosed related-party transactions, covenant-lite debt, frequent restatements and misaligned sponsor economics.",
+        "facebookCaption": "Any one of these warrants deeper investigation; several together often warrant walking away: resistance to sharing information, concentration, unsupported projections, EBITDA propped up by one-time add-backs, undisclosed related-party transactions, covenant-lite debt, frequent restatements and misaligned sponsor economics."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Diligence documents, organized and controlled",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Private Equity Due Diligence: The Sponsor, the Earnings, the Debt and the Red Flags",
+  "youtube": {
+    "title": "Private Equity Due Diligence: The Sponsor, the Earnings, the Debt and the Red Flags",
+    "description": "How does private equity due diligence work? Tim Carter of VDR.ai walks through the framework: diligence on the sponsor and on the deal, the funnel that turns hundreds of looks into a few closed transactions, quality of earnings, the financial model, the debt and covenants, the legal documents, weighted scoring, and the red flags that should end a process.\n\nVDR.ai: https://vdr.ai/\nPrivate equity due diligence: https://privateequityinvestor.com/private-equity-due-diligence\n\nChapters\n0:00 Intro\n0:19 What due diligence is\n0:43 The diligence funnel\n1:13 Both tracks must clear the bar\n1:34 Sponsor due diligence\n2:05 Scoring the sponsor\n2:22 Quality of earnings\n2:47 What a QoE review checks\n3:10 Financial model and debt\n3:36 Legal review and scoring\n4:05 Red flags that stop a deal\n4:34 How long it takes\n4:52 Chosen, understood risk\n\nEducational information only, not investment advice. The funnel and scorecard figures are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private equity due diligence",
+      "due diligence framework",
+      "quality of earnings",
+      "sponsor due diligence",
+      "private equity red flags",
+      "debt structure review",
+      "private equity investing",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What due diligence is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The diligence funnel"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Both tracks must clear the bar"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Sponsor due diligence"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Scoring the sponsor"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Quality of earnings"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What a QoE review checks"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Financial model and debt"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Legal review and scoring"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Red flags that stop a deal"
+      },
+      {
+        "segmentId": "n12",
+        "label": "How long it takes"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Chosen, understood risk"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 18,
+      "crop": "800:900:480:0"
+    },
+    "master": {
+      "kicker": "PE diligence",
+      "from": "1,000 deals",
+      "figure": "3 closed",
+      "line": "What cuts the rest?",
+      "note": "Illustrative deal funnel \u00b7 privateequityinvestor.com"
+    },
+    "sh1": {
+      "kicker": "Deal funnel",
+      "from": "1,000 sourced",
+      "figure": "3 closed",
+      "line": "Most deals get cut",
+      "note": "Illustrative deal funnel"
+    },
+    "sh2": {
+      "kicker": "Sponsor diligence",
+      "figure": "Paper marks?",
+      "line": "Ask what cash came back",
+      "note": "DPI, not paper marks"
+    },
+    "sh3": {
+      "kicker": "Red flags",
+      "figure": "Walk away?",
+      "line": "When red flags stack up",
+      "note": "Private equity due diligence"
+    }
+  },
+  "thumbnailText": "3 closed"
+}
