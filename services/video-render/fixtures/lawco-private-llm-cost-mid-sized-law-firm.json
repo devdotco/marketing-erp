@@ -1,0 +1,1123 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "\\b70B\\b",
+        "say": "seventy B",
+        "display": "70B"
+      },
+      {
+        "match": "\\b7B\\b",
+        "say": "seven B",
+        "display": "7B"
+      },
+      {
+        "match": "\\bH100\\b",
+        "say": "H one hundred",
+        "display": "H100"
+      },
+      {
+        "match": "\\bB200\\b",
+        "say": "B two hundred",
+        "display": "B200"
+      },
+      {
+        "match": "\\bLoRA\\b",
+        "say": "Laura",
+        "display": "LoRA"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate"
+  },
+  "source": {
+    "url": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
+    "title": "What a Private LLM Deployment Actually Costs a Mid-Sized Law Firm",
+    "hash": "lawco-private-llm-cost-mid-sized-law-firm-2026-10-05"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
+      "title": "Law.co, What a Private LLM Deployment Actually Costs a Mid-Sized Law Firm (Samuel Edwards, Oct 5, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://introl.com/blog/local-llm-hardware-pricing-guide-2025",
+      "title": "Introl, local LLM hardware pricing (via law.co)"
+    },
+    {
+      "id": "c2",
+      "url": "https://www.aimprosoft.com/blog/cost-to-host-private-llm-2025/",
+      "title": "Aimprosoft, cost to host a private LLM (via law.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://aisuperior.com/cost-of-running-local-llm/",
+      "title": "AI Superior, cost of running a local LLM, community-reported benchmark (via law.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://elephas.app/resources/legal-ai-tools-pricing-comparison",
+      "title": "Elephas and The Legal Prompts, legal AI pricing comparisons (via law.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://www.ptolemay.com/post/llm-total-cost-of-ownership",
+      "title": "Ptolemay, LLM total cost of ownership (via law.co)"
+    },
+    {
+      "id": "c6",
+      "url": "https://www.algorcomp.pl/en/knowledge-base/cost-of-ai-implementation-in-business-budget-roi",
+      "title": "Algorcomp, cost of AI implementation (via law.co)"
+    },
+    {
+      "id": "c7",
+      "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+      "title": "Stanford, hallucination in legal RAG research tools (via law.co)"
+    }
+  ],
+  "titleOptions": [
+    "What a Private LLM Really Costs a Mid-Sized Law Firm",
+    "Private LLM for Law Firms: $400K or $1.6M in Year One?",
+    "The Five Decisions Behind a Law Firm's Private LLM Budget"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A private LLM for a 150 to 500 attorney firm costs roughly $400,000 to $1.6 million in year one. Whether your number starts with a four or a one comes down to five decisions. I'm Nate Nead with Law.co. Let's build that budget, line by line.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A private LLM program isn't a software subscription with implementation attached. It's five parallel workstreams. Infrastructure. Model and software licensing. Integration with your document, billing and matter systems. Governance. And change management: training, champions and workflow redesign. Treat any one of them as a rounding error, and that's how year-two budgets double.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The weights shift by firm, but the shape is remarkably consistent. Infrastructure and licensing together usually take 45 to 60 percent of year one. Integration and change management take most of the rest. Governance is small as a dollar figure, and oversized as a risk control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Infrastructure is where the range is widest. For a 70B-class open-weight model, the sweet spot for strong reasoning without hyperscaler lock-in, hardware alone is substantial. Enterprise GPUs run roughly $25,000 to $30,000 per H100 and $30,000 to $40,000 per B200, bought outright. And a production setup typically needs several, for redundancy and throughput.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Renting shifts the problem rather than solving it. H100 cloud rates land near $7 to $12 an hour on specialized GPU clouds, and $20 to $40 an hour on hyperscalers. One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that. Reserved capacity, autoscaling and off-hours spin-down are the three dials that cut real spend the most.",
+      "citationIds": [
+        "c0",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, licensing. Open-weight families like Llama, Mistral, Qwen and Gemma carry no license fees, but they need in-house staff and infrastructure, so the savings often turn into headcount. The line finance teams underestimate most is a commercial legal AI layer. Enterprise legal AI seat pricing runs well into four figures per attorney per year, and it sits on top of the private hosting bill, not instead of it.",
+      "citationIds": [
+        "c0",
+        "c4"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Fine-tuning worries people more than it should. A LoRA adapter on a 7B model typically costs $1,000 to $3,000, one time. A full fine-tune runs $12,000 or more. For most firms, retrieval over a well-governed document collection beats a fine-tune, and skips the retraining cycle.",
+      "citationIds": [
+        "c0",
+        "c5"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now the line item most often underestimated: integration. A private LLM that can't see your documents, matters and time entries is a very expensive chatbot. Plan on $75,000 to $250,000 in year one, typically for four to six integrations: document management, practice management, Microsoft 365 or Google Workspace, and your identity provider. That includes permissions mirroring, so the model never surfaces a document the user can't see.",
+      "citationIds": [
+        "c0",
+        "c6"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Governance costs less than partners fear, and matters more. You need a written AI use policy, a model-risk committee that actually meets, logging that survives a bar complaint, and retention rules that match your records policy. Budget roughly $40,000 to $120,000 in year one for tooling and outside counsel review. Stanford researchers found that even retrieval-grounded legal AI tools hallucinate at material rates. That's why human review isn't optional.",
+      "citationIds": [
+        "c0",
+        "c7"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Change management decides whether year two looks like a success. Training budgets of $50,000 to $150,000 are typical for a 250-attorney firm. Under-fund it, and half the associates use excellent infrastructure for formatting. The upside: save even 30 minutes per attorney per day, and a 250-attorney firm recovers thousands of hours a month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "So here are the five decisions that swing the total by six figures or more. One, hosting: a dedicated VPC, on-prem, or hybrid. Two, model class. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent. Three, build or buy the application layer. Four, how many integrations in year one. Five, adoption. A 20 percent versus a 70 percent active-use rate is the difference between a cost center and a return.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "That's how one firm lands near $400,000 and another near $1.6 million. The low end is a VPC, a mid-size open-weight model with routing, focused integrations, and real adoption investment. The high end is on-prem hardware, a commercial legal AI layer, broad integration and premium support.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So decide those five before the first vendor conversation, not during it. And if you want a private legal AI system scoped to your firm, talk to us at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law firm office meeting",
+          "lawyers meeting conference room",
+          "attorney office documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five parallel workstreams",
+        "nodes": [
+          "Infrastructure",
+          "Model and software licensing",
+          "Integration",
+          "Governance",
+          "Change management"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where year-one dollars go",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative, not measured data · law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The shape of year one",
+        "nodes": [
+          "Infrastructure + licensing — 45–60% — of year one, usually",
+          "Integration + change — Most of the rest — of the budget",
+          "Governance — Small — in dollars, big as a risk control"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center server racks",
+          "server hardware close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Enterprise GPUs, bought outright",
+        "nodes": [
+          "H100 — $25K–$30K — per GPU",
+          "B200 — $30K–$40K — per GPU",
+          "Production — Several — for redundancy and throughput"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: introl.com via law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Renting an H100",
+        "nodes": [
+          "Specialized GPU clouds — $7–$12 — per hour",
+          "Hyperscalers — $20–$40 — per hour",
+          "70B model, nonstop — ~$287K — a year (community-reported)"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: aimprosoft.com, aisuperior.com via law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 0.72,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center technician",
+          "network cables server",
+          "cloud computing servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three dials that cut real spend",
+        "nodes": [
+          "Reserved capacity",
+          "Autoscaling",
+          "Off-hours spin-down"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Open-weight: no license fees",
+        "nodes": [
+          "Llama",
+          "Mistral",
+          "Qwen",
+          "Gemma",
+          "Savings often become headcount"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "finance team spreadsheet laptop",
+          "accountant reviewing budget",
+          "business budget calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The line finance teams underestimate",
+        "nodes": [
+          "Commercial legal AI — 4 figures — per attorney, per year",
+          "Private hosting — On top — not instead of it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: elephas.app, thelegalprompts.com via law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Fine-tuning a 7B model",
+        "nodes": [
+          "LoRA adapter — $1K–$3K — one time",
+          "Full fine-tune — $12K+ — one time",
+          "Retrieval — Usually better — no retraining cycle"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ptolemay.com via law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents library",
+          "legal documents files shelves",
+          "law books library"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.27,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Four to six integrations, year one",
+        "nodes": [
+          "Your private LLM",
+          "Document management",
+          "Practice management",
+          "Microsoft 365 or Google Workspace",
+          "Identity provider"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Integration, year one",
+        "nodes": [
+          "150–500 attorneys — $75K–$250K — in year one",
+          "Permissions — Mirrored — no document a user can't see"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Sources: law.co; algorcomp.pl"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business committee meeting boardroom",
+          "executives meeting boardroom table",
+          "board meeting discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A governance program that works",
+        "nodes": [
+          "Written AI use policy",
+          "Model-risk committee that meets",
+          "Logging that survives a bar complaint",
+          "Retention rules matching your records policy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Governance, year one",
+        "nodes": [
+          "Tooling + outside review — $40K–$120K — plus internal time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Even retrieval-grounded legal AI tools hallucinate at material rates.",
+        "attribution": "Stanford RegLab/HAI study, via law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Change management",
+        "nodes": [
+          "Training, 250 attorneys — $50K–$150K — typical",
+          "Under-funded — Formatting — is what it gets used for"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.4,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "corporate training session",
+          "office workshop presentation",
+          "team training laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Cumulative value vs. spend, year one",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative, not measured data · law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business decision meeting",
+          "executives discussing strategy",
+          "team planning meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.12,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five decisions that swing the total",
+        "nodes": [
+          "Hosting: VPC, on-prem or hybrid",
+          "Model class and routing",
+          "Build vs. buy the app layer",
+          "Integrations in year one",
+          "Adoption investment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two levers, by the numbers",
+        "nodes": [
+          "Routing to 70B+ only when needed — 40–60% — less compute, often",
+          "Active use — 20% vs 70% — cost center vs. return"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "How each decision moves the year-one total",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative, not measured data · law.co/blog/private-llm-cost-mid-sized-law-firm",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Year one, all-in",
+        "nodes": [
+          "Low end — ~$400K — VPC, open-weight model, focused scope",
+          "High end — ~$1.6M — on-prem, commercial AI layer, broad integration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: law.co/blog/private-llm-cost-mid-sized-law-firm"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Private legal AI, scoped to your firm",
+        "attribution": "law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "$287K a year to rent GPUs?",
+      "copy": {
+        "title": "Renting GPUs for a Private Legal LLM: $287K a Year?",
+        "text": "One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that: reserved capacity, autoscaling and off-hours spin-down are the dials that cut real spend.",
+        "hashtags": [
+          "#LegalTech",
+          "#PrivateLLM",
+          "#LawFirms"
+        ],
+        "youtubeTitle": "Renting GPUs for a Private Legal LLM: $287K a Year?",
+        "youtubeDescription": "One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that: reserved capacity, autoscaling and off-hours spin-down are the dials that cut real spend.\n\nLaw.co: https://law.co/\nWhat a private LLM costs a mid-sized law firm: https://law.co/blog/private-llm-cost-mid-sized-law-firm\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that: reserved capacity, autoscaling and off-hours spin-down are the dials that cut real spend. General information, not legal advice.",
+        "tiktokCaption": "One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that: reserved capacity, autoscaling and off-hours spin-down are the dials that cut real spend. General information, not legal advice.",
+        "facebookCaption": "One community-reported benchmark puts a cloud instance running a 70B model at roughly $287,000 a year, running nonstop. Few firms need that: reserved capacity, autoscaling and off-hours spin-down are the dials that cut real spend. General information, not legal advice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "The most underestimated AI cost",
+      "copy": {
+        "title": "The Most Underestimated Cost of a Private Legal LLM",
+        "text": "Integration is the line item firms underestimate most. For a 150 to 500 attorney firm, plan on $75,000 to $250,000 in year one for four to six integrations, including permissions mirroring so the model never surfaces a document the user can't see.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ],
+        "youtubeTitle": "The Most Underestimated Cost of a Private Legal LLM",
+        "youtubeDescription": "Integration is the line item firms underestimate most. For a 150 to 500 attorney firm, plan on $75,000 to $250,000 in year one for four to six integrations, including permissions mirroring so the model never surfaces a document the user can't see.\n\nLaw.co: https://law.co/\nWhat a private LLM costs a mid-sized law firm: https://law.co/blog/private-llm-cost-mid-sized-law-firm\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Integration is the line item firms underestimate most. For a 150 to 500 attorney firm, plan on $75,000 to $250,000 in year one for four to six integrations, including permissions mirroring so the model never surfaces a document the user can't see. General information, not legal advice.",
+        "tiktokCaption": "Integration is the line item firms underestimate most. For a 150 to 500 attorney firm, plan on $75,000 to $250,000 in year one for four to six integrations, including permissions mirroring so the model never surfaces a document the user can't see. General information, not legal advice.",
+        "facebookCaption": "Integration is the line item firms underestimate most. For a 150 to 500 attorney firm, plan on $75,000 to $250,000 in year one for four to six integrations, including permissions mirroring so the model never surfaces a document the user can't see. General information, not legal advice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "5 choices swing it by six figures",
+      "copy": {
+        "title": "Five Decisions That Swing a Private LLM Budget",
+        "text": "Five decisions move a private LLM budget by six figures or more: hosting, model class, build vs. buy, how many integrations in year one, and adoption. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent.",
+        "hashtags": [
+          "#LegalTech",
+          "#PrivateLLM",
+          "#LawFirms"
+        ],
+        "youtubeTitle": "Five Decisions That Swing a Private LLM Budget",
+        "youtubeDescription": "Five decisions move a private LLM budget by six figures or more: hosting, model class, build vs. buy, how many integrations in year one, and adoption. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent.\n\nLaw.co: https://law.co/\nWhat a private LLM costs a mid-sized law firm: https://law.co/blog/private-llm-cost-mid-sized-law-firm\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Five decisions move a private LLM budget by six figures or more: hosting, model class, build vs. buy, how many integrations in year one, and adoption. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent. General information, not legal advice.",
+        "tiktokCaption": "Five decisions move a private LLM budget by six figures or more: hosting, model class, build vs. buy, how many integrations in year one, and adoption. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent. General information, not legal advice.",
+        "facebookCaption": "Five decisions move a private LLM budget by six figures or more: hosting, model class, build vs. buy, how many integrations in year one, and adoption. Routing only the matters that need 70B-plus capacity often cuts compute 40 to 60 percent. General information, not legal advice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Private legal AI, scoped to your firm",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "$400K or $1.6M?",
+  "youtube": {
+    "title": "What a Private LLM Really Costs a Mid-Sized Law Firm",
+    "description": "A private LLM for a 150 to 500 attorney law firm costs roughly $400,000 to $1.6 million in year one, and five decisions decide which end you land on. Nate Nead breaks the budget down line by line: GPUs bought or rented, licensing and fine-tuning, integration, governance and change management, then the five choices that swing the total by six figures.\n\nLaw.co: https://law.co/\nWhat a private LLM costs a mid-sized law firm: https://law.co/blog/private-llm-cost-mid-sized-law-firm\n\nChapters\n0:00 Intro\n0:19 Five workstreams\n0:42 Where year-one dollars go\n0:59 GPU hardware\n1:26 Renting GPUs\n1:56 Licensing\n2:20 Fine-tuning\n2:40 Integration\n3:11 Governance\n3:40 Change management\n4:03 Five decisions\n4:35 $400K or $1.6M\n4:57 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private LLM",
+      "legal AI",
+      "law firm AI",
+      "private LLM cost",
+      "legal tech",
+      "AI budget",
+      "law firm technology",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Five workstreams"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where year-one dollars go"
+      },
+      {
+        "segmentId": "n04",
+        "label": "GPU hardware"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Renting GPUs"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Licensing"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Fine-tuning"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Integration"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Governance"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Change management"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Five decisions"
+      },
+      {
+        "segmentId": "n12",
+        "label": "$400K or $1.6M"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2
+    },
+    "master": {
+      "kicker": "Private LLM, year one",
+      "figure": "$1.6M",
+      "line": "Or $400K. Which is yours?",
+      "note": "150–500 attorney firm · Law.co"
+    },
+    "sh1": {
+      "kicker": "Renting GPUs nonstop",
+      "figure": "$287K/yr",
+      "line": "Do you need 24/7?",
+      "note": "Community-reported benchmark, 70B model · Law.co"
+    },
+    "sh2": {
+      "kicker": "Most underestimated AI cost",
+      "figure": "$250K",
+      "line": "Just to connect it?",
+      "note": "Integration, year one: $75K–$250K · Law.co"
+    },
+    "sh3": {
+      "kicker": "Private LLM compute",
+      "figure": "−60%",
+      "line": "With one routing choice",
+      "note": "Routing often cuts compute 40–60% · Law.co"
+    }
+  }
+}
