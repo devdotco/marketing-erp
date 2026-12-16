@@ -40,7 +40,8 @@
     "forbidMoney": false
   },
   "presenter": {
-    "person": "nate"
+    "person": "nate",
+    "lookId": "17bdbe4034844962ae2ccb8390a5f68f"
   },
   "source": {
     "url": "https://law.co/blog/private-llm-cost-mid-sized-law-firm",
@@ -241,8 +242,8 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "law firm office meeting",
           "lawyers meeting conference room",
+          "law firm office meeting",
           "attorney office documents"
         ],
         "text": "",
@@ -409,8 +410,8 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "data center technician",
-          "network cables server",
+          "data center",
+          "server room",
           "cloud computing servers"
         ],
         "text": "",
@@ -554,9 +555,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "lawyer reading documents library",
-          "legal documents files shelves",
-          "law books library"
+          "businessman reading documents office",
+          "office worker reviewing papers",
+          "documents on desk office"
         ],
         "text": "",
         "attribution": ""
@@ -1093,7 +1094,8 @@
   "thumbnails": {
     "face": {
       "scene": "s01",
-      "atSec": 2
+      "atSec": 7,
+      "crop": "420:466:780:40"
     },
     "master": {
       "kicker": "Private LLM, year one",
@@ -1114,8 +1116,8 @@
       "note": "Integration, year one: $75K–$250K · Law.co"
     },
     "sh3": {
-      "kicker": "Private LLM compute",
-      "figure": "−60%",
+      "kicker": "Less LLM compute, often",
+      "figure": "40–60%",
       "line": "With one routing choice",
       "note": "Routing often cuts compute 40–60% · Law.co"
     }
