@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { requireWorkspaceAccess } from "@/lib/actions/workspace";
+import { rejectRun } from "@/lib/runs/approve-run";
 
 export const dynamic = "force-dynamic";
 
@@ -23,10 +24,11 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ run
   const body = await req.json().catch(() => ({}));
   const reason = (body as { reason?: string }).reason;
 
-  const updated = await prisma.agentRun.update({
-    where: { id: runId },
-    data: { status: "REJECTED", output: reason ? { rejectionReason: reason } : undefined },
-  });
+  // See lib/runs/approve-run.ts: identical to before, except an Outbound Email / LinkedIn run with
+  // deliveries already decided from SalesDeveloper keeps the record of those (only the still-staged
+  // ones are rejected).
+  const updated = await rejectRun(runId, reason, session.user.id ?? null);
+  if (!updated) return NextResponse.json({ error: "Run is no longer awaiting approval" }, { status: 400 });
 
   return NextResponse.json(updated);
 }

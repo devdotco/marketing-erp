@@ -6,6 +6,7 @@
  */
 import { AgentInputError } from "@/lib/ai/errors";
 import { isChannelActivated } from "./email-marketing-channels";
+import type { DeliveryStatus } from "./outbound-email-delivery";
 
 const AIMFOX_TIMEOUT_MS = 15_000;
 
@@ -22,7 +23,9 @@ const AIMFOX_TIMEOUT_MS = 15_000;
  * workspace admin approves the run.
  */
 export interface OutboundLinkedinDelivery {
-  status: "staged" | "activated";
+  /** staged → (activating →) activated, or rejected / skipped. Only `staged` is ever sent; see
+   * lib/outbound/deliveries.ts for the per-delivery decision fields below. */
+  status: DeliveryStatus;
   activatedAt?: string;
   prospectId: string;
   firstName: string;
@@ -42,6 +45,13 @@ export interface OutboundLinkedinDelivery {
    * delivery succeed this same approval call — see on-approve.ts's outboundLinkedinOnApprove.
    * Absent on every successfully staged/activated delivery. */
   error?: string;
+  /** Per-delivery decision record — see lib/outbound/deliveries.ts. */
+  decidedBy?: string;
+  decidedAt?: string;
+  edited?: boolean;
+  rejectionReason?: string | null;
+  blockedReason?: string;
+  claimId?: string;
 }
 
 /** Pure — the exact body POST /campaigns/{id}/audience gets. */

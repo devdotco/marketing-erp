@@ -12,8 +12,10 @@ import { AssertionError, SERVICE_AUDIENCE, SERVICE_JWT_TYPE, SERVICE_MAX_TTL_SEC
  *  - issuer `https://app.erp.io/sdr` and its own key (SALESDEV_SERVICE_PUBLIC_KEY),
  *    and the header `kid` must name it (`salesdev-1` unless SALESDEV_SERVICE_KEY_ID
  *    says otherwise);
- *  - no acting person (`act`): SalesDeveloper reads org-level signals for the
- *    organization in `sub`, not one person's view.
+ *  - `act` ({ email, name? }) is optional and parsed leniently (anything malformed
+ *    is just `act: null`). It names the person SalesDeveloper is acting for, so a
+ *    decision can be recorded against them; it is NEVER used for authorization —
+ *    the organization in `sub` is the only thing a request is scoped by.
  *
  * htu is the request path WITHOUT query string. SalesDeveloper signs the
  * mounted form (`/marketing/api/salesdev/signals`); the unmounted app path
@@ -45,12 +47,29 @@ export async function salesdevServiceKey(): Promise<CryptoKey | KeyObject> {
   }
 }
 
-export type VerifiedSalesdevAssertion = { shellOrgId: string; jti: string; expiresAt: Date };
+export type SalesdevActor = { email: string; name?: string };
+export type VerifiedSalesdevAssertion = { shellOrgId: string; jti: string; expiresAt: Date; act: SalesdevActor | null };
 
-/** `path` is the app path without the mount, e.g. `/api/salesdev/signals`. */
+/** Lenient: an object with a plausible `email` string, else null. */
+export function parseSalesdevActor(raw: unknown): SalesdevActor | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const o = raw as { email?: unknown; name?: unknown };
+  if (typeof o.email !== 'string') return null;
+  const email = o.email.trim().toLowerCase();
+  if (email.length > 320 || !/^[^\s@]+@[^\s@]+$/.test(email)) return null;
+  const name = typeof o.name === 'string' && o.name.trim() ? o.name.trim().slice(0, 200) : undefined;
+  return name ? { email, name } : { email };
+}
+
+/**
+ * `path` is the app path without the mount, e.g. `/api/salesdev/signals`. A list
+ * is accepted for a path with an encoded segment (the decision endpoint's id),
+ * where the signer and Next may spell the same path differently; every entry must
+ * name the same endpoint.
+ */
 export async function verifySalesdevAssertion(
   token: string,
-  request: { method: string; path: string; body: string },
+  request: { method: string; path: string | string[]; body: string },
   key: CryptoKey | KeyObject,
   now = new Date(),
 ): Promise<VerifiedSalesdevAssertion> {
@@ -70,8 +89,9 @@ export async function verifySalesdevAssertion(
   if (typeof payload.iat !== 'number' || typeof payload.exp !== 'number') throw new AssertionError('no iat/exp');
   if (payload.exp - payload.iat > SERVICE_MAX_TTL_SECONDS) throw new AssertionError('lifetime too long');
   if (payload.htm !== request.method.toUpperCase()) throw new AssertionError('method mismatch');
-  if (payload.htu !== `${BASE_PATH}${request.path}` && payload.htu !== request.path) throw new AssertionError('path mismatch');
+  const paths = Array.isArray(request.path) ? request.path : [request.path];
+  if (!paths.some((p) => payload.htu === `${BASE_PATH}${p}` || payload.htu === p)) throw new AssertionError('path mismatch');
   if (payload.bdy !== bodyDigest(request.body)) throw new AssertionError('body mismatch');
 
-  return { shellOrgId: payload.sub, jti: payload.jti, expiresAt: new Date(payload.exp * 1000) };
+  return { shellOrgId: payload.sub, jti: payload.jti, expiresAt: new Date(payload.exp * 1000), act: parseSalesdevActor(payload.act) };
 }

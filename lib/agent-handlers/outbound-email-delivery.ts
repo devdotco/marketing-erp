@@ -8,6 +8,8 @@ import { AgentInputError } from "@/lib/ai/errors";
 import { addInstantlyLead } from "@/lib/integrations/instantly";
 import { isChannelActivated } from "./email-marketing-channels";
 
+export type DeliveryStatus = "staged" | "activating" | "activated" | "rejected" | "skipped";
+
 /**
  * ---------------------------------------------------------------------------
  * Stage now, add the lead on approval
@@ -21,7 +23,9 @@ import { isChannelActivated } from "./email-marketing-channels";
  * approval hook (lib/agent-handlers/on-approve.ts), after a workspace admin approves the run.
  */
 export interface OutboundEmailDelivery {
-  status: "staged" | "activated";
+  /** staged → (activating →) activated, or rejected / skipped. Only `staged` is ever sent; see
+   * lib/outbound/deliveries.ts for the per-delivery decision fields below. */
+  status: DeliveryStatus;
   activatedAt?: string;
   prospectId: string;
   firstName: string;
@@ -40,6 +44,13 @@ export interface OutboundEmailDelivery {
    * a batch doesn't abort on the first failure once real sends have already happened. Absent on
    * every successfully staged/activated delivery. */
   error?: string;
+  /** Per-delivery decision record — see lib/outbound/deliveries.ts. */
+  decidedBy?: string;
+  decidedAt?: string;
+  edited?: boolean;
+  rejectionReason?: string | null;
+  blockedReason?: string;
+  claimId?: string;
 }
 
 /** Pure — the exact body POST /leads gets. `skip_if_in_campaign` is Instantly's own dedupe

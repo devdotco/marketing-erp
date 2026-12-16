@@ -105,11 +105,16 @@ export function normalizeDomain(raw: string | null | undefined): string | null {
   return /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d) ? d : null;
 }
 
-function prospectDomain(p: ProspectRow): string | null {
-  const own = normalizeDomain(p.companyDomain);
+/** The company's domain: its own, else the email's unless that's a freemail address. */
+export function recipientDomain(companyDomain: string | null | undefined, email: string | null | undefined): string | null {
+  const own = normalizeDomain(companyDomain);
   if (own) return own;
-  const fromEmail = normalizeDomain(p.email.split("@")[1]);
+  const fromEmail = normalizeDomain((email ?? "").split("@")[1]);
   return fromEmail && !FREEMAIL.has(fromEmail) ? fromEmail : null;
+}
+
+function prospectDomain(p: ProspectRow): string | null {
+  return recipientDomain(p.companyDomain, p.email);
 }
 
 const clip = (s: string, n: number) => {
@@ -118,7 +123,7 @@ const clip = (s: string, n: number) => {
 };
 const orNull = (s: string | null | undefined) => (s && s.trim() ? s.trim() : null);
 
-function sourceSignalLabel(v: unknown): { label: string | null; primary: string | null } {
+export function sourceSignalLabel(v: unknown): { label: string | null; primary: string | null } {
   if (!v || typeof v !== "object" || Array.isArray(v)) return { label: null, primary: null };
   const o = v as { source?: unknown; primarySignal?: unknown };
   const label = o.source === "sec_form_d" ? "SEC Form D capital raise" : typeof o.source === "string" ? o.source : null;

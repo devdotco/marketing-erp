@@ -34,6 +34,14 @@ import {
 import { activateProspectorInstantlyChannel, type ProspectorInstantlyChannel } from "./prospector-outreach";
 import { activateOutboundEmailDelivery, type OutboundEmailDelivery } from "./outbound-email-delivery";
 import { activateOutboundLinkedinDelivery, type OutboundLinkedinDelivery } from "./outbound-linkedin-delivery";
+import {
+  activateOutboundBatch,
+  readDeliveries,
+  sendBlockReason,
+  writeDeliveries,
+  type BlockReason,
+  type OutreachChannel,
+} from "@/lib/outbound/deliveries";
 import { activateOutboundRevenueDelivery, type OutboundRevenueDelivery } from "./outbound-revenue-delivery";
 import { executeLinkedinEngagerBatch, summarizeBatch, type LinkedinEngagerDelivery } from "./linkedin-engager-delivery";
 import {
@@ -170,66 +178,50 @@ async function prospectorOnApprove(
  * send has happened this call, a later failure can't safely revert — Instantly was already told to
  * send to someone — so it's recorded as `error` on that one delivery and the rest of the batch
  * keeps going, rather than losing already-sent confirmations behind a thrown exception.
+ *
+ * Only `staged` deliveries are sent — one already decided one at a time from SalesDeveloper
+ * (rejected, skipped, or `activating` right now) is left exactly as it is — and each is re-checked
+ * against sendBlockReason (suppressed / not interested / excluded / play disabled / no campaign)
+ * first; a blocked one is recorded `skipped` with `blockedReason` and never sent. See
+ * lib/outbound/deliveries.ts.
  */
 async function outboundEmailOnApprove(
   run: AgentRun & { agentConfig: AgentConfig },
 ): Promise<Record<string, unknown> | undefined> {
   const output = (run.output ?? {}) as Record<string, unknown>;
-  const deliveries: OutboundEmailDelivery[] = Array.isArray(output.deliveries)
-    ? (output.deliveries as OutboundEmailDelivery[])
-    : output.delivery
-      ? [output.delivery as OutboundEmailDelivery]
-      : [];
+  const deliveries = readDeliveries<OutboundEmailDelivery>(output);
   if (deliveries.length === 0 || !deliveries.some((d) => d.status === "staged")) return;
 
+  const now = new Date();
+  const blockFor = await loadBlockChecker(run.agentConfig.workspaceId, deliveries, "email", now);
+
   let apiKey: string | undefined;
-  if (deliveries.some((d) => d.connected)) {
-    const integration = await prisma.integration.findUnique({
-      where: { workspaceId_provider: { workspaceId: run.agentConfig.workspaceId, provider: "INSTANTLY" } },
-    });
-    if (!integration) {
+  if (deliveries.some((d) => d.status === "staged" && d.connected && !blockFor(d))) {
+    apiKey = await vendorApiKey(run.agentConfig.workspaceId, "INSTANTLY");
+    if (!apiKey) {
       throw new AgentInputError(
         "The Instantly integration was disconnected after these leads were staged.",
         "Reconnect it under Settings → Integrations, then approve this run again.",
         "channel_disconnected",
       );
     }
-    const creds = await decryptCredentials<{ apiKey: string }>(integration.encryptedCredentials);
-    apiKey = creds.apiKey;
   }
 
-  const results: OutboundEmailDelivery[] = [];
-  let anyActivatedThisCall = false;
+  const results = await activateOutboundBatch({
+    deliveries,
+    blockFor,
+    label: "outbound-email",
+    decidedBy: run.approvedBy ?? "marketing",
+    now,
+    activate: (delivery) => activateOutboundEmailDelivery(delivery, { apiKey: delivery.connected ? apiKey : undefined }),
+    // Best-effort pipeline bookkeeping — the lead add already happened for real (Instantly
+    // rejecting it throws inside activateOutboundEmailDelivery, never reaches here); a failure
+    // writing that back to the prospect record must not undo the send or block the approval from
+    // completing. lib/runs/approve-run.ts's retry loop is what durably persists `activated`.
+    afterActivate: (activated) => recordOutboundActivation(run.agentConfig.workspaceId, "email", activated),
+  });
 
-  for (const delivery of deliveries) {
-    if (delivery.status === "activated") {
-      results.push(delivery);
-      continue;
-    }
-    try {
-      const activated = await activateOutboundEmailDelivery(delivery, { apiKey: delivery.connected ? apiKey : undefined });
-      results.push(activated);
-      anyActivatedThisCall = true;
-
-      // Best-effort pipeline bookkeeping — the lead add already happened for real (Instantly
-      // rejecting it throws inside activateOutboundEmailDelivery and is caught below, never
-      // reaches here); a failure writing that back to the prospect record must not undo the send
-      // or block the approval from completing. The approve route's own retry loop is what durably
-      // persists `activated` onto run.output (see app/api/runs/[runId]/approve/route.ts).
-      await prisma.outboundProspect
-        .updateMany({
-          where: { id: activated.prospectId, workspaceId: run.agentConfig.workspaceId },
-          data: { instantlyLeadId: activated.instantlyLeadId, status: "IN_SEQUENCE" },
-        })
-        .catch((err) => console.error(`[on-approve] outbound-email: could not update prospect ${activated.prospectId}:`, err));
-    } catch (err) {
-      if (!anyActivatedThisCall) throw err; // nothing sent yet — safe to abort and let the admin retry.
-      results.push({ ...delivery, error: err instanceof Error ? err.message : String(err) });
-      console.error(`[on-approve] outbound-email: prospect ${delivery.prospectId} failed after other deliveries in this batch already sent:`, err);
-    }
-  }
-
-  return { ...output, deliveries: results, delivery: results[0] };
+  return writeDeliveries(output, results);
 }
 
 /** Batched the same way and for the same reason as outboundEmailOnApprove above — see its doc
@@ -238,53 +230,79 @@ async function outboundLinkedinOnApprove(
   run: AgentRun & { agentConfig: AgentConfig },
 ): Promise<Record<string, unknown> | undefined> {
   const output = (run.output ?? {}) as Record<string, unknown>;
-  const deliveries: OutboundLinkedinDelivery[] = Array.isArray(output.deliveries)
-    ? (output.deliveries as OutboundLinkedinDelivery[])
-    : output.delivery
-      ? [output.delivery as OutboundLinkedinDelivery]
-      : [];
+  const deliveries = readDeliveries<OutboundLinkedinDelivery>(output);
   if (deliveries.length === 0 || !deliveries.some((d) => d.status === "staged")) return;
 
+  const now = new Date();
+  const blockFor = await loadBlockChecker(run.agentConfig.workspaceId, deliveries, "linkedin", now);
+
   let apiKey: string | undefined;
-  if (deliveries.some((d) => d.connected)) {
-    const integration = await prisma.integration.findUnique({
-      where: { workspaceId_provider: { workspaceId: run.agentConfig.workspaceId, provider: "AIMFOX" } },
-    });
-    if (!integration) {
+  if (deliveries.some((d) => d.status === "staged" && d.connected && !blockFor(d))) {
+    apiKey = await vendorApiKey(run.agentConfig.workspaceId, "AIMFOX");
+    if (!apiKey) {
       throw new AgentInputError(
         "The Aimfox integration was disconnected after these profiles were staged.",
         "Reconnect it under Settings → Integrations, then approve this run again.",
         "channel_disconnected",
       );
     }
-    const creds = await decryptCredentials<{ apiKey: string }>(integration.encryptedCredentials);
-    apiKey = creds.apiKey;
   }
 
-  const results: OutboundLinkedinDelivery[] = [];
-  let anyActivatedThisCall = false;
+  const results = await activateOutboundBatch({
+    deliveries,
+    blockFor,
+    label: "outbound-linkedin",
+    decidedBy: run.approvedBy ?? "marketing",
+    now,
+    activate: (delivery) => activateOutboundLinkedinDelivery(delivery, { apiKey: delivery.connected ? apiKey : undefined }),
+    afterActivate: (activated) => recordOutboundActivation(run.agentConfig.workspaceId, "linkedin", activated),
+  });
 
-  for (const delivery of deliveries) {
-    if (delivery.status === "activated") {
-      results.push(delivery);
-      continue;
-    }
-    try {
-      const activated = await activateOutboundLinkedinDelivery(delivery, { apiKey: delivery.connected ? apiKey : undefined });
-      results.push(activated);
-      anyActivatedThisCall = true;
+  return writeDeliveries(output, results);
+}
 
-      await prisma.outboundProspect
-        .updateMany({ where: { id: activated.prospectId, workspaceId: run.agentConfig.workspaceId }, data: { aimfoxLeadId: activated.aimfoxLeadId } })
-        .catch((err) => console.error(`[on-approve] outbound-linkedin: could not update prospect ${activated.prospectId}:`, err));
-    } catch (err) {
-      if (!anyActivatedThisCall) throw err;
-      results.push({ ...delivery, error: err instanceof Error ? err.message : String(err) });
-      console.error(`[on-approve] outbound-linkedin: prospect ${delivery.prospectId} failed after other deliveries in this batch already sent:`, err);
-    }
-  }
+/** The suppression check for every staged delivery in a batch, from one prospect query. */
+async function loadBlockChecker<D extends OutboundEmailDelivery | OutboundLinkedinDelivery>(
+  workspaceId: string,
+  deliveries: D[],
+  channel: OutreachChannel,
+  now: Date,
+): Promise<(d: D) => BlockReason | null> {
+  const ids = [...new Set(deliveries.filter((d) => d.status === "staged").map((d) => d.prospectId))];
+  const prospects = ids.length
+    ? await prisma.outboundProspect.findMany({
+        where: { workspaceId, id: { in: ids } },
+        select: { id: true, status: true, excludedAt: true, excludeUntil: true, play: { select: { enabled: true } } },
+      })
+    : [];
+  const byId = new Map(prospects.map((p) => [p.id, p]));
+  return (d) => {
+    const p = byId.get(d.prospectId);
+    return sendBlockReason(p, p?.play, now, { channel, campaignId: d.campaignId });
+  };
+}
 
-  return { ...output, deliveries: results, delivery: results[0] };
+/** Decrypted Instantly / Aimfox key for a workspace, or undefined when not connected. */
+export async function vendorApiKey(workspaceId: string, provider: "INSTANTLY" | "AIMFOX"): Promise<string | undefined> {
+  const integration = await prisma.integration.findUnique({ where: { workspaceId_provider: { workspaceId, provider } } });
+  if (!integration) return undefined;
+  const creds = await decryptCredentials<{ apiKey: string }>(integration.encryptedCredentials);
+  return creds.apiKey;
+}
+
+/** The prospect-side record of a send — same for the batch and per-delivery paths. Best-effort. */
+export async function recordOutboundActivation(
+  workspaceId: string,
+  channel: OutreachChannel,
+  activated: OutboundEmailDelivery | OutboundLinkedinDelivery,
+): Promise<void> {
+  const data =
+    channel === "email"
+      ? { instantlyLeadId: (activated as OutboundEmailDelivery).instantlyLeadId, status: "IN_SEQUENCE" as const }
+      : { aimfoxLeadId: (activated as OutboundLinkedinDelivery).aimfoxLeadId };
+  await prisma.outboundProspect
+    .updateMany({ where: { id: activated.prospectId, workspaceId }, data })
+    .catch((err) => console.error(`[on-approve] outbound-${channel}: could not update prospect ${activated.prospectId}:`, err));
 }
 
 /**

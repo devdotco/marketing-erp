@@ -3,16 +3,9 @@ import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { requireWorkspaceAccess } from "@/lib/actions/workspace";
 import { getOnApprove } from "@/lib/agent-handlers/on-approve";
-import { runOutboundChaining } from "@/lib/agent-handlers/chaining";
-import { runVideoChaining, VIDEO_POST_APPROVE_CHAIN } from "@/lib/agent-handlers/video-chaining";
+import { approveRun } from "@/lib/runs/approve-run";
 import { AgentInputError } from "@/lib/ai/errors";
 import { checkOutput } from "@/lib/agents/integrity";
-
-/** Agents that need pipeline chaining evaluated right after approval, not just on completion —
- * currently only Outbound Scout: it has no on-approve.ts hook of its own (approving it has no
- * external side effect, only "let the Strategist see these prospects"), so nothing else in this
- * route would otherwise run for it. See lib/agent-handlers/chaining.ts. */
-const POST_APPROVE_CHAIN = new Set(["outbound-scout"]);
 
 export const dynamic = "force-dynamic";
 
@@ -35,6 +28,10 @@ export const dynamic = "force-dynamic";
  *  - If the side effect itself fails, the claim is released back to AWAITING_APPROVAL with the
  *    error, so the person can fix the cause (reconnect, add a segment) and approve again. Each
  *    activate*() also refuses to run twice once it has recorded activatedAt.
+ *
+ * The claim → hook → persist → chaining steps live in lib/runs/approve-run.ts (shared with
+ * per-delivery decisions from SalesDeveloper); this route keeps the auth and checks and maps the
+ * outcome to the same responses as before.
  */
 export async function POST(_req: NextRequest, { params }: { params: Promise<{ runId: string }> }) {
   const session = await auth();
@@ -62,70 +59,21 @@ export async function POST(_req: NextRequest, { params }: { params: Promise<{ ru
     );
   }
 
-  // The claim. Nothing below runs unless this request is the one that moved the run.
-  const claimed = await prisma.agentRun.updateMany({
-    where: { id: runId, status: "AWAITING_APPROVAL" },
-    data: { status: "APPROVED", approvedBy: session.user.id ?? null },
-  });
-  if (claimed.count !== 1) {
-    return NextResponse.json({ error: "This run is already being approved" }, { status: 409 });
-  }
-
-  if (!onApprove) {
-    if (POST_APPROVE_CHAIN.has(run.agentConfig.agentSlug)) {
-      // Scout mutates nothing external on approval — this only enqueues the Strategist run, and
-      // is safe to attempt even if it's somehow called twice (see chaining.ts's unique-constraint
-      // idempotency). A chaining failure must not block the approval itself from having succeeded.
-      await runOutboundChaining({ ...run, status: "APPROVED" }).catch((err) =>
-        console.error(`[approve] run ${runId}: outbound chaining failed:`, err),
-      );
-    }
-    if (VIDEO_POST_APPROVE_CHAIN.has(run.agentConfig.agentSlug)) {
-      // Approving a scene plan is what starts the render. Nothing external is
-      // touched here either — it only stages the Producer run — so a chaining
-      // failure must not undo an approval that did succeed.
-      await runVideoChaining({ ...run, status: "APPROVED" }).catch((err) =>
-        console.error(`[approve] run ${runId}: video chaining failed:`, err),
-      );
-    }
-    return NextResponse.json(await prisma.agentRun.findUnique({ where: { id: runId } }));
-  }
-
-  let activatedOutput: Record<string, unknown> | undefined;
-  try {
-    activatedOutput = await onApprove(run);
-  } catch (err) {
-    // Release the claim so approval can be retried once the cause is fixed.
-    const message = err instanceof Error ? err.message : "Approval failed";
-    const output = { ...((run.output ?? {}) as Record<string, unknown>), approvalError: { message, at: new Date().toISOString() } };
-    await prisma.agentRun
-      .updateMany({ where: { id: runId, status: "APPROVED" }, data: { status: "AWAITING_APPROVAL", approvedBy: null, output } })
-      .catch((releaseErr) => console.error(`[approve] could not release claim on ${runId}:`, releaseErr));
-    if (err instanceof AgentInputError) {
-      return NextResponse.json({ error: err.message, hint: err.hint, code: err.code }, { status: 422 });
-    }
-    return NextResponse.json({ error: message }, { status: 500 });
-  }
-
-  if (activatedOutput) {
-    let lastErr: unknown;
-    for (let attempt = 0; attempt < 4; attempt++) {
-      try {
-        const updated = await prisma.agentRun.update({ where: { id: runId }, data: { output: activatedOutput as object } });
-        return NextResponse.json(updated);
-      } catch (err) {
-        lastErr = err;
-        await new Promise((r) => setTimeout(r, 250 * 2 ** attempt));
+  const outcome = await approveRun(run, session.user.id ?? null);
+  switch (outcome.kind) {
+    case "approved":
+      return NextResponse.json(outcome.run);
+    case "conflict":
+      return NextResponse.json({ error: "This run is already being approved" }, { status: 409 });
+    case "hook_failed":
+      if (outcome.error instanceof AgentInputError) {
+        return NextResponse.json({ error: outcome.error.message, hint: outcome.error.hint, code: outcome.error.code }, { status: 422 });
       }
-    }
-    // The send happened; only the record of it failed. The run is APPROVED, so it cannot be
-    // approved (and sent) again. Log everything needed to reconcile by hand.
-    console.error(`[approve] run ${runId} activated but output write failed:`, lastErr, JSON.stringify(activatedOutput));
-    return NextResponse.json(
-      { error: "Approved and sent, but the confirmation could not be saved. Do not re-run; contact support to reconcile." },
-      { status: 500 },
-    );
+      return NextResponse.json({ error: outcome.message }, { status: 500 });
+    case "persist_failed":
+      return NextResponse.json(
+        { error: "Approved and sent, but the confirmation could not be saved. Do not re-run; contact support to reconcile." },
+        { status: 500 },
+      );
   }
-
-  return NextResponse.json(await prisma.agentRun.findUnique({ where: { id: runId } }));
 }
