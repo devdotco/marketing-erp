@@ -1,0 +1,1244 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bVDR\\b(?!\\.)",
+        "say": "V D R",
+        "display": "VDR"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bQ&A\\b",
+        "say": "Q and A",
+        "display": "Q&A"
+      },
+      {
+        "match": "\\bIP\\b",
+        "say": "I P",
+        "display": "IP"
+      },
+      {
+        "match": "\\bHR\\b",
+        "say": "H R",
+        "display": "HR"
+      },
+      {
+        "match": "\\b01, 02, 03\\b",
+        "say": "zero one, zero two, zero three",
+        "display": "01, 02, 03"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "lookId": "a682aa18ba024f2ea86c9be662d3caea"
+  },
+  "source": {
+    "url": "https://vdr.ai/resources/virtual-data-room-guide",
+    "title": "Virtual Data Room Guide: What It Is and How to Structure One",
+    "hash": "vdrai-virtual-data-room-guide-2026-12-15"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/resources/virtual-data-room-guide",
+      "title": "Virtual Data Room Guide: What It Is and How to Structure One, VDR.ai (retrieved Dec 15, 2026), including its FAQ"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Virtual Data Rooms Explained: How to Structure, Permission and Choose a VDR",
+    "What a Virtual Data Room Is, and How to Set One Up for a Deal",
+    "Virtual Data Rooms: Folders, Permissions, Security and AI"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most deal teams don't move to a real data room until a buyer shows up and the folder stops holding together. By then, it's a mid-diligence scramble. I'm Nate Nead with VDR.ai. Here's how to structure a virtual data room, permission it, and choose a provider before you commit a live deal.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A virtual data room, or VDR, is a secure, permissioned workspace for a deal's confidential documents, from an M&A sale to a capital raise. Unlike a shared drive, it's built around deal roles, not a flat file tree. Views and downloads are logged. Access is granted and revoked by folder or file. And documents can be watermarked to the viewer who opened them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "A shared drive can hold the same files as a data room. But it wasn't built for deal permissioning, watermarking or audit logging, or to answer the questions a live deal raises. Who has seen this document, and when? Can we cut off their access the moment the deal falls through? Can we prove to counsel or an investment committee that review was controlled? Those are data room problems, not storage problems. And they tend to surface only once a real buyer, lender or reviewer shows up, and the informal folder structure stops holding together.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Five capabilities set a data room apart. Permissioning controls who can see, download or print which documents, at the deal, folder and document level. Watermarking stamps the viewer's identity and a timestamp on what they open, so leaks are traceable. Audit logging records views, downloads, uploads and print attempts against a named person, in a record you can export.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Structured Q&A routes buyer questions about specific documents to the right seller-side owner, instead of scattering them across email threads. And indexing, manual or AI-assisted, maps what's been uploaded against what's expected, so you see gaps before a reviewer asks.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Next, folders. Organize by diligence category, not by date or by whoever requested the file. A typical M&A or financing room covers Corporate and Legal, Financial, Debt and Financing, Customers and Revenue, HR and Benefits, Tax, IP, and Real Estate and Facilities where it applies.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Number the top-level folders, 01, 02, 03, so the structure stays stable as subfolders change. Name files the same way each time, entity, document type and date. On a standard folder template, a room can often be structured and opened to its first reviewers within a day or two.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now, access. The most common permissioning mistake is treating everyone in the room as one set of users. Sell-side deal admins need full visibility to manage the room. Buyer-side deal teams and their counsel need most categories, but rarely admin rights. Lenders need deep access to financial and debt documents, and little or none to competitively sensitive data. And clean team reviewers, usually outside counsel or a designated subset of buyer personnel, may see pricing or customer data the buyer's own deal team should not.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Role-based permissioning solves this. Define roles, like deal admin, buyer user, lender user, clean team reviewer and Q&A-only participant, then apply each role at the folder or document level. And revisit access at each phase Narrow it as the field shortens to serious bidders, then expand it again for the winning bidder's confirmatory diligence team.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "On security, encryption in transit and at rest is table stakes. Regulated, cross-border and defense-adjacent deals will raise data residency and private or on-premise deployment. Availability varies by plan tier, hosting environment and customer agreement. So ask what's certified today versus what's on the roadmap, and give an unqualified claim of full compliance a second look.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "AI now does three main jobs in a data room. Classification routes uploads into the right folder and flags likely misfiles. Extraction pulls key terms from contracts, line items from financial statements and covenant thresholds from credit agreements. Reconciliation compares related documents, like a financial model against audited statements, or a cap table against corporate records, to surface inconsistencies. But treat each output as a starting point for a qualified reviewer, cited back to the source document and page.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Finally, choosing a provider. The differences that matter tend to show up mid-deal, not in a demo. So test providers against one consistent checklist, with references from comparable deals: clean team access, version control, an export path, pricing that doesn't penalize reviewer count or storage growth, a sandbox to test permissions before go-live, and a defined process to wind down access after closing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Your data room should do more than store files. Set the structure, the roles and the review process before the first buyer shows up. To organize documents, control access and generate source-cited diligence outputs, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A controlled workspace for a deal's documents",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/resources/virtual-data-room-guide",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Virtual Data Room Guide",
+        "selector": "section",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business documents laptop office meeting",
+          "lawyers reviewing documents conference room",
+          "business people reviewing contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A data room, not a shared drive",
+        "nodes": [
+          "Built around deal roles, not a flat file tree",
+          "Views and downloads logged",
+          "Access granted and revoked by folder or file",
+          "Watermarked to the viewer who opened it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businessman laptop office desk documents",
+          "office worker computer documents desk",
+          "man working laptop office paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What a data room has to answer",
+        "nodes": [
+          "Who has seen this document, and when?",
+          "Can we cut off access the moment the deal falls through?",
+          "Can we prove review was controlled?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 0.78,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Those are data room problems, not storage problems.",
+        "attribution": "VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business negotiation meeting table",
+          "investors meeting boardroom",
+          "business meeting handshake office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five capabilities of a modern VDR",
+        "nodes": [
+          "Permissioning",
+          "Watermarking",
+          "Audit logging",
+          "Structured Q&A",
+          "Indexing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.27,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Permissioning: view, download, print",
+        "nodes": [
+          "Deal level",
+          "Folder level",
+          "Document level"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 0.76,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop security login",
+          "cyber security laptop lock screen",
+          "person typing password laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n04",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Audit logging records",
+        "nodes": [
+          "Views",
+          "Downloads",
+          "Uploads",
+          "Print attempts, against a named person"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Structured Q&A",
+        "nodes": [
+          "Buyer question on a specific document",
+          "Routed to the right seller-side owner",
+          "Not scattered across email threads"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.33,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Indexing: see the gaps early",
+        "nodes": [
+          "Uploaded — What's in the room — manual or AI-assisted",
+          "Expected — What should be there — gaps before a reviewer asks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team working together office computers",
+          "colleagues collaborating laptop office",
+          "business team working office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "organized file folders office shelf",
+          "office binders documents shelf",
+          "filing cabinet folders office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.3,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Organize by diligence category",
+        "nodes": [
+          "01 · Corporate & Legal",
+          "02 · Financial",
+          "03 · Debt & Financing",
+          "04 · Customers & Revenue"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example categories. Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "…and, where they apply",
+        "nodes": [
+          "05 · HR & Benefits",
+          "06 · Tax",
+          "07 · IP",
+          "08 · Real Estate & Facilities"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example categories. Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Keep it stable and searchable",
+        "nodes": [
+          "Top-level folders — Numbered — 01, 02, 03",
+          "File names — Entity · type · date — searchable before indexing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Standing up a room",
+        "nodes": [
+          "On a standard template — A day or two — often, to open to first reviewers",
+          "Populating it fully — Depends — on how organized the documents already are"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3064,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.3064,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Who's in the room",
+        "nodes": [
+          "Sell-side deal admins: full visibility",
+          "Buyer-side teams and counsel: most categories, rarely admin",
+          "Lenders: financial and debt documents",
+          "Clean team reviewers: sensitive pricing and customer data"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyers reviewing documents office",
+          "attorney reading contract desk",
+          "legal team meeting documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Define roles, apply them by folder or document",
+        "nodes": [
+          "Deal admin",
+          "Buyer user",
+          "Lender user",
+          "Clean team reviewer",
+          "Q&A-only participant"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Revisit access at each phase",
+        "nodes": [
+          "Early buyer pool: broader access",
+          "Serious bidders: narrower",
+          "Winning bidder: expanded for confirmatory diligence"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room technician",
+          "server rack cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.28,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The security baseline",
+        "nodes": [
+          "Encryption in transit and at rest",
+          "Granular, role-based access",
+          "Exportable audit logs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.52,
+      "to": 0.75,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Availability varies by plan tier, hosting environment and customer agreement.",
+        "attribution": "VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ask every provider",
+        "nodes": [
+          "Certified today — Specific — what's in place now",
+          "On the roadmap — Not yet — treat unqualified claims with scrutiny"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three jobs for AI in a data room",
+        "nodes": [
+          "Classification: right folder, likely misfiles flagged",
+          "Extraction: key terms, line items, covenant thresholds",
+          "Reconciliation: related documents compared"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.48,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person reviewing documents computer screen",
+          "analyst reading report laptop",
+          "woman working laptop documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.48,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Reconciliation, for example",
+        "nodes": [
+          "Financial model — vs. audited statements — inconsistencies surfaced",
+          "Cap table — vs. corporate records — inconsistencies surfaced"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A starting point, not a conclusion",
+        "nodes": [
+          "AI-assisted output",
+          "Cited to document and page",
+          "Checked by a qualified reviewer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people video call laptop demo",
+          "business presentation screen meeting",
+          "team watching presentation office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Verify before a live deal",
+        "nodes": [
+          "References from comparable deals",
+          "Clean team access",
+          "Version control",
+          "An export path for documents and logs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test before you commit",
+        "nodes": [
+          "Pricing that doesn't penalize reviewers or storage",
+          "A sandbox to test permissions before go-live",
+          "A defined wind-down after closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Virtual Data Room Guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.6306,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n13",
+      "from": 0.6306,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Your data room should do more than store files",
+        "attribution": "vdr.ai"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Your shared drive can't answer this",
+      "copy": {
+        "title": "A Shared Drive Isn't a Data Room",
+        "text": "A shared drive can hold the same files, but it can't tell you who has seen a document and when, cut off access the moment a deal falls through, or prove review was controlled. Those are data room problems, not storage problems.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#VirtualDataRoom",
+          "#DueDiligence",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "A Shared Drive Isn't a Data Room",
+        "youtubeDescription": "A shared drive can hold the same files, but it can't tell you who has seen a document and when, cut off access the moment a deal falls through, or prove review was controlled. Those are data room problems, not storage problems.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A shared drive can hold the same files, but it can't tell you who has seen a document and when, cut off access the moment a deal falls through, or prove review was controlled. Those are data room problems, not storage problems.",
+        "tiktokCaption": "A shared drive can hold the same files, but it can't tell you who has seen a document and when, cut off access the moment a deal falls through, or prove review was controlled. Those are data room problems, not storage problems.",
+        "facebookCaption": "A shared drive can hold the same files, but it can't tell you who has seen a document and when, cut off access the moment a deal falls through, or prove review was controlled. Those are data room problems, not storage problems."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "The most common data room permissioning mistake",
+      "copy": {
+        "title": "The Most Common Data Room Permissioning Mistake",
+        "text": "Treating everyone in a data room as one set of users is the most common permissioning mistake. Deal admins, buyer-side teams, lenders and clean team reviewers each need different access.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#VirtualDataRoom",
+          "#DueDiligence",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "The Most Common Data Room Permissioning Mistake",
+        "youtubeDescription": "Treating everyone in a data room as one set of users is the most common permissioning mistake. Deal admins, buyer-side teams, lenders and clean team reviewers each need different access.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Treating everyone in a data room as one set of users is the most common permissioning mistake. Deal admins, buyer-side teams, lenders and clean team reviewers each need different access.",
+        "tiktokCaption": "Treating everyone in a data room as one set of users is the most common permissioning mistake. Deal admins, buyer-side teams, lenders and clean team reviewers each need different access.",
+        "facebookCaption": "Treating everyone in a data room as one set of users is the most common permissioning mistake. Deal admins, buyer-side teams, lenders and clean team reviewers each need different access."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Where AI fits in a data room",
+      "copy": {
+        "title": "AI in a Data Room: A Starting Point, Not a Conclusion",
+        "text": "AI does three main jobs in a data room: classification, extraction and reconciliation. Each output is a starting point for a qualified reviewer, cited back to the source document and page.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#VirtualDataRoom",
+          "#DueDiligence",
+          "#AI"
+        ],
+        "youtubeTitle": "AI in a Data Room: A Starting Point, Not a Conclusion",
+        "youtubeDescription": "AI does three main jobs in a data room: classification, extraction and reconciliation. Each output is a starting point for a qualified reviewer, cited back to the source document and page.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI does three main jobs in a data room: classification, extraction and reconciliation. Each output is a starting point for a qualified reviewer, cited back to the source document and page.",
+        "tiktokCaption": "AI does three main jobs in a data room: classification, extraction and reconciliation. Each output is a starting point for a qualified reviewer, cited back to the source document and page.",
+        "facebookCaption": "AI does three main jobs in a data room: classification, extraction and reconciliation. Each output is a starting point for a qualified reviewer, cited back to the source document and page."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Your data room should do more than store files",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Virtual Data Rooms Explained: How to Structure, Permission and Choose a VDR",
+  "youtube": {
+    "title": "Virtual Data Rooms Explained: How to Structure, Permission and Choose a VDR",
+    "description": "What is a virtual data room, and how should you set one up for a deal? Nate Nead of VDR.ai covers what separates a VDR from a shared drive, the five core capabilities, how to structure folders by diligence category, role-based permissioning for deal admins, buyers, lenders and clean teams, security and deployment questions to ask, where AI fits, and how to choose a provider before you commit a live transaction.\n\nVDR.ai: https://vdr.ai/\nVirtual data room guide: https://vdr.ai/resources/virtual-data-room-guide\n\nChapters\n0:00 Intro\n0:16 What a virtual data room is\n0:39 Data room problems, not storage problems\n1:10 Five core capabilities\n1:33 Q&A and indexing\n1:50 Folder structure by diligence category\n2:10 Numbering, naming and setup time\n2:29 Who needs access\n3:01 Role-based permissioning\n3:24 Security and deployment\n3:47 How AI fits in\n4:19 Choosing a VDR provider\n4:45 Before the first buyer shows up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "virtual data room",
+      "VDR",
+      "data room structure",
+      "data room permissions",
+      "M&A due diligence",
+      "data room checklist",
+      "AI data room",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What a virtual data room is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Data room problems, not storage problems"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Five core capabilities"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Q&A and indexing"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Folder structure by diligence category"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Numbering, naming and setup time"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Who needs access"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Role-based permissioning"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Security and deployment"
+      },
+      {
+        "segmentId": "n11",
+        "label": "How AI fits in"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Choosing a VDR provider"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Before the first buyer shows up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2
+    },
+    "master": {
+      "kicker": "Data rooms",
+      "figure": "Who saw it?",
+      "line": "A shared drive can't say",
+      "note": "vdr.ai/resources"
+    },
+    "sh1": {
+      "kicker": "Data rooms",
+      "figure": "Not storage",
+      "line": "Who saw it, and when?",
+      "note": "vdr.ai/resources"
+    },
+    "sh2": {
+      "kicker": "Permissions",
+      "figure": "#1 mistake",
+      "line": "Everyone gets the same access",
+      "note": "vdr.ai/resources"
+    },
+    "sh3": {
+      "kicker": "AI in the data room",
+      "figure": "Not a verdict",
+      "line": "A reviewer still checks",
+      "note": "vdr.ai/resources"
+    }
+  },
+  "thumbnailText": "Who saw it?"
+}
