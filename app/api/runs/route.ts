@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { createAgentRun } from "@/lib/agents/create-run";
+import { AGENT_DISABLED_MESSAGE, startAgentRun } from "@/lib/agents/start-run";
 import { getActiveWorkspaceId, requireWorkspaceAccess } from "@/lib/actions/workspace";
 
 export const dynamic = "force-dynamic";
@@ -23,29 +24,18 @@ export async function POST(req: NextRequest) {
 
   await requireWorkspaceAccess(workspaceId, "OPERATOR");
 
-  // Find or create the agent config
-  let agentConfig = await prisma.agentConfig.findUnique({
-    where: { workspaceId_agentSlug: { workspaceId, agentSlug } },
-  });
+  // Find or create the agent config, refuse a disabled one, create + enqueue — shared with
+  // SalesDeveloper's play start (lib/salesdev/plays.ts) via lib/agents/start-run.ts.
+  const started = await startAgentRun(
+    { workspaceId, agentSlug, input, triggeredBy: session.user.id!, missingConfig: "create" },
+    { db: prisma, createRun: createAgentRun },
+  );
 
-  if (!agentConfig) {
-    agentConfig = await prisma.agentConfig.create({
-      data: { workspaceId, agentSlug, enabled: true },
-    });
+  if (!started.ok) {
+    return NextResponse.json({ error: AGENT_DISABLED_MESSAGE }, { status: 400 });
   }
 
-  if (!agentConfig.enabled) {
-    return NextResponse.json({ error: "Agent is not enabled for this workspace" }, { status: 400 });
-  }
-
-  const run = await createAgentRun({
-    workspaceId,
-    agentConfigId: agentConfig.id,
-    input,
-    triggeredBy: session.user.id!,
-  });
-
-  return NextResponse.json({ runId: run.id }, { status: 201 });
+  return NextResponse.json({ runId: started.runId }, { status: 201 });
 }
 
 export async function GET(req: NextRequest) {

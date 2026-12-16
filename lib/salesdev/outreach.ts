@@ -176,9 +176,9 @@ export async function listDrafts(db: OutreachDb, workspaceId: string, limit: num
 // ── Request handling ─────────────────────────────────────────────────────────
 
 export type OutreachResponse = { status: number; body: unknown };
-type KeyDep = { key?: () => Promise<CryptoKey | KeyObject>; now?: Date };
+export type KeyDep = { key?: () => Promise<CryptoKey | KeyObject>; now?: Date };
 
-async function authenticate(
+export async function authenticate(
   authorization: string | null,
   request: { method: string; path: string | string[]; body: string },
   deps: KeyDep,
@@ -197,9 +197,9 @@ async function authenticate(
   return v;
 }
 
-const isResponse = (x: unknown): x is OutreachResponse => !!x && typeof x === "object" && "status" in x && "body" in x;
+export const isResponse = (x: unknown): x is OutreachResponse => !!x && typeof x === "object" && "status" in x && "body" in x;
 
-const NO_WORKSPACE = { status: 404, body: { error: "no_workspace", message: "This organization has no Marketing workspace." } };
+export const NO_WORKSPACE = { status: 404, body: { error: "no_workspace", message: "This organization has no Marketing workspace." } };
 
 export async function handleDraftsRequest(
   req: { authorization: string | null; search: URLSearchParams },

@@ -6,6 +6,7 @@ import type { AgentInput } from "@/lib/agent-metadata";
 import { ByokPrompt } from "@/components/ui/ByokPrompt";
 import { ResourceSelect } from "@/components/ui/ResourceSelect";
 import { apiFetch, withBase } from "@/lib/base-path";
+import { buildRunFormValues, coerceRunFormValues } from "@/lib/agents/run-form";
 
 interface RunModalProps {
   workspaceId: string;
@@ -42,24 +43,8 @@ function buildSteps(
   return steps.filter((step) => step.fields.length > 0);
 }
 
-function buildInitialValues(
-  inputs: AgentInput[],
-  savedConfig: Record<string, unknown>,
-): Record<string, string> {
-  const values: Record<string, string> = {};
-  for (const input of inputs) {
-    if (savedConfig[input.key] !== undefined) {
-      values[input.key] = String(savedConfig[input.key]);
-    } else if (input.defaultValue !== undefined) {
-      values[input.key] = input.defaultValue;
-    } else if (input.type === "boolean") {
-      values[input.key] = "false";
-    } else {
-      values[input.key] = "";
-    }
-  }
-  return values;
-}
+/** Shared with lib/salesdev/plays.ts, so a play SalesDeveloper starts gets this exact input. */
+const buildInitialValues = buildRunFormValues;
 
 export function RunModal({
   workspaceId,
@@ -136,18 +121,7 @@ export function RunModal({
   }
 
   function coerceValues(): Record<string, unknown> {
-    const coerced: Record<string, unknown> = {};
-    for (const input of inputs) {
-      const raw = values[input.key] ?? "";
-      if (input.type === "boolean") {
-        coerced[input.key] = raw === "true";
-      } else if (input.type === "number") {
-        coerced[input.key] = raw === "" ? undefined : Number(raw);
-      } else {
-        coerced[input.key] = raw;
-      }
-    }
-    return coerced;
+    return coerceRunFormValues(inputs, values);
   }
 
   function fireRun(input: Record<string, unknown>) {

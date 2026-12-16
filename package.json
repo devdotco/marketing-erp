@@ -26,7 +26,7 @@
     "test:video": "for t in video video-state video-manifest video-publish; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done",
     "test:gbp": "esbuild test/gbp-publish.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/gbp-publish.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --alias:@/lib/prisma=./test/fakes/gbp-prisma.ts --alias:@/lib/integrations/google=./test/fakes/gbp-google.ts --alias:@/lib/integrations/google-resources=./test/fakes/gbp-google.ts && node dist/gbp-publish.test.mjs",
     "test:radar": "esbuild test/opportunity-radar.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/opportunity-radar.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/opportunity-radar.test.mjs",
-    "test:salesdev": "for t in salesdev-signals salesdev-outreach; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done"
+    "test:salesdev": "for t in salesdev-signals salesdev-outreach salesdev-plays; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.123.0",
