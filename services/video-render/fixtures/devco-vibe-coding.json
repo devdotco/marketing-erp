@@ -1,0 +1,1081 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bMVPs?\\b",
+        "say": "M V P",
+        "display": "MVP"
+      },
+      {
+        "match": "\\bCI/CD\\b",
+        "say": "C I C D",
+        "display": "CI/CD"
+      },
+      {
+        "match": "\\bCI\\b",
+        "say": "C I",
+        "display": "CI"
+      },
+      {
+        "match": "\\bQA\\b",
+        "say": "Q A",
+        "display": "QA"
+      },
+      {
+        "match": "\\bSQL\\b",
+        "say": "S Q L",
+        "display": "SQL"
+      },
+      {
+        "match": "\\bDIY\\b",
+        "say": "D I Y",
+        "display": "DIY"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://dev.co/vibe-coding",
+    "title": "Vibe Coding Services, AI-Assisted Software Development",
+    "hash": "devco-vibe-coding-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/vibe-coding",
+      "title": "DEV.co, Vibe Coding Services: AI-Assisted Software Development"
+    }
+  ],
+  "titleOptions": [
+    "Vibe Coding Done Right: AI Speed, With a Senior Engineer in the Loop",
+    "What Is Vibe Coding? AI-Assisted Development Without the Risky Code",
+    "Vibe Coding vs. No-Code vs. DIY AI: Shipping Real Software in Days"
+  ],
+  "cta": {
+    "text": "Vibe coding, with engineers in the loop",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "2–3× faster, human-reviewed",
+  "youtube": {
+    "title": "Vibe Coding Done Right: AI Speed, With a Senior Engineer in the Loop",
+    "description": "Vibe coding is a delivery model: AI tools compress the time between an idea and running software, and a senior engineer reviews every line before it ships. Eric Lamanna of DEV.co covers what vibe coding is (and isn't), what AI can't replace, the five steps from idea to running software, fixed-scope sprint sizes, and how it compares with a traditional agency, no-code and DIY AI.\n\nDEV.co: https://dev.co/\nVibe coding services: https://dev.co/vibe-coding\n\nChapters\n0:00 Intro\n0:18 What vibe coding is\n0:40 What AI can't replace\n0:59 Review is the product\n1:21 What makes it work\n1:48 How fast it is\n2:16 Idea to software in five steps\n2:48 Fixed-scope sprint sizes\n3:11 Ways to work together\n3:29 Who it's for\n3:51 Vibe coding vs. the alternatives\n4:24 You own the code\n4:43 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "vibe coding",
+      "AI-assisted development",
+      "AI coding",
+      "vibe coding services",
+      "AI code review",
+      "MVP development",
+      "rapid prototyping",
+      "DEV.co"
+    ],
+    "chapters": [
+      "0:00 Intro",
+      "0:18 What vibe coding is",
+      "0:40 What AI can't replace",
+      "0:59 Review is the product",
+      "1:21 What makes it work",
+      "1:48 How fast it is",
+      "2:16 Idea to software in five steps",
+      "2:48 Fixed-scope sprint sizes",
+      "3:11 Ways to work together",
+      "3:29 Who it's for",
+      "3:51 Vibe coding vs. the alternatives",
+      "4:24 You own the code",
+      "4:43 Wrap-up"
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Vibe coding, done right",
+      "figure": "2–3×",
+      "line": "faster, human-reviewed",
+      "note": "via dev.co"
+    },
+    "sh1": {
+      "kicker": "AI code review",
+      "figure": "Raw AI code?",
+      "line": "A senior engineer signs off",
+      "note": "via dev.co"
+    },
+    "sh2": {
+      "kicker": "Vibe coding speed",
+      "figure": "1 wk",
+      "line": "to a working prototype",
+      "note": "via dev.co"
+    },
+    "sh3": {
+      "kicker": "Vibe coding vs. no-code",
+      "figure": "100%",
+      "line": "code you own. No lock-in.",
+      "note": "via dev.co"
+    }
+  },
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Vibe coding has a mixed reputation, and it comes from one habit: shipping raw AI output straight to production. Done right, it's something else. I'm Eric Lamanna with DEV.co. Today: what vibe coding really is, what AI can't do, and how to get from an idea to working software in days, not months.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "So what is vibe coding? It isn't no-code, and it isn't throwaway prompts. It's a delivery model. AI tools for code generation, design generation, retrieval and agentic editing compress the time between an idea and running software. The output is real code, on a real stack, deployed to real infrastructure, that your team can read, extend and own.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's the honest part. AI accelerates development. It does not replace architecture, QA, security review, or someone who's been on call. Left alone, it produces hallucinations, security issues and architectural mistakes. So the model is simple: AI velocity, plus a senior engineer who has shipped this kind of thing before.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Here's the whole model in five lines of code. AI generates a draft from the spec in minutes, not days. A senior engineer reviews it for security, tests and architecture. This draft gets rejected: an unparameterized SQL query. It's fixed, and a test is added. The next one merges, with input validation, error states and a green CI run. Review is the product.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Three things make it work. First, AI as a force multiplier: the modern AI development stack compresses weeks of work into days, and because models change every quarter, the toolchain adapts. Second, a senior engineer in the loop: every line of AI-generated code passes human review. Third, production guardrails by default: linting, tests, CI/CD, monitoring and deployment plumbing ship with every sprint, even the one-week ones.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "And the speed is real. Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. A marketing site takes days, not weeks. A clickable, testable prototype takes one to three weeks. An MVP with auth, billing and dashboards takes about four weeks, and a polished platform six to twelve. AI does the boilerplate. Engineers handle the parts AI gets wrong. And even the one-week sprints ship with tests, CI/CD and monitoring.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "It takes five steps. One, kickoff and scope: a 90-minute working session that defines scope, stack and success criteria, and locks the timeline and fee. Two, design and architecture: AI-assisted wireframes, while a senior engineer maps the data model. Three, build: daily working sessions with code review, and continuous deploys to staging. Four, hardening and QA: tests, error tracking, performance checks, security review and cross-device QA. Five, launch and handoff, on your own infrastructure.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Every sprint is fixed-scope and fixed-fee, with no hourly billing surprises. A one-week Spark covers a landing page, a prototype or a single feature. A two-week Sprint delivers an MVP, a tool or a meaningful product slice, with tests and CI/CD, deployed to production. A four-week Foundation is a full MVP with auth, payments, dashboards, integrations and an admin.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "There are a few ways to work together. Live vibe coding sessions pair with you in two-hour blocks, so you watch the build happen. Fixed-scope build sprints have a defined output, a fixed timeline and a fixed fee. And if you already have AI-generated code, code review and cleanup audits it and hardens it until it's shippable.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Who is it for? Startups that need an MVP in front of real users before the runway runs out. Agencies that want white-label overflow capacity. Internal teams clearing a backlog without adding headcount. Non-technical founders who need a technical partner on their side. Marketing teams shipping pages at campaign speed. And product teams that want a clickable prototype before they commit a quarter to a feature.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "How does it compare? A traditional agency takes weeks to months, and often bills hourly. No-code gets you something in hours or days, but the code isn't production-grade, you're locked in, and you hit a hard ceiling while paying a per-seat subscription forever. DIY AI is fast too, but nobody senior reviews it, and it isn't production-grade either. Vibe coding with engineers in the loop takes days to weeks, with production-grade code you own and a predictable fixed fee. It's the only option on that list with all four: speed, senior review, code you own, and a fixed fee.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "And you own all of it. You get a repository you control on day one: 100% code ownership, no vendor lock-in, no proprietary platform. Handoff comes with docs, a runbook, a code walkthrough and 30 days of post-launch support. When the idea proves out, the same team can scale the build on the same codebase.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So is vibe-coded software production-ready? Yes, when an engineer reviews every output. Tell us what you want to ship, and let's build it this week. Learn more at DEV.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer coding laptop",
+          "programmer writing code computer",
+          "software developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI tools in the loop",
+        "nodes": [
+          "Code generation",
+          "Design generation",
+          "Retrieval",
+          "Agentic editors"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What you get",
+        "nodes": [
+          "Real code",
+          "On a real stack",
+          "Deployed to real infrastructure",
+          "Yours to read, extend and own"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI accelerates development. It does not replace architecture, QA, security review, or someone who's been on-call.",
+        "attribution": "DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What unreviewed AI code brings",
+        "nodes": [
+          "Hallucinations",
+          "Security issues",
+          "Architectural mistakes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer looking at code monitor",
+          "developer reviewing code screen",
+          "software engineer computer screens"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.66,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI writes fast. A senior engineer signs off.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section:has(div.sp-code-grid)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programming code monitor",
+          "code scrolling screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer working on computer office",
+          "software developer at desk",
+          "developer coding desktop computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What makes it different",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section:has(div.sp-cards)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Guardrails in every sprint",
+        "nodes": [
+          "Linting",
+          "Tests",
+          "CI/CD",
+          "Monitoring",
+          "Deployment plumbing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The numbers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section.sp-statband-section",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.36,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How long it takes",
+        "nodes": [
+          "Marketing site: days",
+          "Clickable prototype: 1–3 weeks",
+          "MVP with auth, billing, dashboards: ~4 weeks",
+          "Polished platform: 6–12 weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "startup team working laptops",
+          "team of developers office",
+          "software team collaborating"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting whiteboard planning",
+          "business planning meeting whiteboard",
+          "office meeting sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.14,
+      "to": 0.82,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Idea to running software in five steps",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section:has(div.sp-steps)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers racks",
+          "server racks blinking lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "scrum board meeting",
+          "agile team stand up meeting",
+          "team planning meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.86,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Three fixed-scope sprint sizes",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section:has(div.sp-pricing)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer typing keyboard",
+          "developer typing code night",
+          "programmer computer screens"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pair programming two developers",
+          "two programmers working together",
+          "colleagues looking at laptop code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ways to work together",
+        "nodes": [
+          "Live vibe coding sessions, in 2-hour blocks",
+          "Fixed-scope build sprints",
+          "Code review and cleanup of AI-generated code"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.53,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.53,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Who it's for",
+        "nodes": [
+          "Startups",
+          "Agencies",
+          "Internal teams",
+          "Non-technical founders",
+          "Marketing teams",
+          "Product teams"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people office discussion",
+          "team discussion office",
+          "business meeting laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.14,
+      "to": 0.76,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Vibe coding vs. the alternatives",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/vibe-coding",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/vibe-coding",
+        "selector": "section:has(table.sp-table)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Only one option has all four",
+        "nodes": [
+          "Speed",
+          "Senior review",
+          "Code you own",
+          "A fixed fee"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.34,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "code ownership at handoff",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Code ownership",
+            "value": 100,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.34,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Handoff includes",
+        "nodes": [
+          "Docs",
+          "A runbook",
+          "A code walkthrough",
+          "30 days of post-launch support"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers team office",
+          "developers celebrating office",
+          "team working computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.785,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n13",
+      "from": 0.785,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Vibe coding, with engineers in the loop",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03",
+        "n04"
+      ],
+      "hook": "AI writes fast. An engineer signs off.",
+      "copy": {
+        "youtubeTitle": "Vibe Coding: Why a Senior Engineer Reviews Every Line of AI Code",
+        "youtubeDescription": "AI accelerates development, but it doesn't replace architecture, QA or security review. Done right, AI drafts the code and a senior engineer reviews it: an unparameterized SQL query gets rejected, fixed and tested before anything merges.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nVibe coding services: https://dev.co/vibe-coding\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI accelerates development, but it doesn't replace architecture, QA or security review. Done right, AI drafts the code and a senior engineer reviews it: an unparameterized SQL query gets rejected, fixed and tested before anything merges.",
+        "tiktokCaption": "AI accelerates development, but it doesn't replace architecture, QA or security review. Done right, AI drafts the code and a senior engineer reviews it: an unparameterized SQL query gets rejected, fixed and tested before anything merges.",
+        "facebookCaption": "AI accelerates development, but it doesn't replace architecture, QA or security review. Done right, AI drafts the code and a senior engineer reviews it: an unparameterized SQL query gets rejected, fixed and tested before anything merges.",
+        "title": "Vibe Coding: Why a Senior Engineer Reviews Every Line of AI Code",
+        "text": "AI accelerates development, but it doesn't replace architecture, QA or security review. Done right, AI drafts the code and a senior engineer reviews it: an unparameterized SQL query gets rejected, fixed and tested before anything merges.",
+        "hashtags": [
+          "#VibeCoding",
+          "#AICoding",
+          "#CodeReview"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "2–3× faster than traditional development",
+      "copy": {
+        "youtubeTitle": "How Fast Is Vibe Coding? A Working Prototype in About a Week",
+        "youtubeDescription": "Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. An MVP with auth, billing and dashboards takes about four weeks. AI does the boilerplate; engineers handle the parts AI gets wrong.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nVibe coding services: https://dev.co/vibe-coding\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. An MVP with auth, billing and dashboards takes about four weeks. AI does the boilerplate; engineers handle the parts AI gets wrong.",
+        "tiktokCaption": "Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. An MVP with auth, billing and dashboards takes about four weeks. AI does the boilerplate; engineers handle the parts AI gets wrong.",
+        "facebookCaption": "Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. An MVP with auth, billing and dashboards takes about four weeks. AI does the boilerplate; engineers handle the parts AI gets wrong.",
+        "title": "How Fast Is Vibe Coding? A Working Prototype in About a Week",
+        "text": "Vibe coding runs two to three times faster than traditional development, with a working prototype in about a week. An MVP with auth, billing and dashboards takes about four weeks. AI does the boilerplate; engineers handle the parts AI gets wrong.",
+        "hashtags": [
+          "#VibeCoding",
+          "#MVP",
+          "#SoftwareDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Vibe coding vs. no-code vs. DIY AI",
+      "copy": {
+        "youtubeTitle": "Vibe Coding vs. No-Code vs. DIY AI vs. a Traditional Agency",
+        "youtubeDescription": "A traditional agency takes weeks to months and often bills hourly. No-code locks you in, with a hard ceiling. DIY AI skips senior review. Vibe coding with engineers in the loop ships in days to weeks, with production-grade code you own and a fixed fee.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nVibe coding services: https://dev.co/vibe-coding\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A traditional agency takes weeks to months and often bills hourly. No-code locks you in, with a hard ceiling. DIY AI skips senior review. Vibe coding with engineers in the loop ships in days to weeks, with production-grade code you own and a fixed fee.",
+        "tiktokCaption": "A traditional agency takes weeks to months and often bills hourly. No-code locks you in, with a hard ceiling. DIY AI skips senior review. Vibe coding with engineers in the loop ships in days to weeks, with production-grade code you own and a fixed fee.",
+        "facebookCaption": "A traditional agency takes weeks to months and often bills hourly. No-code locks you in, with a hard ceiling. DIY AI skips senior review. Vibe coding with engineers in the loop ships in days to weeks, with production-grade code you own and a fixed fee.",
+        "title": "Vibe Coding vs. No-Code vs. DIY AI vs. a Traditional Agency",
+        "text": "A traditional agency takes weeks to months and often bills hourly. No-code locks you in, with a hard ceiling. DIY AI skips senior review. Vibe coding with engineers in the loop ships in days to weeks, with production-grade code you own and a fixed fee.",
+        "hashtags": [
+          "#VibeCoding",
+          "#NoCode",
+          "#AIDevelopment"
+        ]
+      }
+    }
+  ]
+}
