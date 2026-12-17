@@ -1,0 +1,946 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "blue-shirt",
+    "lookId": "63330e9788834eb487234336263860fa"
+  },
+  "source": {
+    "url": "https://law.co/client-intake-automation",
+    "title": "Client Intake Automation",
+    "hash": "lawco-client-intake-automation-first-mile-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/client-intake-automation",
+      "title": "Law.co, Client Intake Automation"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/",
+      "title": "Law.co"
+    }
+  ],
+  "titleOptions": [
+    "AI Client Intake for Law Firms: Automation With Judgment",
+    "Law Firm Intake Automation That Keeps Attorneys in Control",
+    "Can AI Qualify Legal Leads? Building Intake With Judgment"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A new inquiry comes in. It touches sensitive facts, a possible conflict, and maybe your next client. I'm Nate Nead with Law.co. Client intake needs judgment, not just automation. Here's how to build an intake system that moves fast and still keeps attorneys in control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Client intake automation uses AI and workflow systems to capture inquiries, collect facts, request documents, classify matters, flag issues, route work, update CRM records, and prepare attorney-ready summaries. The goal is not to replace intake staff. The goal is to make the first mile of the client relationship faster, cleaner, and easier to act on. And that works best when intake connects marketing, CRM, documents, and legal review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Can AI help qualify legal leads? Yes. Inquiries arrive from forms, chat, email, call notes, referrals, ad campaigns, and landing pages. AI can classify each one by practice area, urgency, geography, matter value, and fit. It can detect missing information, summarize the facts, and route the lead. But it follows the qualification rules your firm defines. The firm sets the logic. The system applies it to each inquiry, and anything it can't settle goes to a person. That way, qualified leads get faster follow-up, and your intake team spends its time on the matters that fit.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Next comes fact collection. A good intake system guides prospective clients through structured questions, timelines, and key issues, without making the process feel mechanical or confusing. Then it requests the right files automatically: contracts, notices, records, images, filings, and correspondence. Uploaded documents are organized, source records are preserved, and each file lands in the correct matter workflow.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Most firms leak time and opportunity at intake, and a lot of it happens between people. Routing sends each qualified matter to the right attorney, intake specialist, practice group, calendar, CRM pipeline, or task queue. Behind it, the system updates CRM records, creates tasks, triggers calendar events and reminders, creates follow-ups, and notifies stakeholders. The result is cleaner routing and faster follow-up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "When automated intake is done well, what does the attorney actually receive? A structured intake memo. It lays out the facts, the documents, the risks, the open questions, and recommended next steps, with the source files attached. So the attorney starts prepared, with qualified opportunities and structured context, instead of starting cold. And the handoff is governed, so source files, intake records, summaries, conflicts, and review history are all preserved.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Client intake touches sensitive facts, potential legal issues, conflicts, and business development. So automation alone isn't enough. The system needs controls. Conflict awareness flags potential party conflicts, duplicate contacts, sensitive matters, and escalation issues for human review. Role-based routing sends work only to the right people. Document controls preserve source records. And attorney review keeps final evaluation, engagement decisions, conflict clearance, and legal judgment with the firm. The software supports staff and attorneys. The decisions stay human.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then there's measurement. Intake reporting tracks lead quality, lead source, conversion, response time, bottlenecks, and practice-area demand. That shows where inquiries stall and which sources bring the best leads. And the same system keeps intake records, summaries, approvals, and follow-up actions on file for internal accountability.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "How does a firm get there? Law.co works in four steps. First, an intake workflow audit, mapping current forms, calls, handoffs, CRM fields, document requests, and follow-up bottlenecks. Second, qualification and routing design. Third, the automation buildout, connecting forms, AI summaries, document collection, CRM workflows, and notifications. And fourth, testing and rollout, checking client experience, routing accuracy, summary quality, CRM sync, and attorney usability.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Will it work with the systems you already use? Intake automation can connect to CRM systems, practice management tools, calendars, email, forms, document repositories, and task systems, depending on your firm's stack. And does an attorney still review the intake? Yes. Conflict checks, engagement decisions, and legal assessment should remain under human control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "close",
+      "text": "So build intake with judgment: fast capture, clean routing, and attorney review where it counts. To design intake automation around your firm, start at Law.co. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "receptionist answering phone office",
+          "woman on phone at office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.25,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What client intake automation does",
+        "nodes": [
+          "Capture inquiries and collect facts",
+          "Request documents and classify matters",
+          "Flag issues, route work, update the CRM",
+          "Prepare attorney-ready summaries"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Connect the whole first mile",
+        "nodes": [
+          "Marketing",
+          "CRM",
+          "Documents",
+          "Legal review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing on laptop email",
+          "woman using laptop chat at home"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "AI lead qualification",
+        "nodes": [
+          "Practice area",
+          "Urgency",
+          "Geography",
+          "Matter value",
+          "Fit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who sets the rules?",
+        "nodes": [
+          "The firm: defines qualification logic",
+          "The system: classifies and routes by those rules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person filling out form on tablet",
+          "signing documents at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Guided fact collection",
+        "nodes": [
+          "Structured questions",
+          "Timelines",
+          "Key issues",
+          "Missing facts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Documents requested automatically",
+        "nodes": [
+          "Contracts and notices",
+          "Records and images",
+          "Filings and correspondence"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.53,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.53,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Routing and review",
+        "nodes": [
+          "Qualified matter",
+          "Right attorney or specialist",
+          "CRM pipeline and tasks",
+          "Calendar and reminders"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting office discussion",
+          "colleagues talking in office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing documents desk",
+          "person reading papers desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The attorney-ready intake memo",
+        "nodes": [
+          "Facts",
+          "Documents",
+          "Risks",
+          "Open questions",
+          "Recommended next steps"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From inquiry to attorney handoff",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/client-intake-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/client-intake-automation",
+        "selector": ".intake-hero",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "gavel and scales of justice desk",
+          "lady justice statue",
+          "judge gavel wooden desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.18,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Intake needs judgment, not just automation",
+        "nodes": [
+          "Conflict awareness: flagged for human review",
+          "Role-based routing: only the right people",
+          "Document controls: source records preserved",
+          "Attorney review: legal judgment stays with the firm"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Intake controls",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/client-intake-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/client-intake-automation",
+        "selector": ".intake-control-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics dashboard laptop",
+          "charts on computer screen office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What intake reporting tracks",
+        "nodes": [
+          "Lead quality and source",
+          "Conversion and response time",
+          "Bottlenecks",
+          "Practice-area demand"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard meeting",
+          "business planning sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Four steps to automated intake",
+        "nodes": [
+          "1 · Intake workflow audit",
+          "2 · Qualification and routing design",
+          "3 · Automation buildout",
+          "4 · Testing and rollout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/client-intake-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/client-intake-automation",
+        "selector": ".intake-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing computer keyboard office",
+          "office desk computer work"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Connects to your stack",
+        "nodes": [
+          "CRM and practice management",
+          "Calendars and email",
+          "Forms and document repositories",
+          "Task systems"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Client Intake Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.89,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.89,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Intake with judgment, under attorney review",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Can AI qualify legal leads?",
+      "copy": {
+        "title": "Can AI Qualify Leads for a Law Firm?",
+        "text": "AI can classify legal inquiries by practice area, urgency, geography, matter value and fit, detect missing information, and route each lead. It follows the qualification rules your firm defines.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LawFirm",
+          "#LegalAI"
+        ],
+        "youtubeTitle": "Can AI Qualify Leads for a Law Firm?",
+        "youtubeDescription": "AI can classify legal inquiries by practice area, urgency, geography, matter value and fit, detect missing information, and route each lead. It follows the qualification rules your firm defines.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI can classify legal inquiries by practice area, urgency, geography, matter value and fit, detect missing information, and route each lead. It follows the qualification rules your firm defines. General information, not legal advice.",
+        "tiktokCaption": "AI can classify legal inquiries by practice area, urgency, geography, matter value and fit, detect missing information, and route each lead. It follows the qualification rules your firm defines. General information, not legal advice.",
+        "facebookCaption": "AI can classify legal inquiries by practice area, urgency, geography, matter value and fit, detect missing information, and route each lead. It follows the qualification rules your firm defines. General information, not legal advice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "What the attorney receives",
+      "copy": {
+        "title": "What an Attorney Gets From Automated Intake",
+        "text": "Automated legal intake hands the attorney a structured intake memo: facts, documents, risks, open questions and recommended next steps, with the source files attached and the review history preserved.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LawFirm",
+          "#LegalAI"
+        ],
+        "youtubeTitle": "What an Attorney Gets From Automated Intake",
+        "youtubeDescription": "Automated legal intake hands the attorney a structured intake memo: facts, documents, risks, open questions and recommended next steps, with the source files attached and the review history preserved.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Automated legal intake hands the attorney a structured intake memo: facts, documents, risks, open questions and recommended next steps, with the source files attached and the review history preserved. General information, not legal advice.",
+        "tiktokCaption": "Automated legal intake hands the attorney a structured intake memo: facts, documents, risks, open questions and recommended next steps, with the source files attached and the review history preserved. General information, not legal advice.",
+        "facebookCaption": "Automated legal intake hands the attorney a structured intake memo: facts, documents, risks, open questions and recommended next steps, with the source files attached and the review history preserved. General information, not legal advice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Judgment, not just automation",
+      "copy": {
+        "title": "Law Firm Intake Needs Judgment, Not Just Automation",
+        "text": "Legal intake automation needs controls: conflict awareness, role-based routing, document controls, and attorney review that keeps engagement decisions, conflict clearance and legal judgment with the firm.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LawFirm",
+          "#LegalAI"
+        ],
+        "youtubeTitle": "Law Firm Intake Needs Judgment, Not Just Automation",
+        "youtubeDescription": "Legal intake automation needs controls: conflict awareness, role-based routing, document controls, and attorney review that keeps engagement decisions, conflict clearance and legal judgment with the firm.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Legal intake automation needs controls: conflict awareness, role-based routing, document controls, and attorney review that keeps engagement decisions, conflict clearance and legal judgment with the firm. General information, not legal advice.",
+        "tiktokCaption": "Legal intake automation needs controls: conflict awareness, role-based routing, document controls, and attorney review that keeps engagement decisions, conflict clearance and legal judgment with the firm. General information, not legal advice.",
+        "facebookCaption": "Legal intake automation needs controls: conflict awareness, role-based routing, document controls, and attorney review that keeps engagement decisions, conflict clearance and legal judgment with the firm. General information, not legal advice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Intake with judgment, under attorney review",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Judgment, not just automation",
+  "youtube": {
+    "description": "Client intake touches sensitive facts, potential conflicts and business development, so it needs judgment, not just automation. Client intake automation uses AI and workflow systems to qualify leads by your firm's rules, collect facts and documents, route matters, and hand attorneys a structured intake memo, while conflict checks, engagement decisions and legal judgment stay with the firm. This video covers AI lead qualification, guided fact and document collection, routing and follow-up, the attorney-ready memo, intake controls and reporting, and how Law.co rolls it out in four steps.\n\nClient Intake Automation: https://law.co/client-intake-automation\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:16 What intake automation does\n0:46 Can AI qualify legal leads?\n1:25 Facts and documents\n1:52 Routing and follow-up\n2:19 The attorney-ready memo\n2:49 Intake controls\n3:25 Intake reporting\n3:47 Four implementation steps\n4:23 Connecting your stack\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "client intake automation",
+      "law firm intake",
+      "legal intake automation",
+      "AI lead qualification",
+      "legal CRM",
+      "legal tech",
+      "AI for law firms",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What intake automation does"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Can AI qualify legal leads?"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Facts and documents"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Routing and follow-up"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The attorney-ready memo"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Intake controls"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Intake reporting"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four implementation steps"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Connecting your stack"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 9,
+      "crop": "860:960:530:0"
+    },
+    "master": {
+      "kicker": "AI client intake",
+      "figure": "Who decides?",
+      "line": "Attorneys, not the bot",
+      "note": "Law.co · Client Intake Automation"
+    },
+    "sh1": {
+      "kicker": "Legal lead qualification",
+      "figure": "Qualify leads?",
+      "line": "By your firm's rules",
+      "note": "Law.co · Client Intake Automation"
+    },
+    "sh2": {
+      "kicker": "Automated legal intake",
+      "figure": "Intake memo",
+      "line": "Facts, risks, next steps",
+      "note": "Law.co · Client Intake Automation"
+    },
+    "sh3": {
+      "kicker": "Legal intake controls",
+      "figure": "Judgment",
+      "line": "not just automation",
+      "note": "Law.co · Client Intake Automation"
+    }
+  }
+}
