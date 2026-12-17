@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { encryptCredentials } from "@/lib/crypto";
 import { IntegrationProvider } from "@prisma/client";
 import { cookies } from "next/headers";
+import { customOrigin, sharedCookieDomain } from "@/lib/custom-domain";
 import { ADMIN_SEED_HEADER, adminSeedGate } from "@/lib/security/admin-seed";
 
 export const dynamic = "force-dynamic";
@@ -129,7 +130,8 @@ export async function GET(req: NextRequest) {
     sameSite: "lax",
     path: "/",
     secure: process.env.NODE_ENV === "production",
-    domain: process.env.NODE_ENV === "production" ? ".erp.io" : undefined,
+    // `.erp.io` on our hosts, host-only on an agency's custom domain.
+    domain: sharedCookieDomain(customOrigin(req.headers)),
     maxAge: 60 * 60 * 24 * 30,
   });
 

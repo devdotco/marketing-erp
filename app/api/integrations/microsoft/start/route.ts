@@ -1,6 +1,7 @@
 import { randomBytes } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
-import { appUrl, withBase } from "@/lib/base-path";
+import { withBase } from "@/lib/base-path";
+import { appUrlFor } from "@/lib/custom-domain";
 import { MICROSOFT_STATE_COOKIE, microsoftAuthUrl, microsoftScopes } from "@/lib/integrations/microsoft";
 import { integrationAdmin } from "@/lib/integrations/route-auth";
 
@@ -8,8 +9,10 @@ export const dynamic = "force-dynamic";
 
 /** Top-level navigation from the Connect button → Microsoft's consent screen. */
 export async function GET(req: NextRequest) {
+  // `appUrlFor`: these redirects answer a click on this host, so on an agency's
+  // custom domain they stay there (lib/custom-domain.ts).
   const back = (error: string) =>
-    NextResponse.redirect(appUrl(`/integrations?error=${encodeURIComponent(error)}`));
+    NextResponse.redirect(appUrlFor(req.headers, `/integrations?error=${encodeURIComponent(error)}`));
 
   const provider = (req.nextUrl.searchParams.get("provider") ?? "").toUpperCase();
   if (!microsoftScopes(provider)) return back("Unknown Microsoft integration");

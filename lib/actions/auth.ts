@@ -6,8 +6,9 @@ import { signIn } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { notifyNewSignup } from "@/lib/integrations/notify-signup";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { ensureBase } from "@/lib/base-path";
+import { customOrigin, sharedCookieDomain } from "@/lib/custom-domain";
 
 const SignUpSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -113,7 +114,8 @@ export async function signUp(formData: FormData) {
     sameSite: "lax",
     path: "/",
     secure: process.env.NODE_ENV === "production",
-    domain: process.env.NODE_ENV === "production" ? ".erp.io" : undefined,
+    // `.erp.io` on our hosts, host-only on an agency's custom domain.
+    domain: sharedCookieDomain(customOrigin(await headers())),
     maxAge: 60 * 60 * 24 * 30,
   });
 

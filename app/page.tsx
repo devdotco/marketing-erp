@@ -1,7 +1,8 @@
 import { getServerSession } from "@/lib/session";
 import { redirect } from "next/navigation";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { SHELL_SESSION_COOKIE, shellHandoffUrl } from "@/lib/shell-handoff";
+import { customOrigin } from "@/lib/custom-domain";
 
 /**
  * The bare mount: `app.erp.io/marketing`, with nothing after it.
@@ -33,7 +34,8 @@ export default async function HomePage({
   const alreadyTried = params.error !== undefined || params.reason !== undefined;
   const shellCookie = (await cookies()).get(SHELL_SESSION_COOKIE)?.value;
   if (shellCookie && !alreadyTried) {
-    redirect(shellHandoffUrl("/").toString());
+    // On an agency's custom domain the hand-off is the shell on that host.
+    redirect(shellHandoffUrl("/", customOrigin(await headers())).toString());
   }
 
   redirect("/start");

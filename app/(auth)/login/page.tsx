@@ -5,6 +5,8 @@ import { redirect } from "next/navigation";
 import { getServerSession } from "@/lib/session";
 import { MagicLinkForm } from "./MagicLinkForm";
 import { ensureBase } from "@/lib/base-path";
+import { headers } from "next/headers";
+import { customOrigin } from "@/lib/custom-domain";
 
 export const metadata = {
   title: "Sign in",
@@ -18,6 +20,9 @@ export default async function LoginPage({
 }) {
   const session = await getServerSession();
   if (session?.user) redirect("/");
+  // The suite link: the agency's own host on a custom domain (the shell serves
+  // `/` there), unchanged everywhere else.
+  const suiteHref = customOrigin(await headers()) ?? (process.env.NEXT_PUBLIC_DASHBOARD_URL || "https://app.erp.io");
 
   const params = await searchParams;
 
@@ -91,7 +96,7 @@ export default async function LoginPage({
 
         <p style={{ fontSize: 11, color: "var(--text-dim)" }}>
           Part of the{" "}
-          <a href={process.env.NEXT_PUBLIC_DASHBOARD_URL || "https://app.erp.io"} style={{ color: "var(--text-muted)" }}>
+          <a href={suiteHref} style={{ color: "var(--text-muted)" }}>
             erp.io
           </a>{" "}
           suite

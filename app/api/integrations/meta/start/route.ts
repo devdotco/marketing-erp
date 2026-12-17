@@ -1,6 +1,7 @@
 import { randomBytes } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
-import { appUrl, withBase } from "@/lib/base-path";
+import { withBase } from "@/lib/base-path";
+import { appUrlFor } from "@/lib/custom-domain";
 import { META_STATE_COOKIE, metaAuthUrl, metaScopes } from "@/lib/integrations/meta";
 import { integrationAdmin } from "@/lib/integrations/route-auth";
 
@@ -8,8 +9,10 @@ export const dynamic = "force-dynamic";
 
 /** Top-level navigation from the Connect button → Facebook Login. */
 export async function GET(req: NextRequest) {
+  // `appUrlFor`: these redirects answer a click on this host, so on an agency's
+  // custom domain they stay there (lib/custom-domain.ts).
   const back = (error: string) =>
-    NextResponse.redirect(appUrl(`/integrations?error=${encodeURIComponent(error)}`));
+    NextResponse.redirect(appUrlFor(req.headers, `/integrations?error=${encodeURIComponent(error)}`));
 
   const provider = (req.nextUrl.searchParams.get("provider") ?? "").toUpperCase();
   if (!metaScopes(provider)) return back("Unknown Meta integration");

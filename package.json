@@ -28,7 +28,8 @@
     "test:radar": "esbuild test/opportunity-radar.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/opportunity-radar.test.mjs --tsconfig=tsconfig.json --external:@prisma/client && node dist/opportunity-radar.test.mjs",
     "test:salesdev": "for t in salesdev-signals salesdev-outreach salesdev-plays; do esbuild test/$t.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/$t.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/$t.test.mjs || exit 1; done",
     "test:tenancy:db": "esbuild test/tenant-isolation-db.test.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/tenant-isolation-db.test.cjs --tsconfig=tsconfig.json --external:@prisma/client --alias:next/headers=./test/fakes/next-headers.ts --log-level=warning && node dist/tenant-isolation-db.test.cjs",
-    "test:agency-rollup": "esbuild test/agency-rollup.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/agency-rollup.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/agency-rollup.test.mjs"
+    "test:agency-rollup": "esbuild test/agency-rollup.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/agency-rollup.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/agency-rollup.test.mjs",
+    "test:custom-domain": "esbuild test/custom-domain.test.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/custom-domain.test.mjs --tsconfig=tsconfig.json --external:@prisma/client --log-level=warning && node dist/custom-domain.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.123.0",

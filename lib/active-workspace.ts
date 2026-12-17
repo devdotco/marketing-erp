@@ -1,4 +1,5 @@
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { customOrigin, sharedCookieDomain } from "@/lib/custom-domain";
 
 /**
  * The active-workspace cookie, written in one place.
@@ -17,7 +18,8 @@ export async function writeActiveWorkspaceCookie(workspaceId: string): Promise<v
     sameSite: "lax",
     path: "/",
     secure: process.env.NODE_ENV === "production",
-    domain: process.env.NODE_ENV === "production" ? ".erp.io" : undefined,
+    // `.erp.io` on our hosts, host-only on an agency's custom domain.
+    domain: sharedCookieDomain(customOrigin(await headers())),
     maxAge: 60 * 60 * 24 * 30, // 30 days
   });
 }

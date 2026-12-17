@@ -10,6 +10,7 @@ import { AppRail, ModuleSidebar, buildRailItems } from "@erp-ui";
 import type { ErpBrand, ErpNavSection } from "@erp-ui";
 import { ERP_MODULE_ICONS } from "@erp-ui/icons";
 import { setActiveWorkspace } from "@/lib/actions/workspace";
+import { domainRailLinks } from "@/lib/custom-domain";
 
 export interface SidebarWorkspace {
   id: string;
@@ -39,7 +40,32 @@ interface SidebarProps {
  * component. Passing that across the boundary compiles and builds, then throws
  * on every request — it took /crm down for a deploy.
  */
-export function MarketingRail({ brand, modules }: { brand?: ErpBrand | null; modules?: string[] | null }) {
+export function MarketingRail({
+  brand, modules, origin,
+}: {
+  brand?: ErpBrand | null;
+  modules?: string[] | null;
+  /**
+   * `https://<agency host>` when served on a custom domain, else null. Worked
+   * out by the server layout from the request (lib/custom-domain.ts) and passed
+   * as a string: the rail's `handoff` is a function, which cannot cross the
+   * server/client boundary, so it is built here instead.
+   */
+  origin?: string | null;
+}) {
+  if (origin) {
+    const { urls, handoff, homeHref, notificationsHref, signOutHref } = domainRailLinks(origin);
+    return (
+      <AppRail
+        items={buildRailItems({ enabled: modules ?? undefined, urls, handoff })}
+        activeKey="marketing"
+        brand={brand}
+        homeHref={homeHref}
+        notificationsHref={notificationsHref}
+        signOutHref={signOutHref}
+      />
+    );
+  }
   return (
     <AppRail
       items={buildRailItems({ enabled: modules ?? undefined })}

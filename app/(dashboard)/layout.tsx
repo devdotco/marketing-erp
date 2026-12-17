@@ -7,7 +7,8 @@ import { MarketingRail } from "@/components/layout/Sidebar";
 import { AppShell, AgentDock } from "@erp-ui";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { WorkspaceCookieSync } from "@/components/layout/WorkspaceCookieSync";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { customOrigin, shellOriginFor } from "@/lib/custom-domain";
 import { loadShellNav } from "@erp-ui/server";
 import { getKeyStatus } from "@/lib/ai/client";
 import { ByokBanner } from "@/components/ui/ByokBanner";
@@ -81,11 +82,15 @@ export default async function DashboardLayout({ children }: { children: React.Re
 
   const { brand, modules, parked } = await loadShellNav({ module: "marketing" });
 
+  // An agency's custom domain (lib/custom-domain.ts), or null on our own hosts.
+  // Browser-facing shell links and the rail stay on that host; the nav fetch
+  // above is server-to-server and keeps SHELL_URL.
+  const origin = customOrigin(await headers());
+
   // Beyond what the org's plan covers: billing explains and offers Make live.
   // A shell outage reports nothing parked, so it never locks anyone out.
   if (parked.includes("marketing")) {
-    const shell = (process.env.SHELL_URL ?? "https://app.erp.io").replace(/\/$/, "");
-    redirect(`${shell}/settings/org/billing?over=marketing`);
+    redirect(`${shellOriginFor(origin)}/settings/org/billing?over=marketing`);
   }
 
   // Whether this workspace can run anything at all. Best-effort: a lookup
@@ -101,7 +106,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
       <AppShell
       brand={brand}
         moduleLabel="Marketing"
-        rail={<MarketingRail brand={brand} modules={modules} />}
+        rail={<MarketingRail brand={brand} modules={modules} origin={origin} />}
         sidebar={(
           <Sidebar
             workspaces={workspacesForSidebar}

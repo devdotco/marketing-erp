@@ -14,8 +14,11 @@ export const SHELL_SESSION_COOKIE = "__vibe_session";
  * app's `/api/auth/shell`, which adds the mount back with `withBase` before
  * redirecting into NextAuth. Passing a mounted path here would double it.
  */
-export function shellHandoffUrl(next: string): URL {
-  const shell = (process.env.SHELL_URL ?? "https://app.erp.io").replace(/\/$/, "");
+export function shellHandoffUrl(next: string, origin: string | null = null): URL {
+  // On an agency's custom domain the shell serves its hand-off on that same
+  // host (and its `__vibe_session` there is host-only), so the browser must go
+  // there, not to app.erp.io. `origin` comes from lib/custom-domain.ts.
+  const shell = origin ?? (process.env.SHELL_URL ?? "https://app.erp.io").replace(/\/$/, "");
   const handoff = new URL(`${shell}/api/shell/auth/module-token`);
   handoff.searchParams.set("aud", "marketing");
   handoff.searchParams.set("next", next);

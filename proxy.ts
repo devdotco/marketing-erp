@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { BASE_PATH, withBase } from "@/lib/base-path";
 import { SHELL_SESSION_COOKIE, shellHandoffUrl } from "@/lib/shell-handoff";
+import { customOrigin } from "@/lib/custom-domain";
 
 /** The path as this app names it, whether or not the mount arrived attached. */
 function stripBase(pathname: string): string {
@@ -22,6 +23,12 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
   // as app paths, which is what they are.
   const pathname = stripBase(req.nextUrl.pathname);
   const session = req.auth;
+
+  // On an agency's custom domain (lib/custom-domain.ts) every redirect below
+  // must stay on that host. `req.url` is not enough: Auth.js swaps its origin
+  // for NEXTAUTH_URL's (app.erp.io) before this function sees the request.
+  // Null on our own hosts, where everything below is unchanged.
+  const origin = customOrigin(req.headers);
 
   // Infrastructure routes — never gated, and never candidates for the SSO fast
   // path below. `/api/auth` in particular is where the shell hand-off itself is
@@ -83,7 +90,7 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     const shellCookie = req.cookies.get(SHELL_SESSION_COOKIE)?.value;
     const alreadyTried = req.nextUrl.searchParams.has("error") || req.nextUrl.searchParams.has("reason");
     if (shellCookie && !alreadyTried) {
-      return NextResponse.redirect(shellHandoffUrl(`${pathname}${req.nextUrl.search}`));
+      return NextResponse.redirect(shellHandoffUrl(`${pathname}${req.nextUrl.search}`, origin));
     }
   }
 
@@ -101,14 +108,14 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     // `withBase`, because `new URL("/login", req.url)` resolves against the
     // ORIGIN — which is now shared with the shell, so a bare "/login" is the
     // shell's sign-in for a different application.
-    const loginUrl = new URL(withBase("/login"), req.url);
+    const loginUrl = new URL(withBase("/login"), origin ?? req.url);
     loginUrl.searchParams.set("callbackUrl", withBase(pathname));
     return NextResponse.redirect(loginUrl);
   }
 
   // Super admin routes — require SUPER_ADMIN role
   if (pathname.startsWith("/superadmin") && !session.user.isSuperAdmin) {
-    return NextResponse.rewrite(new URL(withBase("/403"), req.url));
+    return NextResponse.rewrite(new URL(withBase("/403"), origin ?? req.url));
   }
 
   // Onboarding route — accessible to all authenticated users

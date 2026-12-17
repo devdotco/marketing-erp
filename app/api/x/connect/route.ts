@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { appUrl } from "@/lib/base-path";
+import { appUrlFor } from "@/lib/custom-domain";
 import { auth } from "@/lib/auth";
 import { getAuthorizationUrl, generatePKCE } from "@/lib/social/x-oauth";
 import crypto from "crypto";
@@ -7,9 +7,10 @@ import crypto from "crypto";
 export const dynamic = "force-dynamic";
 
 
-export async function GET(_req: NextRequest) {
+export async function GET(req: NextRequest) {
   const session = await auth();
-  if (!session?.user) return NextResponse.redirect(appUrl("/login"));
+  // On an agency's custom domain, its own /login (lib/custom-domain.ts).
+  if (!session?.user) return NextResponse.redirect(appUrlFor(req.headers, "/login"));
 
   const state = crypto.randomBytes(16).toString("hex");
   const { verifier, challenge } = generatePKCE();

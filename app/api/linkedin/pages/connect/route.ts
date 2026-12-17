@@ -1,14 +1,17 @@
 import { randomBytes } from "crypto";
-import { NextResponse } from "next/server";
-import { appUrl, withBase } from "@/lib/base-path";
+import { NextRequest, NextResponse } from "next/server";
+import { withBase } from "@/lib/base-path";
+import { appUrlFor } from "@/lib/custom-domain";
 import { integrationAdmin } from "@/lib/integrations/route-auth";
 import { LI_PAGES_STATE_COOKIE, linkedinPagesAuthUrl, linkedinPagesConfigured } from "@/lib/social/linkedin-pages";
 
 export const dynamic = "force-dynamic";
 
 /** Connect button → LinkedIn consent on the Community Management app. */
-export async function GET() {
-  const back = (error: string) => NextResponse.redirect(appUrl(`/social/accounts?error=${encodeURIComponent(error)}`));
+export async function GET(req: NextRequest) {
+  // `appUrlFor`: these redirects answer a click on this host, so on an agency's
+  // custom domain they stay there (lib/custom-domain.ts).
+  const back = (error: string) => NextResponse.redirect(appUrlFor(req.headers, `/social/accounts?error=${encodeURIComponent(error)}`));
   if (!linkedinPagesConfigured()) return back("LinkedIn Pages is not configured on this server");
   const who = await integrationAdmin();
   if (!who.ok) return back(who.error);
