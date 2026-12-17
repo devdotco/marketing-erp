@@ -5,6 +5,7 @@
 import { aliasKeys, formatAge, ownAlias, linkedinIdToDate, parsePostPage, parsePostUrl, parseRelativeDate } from "@/lib/opportunity-radar/posts";
 import { esc, renderLeadsEmail, subjectFor } from "@/lib/opportunity-radar/email";
 import { failureStreak, shouldAlert } from "@/lib/opportunity-radar/streak";
+import { contactFromRecord, linkedinProfileUrl } from "@/lib/opportunity-radar/contact";
 
 let failures = 0;
 const check = (name: string, cond: boolean, got?: unknown) => {
@@ -96,6 +97,32 @@ check("email keeps DM line breaks", html.includes("Hi Ezra,<br>Saw your post."))
 check("text part has the post URL", text.includes(canonical));
 check("subject names the poster", subjectFor([lead]).startsWith("Opportunity: Ezra Allen Gould — Custom CRM"), subjectFor([lead]));
 check("subject counts extras", subjectFor([lead, lead]).endsWith("(+1 more)"));
+
+// Contact lookup (LeadOcean record → contact block)
+check("profile URL normalised", linkedinProfileUrl("https://linkedin.com/in/robert-campbell-b8004125/?utm=x") === "https://www.linkedin.com/in/robert-campbell-b8004125");
+check("post URL is not a profile", linkedinProfileUrl(canonical) === undefined);
+check("reddit is not a profile", linkedinProfileUrl("https://www.reddit.com/user/someone") === undefined);
+const contact = contactFromRecord({
+  profile_data: { profile_address: { city: "Houston", state: "TX", country_code: "US" } },
+  contact_data: {
+    contact_current_experiences: [{ company_name: "Acme", job_title: "Founder" }],
+    contact_emails: [
+      { email: "rob@acme.com", type: "work", status: "verified" },
+      { email: "bad@acme.com", type: "work", status: "invalid" },
+      { email: "rob@gmail.com", type: "personal", status: "untested" },
+    ],
+    contact_phones: [{ phone: "+18325550100", dnc: true }],
+  },
+});
+check("invalid emails dropped", contact?.emails.map((e) => e.email).join() === "rob@acme.com,rob@gmail.com", contact);
+check("dnc carried", contact?.phones[0]?.doNotCall === true);
+check("no emails or phones = no contact", contactFromRecord({ contact_data: { contact_emails: [], contact_phones: [] } }) === undefined);
+const withContact = renderLeadsEmail({ leads: [{ ...lead, contact }], runUrl: "https://x" });
+check("email shows contact email", withContact.html.includes("mailto:rob@acme.com") && withContact.html.includes("work, verified"));
+check("email formats US phone", withContact.html.includes("(832) 555-0100") && withContact.html.includes("Do Not Call"));
+check("text part has contact", withContact.text.includes("Email: rob@acme.com (work, verified)") && withContact.text.includes("Phone: (832) 555-0100"));
+check("checked but nothing on file says so", renderLeadsEmail({ leads: [{ ...lead, contactChecked: true }], runUrl: "x" }).html.includes("No email or phone on file"));
+check("not checked shows no contact block", !html.includes("CONTACT DETAILS") && !html.includes("No email or phone"));
 
 check("streak counts consecutive failures", failureStreak(["FAILED", "RUNNING", "FAILED", "COMPLETED", "FAILED"]) === 2);
 check("streak is 0 after a success", failureStreak(["COMPLETED", "FAILED", "FAILED"]) === 0);

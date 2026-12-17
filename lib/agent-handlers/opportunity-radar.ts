@@ -21,6 +21,7 @@ import {
 } from "@/lib/opportunity-radar/posts";
 import { DEFAULT_BRANDS, DEFAULT_QUERIES, DEFAULT_RECIPIENTS } from "@/lib/opportunity-radar/defaults";
 import { renderLeadsEmail, subjectFor, type LeadCard } from "@/lib/opportunity-radar/email";
+import { linkedinProfileUrl, lookupPosterContact } from "@/lib/opportunity-radar/contact";
 
 /**
  * Opportunity Radar — finds people asking in public for something we sell
@@ -35,6 +36,10 @@ import { renderLeadsEmail, subjectFor, type LeadCard } from "@/lib/opportunity-r
  *
  * Judge + draft: one Claude call over the new candidates. It rejects vendors,
  * recruiters and job posts, routes the rest to a brand, and writes a short DM.
+ *
+ * Contact: each LinkedIn lead's poster is looked up in LeadOcean by profile URL
+ * (LEADOCEAN_API_KEY), so the email carries their email and phone too. Leads
+ * only, never rejected posts, so a run costs at most a few records.
  *
  * Deliver: one email per run that found something. Nothing is ever posted or
  * messaged automatically — LinkedIn bans accounts that automate DMs, and a
@@ -177,6 +182,8 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
     .map((s) => s.trim())
     .filter((s) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s));
   const extraGuidance = str(config, "extraGuidance");
+  const lookupContacts = bool(config, "lookupContacts", true);
+  const leadoceanKey = process.env.LEADOCEAN_API_KEY?.trim();
 
   const now = new Date();
   const seen = await previouslySeen(run.agentConfigId, run.id);
@@ -381,7 +388,28 @@ Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"sc
   leads.sort((a, b) => b.score - a.score);
   stats.leads = leads.length;
 
-  // ── 5. Email ────────────────────────────────────────────────────────────
+  // ── 5. Contact details for each poster (LinkedIn profiles only) ─────────
+  const contactStats = { looked: 0, found: 0, errors: [] as string[], skipped: "" };
+  if (!lookupContacts) contactStats.skipped = "turned off";
+  else if (!leadoceanKey) contactStats.skipped = "LEADOCEAN_API_KEY is not set";
+  else {
+    await Promise.all(
+      leads.map(async (lead) => {
+        const profile = linkedinProfileUrl(lead.posterUrl);
+        if (!profile) return;
+        contactStats.looked += 1;
+        const r = await lookupPosterContact(leadoceanKey, profile);
+        if (r.error) contactStats.errors.push(`${lead.poster}: ${r.error}`);
+        else lead.contactChecked = true;
+        if (r.contact) {
+          lead.contact = r.contact;
+          contactStats.found += 1;
+        }
+      }),
+    );
+  }
+
+  // ── 6. Email ────────────────────────────────────────────────────────────
   let emailError: string | undefined;
   if (leads.length && sendEmail && recipients.length) {
     const apiKey = process.env.SENDGRID_API_KEY;
@@ -414,6 +442,7 @@ Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"sc
       leads,
       rejected,
       stats,
+      contactLookup: contactStats,
       recipients,
       ...(emailError ? { emailError } : {}),
       searchErrors,

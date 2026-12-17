@@ -24,6 +24,14 @@ interface Lead {
   whyFit: string;
   dmDraft: string;
   commentDraft?: string;
+  contact?: {
+    emails: { email: string; type: string; status: string }[];
+    phones: { phone: string; doNotCall: boolean }[];
+    title?: string;
+    company?: string;
+    location?: string;
+  };
+  contactChecked?: boolean;
 }
 
 interface Rejected {
@@ -84,6 +92,32 @@ export function OpportunityLeads({ output }: { output: Record<string, unknown> }
             )}
             {lead.posterHeadline ? ` · ${lead.posterHeadline}` : ""}
           </p>
+          {lead.contact ? (
+            <div style={{ fontSize: 13, border: "1px solid var(--border)", borderRadius: "var(--radius)", padding: 10, marginBottom: 10 }}>
+              {lead.contact.emails.map((e) => (
+                <div key={e.email}>
+                  Email: <a href={`mailto:${e.email}`}>{e.email}</a>{" "}
+                  <span style={{ color: "var(--text-dim)" }}>
+                    · {e.type}, {e.status}
+                  </span>
+                </div>
+              ))}
+              {lead.contact.phones.map((p) => (
+                <div key={p.phone}>
+                  Phone: <a href={`tel:${p.phone}`}>{p.phone}</a>
+                  {p.doNotCall && <span style={{ color: "var(--danger, #b91c1c)" }}> · Do Not Call list</span>}
+                </div>
+              ))}
+              <div style={{ fontSize: 11, color: "var(--text-dim)", marginTop: 4 }}>
+                From LeadOcean
+                {[lead.contact.title, lead.contact.company, lead.contact.location].filter(Boolean).length
+                  ? ` · on file: ${[lead.contact.title, lead.contact.company, lead.contact.location].filter(Boolean).join(", ")}`
+                  : ""}
+              </div>
+            </div>
+          ) : lead.contactChecked ? (
+            <p style={{ fontSize: 12, color: "var(--text-dim)", marginBottom: 10 }}>No email or phone on file (LeadOcean).</p>
+          ) : null}
           <blockquote style={{ fontSize: 13, color: "var(--text-muted)", borderLeft: "3px solid var(--border)", paddingLeft: 10, margin: "0 0 10px" }}>
             {lead.excerpt}
           </blockquote>
