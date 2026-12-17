@@ -1,0 +1,1010 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://seo.co/natural-vs-unnatural-links/",
+    "title": "Natural Backlinks vs. Unnatural Backlinks: How to Build a Natural Link Profile",
+    "hash": "digitalmarketing-natural-vs-unnatural-links-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://seo.co/natural-vs-unnatural-links/",
+      "title": "SEO.co, Natural Backlinks vs. Unnatural Backlinks: How to Build a Natural Link Profile (Timothy Carter), read Dec 17, 2026"
+    },
+    {
+      "id": "c1",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies#link-spam",
+      "title": "Google, link scheme guidelines, as quoted in the SEO.co article (via seo.co)"
+    }
+  ],
+  "titleOptions": [
+    "Natural vs. Unnatural Links: How Google Tells the Difference",
+    "Is Your Link Profile Natural? 5 Signals Google Checks",
+    "Natural Backlinks vs. Unnatural Backlinks: Build a Link Profile Google Trusts"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Google's strict definition of a natural link is one you had no part in creating. By that standard, any link you place yourself to improve your rankings is unnatural. I'm Tim Carter with Digital.Marketing. Here's how Google tells the difference, and how to build a link profile that looks natural because it is.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Links still matter. Natural, quality backlinks are a major factor in a domain's overall authority, and authority shapes how you rank. Unnatural links do the opposite. They can earn a penalty from Google, manual or algorithmic, and damage the trust you've built. Google has been fighting manipulative links since it launched Penguin in April 2012, and today semantic search, machine learning and natural language processing all help it judge whether a link was earned or placed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Google's own rule is blunt. Any links intended to manipulate PageRank, or a site's ranking in Google, may be considered part of a link scheme. That covers buying or selling links that pass PageRank, whether for money, for goods or services, or for a free product in exchange for a review with a link. It covers excessive link exchanges, the link to me and I'll link to you kind. It covers large-scale article marketing or guest posting campaigns with keyword-rich anchor text. And it covers automated programs that create links for you.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So what does Google actually look at? First, the source. A link from a site in a completely unrelated industry looks unnatural. If you own a restaurant and drop links on a forum about movie production, the only reason for that link is ranking. Keep your links on sites close to your industry. And higher-authority sources, like major publishers or dot edu sites, pass more authority than an article directory ever will.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Second, anchor text. Using your keyword as the anchor used to work. That time has passed. When too many links share the same keyword phrase, Google reads it as manipulation. Instead, use words that describe what the linked page offers, or let the link sit naturally in a sentence. Here's what a healthy homepage profile looks like: 89 percent natural anchors, 9 percent blended, and just 2 percent exact match. Inner pages look different. In this example, the top ten results averaged 20 percent exact-match anchors, and the number one result just 10 percent.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Third, diversity. Google looks for patterns that show one person or company placed a series of links. If all your links come from two or three sources, it looks like spam or a link scheme. Here's a client who wanted more links from high-authority sites. Their linking domains, by Domain Authority, are spread across the bands. Now a popular industry blog: the biggest group by far sits at 1 to 10, then it tapers off. To be fair, that client hadn't reached scale yet. And vary the destination too. If every link points at your homepage, Google notices.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Fourth, context. A link posted by itself, as the only comment on someone else's site, looks unnatural. The same link, introduced with a thoughtful explanation in reply to a real question, doesn't just look natural. It is natural. And don't paste the same comment, bio or guest post across the web. Google detects repeated language, so vary your words every time.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Fifth, timing. The speed at which you gain links is called link velocity. Natural links grow steadily over time, in a slow climb like this one. Not in a sudden spike like this. Going from 10 links in a month to hundreds is rarely natural, unless something went viral. Posting hundreds of links as fast as you could was how you built rankings back in 1999. Today, that spike almost guarantees a penalty. Your profile looks far more natural when it grows steadily, so make link building a long-term strategy.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "So, what should you avoid? Don't trust anyone promising cheap links or a huge number of them. You get what you pay for. Don't pay for links directly. Don't exchange links too often: one or two relevant swaps are fine, a web of them is not. And skip low-quality article directories, though a strong directory in your niche can work.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "What works is simpler. Guest posts with high-quality content on relevant, authoritative sites still work. Helpful comments in industry forums work. Press releases about real news, shared on social media, help at the edges. Link to the deep page that fits the conversation, not your homepage. And build steadily: for most businesses, that means a handful of guest posts per week and a few comments per day.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "The strongest move is the one Google has asked for all along. Links are only one part of authority. Your content, site structure and social presence matter too. Create content people want to read and share, and the links come on their own. They'll outnumber anything you could build by hand, and every one of them will be natural.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Want to know how natural your own link profile looks? Start with a backlink audit, and find more at Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "seo analytics laptop",
+          "website analytics dashboard laptop",
+          "typing search engine computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Natural vs. unnatural links",
+        "nodes": [
+          "Unnatural links — Penalties — Manual or algorithmic",
+          "Natural links — Authority — Help rankings and traffic"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data network connections abstract",
+          "computer code screen closeup",
+          "server data center lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man reading laptop office",
+          "person working laptop night",
+          "businessman laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 0.42,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Any links intended to manipulate PageRank or a site's ranking in Google search results may be considered part of a link scheme.",
+        "attribution": "Google's link scheme guidelines"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What Google calls a link scheme",
+        "nodes": [
+          "Buying or selling links that pass PageRank",
+          "Excessive link exchanges",
+          "Large-scale guest posting with keyword-rich anchors",
+          "Automated link-building programs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "restaurant kitchen chef",
+          "restaurant owner",
+          "chef cooking restaurant"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "First signal: the source",
+        "nodes": [
+          "Unrelated source — Off-topic — A restaurant link on a movie forum",
+          "Relevant source — On-topic — Industry sites, publishers, .edu"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing keyboard closeup",
+          "mechanical keyboard typing",
+          "typing keyboard close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A healthy homepage anchor profile",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"homepage-anchor-text-variation\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Inner pages: anchor mix of the top 10",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"/anchor-text-variation\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network connections abstract",
+          "connected dots network",
+          "social network connections"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.33,
+      "to": 0.56,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A client's linking domains by DA",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · A client's linking domains by DA · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"unnatural-link-distribution\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.56,
+      "to": 0.83,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A popular industry blog's linking domains by DA",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · A popular industry blog's linking domains by DA · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"/natural-link-distribution\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.83,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Third signal: diversity",
+        "nodes": [
+          "Many sources, not two or three",
+          "Deep pages, not just the homepage"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.26,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing comment laptop",
+          "online forum discussion laptop",
+          "woman typing laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.26,
+      "to": 0.68,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Fourth signal: context",
+        "nodes": [
+          "Unnatural — A bare link — The only comment, no explanation",
+          "Natural — A helpful answer — Explains why the link helps"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hourglass sand time",
+          "hourglass closeup",
+          "sand timer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.13,
+      "to": 0.33,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Natural: a slow climb",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · Referring domains, a steady climb · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"link-building-slow-climb\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.33,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Unnatural: a sudden spike",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/natural-vs-unnatural-links/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 6 · Referring domains, a sudden spike · seo.co/natural-vs-unnatural-links",
+        "selector": "img[src*=\"link-building-spike\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Fifth signal: link velocity",
+        "nodes": [
+          "Last month — 10 links — Steady growth",
+          "This month — Hundreds — Rarely natural, unless viral"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "warning sign",
+          "stop sign street",
+          "caution sign"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Avoid",
+        "nodes": [
+          "Cheap or huge-volume link offers",
+          "Paying for links directly",
+          "Frequent link exchanges",
+          "Low-quality article directories"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing in notebook desk",
+          "person writing notes desk",
+          "woman writing notebook"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What works",
+        "nodes": [
+          "Quality guest posts on relevant sites",
+          "Helpful comments in industry forums",
+          "Press releases about real news",
+          "Deep links that fit the conversation",
+          "Steady pace, not spikes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "people sharing phone content",
+          "friends looking at phone",
+          "team reading laptop together"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Earn them instead",
+        "nodes": [
+          "Content people want to share",
+          "Links earned on their own",
+          "A natural link profile"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.85,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build links that last",
+        "attribution": "Digital.Marketing"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "10 links a month to hundreds? Rarely natural",
+      "copy": {
+        "youtubeTitle": "Link Velocity: Why a Sudden Spike in Backlinks Looks Unnatural",
+        "youtubeDescription": "Natural links grow in a slow climb. Going from 10 links in a month to hundreds is rarely natural unless something went viral, and today that kind of spike almost guarantees a penalty.\n\nNatural vs. unnatural links, in full: https://seo.co/natural-vs-unnatural-links/\nLink.Build: https://link.build\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building: https://seo.co/link-building/\nLink velocity: https://seo.co/link-velocity/\nLink schemes: https://seo.co/link-scheme/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Natural links grow in a slow climb. Going from 10 links in a month to hundreds is rarely natural unless something went viral, and today that kind of spike almost guarantees a penalty.",
+        "tiktokCaption": "Natural links grow in a slow climb. Going from 10 links in a month to hundreds is rarely natural unless something went viral, and today that kind of spike almost guarantees a penalty.",
+        "facebookCaption": "Natural links grow in a slow climb. Going from 10 links in a month to hundreds is rarely natural unless something went viral, and today that kind of spike almost guarantees a penalty.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#Backlinks"
+        ],
+        "title": "Link Velocity: Why a Sudden Spike in Backlinks Looks Unnatural",
+        "text": "Natural links grow in a slow climb. Going from 10 links in a month to hundreds is rarely natural unless something went viral, and today that kind of spike almost guarantees a penalty."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "A healthy homepage: 2% exact-match anchors",
+      "copy": {
+        "youtubeTitle": "How Much Exact-Match Anchor Text Is Too Much?",
+        "youtubeDescription": "A healthy homepage anchor profile: 89% natural anchors, 9% blended and just 2% exact match. When too many links share the same keyword phrase, Google reads it as manipulation.\n\nNatural vs. unnatural links, in full: https://seo.co/natural-vs-unnatural-links/\nLink.Build: https://link.build\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building: https://seo.co/link-building/\nLink velocity: https://seo.co/link-velocity/\nLink schemes: https://seo.co/link-scheme/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A healthy homepage anchor profile: 89% natural anchors, 9% blended and just 2% exact match. When too many links share the same keyword phrase, Google reads it as manipulation.",
+        "tiktokCaption": "A healthy homepage anchor profile: 89% natural anchors, 9% blended and just 2% exact match. When too many links share the same keyword phrase, Google reads it as manipulation.",
+        "facebookCaption": "A healthy homepage anchor profile: 89% natural anchors, 9% blended and just 2% exact match. When too many links share the same keyword phrase, Google reads it as manipulation.",
+        "hashtags": [
+          "#SEO",
+          "#AnchorText",
+          "#Backlinks"
+        ],
+        "title": "How Much Exact-Match Anchor Text Is Too Much?",
+        "text": "A healthy homepage anchor profile: 89% natural anchors, 9% blended and just 2% exact match. When too many links share the same keyword phrase, Google reads it as manipulation."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "What Google calls a link scheme",
+      "copy": {
+        "youtubeTitle": "4 Kinds of Links Google Calls a Link Scheme",
+        "youtubeDescription": "Any links intended to manipulate PageRank may be considered part of a link scheme: buying or selling links, excessive link exchanges, large-scale guest posting with keyword-rich anchors, and automated link programs.\n\nNatural vs. unnatural links, in full: https://seo.co/natural-vs-unnatural-links/\nLink.Build: https://link.build\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building: https://seo.co/link-building/\nLink velocity: https://seo.co/link-velocity/\nLink schemes: https://seo.co/link-scheme/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Any links intended to manipulate PageRank may be considered part of a link scheme: buying or selling links, excessive link exchanges, large-scale guest posting with keyword-rich anchors, and automated link programs.",
+        "tiktokCaption": "Any links intended to manipulate PageRank may be considered part of a link scheme: buying or selling links, excessive link exchanges, large-scale guest posting with keyword-rich anchors, and automated link programs.",
+        "facebookCaption": "Any links intended to manipulate PageRank may be considered part of a link scheme: buying or selling links, excessive link exchanges, large-scale guest posting with keyword-rich anchors, and automated link programs.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#GoogleSearch"
+        ],
+        "title": "4 Kinds of Links Google Calls a Link Scheme",
+        "text": "Any links intended to manipulate PageRank may be considered part of a link scheme: buying or selling links, excessive link exchanges, large-scale guest posting with keyword-rich anchors, and automated link programs."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build links that last",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Is your link profile natural?",
+  "youtube": {
+    "description": "Google treats a natural link as one you had no part in creating, and any link built to manipulate PageRank as a possible link scheme. Tim Carter walks through the five signals that separate natural links from unnatural ones (source, anchor text, diversity, context and link velocity), what to avoid, and how to build a backlink profile that is natural because it is earned.\n\nNatural vs. unnatural links, in full: https://seo.co/natural-vs-unnatural-links/\nLink.Build: https://link.build\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building: https://seo.co/link-building/\nLink velocity: https://seo.co/link-velocity/\nLink schemes: https://seo.co/link-scheme/\n\nChapters\n0:00 Intro\n0:17 Why natural links matter\n0:45 What Google calls a link scheme\n1:16 Signal 1: the source\n1:41 Signal 2: anchor text\n2:16 Signal 3: diversity\n2:49 Signal 4: context\n3:13 Signal 5: link velocity\n3:43 What to avoid\n4:03 What works\n4:28 Earn them instead\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "natural backlinks",
+      "unnatural links",
+      "link building",
+      "backlink profile",
+      "anchor text",
+      "link velocity",
+      "SEO",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why natural links matter"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What Google calls a link scheme"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Signal 1: the source"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Signal 2: anchor text"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Signal 3: diversity"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Signal 4: context"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Signal 5: link velocity"
+      },
+      {
+        "segmentId": "n09",
+        "label": "What to avoid"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What works"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Earn them instead"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11,
+      "crop": "560:620:820:20"
+    },
+    "master": {
+      "kicker": "Healthy homepage anchors",
+      "figure": "89%",
+      "line": "natural. Is yours?",
+      "note": "Exact match: just 2% · example profile"
+    },
+    "sh1": {
+      "kicker": "New links per month",
+      "from": "10",
+      "figure": "100s",
+      "line": "Rarely natural",
+      "note": "Unless something went viral"
+    },
+    "sh2": {
+      "kicker": "Exact-match anchors",
+      "figure": "2%",
+      "line": "on a healthy homepage",
+      "note": "89% natural, 9% blended · example profile"
+    },
+    "sh3": {
+      "kicker": "Paid links? Link swaps?",
+      "figure": "Link scheme",
+      "line": "in Google's eyes",
+      "note": "Links meant to manipulate PageRank"
+    }
+  }
+}
