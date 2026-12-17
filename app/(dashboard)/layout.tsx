@@ -9,6 +9,7 @@ import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { WorkspaceCookieSync } from "@/components/layout/WorkspaceCookieSync";
 import { cookies, headers } from "next/headers";
 import { customOrigin, shellOriginFor } from "@/lib/custom-domain";
+import { CustomOriginProvider } from "@/components/custom-domain/CustomOrigin";
 import { loadShellNav } from "@erp-ui/server";
 import { getKeyStatus } from "@/lib/ai/client";
 import { ByokBanner } from "@/components/ui/ByokBanner";
@@ -101,7 +102,8 @@ export default async function DashboardLayout({ children }: { children: React.Re
 
 
   return (
-    <>
+    // The custom origin for client pages (connect buttons): null on our hosts.
+    <CustomOriginProvider origin={origin}>
       {activeWorkspaceId && <WorkspaceCookieSync workspaceId={activeWorkspaceId} />}
       <AppShell
       brand={brand}
@@ -125,6 +127,6 @@ export default async function DashboardLayout({ children }: { children: React.Re
           this module rather than remembered per page. */}
       <AgentDock moduleKey="marketing" />
     </AppShell>
-    </>
+    </CustomOriginProvider>
   );
 }

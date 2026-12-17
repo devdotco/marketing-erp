@@ -1,7 +1,7 @@
 import { randomBytes } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { withBase } from "@/lib/base-path";
-import { appUrlFor } from "@/lib/custom-domain";
+import { appUrlFor, connectElsewhereMessage, customOrigin } from "@/lib/custom-domain";
 import { GOOGLE_STATE_COOKIE, googleAuthUrl, googleScopes } from "@/lib/integrations/google";
 import { integrationAdmin } from "@/lib/integrations/route-auth";
 
@@ -16,6 +16,14 @@ export async function GET(req: NextRequest) {
 
   const provider = (req.nextUrl.searchParams.get("provider") ?? "").toUpperCase();
   if (!googleScopes(provider)) return back("Unknown Google integration");
+
+  // Defence in depth for the hidden button: on an agency custom domain this
+  // flow cannot complete (the redirect URI is registered on app.erp.io), so
+  // refuse before any state cookie is set and send them back to the page.
+  if (customOrigin(req.headers)) {
+    const page = `/integrations/connect/${provider.toLowerCase()}?error=${encodeURIComponent(connectElsewhereMessage("Google"))}`;
+    return NextResponse.redirect(appUrlFor(req.headers, page));
+  }
 
   const who = await integrationAdmin();
   if (!who.ok) return back(who.error);

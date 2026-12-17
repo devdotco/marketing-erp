@@ -160,11 +160,19 @@ export const { handlers, auth, signIn, signOut } = NextAuth(async (req) => {
         },
       }),
 
-      GoogleProvider({
-        clientId: process.env.GOOGLE_CLIENT_ID ?? "",
-        clientSecret: process.env.GOOGLE_CLIENT_SECRET ?? "",
-        allowDangerousEmailAccountLinking: true,
-      }),
+      // Not offered on an agency custom domain (email-only there, 2026-12-17):
+      // Google's redirect URI is registered on app.erp.io, so a flow started
+      // on the custom host cannot complete. The sign-in pages hide the button;
+      // this makes /api/auth/signin/google refuse too.
+      ...(origin
+        ? []
+        : [
+            GoogleProvider({
+              clientId: process.env.GOOGLE_CLIENT_ID ?? "",
+              clientSecret: process.env.GOOGLE_CLIENT_SECRET ?? "",
+              allowDangerousEmailAccountLinking: true,
+            }),
+          ]),
 
       // SendGrid email provider for magic links — no nodemailer required
       SendGridProvider({

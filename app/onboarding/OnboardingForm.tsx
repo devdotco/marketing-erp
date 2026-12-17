@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { apiFetch } from "@/lib/base-path";
+import { ProductLabel } from "@/components/custom-domain/CustomOrigin";
 
 const STEPS = [
   { id: 1, label: "Your business", hint: "Help agents understand what you do" },
@@ -77,7 +78,7 @@ export default function OnboardingPage() {
         >
           <span style={{ color: "var(--bg)", fontSize: 11, fontWeight: 700 }}>M</span>
         </div>
-        <span style={{ fontSize: 13, fontWeight: 600 }}>marketing.erp.io</span>
+        <span style={{ fontSize: 13, fontWeight: 600 }}><ProductLabel /></span>
       </div>
 
       {/* Step indicators */}

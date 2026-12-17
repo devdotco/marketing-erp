@@ -5,6 +5,9 @@ import { resolveWorkspaceId, requireWorkspaceAccess } from "@/lib/actions/worksp
 import { prisma } from "@/lib/prisma";
 import Link from "next/link";
 import { DeleteButton } from "@/components/social/DeleteButton";
+import { headers } from "next/headers";
+import { customOrigin } from "@/lib/custom-domain";
+import { PlatformOnlyNote } from "@/components/custom-domain/CustomOrigin";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
@@ -26,6 +29,8 @@ function isExpiringSoon(expiresAt: Date | null): boolean {
 export default async function SocialAccountsPage() {
   const session = await getServerSession();
   if (!session?.user) redirect("/login");
+  // An agency's custom domain, or null on our own hosts (lib/custom-domain.ts).
+  const origin = customOrigin(await headers());
 
   const workspaceId = await resolveWorkspaceId();
   if (!workspaceId) redirect("/onboarding");
@@ -85,66 +90,77 @@ export default async function SocialAccountsPage() {
           }}
         >
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-            <a
-              href={withBase("/api/linkedin/connect")}
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 8,
-                padding: "8px 16px",
-                background: "rgba(10,102,194,0.1)",
-                border: "1px solid rgba(10,102,194,0.4)",
-                borderRadius: 6,
-                fontSize: 13,
-                fontWeight: 600,
-                color: "#0a66c2",
-                textDecoration: "none",
-                cursor: "pointer",
-              }}
-            >
-              <span style={{ fontWeight: 700, fontSize: 11 }}>LI</span>
-              Connect LinkedIn (Personal)
-            </a>
-            <a
-              href={withBase("/api/linkedin/pages/connect")}
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 8,
-                padding: "8px 16px",
-                background: "rgba(10,102,194,0.1)",
-                border: "1px solid rgba(10,102,194,0.4)",
-                borderRadius: 6,
-                fontSize: 13,
-                fontWeight: 600,
-                color: "#0a66c2",
-                textDecoration: "none",
-                cursor: "pointer",
-              }}
-            >
-              <span style={{ fontWeight: 700, fontSize: 11 }}>LI</span>
-              Connect LinkedIn Page
-            </a>
-            <a
-              href={withBase("/api/x/connect")}
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 8,
-                padding: "8px 16px",
-                background: "var(--surface-2)",
-                border: "1px solid var(--border)",
-                borderRadius: 6,
-                fontSize: 13,
-                fontWeight: 600,
-                color: "var(--text)",
-                textDecoration: "none",
-                cursor: "pointer",
-              }}
-            >
-              <span style={{ fontWeight: 700, fontSize: 11 }}>X</span>
-              Connect X
-            </a>
+            {/* On an agency custom domain these OAuth flows cannot complete (their
+                redirect URIs are registered on app.erp.io), so point there instead. */}
+            {origin ? (
+              <>
+                <PlatformOnlyNote provider="LinkedIn" page="/social/accounts" />
+                <PlatformOnlyNote provider="X" page="/social/accounts" />
+              </>
+            ) : (
+              <>
+                <a
+                  href={withBase("/api/linkedin/connect")}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "8px 16px",
+                    background: "rgba(10,102,194,0.1)",
+                    border: "1px solid rgba(10,102,194,0.4)",
+                    borderRadius: 6,
+                    fontSize: 13,
+                    fontWeight: 600,
+                    color: "#0a66c2",
+                    textDecoration: "none",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span style={{ fontWeight: 700, fontSize: 11 }}>LI</span>
+                  Connect LinkedIn (Personal)
+                </a>
+                <a
+                  href={withBase("/api/linkedin/pages/connect")}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "8px 16px",
+                    background: "rgba(10,102,194,0.1)",
+                    border: "1px solid rgba(10,102,194,0.4)",
+                    borderRadius: 6,
+                    fontSize: 13,
+                    fontWeight: 600,
+                    color: "#0a66c2",
+                    textDecoration: "none",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span style={{ fontWeight: 700, fontSize: 11 }}>LI</span>
+                  Connect LinkedIn Page
+                </a>
+                <a
+                  href={withBase("/api/x/connect")}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "8px 16px",
+                    background: "var(--surface-2)",
+                    border: "1px solid var(--border)",
+                    borderRadius: 6,
+                    fontSize: 13,
+                    fontWeight: 600,
+                    color: "var(--text)",
+                    textDecoration: "none",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span style={{ fontWeight: 700, fontSize: 11 }}>X</span>
+                  Connect X
+                </a>
+              </>
+            )}
           </div>
 
           {/* LinkedIn rate limit notice */}

@@ -10,6 +10,7 @@
 import {
   requestHost, isPlatformHost, customOrigin, domainRailLinks, appUrlFor,
   shellOriginFor, sharedCookieDomain, customHostRedirect,
+  platformAppUrl, connectElsewhereMessage, productLabel, pageTitle,
 } from "@/lib/custom-domain";
 import { shellHandoffUrl } from "@/lib/shell-handoff";
 
@@ -98,6 +99,20 @@ await (async () => {
   check("rail: shell pages on this host",
     rail.homeHref === "https://portal.acme-agency.com/home" && rail.signOutHref === "https://portal.acme-agency.com/sign-out"
       && rail.notificationsHref === "https://portal.acme-agency.com/notifications");
+}
+
+// ── email-only / platform-only connections, neutral copy ─────────────────
+{
+  check("platformAppUrl is app.erp.io/marketing regardless of NEXT_PUBLIC_APP_URL",
+    platformAppUrl("/integrations/connect/google_analytics") === "https://app.erp.io/marketing/integrations/connect/google_analytics");
+  check("connectElsewhereMessage names the provider and app.erp.io",
+    connectElsewhereMessage("LinkedIn").startsWith("Connect LinkedIn from app.erp.io"));
+  check("productLabel unchanged on our hosts", productLabel(null) === "marketing.erp.io");
+  check("productLabel neutral on a custom host", productLabel("https://portal.acme-agency.com") === "Marketing");
+  check("pageTitle uses the root template on our hosts", pageTitle(null, "Sign in") === "Sign in");
+  const t = pageTitle("https://portal.acme-agency.com", "Sign in");
+  check("pageTitle names no erp.io on a custom host",
+    typeof t === "object" && t.absolute === "Sign in | Marketing" && !/erp/i.test(t.absolute), t);
 }
 
 console.log(failures ? `\n${failures} failure(s)` : "\nall passed");

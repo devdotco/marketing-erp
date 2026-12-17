@@ -108,3 +108,42 @@ export function customHostRedirect(origin: string) {
     return origin;
   };
 }
+
+/**
+ * Marketing on app.erp.io, for the few things that only work there.
+ *
+ * Third-party OAuth (Google sign-in; Google/Microsoft/Meta/TikTok/X/LinkedIn
+ * connections) calls back to a redirect URI registered with the provider on
+ * the platform host. Started on a custom domain, the flow's state cookie and
+ * host-only session are on the wrong host when the provider calls back, so it
+ * cannot complete. Decision (2026-12-17): email-only sign-in on custom
+ * domains, and connections are made from app.erp.io. Hard-coded rather than
+ * NEXT_PUBLIC_APP_URL, which the Dockerfile bakes as marketing.erp.io.
+ */
+export const PLATFORM_APP_URL = "https://app.erp.io/marketing";
+
+/** `https://app.erp.io/marketing<path>`. */
+export function platformAppUrl(path = "/"): string {
+  return `${PLATFORM_APP_URL}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
+/** Query value a refused start/connect route sends back with (`?error=`). */
+export function connectElsewhereMessage(provider: string): string {
+  return `Connect ${provider} from app.erp.io — it can't be connected on this domain.`;
+}
+
+/**
+ * The product name in page chrome: neutral on an agency's domain (the agency's
+ * clients should not see erp.io), unchanged on ours.
+ */
+export function productLabel(origin: string | null): string {
+  return origin ? "Marketing" : "marketing.erp.io";
+}
+
+/**
+ * A page's metadata title: the root template ("%s | Marketing ERP | ERP.io")
+ * on our hosts, a neutral absolute title on an agency's domain.
+ */
+export function pageTitle(origin: string | null, title: string): string | { absolute: string } {
+  return origin ? { absolute: `${title} | Marketing` } : title;
+}

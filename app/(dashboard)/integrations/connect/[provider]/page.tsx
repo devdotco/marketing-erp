@@ -9,6 +9,9 @@ import { SETUP_GUIDES } from "@/lib/integrations/guides";
 import { SetupGuide } from "@/components/integrations/SetupGuide";
 import { WebhookUrl } from "@/components/integrations/WebhookUrl";
 import { PayloadConnect } from "@/components/integrations/PayloadConnect";
+// On an agency custom domain these flows cannot complete; OAuthStart swaps the
+// button for a link to the same page on app.erp.io (lib/custom-domain.ts).
+import { OAuthStart } from "@/components/custom-domain/CustomOrigin";
 
 const panel: React.CSSProperties = {
   padding: "20px 20px 24px",
@@ -245,9 +248,9 @@ function GoogleConnect({ provider, name }: { provider: string; name: string }) {
         <div style={panel}>
           <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
             {/* A plain anchor: this is a full-page hop to Google, not a client route. */}
-            <a href={startHref} className="btn btn-primary">
+            <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
               Continue with Google
-            </a>
+            </OAuthStart>
             <Link href="/integrations" className="btn btn-ghost">
               Cancel
             </Link>
@@ -273,9 +276,9 @@ function GoogleConnect({ provider, name }: { provider: string; name: string }) {
       <div style={panel}>
         <p style={{ fontSize: 13, color: "var(--danger)", margin: 0 }}>{state.error}</p>
         <div style={{ display: "flex", gap: 10 }}>
-          <a href={startHref} className="btn btn-primary">
+          <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Reconnect with Google
-          </a>
+          </OAuthStart>
           <Link href="/integrations" className="btn btn-ghost">
             Back
           </Link>
@@ -308,9 +311,9 @@ function GoogleConnect({ provider, name }: { provider: string; name: string }) {
           <button className="btn btn-primary" disabled={!choice || saving} onClick={save}>
             {saving ? "Saving…" : "Save"}
           </button>
-          <a href={startHref} className="btn btn-ghost">
+          <OAuthStart href={startHref} className="btn btn-ghost" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Use a different Google account
-          </a>
+          </OAuthStart>
         </div>
       </div>
     </>
@@ -346,9 +349,9 @@ function MicrosoftConnect({ provider, name }: { provider: string; name: string }
       <div style={panel}>
         <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
           {/* A plain anchor: this is a full-page hop to Microsoft, not a client route. */}
-          <a href={startHref} className="btn btn-primary">
+          <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Continue with Microsoft
-          </a>
+          </OAuthStart>
           <Link href="/integrations" className="btn btn-ghost">
             Cancel
           </Link>
@@ -382,9 +385,9 @@ function TiktokConnect({ provider, name }: { provider: string; name: string }) {
       <div style={panel}>
         <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
           {/* A plain anchor: this is a full-page hop to TikTok, not a client route. */}
-          <a href={startHref} className="btn btn-primary">
+          <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Continue with TikTok
-          </a>
+          </OAuthStart>
           <Link href="/integrations" className="btn btn-ghost">
             Cancel
           </Link>
@@ -474,9 +477,9 @@ function MetaConnect({ provider, name }: { provider: string; name: string }) {
       <div style={panel}>
         <p style={{ fontSize: 13, color: "var(--danger)", margin: 0 }}>{state.error}</p>
         <div style={{ display: "flex", gap: 10 }}>
-          <a href={startHref} className="btn btn-primary">
+          <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Reconnect with Facebook
-          </a>
+          </OAuthStart>
           <Link href="/integrations" className="btn btn-ghost">
             Back
           </Link>
@@ -525,9 +528,9 @@ function MetaConnect({ provider, name }: { provider: string; name: string }) {
       <div style={panel}>
         <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
           {/* A plain anchor: this is a full-page hop to Facebook, not a client route. */}
-          <a href={startHref} className="btn btn-primary">
+          <OAuthStart href={startHref} className="btn btn-primary" provider={name} page={`/integrations/connect/${provider.toLowerCase()}`}>
             Continue with Facebook
-          </a>
+          </OAuthStart>
           <Link href="/integrations" className="btn btn-ghost">
             Cancel
           </Link>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { apiFetch } from "@/lib/base-path";
+import { ProductLabel } from "@/components/custom-domain/CustomOrigin";
 
 export default function ForgotPasswordPage() {
   const [email, setEmail] = useState("");
@@ -36,7 +37,7 @@ export default function ForgotPasswordPage() {
           <div style={{ width: 24, height: 24, background: "var(--text)", borderRadius: 5, display: "flex", alignItems: "center", justifyContent: "center" }}>
             <span style={{ color: "var(--bg)", fontSize: 11, fontWeight: 700 }}>M</span>
           </div>
-          <span style={{ fontSize: 13, fontWeight: 600 }}>marketing.erp.io</span>
+          <span style={{ fontSize: 13, fontWeight: 600 }}><ProductLabel /></span>
         </div>
 
         {state === "sent" ? (
