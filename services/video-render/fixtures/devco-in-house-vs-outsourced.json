@@ -1,0 +1,986 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bDevOps\\b",
+        "say": "Dev Ops",
+        "display": "DevOps"
+      },
+      {
+        "match": "\\bAI\\b",
+        "say": "A I",
+        "display": "AI"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "suit"
+  },
+  "source": {
+    "url": "https://dev.co/in-house-vs-outsourced",
+    "title": "In-House vs. Outsourced Development | Which Model Fits You?",
+    "hash": "devco-in-house-vs-outsourced-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/in-house-vs-outsourced",
+      "title": "DEV.co, In-House vs. Outsourced Development: Which Model Fits You?"
+    }
+  ],
+  "titleOptions": [
+    "In-House vs. Outsourced Development: Keep the Core, Flex the Rest",
+    "Should You Hire a Dev Team or Outsource? It's Rarely All-or-Nothing",
+    "In-House vs. Outsourced Developers: Which Work Belongs Where"
+  ],
+  "cta": {
+    "text": "Keep the core. Flex the rest.",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Hire or outsource?",
+  "youtube": {
+    "title": "In-House vs. Outsourced Development: Keep the Core, Flex the Rest",
+    "description": "Hiring an in-house engineering team builds long-term capacity, but it takes months to recruit and ramp; a development partner can start in days to weeks and scale with demand. Nate Nead of DEV.co compares the two on time to start, cost, flexibility, expertise and institutional knowledge, and shows how to keep core product work in-house while a partner carries the spiky, specialized or urgent work.\n\nDEV.co: https://dev.co/\nIn-house vs. outsourced development: https://dev.co/in-house-vs-outsourced\n\nChapters\n0:00 Intro\n0:18 It's rarely all-or-nothing\n0:51 Time to start\n1:11 Cost\n1:30 Flexibility and expertise\n1:54 Institutional knowledge\n2:17 The hybrid sweet spot\n2:42 What usually lives where\n3:16 In-house or partner: a simple rule\n3:39 Isn't outsourcing riskier?\n3:59 Keeping knowledge, growing a team\n4:19 How to split the work\n4:40 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "in-house vs outsourced development",
+      "outsourcing software development",
+      "hire developers",
+      "development partner",
+      "dedicated development team",
+      "hybrid engineering team",
+      "software outsourcing",
+      "DEV.co"
+    ],
+    "chapters": [
+      "0:00 Intro",
+      "0:18 It's rarely all-or-nothing",
+      "0:51 Time to start",
+      "1:11 Cost",
+      "1:30 Flexibility and expertise",
+      "1:54 Institutional knowledge",
+      "2:17 The hybrid sweet spot",
+      "2:42 What usually lives where",
+      "3:16 In-house or partner: a simple rule",
+      "3:39 Isn't outsourcing riskier?",
+      "3:59 Keeping knowledge, growing a team",
+      "4:19 How to split the work",
+      "4:40 Wrap-up"
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8
+    },
+    "master": {
+      "kicker": "In-house vs. outsourced",
+      "figure": "Hire or outsource?",
+      "line": "Keep the core. Flex the rest.",
+      "note": "via dev.co"
+    },
+    "sh1": {
+      "kicker": "Time to start",
+      "from": "Months",
+      "figure": "Weeks",
+      "line": "to start with a partner",
+      "note": "via dev.co"
+    },
+    "sh2": {
+      "kicker": "In-house vs. partner",
+      "figure": "Keep or flex?",
+      "line": "What stays in-house",
+      "note": "via dev.co"
+    },
+    "sh3": {
+      "kicker": "Outsourcing risk",
+      "figure": "Riskier?",
+      "line": "Only with the wrong partner",
+      "note": "via dev.co"
+    }
+  },
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Should you hire an engineering team, or bring in a development partner? Most companies frame it as one or the other, and that's a false choice. I'm Nate Nead with DEV.co. Today: how the two models compare on time, cost and flexibility, which work belongs where, and how to build a mix that fits your stage.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Hiring builds long-term capacity, but it's slow and expensive to start. A partner ships now, and flexes with demand. And it's rarely all-or-nothing. The real question isn't hire a team versus outsource everything. It's which work belongs in-house, and which is better handled by a flexible partner. Core, long-lived product knowledge usually wants to live in-house. Spiky demand, specialized skills and getting started fast are where a partner shines. The strongest setups combine the two deliberately, rather than treating it as an ideological choice.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with time. An in-house team takes months to get going. You recruit, you hire, and then every new engineer needs time to ramp up. Hiring is slow by nature, and that's before anyone ships a line of code. A partner can start in days to weeks. If the work has a deadline, that gap can decide the whole question.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then cost. In-house means salaries, benefits and overhead, and you carry them whether the workload is heavy or light. A partner works by the project or by the month, with no overhead on your side. You pay for the work you need, when you need it. With a team on payroll, even ramp-up time is paid time.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Flexibility follows the same pattern. Once you hire, your capacity is fixed. With a partner, you scale up or down as demand changes. Then look at expertise. An in-house team covers what you hired it for. A partner brings a wide bench across specialties, so the skill you need next month is already there. That matters when a project ends, or when the next one needs a skill nobody on staff has.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "There's one place in-house clearly wins: institutional knowledge. It stays in-house. The people who build your product understand why it works the way it does, and that context is hard to replace. With a partner, that knowledge needs a deliberate handoff. So in-house is best for core, ongoing product work, and a partner is best for speed, spikes and specialized skills.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "That points to the hybrid sweet spot: keep the core, and flex the rest. Instead of debating models, you decide work by work. Hold your differentiating product knowledge in-house, and use a partner for the work that's spiky, specialized or urgent: a launch push, an AI feature, a modernization. You get speed and flexibility, without giving up ownership of what matters most.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "So what usually lives where? In-house: core product engineering, the ongoing work at the heart of your product, where deep context compounds. And product and domain knowledge, the understanding of your users and your business that should stay with you. With a partner: launch pushes and spikes, extra senior capacity for a deadline, without hiring you'll regret later. And specialized skills like AI, DevOps and modernization, expertise you don't need full-time. Put simply: what makes you different stays with you. What comes and goes can flex.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Here's a simple rule. Choose in-house when the work is core to your product, it's ongoing, and you can afford the months and the cost to recruit and ramp. Choose a partner when you need to move now, when demand is spiky, or when you need skills you won't keep busy full-time. Most companies will find both lists apply, to different parts of the roadmap. That's the point: the answer is a deliberate mix.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Isn't outsourcing riskier? It can be, with the wrong partner. With senior staff, code review, clear ownership and a proper handoff, the work is yours, and the risk is low. And you avoid a different risk entirely: a bad full-time hire. Risk comes from how the work is run, not from where the engineers sit.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Will you lose institutional knowledge? Only if handoff is neglected. We document, we work in your repos, and we can pair with your team, so knowledge transfers instead of walking out the door. And a partner can become your team over time. Many clients use a dedicated or fractional team as their de facto engineering org, and scale it as they grow.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "So how do you split the work? Start with your own situation: your team, your budget and your timeline. Then go through your roadmap piece by piece. Core, ongoing product work stays with your team. Work that's spiky, specialized or urgent goes to a partner. And revisit the split as you grow, because the right mix depends on your stage.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So it's not in-house or outsourced. It's which work goes where. Tell us your team, your budget and your timeline, and we'll recommend an honest split between in-house and partner. Learn more at DEV.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team meeting office",
+          "developers discussing project laptop",
+          "business team planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.28,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "It's rarely all-or-nothing",
+        "nodes": [
+          "In-house: core, long-lived product knowledge",
+          "Partner: spiky demand",
+          "Partner: specialized skills",
+          "Partner: getting started fast"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer coding laptop",
+          "programmer writing code computer",
+          "software developer typing code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "job interview office",
+          "hiring interview handshake",
+          "recruiter interview candidate"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Time to start",
+        "nodes": [
+          "In-house: months (recruiting + ramp)",
+          "Partner: days to weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar deadline planning",
+          "project timeline planning office",
+          "wall calendar planning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Cost",
+        "nodes": [
+          "In-house: salaries, benefits, overhead",
+          "Partner: project or monthly, no overhead"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business budget planning laptop",
+          "accountant spreadsheet computer",
+          "financial planning office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Flexibility",
+        "nodes": [
+          "In-house: fixed once hired",
+          "Partner: scale up or down"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.4,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Expertise breadth",
+        "nodes": [
+          "In-house: what you hired for",
+          "Partner: wide bench across specialties"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team of developers office",
+          "software team collaborating",
+          "developers working together computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "In-house vs. outsourced, side by side",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/in-house-vs-outsourced",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/in-house-vs-outsourced",
+        "selector": "section:has(table.sp-table)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer looking at code monitor",
+          "software engineer computer screens",
+          "code on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Keep the core; flex the rest",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/in-house-vs-outsourced",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/in-house-vs-outsourced",
+        "selector": "section:has(div.sp-split)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "product team meeting whiteboard",
+          "office meeting sticky notes",
+          "team planning meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.12,
+      "to": 0.88,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What usually lives where",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/in-house-vs-outsourced",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/in-house-vs-outsourced",
+        "selector": "section:has(div.sp-cards)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers racks",
+          "devops engineer monitoring screens"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Choose in-house when",
+        "nodes": [
+          "The work is core to your product",
+          "It's ongoing",
+          "You can afford the months and cost to recruit and ramp"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Choose a partner when",
+        "nodes": [
+          "You need to move now",
+          "Demand is spiky",
+          "You need skills you won't keep busy full-time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people office discussion",
+          "team discussion office",
+          "business meeting laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Lower-risk outsourcing",
+        "nodes": [
+          "Senior staff",
+          "Code review",
+          "Clear ownership",
+          "Proper handoff"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pair programming two developers",
+          "two programmers working together",
+          "colleagues looking at laptop code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Knowledge that transfers",
+        "nodes": [
+          "Documentation",
+          "Work in your repos",
+          "Pairing with your team"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers team office",
+          "startup team working laptops",
+          "team working computers office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "product roadmap planning whiteboard",
+          "team planning sticky notes wall",
+          "project planning meeting laptop"
+        ],
+        "text": "",
+        "attribution": "",
+        "type": "broll"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "template": "flow",
+        "title": "How to split the work",
+        "nodes": [
+          "Your team, budget and timeline",
+          "Sort the roadmap, piece by piece",
+          "Core and ongoing: in-house",
+          "Spiky, specialized, urgent: partner"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "type": "diagram"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.8,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Keep the core. Flex the rest.",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03",
+        "n04"
+      ],
+      "hook": "Months to hire. Weeks with a partner.",
+      "copy": {
+        "youtubeTitle": "In-House vs. Outsourced: Months to Start, or Days to Weeks?",
+        "youtubeDescription": "An in-house team takes months to start: recruiting, hiring, then ramp-up. A partner can start in days to weeks, works by the project or the month, and carries no overhead on your side.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nIn-house vs. outsourced development: https://dev.co/in-house-vs-outsourced\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An in-house team takes months to start: recruiting, hiring, then ramp-up. A partner can start in days to weeks, works by the project or the month, and carries no overhead on your side.",
+        "tiktokCaption": "An in-house team takes months to start: recruiting, hiring, then ramp-up. A partner can start in days to weeks, works by the project or the month, and carries no overhead on your side.",
+        "facebookCaption": "An in-house team takes months to start: recruiting, hiring, then ramp-up. A partner can start in days to weeks, works by the project or the month, and carries no overhead on your side.",
+        "title": "In-House vs. Outsourced: Months to Start, or Days to Weeks?",
+        "text": "An in-house team takes months to start: recruiting, hiring, then ramp-up. A partner can start in days to weeks, works by the project or the month, and carries no overhead on your side.",
+        "hashtags": [
+          "#SoftwareDevelopment",
+          "#Outsourcing",
+          "#Hiring"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "What stays in-house, and what to flex",
+      "copy": {
+        "youtubeTitle": "What Should Stay In-House, and What a Development Partner Should Carry",
+        "youtubeDescription": "Keep core product engineering and your product and domain knowledge in-house. Use a partner for launch pushes, spikes and specialized skills like AI, DevOps and modernization.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nIn-house vs. outsourced development: https://dev.co/in-house-vs-outsourced\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Keep core product engineering and your product and domain knowledge in-house. Use a partner for launch pushes, spikes and specialized skills like AI, DevOps and modernization.",
+        "tiktokCaption": "Keep core product engineering and your product and domain knowledge in-house. Use a partner for launch pushes, spikes and specialized skills like AI, DevOps and modernization.",
+        "facebookCaption": "Keep core product engineering and your product and domain knowledge in-house. Use a partner for launch pushes, spikes and specialized skills like AI, DevOps and modernization.",
+        "title": "What Should Stay In-House, and What a Development Partner Should Carry",
+        "text": "Keep core product engineering and your product and domain knowledge in-house. Use a partner for launch pushes, spikes and specialized skills like AI, DevOps and modernization.",
+        "hashtags": [
+          "#SoftwareDevelopment",
+          "#EngineeringTeam",
+          "#Outsourcing"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10",
+        "n11"
+      ],
+      "hook": "Is outsourcing development riskier?",
+      "copy": {
+        "youtubeTitle": "Is Outsourcing Software Development Riskier? Only With the Wrong Partner",
+        "youtubeDescription": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nIn-house vs. outsourced development: https://dev.co/in-house-vs-outsourced\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
+        "tiktokCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
+        "facebookCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
+        "title": "Is Outsourcing Software Development Riskier? Only With the Wrong Partner",
+        "text": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
+        "hashtags": [
+          "#Outsourcing",
+          "#SoftwareDevelopment",
+          "#CodeReview"
+        ]
+      }
+    }
+  ]
+}
