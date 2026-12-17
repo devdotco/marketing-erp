@@ -42,6 +42,9 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
     // SalesDeveloper → Marketing, authenticated by a signed SalesDeveloper
     // assertion (lib/auth/salesdev-assertion.ts), never a session. Fails closed.
     pathname.startsWith("/api/salesdev") ||
+    // app.erp.io/agency → Marketing rollup, authenticated by a shell-signed
+    // agency assertion (lib/auth/agency-assertion.ts), never a session. Fails closed.
+    pathname.startsWith("/api/agency/") ||
     // Shell workspace-mirror: authenticated by the shell's signature (events)
     // or the shell service secret (reconcile), never by a browser session.
     pathname.startsWith("/api/shell-mirror") ||
