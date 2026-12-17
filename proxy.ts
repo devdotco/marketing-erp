@@ -1,6 +1,6 @@
 import { auth } from "@/lib/auth";
 import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import type { NextFetchEvent, NextRequest } from "next/server";
 import { BASE_PATH, withBase } from "@/lib/base-path";
 import { SHELL_SESSION_COOKIE, shellHandoffUrl } from "@/lib/shell-handoff";
 import { customOrigin } from "@/lib/custom-domain";
@@ -11,7 +11,7 @@ function stripBase(pathname: string): string {
   return pathname.startsWith(`${BASE_PATH}/`) ? pathname.slice(BASE_PATH.length) : pathname;
 }
 
-export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAdmin?: boolean } } | null }) => {
+const authProxy = auth((req: NextRequest & { auth: { user?: { id: string; isSuperAdmin?: boolean } } | null }) => {
   // The mount, removed before anything is matched.
   //
   // What `nextUrl.pathname` contains here is not something to assume: Next has
@@ -123,6 +123,16 @@ export default auth((req: NextRequest & { auth: { user?: { id: string; isSuperAd
 
   return NextResponse.next();
 });
+
+// `lib/auth.ts` builds NextAuth lazily (`NextAuth(async (req) => config)`), and
+// in lazy mode `auth(handler)` returns a PROMISE of the wrapped handler, not the
+// handler itself (next-auth/lib/index.js). Exported directly, Next sees a
+// non-function and fails every request with "The Proxy file must export a
+// function" (500 on all of app.erp.io/marketing, 2026-12-17). Await it here.
+export default async function proxy(req: NextRequest, ev: NextFetchEvent) {
+  const handler = (await authProxy) as unknown as (r: NextRequest, e: NextFetchEvent) => ReturnType<typeof NextResponse.next>;
+  return handler(req, ev);
+}
 
 export const config = {
   matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.png$|.*\\.svg$).*)"],
