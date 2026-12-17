@@ -26,7 +26,8 @@
   },
   "presenter": {
     "person": "nate",
-    "setting": "studio"
+    "setting": "studio",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
   },
   "source": {
     "url": "https://dev.co/in-house-vs-outsourced",
@@ -83,31 +84,32 @@
   "thumbnails": {
     "face": {
       "scene": "s01",
-      "atSec": 8
+      "atSec": 6.0,
+      "crop": "760:840:550:0"
     },
     "master": {
-      "kicker": "In-house vs. outsourced",
+      "kicker": "Dev team",
       "figure": "Hire or outsource?",
-      "line": "Keep the core. Flex the rest.",
+      "line": "Keep the core",
       "note": "via dev.co"
     },
     "sh1": {
       "kicker": "Time to start",
       "from": "Months",
       "figure": "Weeks",
-      "line": "to start with a partner",
+      "line": "with a partner",
       "note": "via dev.co"
     },
     "sh2": {
-      "kicker": "In-house vs. partner",
-      "figure": "Keep or flex?",
-      "line": "What stays in-house",
+      "kicker": "Dev work",
+      "figure": "Keep the core",
+      "line": "Flex the rest",
       "note": "via dev.co"
     },
     "sh3": {
-      "kicker": "Outsourcing risk",
+      "kicker": "Outsourcing",
       "figure": "Riskier?",
-      "line": "Only with the wrong partner",
+      "line": "Depends on the partner",
       "note": "via dev.co"
     }
   },
@@ -420,9 +422,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "business budget planning laptop",
-          "accountant spreadsheet computer",
-          "financial planning office desk"
+          "business team reviewing plans laptop",
+          "manager reviewing report laptop office",
+          "colleagues discussing documents office desk"
         ],
         "text": "",
         "attribution": ""
@@ -840,9 +842,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "product roadmap planning whiteboard",
-          "team planning sticky notes wall",
-          "project planning meeting laptop"
+          "team planning meeting laptop",
+          "product team meeting office",
+          "colleagues planning project office"
         ],
         "text": "",
         "attribution": "",
@@ -968,12 +970,12 @@
       ],
       "hook": "Is outsourcing development riskier?",
       "copy": {
-        "youtubeTitle": "Is Outsourcing Software Development Riskier? Only With the Wrong Partner",
+        "youtubeTitle": "Is Outsourcing Software Development Riskier? It Can Be, With the Wrong Partner",
         "youtubeDescription": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nIn-house vs. outsourced development: https://dev.co/in-house-vs-outsourced\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
         "instagramCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
         "tiktokCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
         "facebookCaption": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
-        "title": "Is Outsourcing Software Development Riskier? Only With the Wrong Partner",
+        "title": "Is Outsourcing Software Development Riskier? It Can Be, With the Wrong Partner",
         "text": "With senior staff, code review, clear ownership and a proper handoff, the work is yours and the risk is low. Documentation, work in your repos and pairing keep knowledge from walking out the door.",
         "hashtags": [
           "#Outsourcing",
