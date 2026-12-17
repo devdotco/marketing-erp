@@ -25,6 +25,24 @@ type Turn = { role: 'you' | 'assistant'; text: string; sources?: Source[] }
  * what lets the shell read the caller's session and, through it, ask each
  * module what that person can see.
  */
+/**
+ * Where the dock's questions go: the shell, or this page's own origin on an
+ * agency's custom domain.
+ *
+ * On a custom domain the shell is served at `/` of the SAME host and the
+ * session cookie is host-only, so a credentialed request to app.erp.io would
+ * carry no session at all. Read at call time from `window`, never during
+ * render, so server and client markup cannot disagree.
+ */
+function askUrl(): string {
+  if (typeof window !== 'undefined') {
+    const host = window.location.hostname
+    const ours = host === 'localhost' || host === '127.0.0.1' || /(^|\.)(erp\.io|vb\.co)$/.test(host)
+    if (!ours) return '/api/shell/agent/ask'
+  }
+  return `${SHELL_URL}/api/shell/agent/ask`
+}
+
 export function AgentDock({ moduleKey }: { moduleKey?: string }) {
   const [open, setOpen] = useState(false)
   const [turns, setTurns] = useState<Turn[]>([])
@@ -42,7 +60,7 @@ export function AgentDock({ moduleKey }: { moduleKey?: string }) {
   useEffect(() => {
     if (!open) return
     let live = true
-    fetch(`${SHELL_URL}/api/shell/agent/ask`, { credentials: 'include', cache: 'no-store' })
+    fetch(askUrl(), { credentials: 'include', cache: 'no-store' })
       .then(r => (r.ok ? r.json() : null))
       .then((d: { assistant?: string } | null) => { if (live && d?.assistant) setName(d.assistant) })
       .catch(() => {})
@@ -62,7 +80,7 @@ export function AgentDock({ moduleKey }: { moduleKey?: string }) {
     setBusy(true)
 
     try {
-      const res = await fetch(`${SHELL_URL}/api/shell/agent/ask`, {
+      const res = await fetch(askUrl(), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         // The shell needs the caller's cookies to answer as them.
