@@ -1,0 +1,1268 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "PBNs",
+        "say": "P B Ns",
+        "display": "PBNs"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://seo.co/seo-agency-questions/",
+    "title": "Questions to Ask Your SEO Company Before You Hire",
+    "hash": "digitalmarketing-seo-agency-questions-2026-12-16"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://seo.co/seo-agency-questions/",
+      "title": "SEO.co, Questions to Ask Your SEO Company Before You Hire (Timothy Carter, February 8, 2025; read Dec 16, 2026), text and question table: hundreds of SEO companies; getting listed costs nothing; searchers depend on the first page of Google and Bing; services and outsourcing disclosure; industry experience and success rate; customization and 'how fast can you move the needle with [your] monthly budget'; success metrics (traffic, organic visibility, rankings, conversions, revenue attributable to SEO; not all organic traffic is good traffic; vanity metrics); link building (examples, placements, anchor text; avoid link farms, PBNs, link buying, automated link building software); technical SEO follow-on questions; examples (recent figures) and referrals; techniques and white hat; timeline (several months or more in a competitive industry; 'guarantee' in weeks); ask at least five SEO companies; cheapest not necessarily best; location doesn't matter; table questions on AI tools, AI-driven search, site migrations, pricing structure, failed initial strategy. No numeric statistics on the source."
+    }
+  ],
+  "titleOptions": [
+    "Questions to Ask an SEO Agency Before You Hire",
+    "Hiring an SEO Agency? Ask These Questions First",
+    "How to Vet an SEO Company: Questions That Expose Red Flags"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "There are hundreds of SEO companies out there, and plenty of them call themselves experts. So how do you pick the right one? You ask the right questions. I'm Samuel Edwards with Digital.Marketing, and these are the questions to put to any SEO agency before you hire it.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "First, why it matters. SEO is the work of improving a website's visibility in a search engine's organic results. Getting listed costs nothing, but getting to the top takes significant time and consistent labor. And it isn't optional. Searchers depend almost entirely on what appears on the first page of Google and Bing. If they don't see you there, they go to your competitors instead.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with: what marketing services do you offer? Some agencies have a bench that's deep and wide. Some don't. Find out whether they have the chops to do the work in-house, and if they outsource any of it, such as white label link building, they should tell you exactly which pieces. Then you'll know whether you can rely on them for all your marketing, or only a few niche needs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Next: does your experience extend to my industry? The depth of their experience in your particular industry matters at least as much as how long they've been around, and so does their rate of success in hitting clients' goals. Then ask whether they customize. No one size fits all. A new business may need a web presence built from the ground up, while another just needs an existing site optimized. The bigger the budget, the more the needle should move. So ask them directly: how fast can you move the needle with our monthly budget?",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Then: how will you measure the success of my campaign? What are my key performance indicators, and how will you guide me on return on investment? The metrics that matter are website traffic, organic visibility in search, keyword rankings, conversions, and most important, revenue you can attribute directly to SEO. For traffic, look at the quality and origin of visits, not just the count, and make sure they really come from organic search, because not all organic traffic is good traffic. Track conversions as a total and as a rate, the share of visitors who actually complete an action. If an agency reports only vanity metrics, it isn't showing you real results.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Ask how they build links. Links from other websites are one of the most important factors in how well your site performs in organic search. Quality content and real relationships with other websites and respected publishers are what earn relevant, authoritative links. But not every agency has the quality and quantity to do link building at scale. Ask which strategies they use, and how they'll get links from sites in your niche. Ask for examples of past campaigns, ideally the specific placements and anchor text, and how they were tracked. And insist on white hat practices: no link farms, no private blog networks, no link buying, and no automated link building software.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then test their technical SEO. Ask what low-hanging fruit they could fix on your site right away, and how quickly those fixes would drive results. Ask which long-term on-page and technical work you need to stay in line with best practices, whether they'll run a technical audit of your site's structure and code, and how fast their proposed fixes could be implemented.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Ask for examples of their work: specific cases where they helped clients reach their SEO goals. Make sure the figures are recent, which tells you whether they've kept up with changes in SEO. Then ask for referrals. Some clients won't want anything disclosed, but many will. Get the contact details, call them, and find out how they really feel about the agency.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Ask them to describe the techniques they'll use to reach your goals. You don't need to be an SEO expert, but a good provider can explain in plain terms how its techniques work, and should list every one of them in the proposal. Then follow up with: describe how your SEO services would be considered white hat.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then ask: how long until I see results? There are no shortcuts to real, substantive results in SEO, and ranking can take a long time. In a highly competitive industry, first-page rankings on Google can take several months or more. An SEO that guarantees results in weeks, even for competitive keywords, is more likely to get your business into trouble and cost you dearly. So set realistic expectations. Put these questions to at least five SEO companies. The cheapest won't necessarily be the best, but plenty of agencies deliver real results affordably. And they don't have to be local. Email and messaging make distance irrelevant.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Then go deeper into strategy. How do you approach keyword research, balancing volume, competition and intent? Which tools do you use? Look for reputable ones, like Google Search Console and Google Analytics. What's your content strategy, for content that ranks, converts and satisfies what searchers want? How do you stay current on Google's algorithm changes? If you serve specific regions, how do you approach local SEO? How do you handle penalties or sudden traffic drops? And will you send regular reports, and what exactly will be in them?",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "And finally, a few more worth asking. What's your stance on AI tools in SEO, and how do you optimize for AI-driven search? How do you handle site migrations and redesigns, since a botched migration can devastate rankings? What's your pricing structure: are we paying for results, hours or deliverables? And what will you do if the initial strategy fails?",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "The more of the right questions you ask, the more likely you are to end up with the right SEO company. For help growing your business online, start at Digital.Marketing.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing search engine laptop",
+          "searching internet on laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why SEO isn't optional",
+        "nodes": [
+          "Getting listed costs nothing",
+          "Reaching the top takes time and consistent labor",
+          "Searchers rely on page one of Google and Bing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "chess pieces strategy game",
+          "playing chess close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team meeting office",
+          "creative team brainstorming office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.28,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What marketing services do you offer?",
+        "nodes": [
+          "What they do in-house",
+          "What they outsource, named explicitly",
+          "e.g. white label link building"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web designer working on website",
+          "designer working computer office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting handshake office",
+          "business partners meeting table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.22,
+      "to": 0.56,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "No one size fits all",
+        "nodes": [
+          "Starting out — Build from the ground up — a new web presence",
+          "Established site — Optimize what exists — an existing website"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.56,
+      "to": 0.74,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business budget planning calculator",
+          "financial planning desk calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask them directly",
+        "nodes": [
+          "Depth in your industry, and their success rate",
+          "How fast can you move the needle on our budget?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman reviewing charts on laptop",
+          "marketing analytics report office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.24,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Metrics that matter",
+        "nodes": [
+          "Website traffic → quality and origin, not just visits",
+          "Organic search visibility",
+          "Keyword rankings",
+          "Conversions → total and rate",
+          "Revenue attributable to SEO"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not all organic traffic is good traffic",
+        "nodes": [
+          "Vanity metrics — Look good — not real results",
+          "Real results — Revenue — attributable to SEO"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "colleagues shaking hands office",
+          "business networking event people"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.24,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask about link building",
+        "nodes": [
+          "Examples of past campaigns",
+          "Specific placements and anchor text",
+          "How they were tracked and measured"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman using laptop at home office",
+          "man working on laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "White hat only. Refuse:",
+        "nodes": [
+          "Link farms",
+          "Private blog networks (PBNs)",
+          "Link buying",
+          "Automated link building software"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test their technical SEO",
+        "nodes": [
+          "Low-hanging fruit to fix right away",
+          "How quickly the fixes drive results",
+          "Long-term on-page and technical work",
+          "A technical audit of structure and code"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web developer coding laptop office",
+          "programmer typing code close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business presentation meeting results",
+          "presenting charts to clients meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Check their track record",
+        "nodes": [
+          "1 · Specific client examples",
+          "2 · Recent figures",
+          "3 · Referrals you actually call"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businesswoman talking on phone office",
+          "man talking on phone at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "consultant explaining to client office",
+          "business consultant meeting client"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Get it in the proposal",
+        "nodes": [
+          "Every technique they intend to use",
+          "How each one works, in plain terms",
+          "Why it counts as white hat"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading contract document desk",
+          "signing business document"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk",
+          "wall calendar planning month"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How long should SEO take?",
+        "nodes": [
+          "Competitive industry — Several months — or more, for page one on Google",
+          "“Guaranteed” in weeks — A red flag — more likely to cost you dearly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before you sign",
+        "nodes": [
+          "Question at least five SEO companies",
+          "The cheapest isn't necessarily the best",
+          "They don't have to be local"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people handshake office",
+          "handshake deal meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team reviewing data laptop",
+          "colleagues discussing laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.56,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Go deeper into strategy",
+        "nodes": [
+          "Keyword research: volume, competition, intent",
+          "Reputable tools, like Search Console and Analytics",
+          "Content that ranks and converts",
+          "Keeping up with Google's algorithm"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.56,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "florist arranging flowers shop",
+          "barista making coffee cafe"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "And ask about",
+        "nodes": [
+          "Local SEO, if you serve specific regions",
+          "Penalties and sudden traffic drops",
+          "Regular reports, and what's in them"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "artificial intelligence technology computer",
+          "futuristic technology screen data"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A few more to ask",
+        "nodes": [
+          "Your stance on AI tools in SEO?",
+          "How do you optimize for AI-driven search?",
+          "How do you handle site migrations?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n12",
+      "from": 0.55,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "web designer sketching website wireframe",
+          "ux designer whiteboard sketch"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n12",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "And before you sign",
+        "nodes": [
+          "Pricing: results, hours or deliverables?",
+          "What if the initial strategy fails?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/seo-agency-questions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s40",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.76,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s41",
+      "segmentId": "n13",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Hire the right SEO company",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "“Guaranteed” SEO results in weeks?",
+      "copy": {
+        "title": "SEO Results “Guaranteed” in Weeks? Ask This First",
+        "text": "In a highly competitive industry, first-page rankings can take several months or more. An SEO that guarantees results in weeks is more likely to cost you dearly. Question at least five companies before you hire.",
+        "hashtags": [
+          "#SEO",
+          "#SEOAgency",
+          "#DigitalMarketing"
+        ],
+        "youtubeTitle": "SEO Results “Guaranteed” in Weeks? Ask This First",
+        "youtubeDescription": "In a highly competitive industry, first-page rankings can take several months or more. An SEO that guarantees results in weeks is more likely to cost you dearly. Question at least five companies before you hire.\n\nQuestions to ask an SEO company: https://seo.co/seo-agency-questions/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\nWhite hat vs. black hat SEO: https://seo.co/white-hat-seo-vs-black-hat-seo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In a highly competitive industry, first-page rankings can take several months or more. An SEO that guarantees results in weeks is more likely to cost you dearly. Question at least five companies before you hire.",
+        "tiktokCaption": "In a highly competitive industry, first-page rankings can take several months or more. An SEO that guarantees results in weeks is more likely to cost you dearly. Question at least five companies before you hire.",
+        "facebookCaption": "In a highly competitive industry, first-page rankings can take several months or more. An SEO that guarantees results in weeks is more likely to cost you dearly. Question at least five companies before you hire."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "How does your SEO agency build links?",
+      "copy": {
+        "title": "How Does Your SEO Agency Build Links?",
+        "text": "Ask for examples of past link building campaigns, the specific placements and anchor text, and how they were tracked. And insist on white hat: no link farms, no private blog networks, no link buying, no automated link software.",
+        "hashtags": [
+          "#SEO",
+          "#LinkBuilding",
+          "#WhiteHatSEO"
+        ],
+        "youtubeTitle": "How Does Your SEO Agency Build Links?",
+        "youtubeDescription": "Ask for examples of past link building campaigns, the specific placements and anchor text, and how they were tracked. And insist on white hat: no link farms, no private blog networks, no link buying, no automated link software.\n\nQuestions to ask an SEO company: https://seo.co/seo-agency-questions/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\nWhite hat vs. black hat SEO: https://seo.co/white-hat-seo-vs-black-hat-seo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Ask for examples of past link building campaigns, the specific placements and anchor text, and how they were tracked. And insist on white hat: no link farms, no private blog networks, no link buying, no automated link software.",
+        "tiktokCaption": "Ask for examples of past link building campaigns, the specific placements and anchor text, and how they were tracked. And insist on white hat: no link farms, no private blog networks, no link buying, no automated link software.",
+        "facebookCaption": "Ask for examples of past link building campaigns, the specific placements and anchor text, and how they were tracked. And insist on white hat: no link farms, no private blog networks, no link buying, no automated link software."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Not all organic traffic is good traffic",
+      "copy": {
+        "title": "Is Your SEO Agency Reporting Vanity Metrics?",
+        "text": "Traffic, visibility, rankings and conversions matter, but the most important SEO metric is revenue you can attribute directly to it. Check the quality and origin of visits, not just the count.",
+        "hashtags": [
+          "#SEO",
+          "#SEOReporting",
+          "#MarketingMetrics"
+        ],
+        "youtubeTitle": "Is Your SEO Agency Reporting Vanity Metrics?",
+        "youtubeDescription": "Traffic, visibility, rankings and conversions matter, but the most important SEO metric is revenue you can attribute directly to it. Check the quality and origin of visits, not just the count.\n\nQuestions to ask an SEO company: https://seo.co/seo-agency-questions/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\nWhite hat vs. black hat SEO: https://seo.co/white-hat-seo-vs-black-hat-seo/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Traffic, visibility, rankings and conversions matter, but the most important SEO metric is revenue you can attribute directly to it. Check the quality and origin of visits, not just the count.",
+        "tiktokCaption": "Traffic, visibility, rankings and conversions matter, but the most important SEO metric is revenue you can attribute directly to it. Check the quality and origin of visits, not just the count.",
+        "facebookCaption": "Traffic, visibility, rankings and conversions matter, but the most important SEO metric is revenue you can attribute directly to it. Check the quality and origin of visits, not just the count."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Hire the right SEO company",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "thumbnailText": "Guaranteed?",
+  "youtube": {
+    "title": "Questions to Ask an SEO Agency Before You Hire",
+    "summary": "There are hundreds of SEO companies, and plenty of them call themselves experts. Samuel Edwards covers the questions to ask any SEO agency before you hire it: services and outsourcing, industry experience, how success is measured, link building, technical SEO, examples and referrals, techniques, timelines, and the red flag of rankings \"guaranteed\" in weeks.",
+    "links": "Questions to ask an SEO company: https://seo.co/seo-agency-questions/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\nWhite hat vs. black hat SEO: https://seo.co/white-hat-seo-vs-black-hat-seo/",
+    "description": "There are hundreds of SEO companies, and plenty of them call themselves experts. Samuel Edwards covers the questions to ask any SEO agency before you hire it: services and outsourcing, industry experience, how success is measured, link building, technical SEO, examples and referrals, techniques, timelines, and the red flag of rankings \"guaranteed\" in weeks.\n\nQuestions to ask an SEO company: https://seo.co/seo-agency-questions/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nHow to tell if an SEO agency is trustworthy: https://seo.co/trustworthy-seo-agency/\nIn-house SEO vs. an SEO agency: https://seo.co/in-house-seo-vs-agency/\nWhite hat vs. black hat SEO: https://seo.co/white-hat-seo-vs-black-hat-seo/\n\nChapters\n0:00 Intro\n0:13 Why SEO matters\n0:34 What services do you offer?\n0:54 Industry experience and budget\n1:20 How will you measure success?\n1:57 How do you build links?\n2:33 Technical SEO\n2:52 Examples and referrals\n3:11 Techniques and white hat\n3:27 How long until results?\n4:01 Strategy questions\n4:31 More questions to ask\n4:52 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "SEO",
+      "SEOAgency",
+      "HireSEOCompany",
+      "LinkBuilding",
+      "TechnicalSEO",
+      "WhiteHatSEO",
+      "SEOReporting",
+      "DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why SEO matters"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What services do you offer?"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Industry experience and budget"
+      },
+      {
+        "segmentId": "n05",
+        "label": "How will you measure success?"
+      },
+      {
+        "segmentId": "n06",
+        "label": "How do you build links?"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Technical SEO"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Examples and referrals"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Techniques and white hat"
+      },
+      {
+        "segmentId": "n10",
+        "label": "How long until results?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Strategy questions"
+      },
+      {
+        "segmentId": "n12",
+        "label": "More questions to ask"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 7,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Hiring an SEO agency?",
+      "figure": "“Guaranteed”?",
+      "line": "Ask these first",
+      "note": "Questions to ask before you hire · SEO.co"
+    },
+    "sh1": {
+      "kicker": "SEO results in weeks?",
+      "figure": "Months",
+      "line": "in a competitive industry",
+      "note": "Time to first-page rankings · SEO.co"
+    },
+    "sh2": {
+      "kicker": "SEO link building",
+      "figure": "White hat?",
+      "line": "Ask for the placements",
+      "note": "No link farms, PBNs or bought links · SEO.co"
+    },
+    "sh3": {
+      "kicker": "SEO reporting",
+      "figure": "Revenue",
+      "line": "not vanity metrics",
+      "note": "The SEO metric that matters most · SEO.co"
+    }
+  }
+}
