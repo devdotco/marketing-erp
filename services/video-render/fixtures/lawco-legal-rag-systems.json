@@ -1,0 +1,903 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "f51e8798820c4d6c92b9e7432ceb9ebe"
+  },
+  "source": {
+    "url": "https://law.co/legal-rag-systems",
+    "title": "Legal RAG Systems",
+    "hash": "lawco-legal-rag-systems-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/legal-rag-systems",
+      "title": "Law.co, Legal RAG Systems"
+    }
+  ],
+  "titleOptions": [
+    "Legal RAG Systems: How Law Firms Ground AI in Their Own Knowledge",
+    "Legal RAG Is Not a Document Upload Feature",
+    "How a Legal RAG System Works: Five Layers, Four Steps"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Uploading a stack of documents to an AI tool is easy. Getting answers your firm can actually trust is a different problem. I'm Nate Nead with Law.co. Today: what a legal RAG system is, how it's built, and why retrieval design decides the quality of every answer.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Generic AI is not enough for legal work. A general model doesn't know your precedents, your clause library, or the facts of your matters. Law firms need AI that retrieves from trusted firm knowledge, respects permissions, grounds its answers in documents, and operates inside governed legal workflows.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So what is a legal RAG system? It connects AI workflows to trusted legal knowledge: firm documents, precedents, templates, policies, matter files, and internal knowledge bases. Before the model generates anything, the system retrieves the relevant source material. The goal is output that is grounded, searchable, governed, and useful. Three things define it: firm-specific retrieval, permission-aware source access, and grounded outputs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Here's what that makes possible. Precedent retrieval: finding prior work product, approved clauses, templates, and briefs by meaning and context. Matter-specific answers, built from one matter's files, timelines, and correspondence. Semantic search that finds documents by concept, issue, obligation, or risk, not just exact keywords. Retrieval wired straight into intake, review, drafting, and research. And outputs you can trace back to the internal documents they came from.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Here's the point most firms miss. Legal RAG is a retrieval architecture, not a document upload feature. Uploading documents is a narrow feature. A real system considers indexing, permissions, source quality, matter context, workflow use, citations, logging, and governance. Without that, every firm repository turns into an uncontrolled data source.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The architecture has five layers. First, user and workflow context: who is asking, what matter they're working on, and which workflow is running. Second, permission-aware retrieval, where access policies decide which documents can be retrieved. Third, the legal knowledge index: precedents, templates, matter files, policies, and firm-approved material. Fourth, the model and reasoning layer: generation rules, answer structure, and citation logic. And fifth, audit and governance: logs, source tracking, retention policies, review gates, and output visibility.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Permissions deserve their own moment. Retrieval should be restricted by user, workflow, matter, source type, department, and access policy. The AI only retrieves what that person and that workflow are allowed to see, based on team roles, matter boundaries, and governance rules. That's how you give AI the right documents at the right time, without opening up every repository.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "A legal RAG system is only as good as its retrieval design. Poor retrieval creates poor outputs. Quality comes from six controls. Source quality: deciding which documents are in, and which are excluded, deprecated, or scoped. Retrieval tuning around concepts, entities, clauses, and legal terminology. Permission logic. Grounded outputs that connect back to their sources. Workflow context, like matter type, task, role, and stage of work. And knowledge maintenance, so the index stays current, approved, and aligned with firm standards.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The value isn't just better search. It's embedding firm-specific knowledge into drafting, review, research, intake, and summaries, so prior work and firm preferences are easier to find and reuse. And legal RAG is often most valuable when it's connected to private LLM infrastructure, secure workflows, and governed access controls.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Building one is a knowledge architecture project, not just a vector database setup. It runs in four steps. One: a knowledge audit that maps the documents, repositories, precedents, policies, and matter data that should support AI workflows. Two: retrieval and permission design, setting source boundaries, matter-level access, and indexing strategy. Three: the buildout, connecting retrieval to private LLMs, workflow systems, and approved data sources. Four: testing, tuning, and governance, checking answer quality, source accuracy, permissions, and attorney review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Which documents belong in it? That depends on the use case. Templates, contracts, briefs, memos, clause libraries, matter documents, internal playbooks, and precedent files are the usual candidates.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "That's legal RAG: your firm's knowledge, retrieved with permissions, grounded in sources, and reviewed by attorneys. To make your firm's knowledge usable inside secure AI workflows, start at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reading documents desk",
+          "attorney reviewing papers office",
+          "lawyer files desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Generic AI vs. legal RAG",
+        "nodes": [
+          "Generic AI — doesn't know your firm — no precedents, no matter facts, no permissions",
+          "Legal RAG — retrieves trusted firm knowledge — permissioned, grounded, governed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A legal knowledge retrieval engine",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-rag-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-rag-systems",
+        "selector": ".rag-engine",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What defines legal RAG",
+        "nodes": [
+          "Firm-specific knowledge retrieval",
+          "Permission-aware source access",
+          "Grounded legal AI outputs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library books shelves",
+          "legal books library",
+          "bookshelf law books"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What legal RAG makes possible",
+        "nodes": [
+          "Precedent retrieval → by meaning and context",
+          "Matter-specific answers → from one matter's files",
+          "Semantic legal search → concepts, not just keywords",
+          "Workflow-grounded AI → intake, review, drafting",
+          "Source-grounded outputs → traceable to documents"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.37,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.37,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not a document upload feature",
+        "nodes": [
+          "Document upload — a narrow feature — repositories become uncontrolled data",
+          "Legal RAG — a retrieval architecture — indexing, permissions, citations, logging, governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "server racks network"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.1,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal RAG architecture, five layers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-rag-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-rag-systems",
+        "selector": ".rag-architecture",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Five layers",
+        "nodes": [
+          "01 · User + workflow context",
+          "02 · Permission-aware retrieval",
+          "03 · Legal knowledge index",
+          "04 · LLM + reasoning layer",
+          "05 · Audit + governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cybersecurity padlock digital",
+          "laptop login password screen",
+          "data security lock"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.28,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Permission-aware retrieval",
+        "nodes": [
+          "User + matter",
+          "Access policy",
+          "Allowed documents",
+          "Grounded answer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer typing laptop office",
+          "attorney working computer desk",
+          "lawyer laptop documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.15,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quality controls",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-rag-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-rag-systems",
+        "selector": ".rag-quality-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six quality controls",
+        "nodes": [
+          "Source quality",
+          "Retrieval tuning",
+          "Permission logic",
+          "Grounded outputs",
+          "Workflow context",
+          "Knowledge maintenance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal RAG at the centre of firm knowledge",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-rag-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-rag-systems",
+        "selector": ".rag-map-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer drafting contract",
+          "attorney writing documents",
+          "lawyer signing papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting conference room planning",
+          "business team whiteboard planning",
+          "office meeting discussion"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.1,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Four implementation steps",
+        "nodes": [
+          "01 · Knowledge audit and source mapping",
+          "02 · Retrieval and permission design",
+          "03 · RAG system buildout",
+          "04 · Testing, tuning and governance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From document chaos to trusted retrieval",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-rag-systems",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-rag-systems",
+        "selector": ".rag-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of contracts documents",
+          "paper documents folders office",
+          "legal documents stack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Usual candidates for the index",
+        "nodes": [
+          "Templates and contracts",
+          "Briefs and memos",
+          "Clause libraries",
+          "Matter documents",
+          "Internal playbooks",
+          "Precedent files"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal RAG Systems"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.85,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Make your firm's knowledge usable",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "What legal RAG makes possible",
+      "copy": {
+        "title": "What a Legal RAG System Makes Possible",
+        "text": "Precedent retrieval by meaning and context, matter-specific answers, semantic search by concept rather than keyword, retrieval inside everyday workflows, and outputs you can trace back to firm documents.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LegalRAG"
+        ],
+        "youtubeTitle": "What a Legal RAG System Makes Possible",
+        "youtubeDescription": "Precedent retrieval by meaning and context, matter-specific answers, semantic search by concept rather than keyword, retrieval inside everyday workflows, and outputs you can trace back to firm documents.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "The 5 layers of legal RAG",
+      "copy": {
+        "title": "The Five Layers of a Legal RAG System",
+        "text": "User and workflow context, permission-aware retrieval, the legal knowledge index, the model and reasoning layer, and audit and governance: the five layers of a legal RAG system.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LegalRAG"
+        ],
+        "youtubeTitle": "The Five Layers of a Legal RAG System",
+        "youtubeDescription": "User and workflow context, permission-aware retrieval, the legal knowledge index, the model and reasoning layer, and audit and governance: the five layers of a legal RAG system.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Poor retrieval, poor outputs",
+      "copy": {
+        "title": "Why Legal AI Answers Depend on Retrieval",
+        "text": "A legal RAG system is only as good as its retrieval design. Six controls decide quality: source quality, retrieval tuning, permission logic, grounded outputs, workflow context and knowledge maintenance.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LegalRAG"
+        ],
+        "youtubeTitle": "Why Legal AI Answers Depend on Retrieval",
+        "youtubeDescription": "A legal RAG system is only as good as its retrieval design. Six controls decide quality: source quality, retrieval tuning, permission logic, grounded outputs, workflow context and knowledge maintenance.\n\nFull video: Legal RAG Systems, on the Law.co channel.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Make your firm's knowledge usable inside secure AI workflows",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Legal RAG Systems: How Law Firms Ground AI in Their Own Knowledge",
+    "description": "Generic AI doesn't know your firm's precedents, matter files or permissions. A legal RAG system connects AI workflows to trusted firm knowledge, retrieves source material only where the user and workflow are allowed, and grounds outputs in documents attorneys can check. Nate Nead walks through why legal RAG is a retrieval architecture rather than a document upload feature, the five layers, six quality controls, and the four steps to build one.\n\nLegal RAG Systems: https://law.co/legal-rag-systems\nLaw.co: https://law.co/\n\nChapters\n0:00 Intro\n0:16 Why generic AI isn't enough\n0:35 What a legal RAG system is\n1:04 What it makes possible\n1:36 Architecture, not an upload feature\n2:01 The five layers\n2:39 Permission-aware retrieval\n3:03 Six quality controls\n3:40 Firm knowledge and private LLMs\n4:01 Four implementation steps\n4:40 Which documents to include\n4:54 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal RAG",
+      "retrieval-augmented generation",
+      "legal AI",
+      "law firm AI",
+      "legal knowledge management",
+      "private LLM",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why generic AI isn't enough"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What a legal RAG system is"
+      },
+      {
+        "segmentId": "n04",
+        "label": "What it makes possible"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Architecture, not an upload feature"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The five layers"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Permission-aware retrieval"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Six quality controls"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Firm knowledge and private LLMs"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Four implementation steps"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Which documents to include"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnailText": "Legal RAG",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 14.0
+    },
+    "master": {
+      "kicker": "Law firm AI",
+      "figure": "Legal RAG",
+      "line": "More than a file upload?",
+      "note": "Law.co · Legal RAG Systems"
+    },
+    "sh1": {
+      "kicker": "Legal RAG",
+      "figure": "By meaning",
+      "line": "Not just by keyword",
+      "note": "Law.co · Legal RAG Systems"
+    },
+    "sh2": {
+      "kicker": "Legal RAG",
+      "figure": "Who's asking?",
+      "line": "Layer one of five",
+      "note": "Law.co · Legal RAG Systems"
+    },
+    "sh3": {
+      "kicker": "Legal RAG",
+      "figure": "Poor retrieval",
+      "line": "= poor AI outputs",
+      "note": "Law.co · Legal RAG Systems"
+    }
+  }
+}
