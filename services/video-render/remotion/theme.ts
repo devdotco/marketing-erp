@@ -148,7 +148,35 @@ const lawco: Theme = {
   fontFiles: [{ family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" }],
 };
 
-export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing, lawco };
+/**
+ * Nathan Nead's personal channel: neutral, no company logo. Dark ink (#0E1117)
+ * with one steady blue, Inter throughout; the mark is an "NN" monogram and the
+ * wordmark is his name. Topics come from any of his brands' pages.
+ */
+const nathannead: Theme = {
+  blue: "#2558E8",
+  blueHi: "#5B85F5",
+  blueLo: "#1A42B5",
+  blueWash: "#EEF2FD",
+  blueLine: "#C7D5FA",
+  blueRgb: "37, 88, 232",
+  ink: "#0E1117",
+  ink2: "#1C2027",
+  grey1: "#3E444E",
+  grey2: "#686F7A",
+  line: "#E3E5E9",
+  surface: "#F5F6F8",
+  paper: "#FFFFFF",
+  ok: "#15803D",
+  font: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
+  mono: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace',
+  radius: 0.6,
+  mark: { text: "NN", bg: "#0E1117", fg: "#fff", font: "", italic: false },
+  wordmark: { bold: "Nathan Nead", rest: "", font: "" },
+  fontFiles: [{ family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" }],
+};
+
+export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing, lawco, nathannead };
 
 /**
  * The active brand's tokens. Components read `theme.x` while rendering, so the

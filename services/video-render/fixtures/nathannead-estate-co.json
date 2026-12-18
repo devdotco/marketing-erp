@@ -1,0 +1,957 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Nathan Nead",
+    "theme": "nathannead",
+    "speak": [
+      {
+        "match": "Estate\\.co",
+        "say": "Estate dot co",
+        "display": "Estate.co"
+      },
+      {
+        "match": "I-49",
+        "say": "I forty-nine",
+        "display": "I-49"
+      },
+      {
+        "match": "J\\.B\\. Hunt",
+        "say": "J B Hunt",
+        "display": "J.B. Hunt"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://estate.co/",
+    "title": "Northwest Arkansas Commercial, Multi-Family & Land Real Estate | Estate.co",
+    "hash": "estate-co-home-2026-12-18"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://estate.co/",
+      "title": "Estate.co homepage (read Dec 18, 2026): Bentonville, Rogers, Springdale, Fayetteville; Benton and Washington counties; $500M+ in NWA real estate transacted & advised; 20+ yrs investing through every market cycle; 16 NWA cities served (list); 3 Fortune 500 HQs anchoring the region, within 30 miles of each other along a short stretch of I-49 (Walmart, Bentonville; Tyson Foods, Springdale; J.B. Hunt, Lowell); their vendors, suppliers and employees keep moving into Benton and Washington counties every year; steady demand supports commercial leasing, apartment rents and land values; commercial = retail, office, industrial, mixed-use along I-49 (acquisition, disposition, leasing, management after closing); land = acreage, infill lots, development parcels (zoning, utilities, access before an offer; entitlement, highest and best use); multi-family = duplexes to apartment communities (underwrite rent roll and expenses; leasing and collections); deal steps source/underwrite (cap rates, rent rolls, comps, zoning, reviewed by an operator)/close (financing, due diligence, negotiation)/manage (leasing, maintenance, collections, reporting); financing conventional, non-conventional, non-recourse; management services incl. tenant screening, rent collection, maintenance, eviction, financial reporting; posts on setting rent from comps (Bentonville, Rogers, Fayetteville), tenant screening under fair housing, PM fee structures across NWA; residential and relocation covered; 'Put a Northwest Arkansas operator on your side of the table.'"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "73b40d0eb5654fc3baf1e62580d0eae1"
+  },
+  "cta": {
+    "text": "More from Nathan Nead",
+    "url": "https://nead.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Three Fortune 500 headquarters sit within 30 miles of each other in one corner of Arkansas: Walmart, Tyson Foods and J.B. Hunt. That cluster is why commercial and multi-family real estate in Northwest Arkansas keeps drawing investors. I'm Nate Nead. Here's how the demand works, what to buy, and how a deal here actually runs.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Look at where they sit. Walmart is in Bentonville. Tyson Foods is in Springdale. J.B. Hunt is in Lowell. All three line up along a short stretch of I-49, inside Benton and Washington counties. Headquarters like these don't grow alone. Their vendors, suppliers and employees keep moving into those two counties every year. And that steady flow of companies and people shows up in three places investors care about: commercial leasing, apartment rents and land values. That's the growth story of Northwest Arkansas in one line. The employers anchor it, and the real estate follows.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "And the market isn't one town. Bentonville, Rogers, Springdale and Fayetteville are the core, but the region runs to 16 cities, from Bella Vista, Centerton and Cave Springs to Pea Ridge, Siloam Springs, Farmington, Tontitown, Gravette, Decatur, Little Flock, Elm Springs and Eureka Springs. The investment property across all of them comes in three kinds: commercial buildings, land and apartments. Let's take them one at a time.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Commercial first. Retail, office, industrial and mixed-use property runs along the I-49 corridor. The work comes in three parts: acquisition, disposition and leasing. Someone represents the buyer or the seller, someone leases the space, and someone has to manage the building after closing. And it's that steady corporate demand that supports commercial leasing along the corridor.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Multi-family runs from duplexes up to full apartment communities. Here, the deal lives in two places: the rent roll and the expenses. Underwrite both, line by line, before you buy. Once you own it, leasing and collections decide whether those numbers hold. Two things matter on the ground. Rents in Bentonville, Rogers and Fayetteville are set from comps, so pull real comps. And tenant screening has to hold up under fair housing rules. Get those right, and the demand that supports apartment rents here works for you.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Land is the third leg: acreage, infill lots and development parcels across Benton and Washington counties. Demand supports land values here, but a parcel is only worth what can actually be built on it. So before you make an offer, check three things: zoning, utilities and access. Zoning tells you what's allowed. Utilities and access tell you what's practical. Then work out what the site can support. That's entitlement, and highest and best use. Skip that work and you've bought dirt. Do it first, and you know whether you're holding a parcel or a project.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Now, how a deal actually runs here. Every deal starts with the numbers, and it moves in four steps, from the first look to long after closing. One, source: on and off-market deal flow from a network built over two decades in Northwest Arkansas. Two, underwrite: cap rates, rent rolls, comps and zoning, reviewed by an operator. Three, close: financing, due diligence and negotiation, handled end to end. Four, manage: leasing, maintenance, collections and reporting after the keys change hands.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Notice who reviews the underwriting: an operator. In a market built around a few big employers, you want the person checking your cap rate to have leased, managed and held property here, through every market cycle. Put a Northwest Arkansas operator on your side of the table.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then the money. Financing is part of the close, not an afterthought. Conventional loans are one route. Non-conventional and non-recourse financing are others. Whichever route fits, it runs alongside due diligence and negotiation, end to end, so the close doesn't wait on any one of them. And it's worth knowing which options exist before you write the offer, not after.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "After closing, the property has to be run. That means leasing, tenant screening, rent collection, maintenance, financial reporting and, when it comes to it, eviction. Commercial buildings need their own management. And property management fee structures differ across Northwest Arkansas, so compare them before you sign. The reporting matters most: it's how you know the numbers you underwrote are still the numbers you're getting.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "For a sense of scale, Estate.co has transacted and advised on more than $500 million in Northwest Arkansas real estate, with more than 20 years investing here, across 16 cities. They cover residential and relocation too, if you're moving to the area rather than just investing in it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "So here's the takeaway. Northwest Arkansas real estate grows from its anchors: three Fortune 500 headquarters, and the vendors, suppliers and employees who keep moving in every year. Commercial leasing, apartment rents and land values all ride on that. If you have a property or a parcel in mind, the links are below.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "highway traffic aerial view",
+          "interstate highway aerial",
+          "highway cars aerial drone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Three Fortune 500 headquarters along I-49",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://estate.co/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co",
+        "selector": "section",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the demand supports",
+        "nodes": [
+          "Commercial leasing",
+          "Apartment rents",
+          "Land values"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small town downtown aerial",
+          "small city aerial view drone",
+          "suburban town aerial"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "16 Northwest Arkansas cities",
+        "nodes": [
+          "Bentonville",
+          "Rogers",
+          "Springdale",
+          "Fayetteville",
+          "Bella Vista",
+          "Centerton",
+          "Cave Springs",
+          "Pea Ridge",
+          "Siloam Springs",
+          "Farmington",
+          "Tontitown",
+          "Gravette",
+          "Decatur",
+          "Little Flock",
+          "Elm Springs",
+          "Eureka Springs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "commercial building exterior",
+          "office building exterior modern",
+          "warehouse industrial building exterior"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Commercial along the I-49 corridor",
+        "nodes": [
+          "Retail",
+          "Office",
+          "Industrial",
+          "Mixed-use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The commercial work",
+        "nodes": [
+          "Acquisition",
+          "Disposition",
+          "Leasing",
+          "Management"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "apartment complex exterior",
+          "apartment building exterior",
+          "modern apartment buildings"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.24,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Multi-family: duplexes to apartment communities",
+        "nodes": [
+          "Before you buy — Rent roll + expenses — underwritten line by line",
+          "Once you own it — Leasing + collections — keep those numbers true"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "On the ground",
+        "nodes": [
+          "Rents set from comps → Bentonville, Rogers, Fayetteville",
+          "Tenant screening → holds up under fair housing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty land field aerial",
+          "vacant land lot aerial",
+          "rural land aerial drone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before you make an offer on land",
+        "nodes": [
+          "Zoning → what's allowed",
+          "Utilities → what's practical",
+          "Access → what's practical"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Parcel or project?",
+        "nodes": [
+          "Zoning, utilities, access",
+          "What the site can support",
+          "Entitlement",
+          "Highest and best use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.26,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.26,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Source: on- and off-market deal flow",
+          "2 · Underwrite: cap rates, rent rolls, comps, zoning",
+          "3 · Close: financing, due diligence, negotiation",
+          "4 · Manage: leasing, maintenance, collections, reporting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "real estate investors meeting office",
+          "business people reviewing documents",
+          "business meeting property plans"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Put a Northwest Arkansas operator on your side of the table.",
+        "attribution": "estate.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing documents contract pen",
+          "signing real estate contract",
+          "handshake business deal office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Financing options at the close",
+        "nodes": [
+          "Conventional",
+          "Non-conventional",
+          "Non-recourse"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "property manager inspecting building",
+          "maintenance worker repairing apartment",
+          "building maintenance worker"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.28,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "After closing",
+        "nodes": [
+          "Leasing",
+          "Tenant screening",
+          "Rent collection",
+          "Maintenance",
+          "Financial reporting",
+          "Eviction"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Estate.co in Northwest Arkansas",
+        "nodes": [
+          "Transacted & advised — $500M+ — in NWA real estate",
+          "Investing here — 20+ yrs — through every market cycle",
+          "Cities served — 16 — across Northwest Arkansas"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: estate.co (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "residential neighborhood aerial",
+          "suburban neighborhood houses aerial",
+          "new homes neighborhood drone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.805,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.805,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "More from Nathan Nead",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "Why Northwest Arkansas Commercial and Multi-Family Real Estate Keeps Growing",
+    "3 Fortune 500 HQs, 30 Miles Apart: Investing in Northwest Arkansas Real Estate",
+    "Northwest Arkansas Real Estate: Commercial, Multi-Family and Land, Explained"
+  ],
+  "youtube": {
+    "title": "Why Northwest Arkansas Commercial and Multi-Family Real Estate Keeps Growing",
+    "description": "Three Fortune 500 headquarters, Walmart, Tyson Foods and J.B. Hunt, sit within 30 miles of each other along I-49, and their vendors, suppliers and employees keep moving into Benton and Washington counties every year. That steady demand supports commercial leasing, apartment rents and land values across Northwest Arkansas. I walk through how commercial, multi-family and land deals work in this market, from sourcing and underwriting to financing and management.\n\nNathan Nead: https://nead.co/\nEstate.co, Northwest Arkansas commercial, multi-family and land: https://estate.co/\n\nChapters\n0:00 Intro\n0:20 Three Fortune 500 HQs on I-49\n0:55 16 cities, three kinds of property\n1:22 Commercial along the corridor\n1:46 Multi-family: rent roll and expenses\n2:16 Land: zoning, utilities, access\n2:49 How a deal runs\n3:24 Why an operator underwrites\n3:39 Financing\n4:02 After closing\n4:27 Scale\n4:45 The takeaway\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#NorthwestArkansas",
+      "#CommercialRealEstate",
+      "#MultifamilyInvesting",
+      "#RealEstateInvesting",
+      "#Bentonville",
+      "#LandInvesting",
+      "#NWA"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Three Fortune 500 HQs on I-49"
+      },
+      {
+        "segmentId": "n03",
+        "label": "16 cities, three kinds of property"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Commercial along the corridor"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Multi-family: rent roll and expenses"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Land: zoning, utilities, access"
+      },
+      {
+        "segmentId": "n07",
+        "label": "How a deal runs"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why an operator underwrites"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Financing"
+      },
+      {
+        "segmentId": "n10",
+        "label": "After closing"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Scale"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The takeaway"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "3 Fortune 500 HQs, 30 miles apart",
+      "copy": {
+        "youtubeTitle": "3 Fortune 500 HQs Within 30 Miles: Northwest Arkansas Real Estate",
+        "youtubeDescription": "Walmart in Bentonville, Tyson Foods in Springdale, J.B. Hunt in Lowell, all along a short stretch of I-49. Their vendors, suppliers and employees keep moving into Benton and Washington counties every year, and that demand supports commercial leasing, apartment rents and land values.\n\nWatch the full video on my channel.\n\nNathan Nead: https://nead.co/\nEstate.co, Northwest Arkansas commercial, multi-family and land: https://estate.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Walmart in Bentonville, Tyson Foods in Springdale, J.B. Hunt in Lowell, all along a short stretch of I-49. Their vendors, suppliers and employees keep moving into Benton and Washington counties every year, and that demand supports commercial leasing, apartment rents and land values.",
+        "tiktokCaption": "Walmart in Bentonville, Tyson Foods in Springdale, J.B. Hunt in Lowell, all along a short stretch of I-49. Their vendors, suppliers and employees keep moving into Benton and Washington counties every year, and that demand supports commercial leasing, apartment rents and land values.",
+        "facebookCaption": "Walmart in Bentonville, Tyson Foods in Springdale, J.B. Hunt in Lowell, all along a short stretch of I-49. Their vendors, suppliers and employees keep moving into Benton and Washington counties every year, and that demand supports commercial leasing, apartment rents and land values.",
+        "title": "3 Fortune 500 HQs Within 30 Miles: Northwest Arkansas Real Estate",
+        "text": "Walmart in Bentonville, Tyson Foods in Springdale, J.B. Hunt in Lowell, all along a short stretch of I-49. Their vendors, suppliers and employees keep moving into Benton and Washington counties every year, and that demand supports commercial leasing, apartment rents and land values.",
+        "hashtags": [
+          "#NorthwestArkansas",
+          "#CommercialRealEstate",
+          "#RealEstateInvesting"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Before a land offer: zoning, utilities, access",
+      "copy": {
+        "youtubeTitle": "Buying Land in Northwest Arkansas? Check These First",
+        "youtubeDescription": "Acreage, infill lots and development parcels: a parcel is only worth what can be built on it. Check zoning, utilities and access before you make an offer, then work out what the site can support: entitlement, and highest and best use.\n\nWatch the full video on my channel.\n\nNathan Nead: https://nead.co/\nEstate.co, Northwest Arkansas commercial, multi-family and land: https://estate.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Acreage, infill lots and development parcels: a parcel is only worth what can be built on it. Check zoning, utilities and access before you make an offer, then work out what the site can support: entitlement, and highest and best use.",
+        "tiktokCaption": "Acreage, infill lots and development parcels: a parcel is only worth what can be built on it. Check zoning, utilities and access before you make an offer, then work out what the site can support: entitlement, and highest and best use.",
+        "facebookCaption": "Acreage, infill lots and development parcels: a parcel is only worth what can be built on it. Check zoning, utilities and access before you make an offer, then work out what the site can support: entitlement, and highest and best use.",
+        "title": "Buying Land in Northwest Arkansas? Check These First",
+        "text": "Acreage, infill lots and development parcels: a parcel is only worth what can be built on it. Check zoning, utilities and access before you make an offer, then work out what the site can support: entitlement, and highest and best use.",
+        "hashtags": [
+          "#LandInvesting",
+          "#NorthwestArkansas",
+          "#RealEstateInvesting"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Multi-family lives in the rent roll",
+      "copy": {
+        "youtubeTitle": "Multi-Family in Northwest Arkansas: Underwrite the Rent Roll",
+        "youtubeDescription": "From duplexes to apartment communities, underwrite the rent roll and the expenses before you buy. Rents in Bentonville, Rogers and Fayetteville are set from comps, and tenant screening has to hold up under fair housing rules.\n\nWatch the full video on my channel.\n\nNathan Nead: https://nead.co/\nEstate.co, Northwest Arkansas commercial, multi-family and land: https://estate.co/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "From duplexes to apartment communities, underwrite the rent roll and the expenses before you buy. Rents in Bentonville, Rogers and Fayetteville are set from comps, and tenant screening has to hold up under fair housing rules.",
+        "tiktokCaption": "From duplexes to apartment communities, underwrite the rent roll and the expenses before you buy. Rents in Bentonville, Rogers and Fayetteville are set from comps, and tenant screening has to hold up under fair housing rules.",
+        "facebookCaption": "From duplexes to apartment communities, underwrite the rent roll and the expenses before you buy. Rents in Bentonville, Rogers and Fayetteville are set from comps, and tenant screening has to hold up under fair housing rules.",
+        "title": "Multi-Family in Northwest Arkansas: Underwrite the Rent Roll",
+        "text": "From duplexes to apartment communities, underwrite the rent roll and the expenses before you buy. Rents in Bentonville, Rogers and Fayetteville are set from comps, and tenant screening has to hold up under fair housing rules.",
+        "hashtags": [
+          "#MultifamilyInvesting",
+          "#NorthwestArkansas",
+          "#RealEstateInvesting"
+        ]
+      }
+    }
+  ],
+  "thumbnailText": "3 Fortune 500 HQs, 30 miles apart",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3
+    },
+    "master": {
+      "kicker": "3 Fortune 500 HQs",
+      "figure": "30 miles",
+      "line": "NWA’s growth engine",
+      "note": "Walmart · Tyson Foods · J.B. Hunt, via estate.co"
+    },
+    "sh1": {
+      "kicker": "3 Fortune 500 HQs",
+      "figure": "30 miles",
+      "line": "apart, along I-49",
+      "note": "via estate.co"
+    },
+    "sh2": {
+      "kicker": "NW Arkansas land",
+      "figure": "Dirt or deal?",
+      "line": "Check 3 things first",
+      "note": "via estate.co"
+    },
+    "sh3": {
+      "kicker": "NWA multi-family",
+      "figure": "Rent roll",
+      "line": "Underwrite it first",
+      "note": "via estate.co"
+    }
+  }
+}
