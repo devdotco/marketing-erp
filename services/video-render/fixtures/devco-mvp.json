@@ -1,0 +1,954 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bMVP\\b",
+        "say": "M V P",
+        "display": "MVP"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "\\bCI\\b",
+        "say": "C I",
+        "display": "CI"
+      },
+      {
+        "match": "\\bURL\\b",
+        "say": "U R L",
+        "display": "URL"
+      },
+      {
+        "match": "Next\\.js",
+        "say": "Next J S",
+        "display": "Next.js"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://dev.co/mvp",
+    "title": "MVP Development Services | Build an MVP in 10 Weeks | DEV.co",
+    "hash": "devco-mvp-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/mvp",
+      "title": "DEV.co, MVP Development Services: Build an MVP in 10 Weeks"
+    }
+  ],
+  "titleOptions": [
+    "What an MVP Really Is (and How to Build One in 6–10 Weeks)",
+    "MVP Development: Narrow Scope, Full Quality",
+    "5 Ways an MVP Goes Wrong, and How to Scope One That Doesn't"
+  ],
+  "cta": {
+    "text": "MVP development that ships something real",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "6–10 wks to a real MVP",
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most people who ask for a minimum viable product get the cheap version: five features that almost work. That's the most expensive mistake in early-stage software. I'm Eric Lamanna with DEV.co. Today: what an MVP really is, how to scope one, how long it takes, and the five ways an MVP goes wrong.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Narrow scope, full quality. Minimum means narrow, not unfinished. A product that does one thing properly earns feedback you can act on. A product that does five things halfway earns a list of bugs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Viable means someone would pay. The test isn't whether it demos well. It's whether a user would choose it over their current workaround: the spreadsheet, the email thread, the manual process. And it is production software: real authentication, real data handling, real error states, on infrastructure you own. Cut those, and a successful MVP becomes an unshippable liability the week you try to scale it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "It's also designed to be thrown away, in part. Some of what you build will be wrong, and the architecture should make that cheap to find out. At this stage, clear service boundaries and a data model you can migrate matter more than test coverage on code that may not survive the quarter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Most MVP overruns are scope decisions made by accident. So four get made on purpose, in order, before anything is estimated. One: one user, one job. Every feature request is measured against that sentence. Two: the path to value, the shortest route from sign-up to the thing the user came for. Everything on it is in scope. Settings, admin, reporting and the second persona wait. Three: what must be real. Running a hard feature by hand behind the scenes is often the right call for a first release, and it saves six weeks. Four: the measurement. Agree before launch what result means continue, what means pivot, and what means stop.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So how long does it take? Discovery comes first, and takes two to four weeks. The document is yours whether or not you keep building. Then the build takes six to ten weeks. A lean MVP, with one workflow, one user type and one or two integrations, takes six to eight. A funded MVP, with multiple user roles, billing and admin tooling, takes eight to ten. And every two weeks, there's working software on a preview URL you can click. You review the product, not a status deck, and that stops a first release drifting quietly past its date.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "What moves the quote most isn't feature count. It's integrations: how many external systems the product has to agree with, and how well documented they are. Features are largely predictable. Somebody else's poorly documented API is not. And the schedule risk is almost never engineering capacity. It's waiting on access to a system, a legal review, or a decision that needs three people in a room.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "What's built in? Authentication with real session handling, a data model designed to be migrated, structured logging, error tracking, and automated deploys from a repository you own. Plus a staging environment that matches production, and basic analytics on the path to value. What's deliberately deferred? Multi-region infrastructure, aggressive caching, microservices, exhaustive admin tooling, and the reporting suite requested before anyone knows which numbers matter. The stack is chosen for boredom: React or Next.js, Rails or Django, Postgres, and one cloud provider in Terraform. Interesting technology is a cost you pay at three in the morning.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then there are the five ways an MVP goes wrong, and none of them is a technology problem. One: minimum got confused with cheap. Quality was cut instead of scope, so the feedback is about defects, not about whether anyone wants it. Two: it was built for the investor, not the user. Breadth wins pitches; depth wins retention. Three: no decision was defined before launch, so every result is ambiguous. Four: the prototype quietly became the product. And five, the opposite: scaling was designed for on day one. That costs months and buys nothing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Know which one you're buying. A prototype demonstrates; an MVP is used. A prototype can be clickable screens with no backend. An MVP has real authentication, real data and real error handling, because real people depend on it. And you own the code from the first commit: the source, the Terraform infrastructure in your own cloud account, the CI configuration and the documentation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "After launch, there are three honest outcomes. The hypothesis holds, and you continue into version one. It partly holds, and you pivot the scope with most of the platform intact. Or it doesn't hold, and you've learned that in ten weeks rather than a year. It can also run alongside your own team. When your in-house engineers are strong but short on capacity, outside engineers join your repository, your board and your standups, so your team is ready to own the software after launch.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Not sure your idea is ready to build? That's what discovery is for: thirty minutes with an engineer who has shipped first releases before, and you leave with a scope. Learn more at DEV.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "startup founder laptop office",
+          "entrepreneur working on laptop",
+          "small team startup office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.25,
+      "to": 0.6,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "One workflow, taken end to end, in production, that a real user can finish without help.",
+        "attribution": "DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Minimum means narrow, not unfinished",
+        "nodes": [
+          "One workflow, done properly",
+          "Not five, done partially"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What an MVP actually is",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/mvp",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/mvp",
+        "selector": "section.dcx-section",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "It is production software",
+        "nodes": [
+          "Real authentication",
+          "Real data handling",
+          "Real error states",
+          "Infrastructure you own"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software architecture whiteboard",
+          "developer drawing diagram whiteboard",
+          "engineers planning whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What matters more at this stage",
+        "nodes": [
+          "Clear service boundaries",
+          "A data model you can migrate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sticky notes planning wall",
+          "team planning sticky notes",
+          "product planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.14,
+      "to": 0.86,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Four scope decisions, made on purpose",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/mvp",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/mvp",
+        "selector": "section.dcx-section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Agree before launch what result means",
+        "nodes": [
+          "Continue",
+          "Pivot",
+          "Stop"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How long it takes",
+        "nodes": [
+          "Discovery: 2–4 weeks",
+          "Lean MVP: 6–8 weeks",
+          "Funded MVP: 8–10 weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Working software every two weeks",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/mvp",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/mvp",
+        "selector": "section.dcx-section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Features are largely predictable; somebody else's poorly documented API is not.",
+        "attribution": "DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting conference room discussion",
+          "people meeting conference table",
+          "office meeting decision"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Everything a first release needs",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/mvp",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/mvp",
+        "selector": "section.dcx-section",
+        "selectorIndex": 5
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programmer typing code computer",
+          "developer coding monitor",
+          "code on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Interesting technology is a cost you pay at 3am.",
+        "attribution": "DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated programmer computer",
+          "stressed developer laptop",
+          "tired man computer night"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.12,
+      "to": 0.75,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Five ways an MVP goes wrong",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/mvp",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/mvp",
+        "selector": "section.dcx-section",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers racks",
+          "server racks lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Prototype vs. MVP",
+        "nodes": [
+          "Prototype: demonstrates",
+          "Clickable screens, no backend",
+          "MVP: is used",
+          "Real auth, real data, real error handling"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of the code is yours at launch",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Code ownership",
+            "value": 100,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer laptop code repository",
+          "programmer working laptop",
+          "software developer desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three honest outcomes",
+        "nodes": [
+          "It holds: continue into v1",
+          "It partly holds: pivot the scope",
+          "It does not: learned in 10 weeks, not a year"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers standup meeting",
+          "development team meeting office",
+          "team working together computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.8,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "MVP development that ships something real",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02",
+        "n03"
+      ],
+      "hook": "An MVP is narrow, not unfinished",
+      "copy": {
+        "youtubeTitle": "What an MVP Really Is: One Workflow, Done Properly",
+        "youtubeDescription": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Minimum means narrow, not unfinished, and viable means someone would choose it over their current workaround.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nMVP development: https://dev.co/mvp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Minimum means narrow, not unfinished, and viable means someone would choose it over their current workaround.",
+        "tiktokCaption": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Minimum means narrow, not unfinished, and viable means someone would choose it over their current workaround.",
+        "facebookCaption": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Minimum means narrow, not unfinished, and viable means someone would choose it over their current workaround.",
+        "title": "What an MVP Really Is: One Workflow, Done Properly",
+        "text": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help. Minimum means narrow, not unfinished, and viable means someone would choose it over their current workaround.",
+        "hashtags": [
+          "#MVP",
+          "#Startups",
+          "#ProductDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "How long does an MVP take to build?",
+      "copy": {
+        "youtubeTitle": "How Long Does an MVP Take? 6 to 10 Weeks, After Discovery",
+        "youtubeDescription": "Discovery takes two to four weeks. Then a lean MVP takes six to eight weeks, and a funded MVP with multiple user roles, billing and admin tooling takes eight to ten. Every two weeks there's working software on a preview URL you can click.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nMVP development: https://dev.co/mvp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Discovery takes two to four weeks. Then a lean MVP takes six to eight weeks, and a funded MVP with multiple user roles, billing and admin tooling takes eight to ten. Every two weeks there's working software on a preview URL you can click.",
+        "tiktokCaption": "Discovery takes two to four weeks. Then a lean MVP takes six to eight weeks, and a funded MVP with multiple user roles, billing and admin tooling takes eight to ten. Every two weeks there's working software on a preview URL you can click.",
+        "facebookCaption": "Discovery takes two to four weeks. Then a lean MVP takes six to eight weeks, and a funded MVP with multiple user roles, billing and admin tooling takes eight to ten. Every two weeks there's working software on a preview URL you can click.",
+        "title": "How Long Does an MVP Take? 6 to 10 Weeks, After Discovery",
+        "text": "Discovery takes two to four weeks. Then a lean MVP takes six to eight weeks, and a funded MVP with multiple user roles, billing and admin tooling takes eight to ten. Every two weeks there's working software on a preview URL you can click.",
+        "hashtags": [
+          "#MVP",
+          "#SoftwareDevelopment",
+          "#Startups"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "5 ways an MVP goes wrong",
+      "copy": {
+        "youtubeTitle": "5 Ways an MVP Goes Wrong (None of Them Is Technology)",
+        "youtubeDescription": "Minimum confused with cheap. Built for the investor, not the user. No decision defined before launch. The prototype became the product. Scaling designed for on day one. None of these is a technology problem.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nMVP development: https://dev.co/mvp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Minimum confused with cheap. Built for the investor, not the user. No decision defined before launch. The prototype became the product. Scaling designed for on day one. None of these is a technology problem.",
+        "tiktokCaption": "Minimum confused with cheap. Built for the investor, not the user. No decision defined before launch. The prototype became the product. Scaling designed for on day one. None of these is a technology problem.",
+        "facebookCaption": "Minimum confused with cheap. Built for the investor, not the user. No decision defined before launch. The prototype became the product. Scaling designed for on day one. None of these is a technology problem.",
+        "title": "5 Ways an MVP Goes Wrong (None of Them Is Technology)",
+        "text": "Minimum confused with cheap. Built for the investor, not the user. No decision defined before launch. The prototype became the product. Scaling designed for on day one. None of these is a technology problem.",
+        "hashtags": [
+          "#MVP",
+          "#StartupTips",
+          "#SoftwareDevelopment"
+        ]
+      }
+    }
+  ],
+  "youtube": {
+    "title": "What an MVP Really Is (and How to Build One in 6–10 Weeks)",
+    "description": "An MVP is one workflow, taken end to end, in production, that a real user can finish without help: narrow scope, full quality. Eric Lamanna of DEV.co covers what minimum and viable really mean, the four scope decisions to make before anything is estimated, how long discovery and the build take, what's built in and what's deliberately deferred, and the five ways an MVP goes wrong.\n\nDEV.co: https://dev.co/\nMVP development: https://dev.co/mvp\n\nChapters\n0:00 Intro\n0:17 What an MVP is\n0:35 Viable, and production-grade\n0:58 Built to be thrown away, in part\n1:13 Four scope decisions\n1:51 How long it takes\n2:22 What moves the quote\n2:44 Built in, and deferred\n3:22 Five ways an MVP goes wrong\n3:55 Prototype vs. MVP, and code ownership\n4:17 After launch\n4:43 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "MVP development",
+      "minimum viable product",
+      "how to build an MVP",
+      "MVP vs prototype",
+      "startup software development",
+      "product scoping",
+      "MVP timeline",
+      "DEV.co"
+    ],
+    "chapters": [
+      "0:00 Intro",
+      "0:17 What an MVP is",
+      "0:35 Viable, and production-grade",
+      "0:58 Built to be thrown away, in part",
+      "1:13 Four scope decisions",
+      "1:51 How long it takes",
+      "2:22 What moves the quote",
+      "2:44 Built in, and deferred",
+      "3:22 Five ways an MVP goes wrong",
+      "3:55 Prototype vs. MVP, and code ownership",
+      "4:17 After launch",
+      "4:43 Wrap-up"
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6.5
+    },
+    "master": {
+      "kicker": "MVP development",
+      "figure": "6–10 wks",
+      "line": "to a real first release",
+      "note": "via dev.co"
+    },
+    "sh1": {
+      "kicker": "What an MVP really is",
+      "figure": "Narrow ≠ cheap",
+      "line": "One workflow, done properly",
+      "note": "via dev.co"
+    },
+    "sh2": {
+      "kicker": "How long an MVP takes",
+      "figure": "Every 2 wks",
+      "line": "software you can click",
+      "note": "via dev.co"
+    },
+    "sh3": {
+      "kicker": "Where MVPs go wrong",
+      "figure": "Cheap ≠ minimum",
+      "line": "Cut scope, not quality",
+      "note": "via dev.co"
+    }
+  }
+}
