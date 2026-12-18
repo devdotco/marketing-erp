@@ -1,0 +1,881 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "Brigham\\.ai",
+        "say": "Brigham dot A I",
+        "display": "Brigham.ai"
+      },
+      {
+        "match": "search\\.co",
+        "say": "search dot co",
+        "display": "search.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://search.co/solutions/get-cited",
+    "title": "Get Cited by ChatGPT, Perplexity & AI Overviews | Search.co",
+    "hash": "digitalmarketing-get-cited-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://search.co/solutions/get-cited",
+      "title": "search.co, Get cited by AI (read Dec 17, 2026); grids, domain counts, readiness score and progress figures on screen are the page's labelled example data"
+    }
+  ],
+  "titleOptions": [
+    "How to Get Cited by ChatGPT, Perplexity and AI Overviews",
+    "Why AI Cites Your Competitor Instead of You (and How to Fix It)",
+    "Become the Source AI Assistants Quote"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "When someone asks ChatGPT or Perplexity a question in your field, the answer is built from a handful of sources. If your pages aren't among them, you're not in the answer. I'm Samuel Edwards with Digital.Marketing. Here's how to see which pages AI assistants cite, why they chose them, and what to change so yours join them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Being cited usually comes before being recommended. AI assistants answer from sources, and when an assistant links to a page, that page shaped the answer. The brands that get cited for the questions in their field tend to be the ones assistants go on to name. And getting cited is not luck. Assistants favor pages that answer the question directly, that make clear what an entity is and what it does, that carry structured data, and that show up in sources the assistant already relies on. Each of those can be measured, and each one can be improved. So that's where the work starts.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "First, see who gets cited, and for which questions. With search.co, you track the prompts your buyers actually ask, across ChatGPT, Perplexity, Gemini, Claude and Google's AI Overviews, on a daily or weekly schedule, with the full answer text stored. For every answer, you get two facts: whether your brand was named, and which URLs were cited, yours and your competitors'. Laid out as a grid, the gaps jump out.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "That grid gives you two lists. The first is your cited pages: the pages that already earn an assistant's trust. Link to them from the rest of your site, and keep them current. The second is competitor citations: the exact URLs cited instead of you. Open those, and look at what they do differently. That difference is usually your to-do list.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next, the sources AI already trusts. For many questions, assistants cite the same few kinds of sites again and again: industry roundups, directories, forums and reference pages. If you're mentioned there, you have a path into the answer even before your own page gets cited. The citations view counts which domains each assistant cites for your prompts. Then a backlink gap shows which of those sites already mention your competitors, and not you.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Then make your pages easy for an assistant to use. The site audit runs AI-readiness checks alongside the usual technical and on-page issues. It flags pages AI crawlers can't reach, answers buried in long paragraphs, missing structured data, and unclear entity details. Two checks matter most. Crawl access: confirm AI crawlers can fetch the pages you want cited. And answer-first structure: lead each section with a direct, quotable answer, then add the detail. An assistant looking for one clear sentence should find it in the first lines, not halfway down.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Assistants also need to connect your pages to a known entity. That comes down to three groups of checks. Entity clarity: one consistent name and description, an About page that says what you do and for whom, the same details across directories, and authors with real bios. Structured data: Organization markup, FAQ markup on question pages, Article markup with dates, and Product or Service markup where it fits. And citable content: a direct answer up top, specific numbers and ranges, headings that match real questions, and dates kept current.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Sometimes the fastest way to learn is to ask why someone else got the citation. Brigham.ai, search.co's agent, runs the prompt, reads the cited pages and compares them with yours. Take a question like SEO agency pricing. In the example, a competitor gets cited because it has a pricing page with ranges in a table and FAQ markup, and it appears in two industry roundups Perplexity cites often. Your site mentions pricing only on the contact page, with no numbers. So the fixes come sorted by impact: publish a pricing guide with real ranges, add FAQ and Organization markup, get included in the two cited roundups, and link the new guide from your top pages.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Put together, the loop is simple. Track: run your prompts on a schedule. Compare: read the cited pages and see what they have that yours lacks. Fix: update the content, the markup and the sources. Then confirm: re-run the prompts, and let prompt tracking tell you when your page starts getting cited. Prompt research helps with step one, by showing the questions people actually ask, grouped by intent.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "To know it's working, watch three numbers over time. Citation rate is the share of tracked prompts where an assistant links to one of your pages. Mention rate is the share where an assistant names your brand. And share of voice is your mentions as a share of all brand mentions across your prompts. Add the count of pages cited, and you can see progress question by question, instead of guessing.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Two honest caveats. Nobody can guarantee that AI assistants will cite you. They choose their sources themselves, and their answers change. What you can do is see what the cited pages have in common and where you fall short, then focus on the changes that tend to help. And this isn't the same as ranking on Google. Pages that rank well are often cited, but assistants also lean on roundups, forums and reference sites. Track both, and you'll see where they differ.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So start small. Pick five questions your buyers ask, run them across the assistants, and see who gets cited instead of you. Then fix what matters first. You'll find search.co linked below, and for help getting found in search and AI answers, visit Digital.Marketing.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing question chatbot laptop",
+          "using ai chatbot laptop",
+          "typing on laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Every answer is built from a handful of sources",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · search.co/solutions/get-cited · example data",
+        "selector": "figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What assistants favor",
+        "nodes": [
+          "Pages that answer the question directly",
+          "A clear entity: who you are, what you do",
+          "Structured data",
+          "Mentions in sources the assistant already relies on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team laptop analytics",
+          "woman working laptop office data",
+          "analyzing data on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Named? Cited? Prompt by prompt, assistant by assistant",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · search.co/solutions/get-cited · example data",
+        "selector": "figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two lists from one grid",
+        "nodes": [
+          "Your cited pages — already trusted: link to them, keep them current",
+          "Competitor citations — the URLs cited instead of you: see what they do differently"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person reading website laptop",
+          "man browsing website laptop",
+          "reading on computer screen office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading online forum laptop",
+          "scrolling website on laptop",
+          "person browsing internet computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Assistants cite the same few kinds of sites",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · search.co/solutions/get-cited · example data",
+        "selector": "figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI readiness, checked alongside technical SEO",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · search.co/solutions/get-cited · example data",
+        "selector": "figure",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Make your pages easy for an assistant to use",
+        "nodes": [
+          "Crawl access: AI crawlers can fetch the page",
+          "Answer-first: a direct, quotable answer up top",
+          "Structured data in place",
+          "Clear entity details"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.668,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Entity clarity, structured data, citable content",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · search.co/solutions/get-cited · example data",
+        "selector": "section",
+        "selectorIndex": 5
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.668,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "man working on laptop office",
+          "woman working on laptop office",
+          "person typing laptop office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Ask why someone else got the citation",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 6 · search.co/solutions/get-cited · example data",
+        "selector": "section",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Fixes, sorted by impact",
+        "nodes": [
+          "Publish a pricing guide with real ranges",
+          "Add FAQ and Organization markup",
+          "Get included in the two cited roundups",
+          "Link the guide from your top pages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited · example"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From tracked prompt to cited page",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 7 · search.co/solutions/get-cited · example data",
+        "selector": "section",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The loop",
+        "nodes": [
+          "Track",
+          "Compare",
+          "Fix",
+          "Confirm"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Citations, mentions and share of voice over time",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/get-cited",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 8 · search.co/solutions/get-cited · example data",
+        "selector": "figure",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three numbers to watch",
+        "nodes": [
+          "Citation rate: prompts where an assistant links to your page",
+          "Mention rate: prompts where an assistant names your brand",
+          "Share of voice: your mentions among all brand mentions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting laptop discussion",
+          "marketing meeting office laptop",
+          "coworkers discussing computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ranking on Google vs. getting cited by AI",
+        "nodes": [
+          "Related — pages that rank well are often cited",
+          "Not the same — assistants also lean on roundups, forums and reference sites"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/solutions/get-cited"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.86,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get found in search and AI answers",
+        "attribution": "search.co/solutions/get-cited"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Cited by AI comes before recommended",
+      "copy": {
+        "title": "Getting Cited by AI Comes Before Being Recommended",
+        "text": "AI assistants answer from sources. When one links to a page, that page shaped the answer, and brands cited for the questions in their field tend to be the ones assistants go on to name. Here's what assistants favor.",
+        "hashtags": [
+          "#AISearch",
+          "#GEO",
+          "#SEO"
+        ],
+        "youtubeTitle": "Getting Cited by AI Comes Before Being Recommended",
+        "youtubeDescription": "AI assistants answer from sources. When one links to a page, that page shaped the answer, and brands cited for the questions in their field tend to be the ones assistants go on to name. Here's what assistants favor.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nStructuring content so AI uses you as a source: https://seo.co/ai/ai-content-citation/\nChatGPT citation statistics: https://seo.co/statistics/chatgpt-citation-statistics/\n\nGet cited by AI with search.co: https://search.co/solutions/get-cited\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI assistants answer from sources. When one links to a page, that page shaped the answer, and brands cited for the questions in their field tend to be the ones assistants go on to name. Here's what assistants favor.",
+        "tiktokCaption": "AI assistants answer from sources. When one links to a page, that page shaped the answer, and brands cited for the questions in their field tend to be the ones assistants go on to name. Here's what assistants favor.",
+        "facebookCaption": "AI assistants answer from sources. When one links to a page, that page shaped the answer, and brands cited for the questions in their field tend to be the ones assistants go on to name. Here's what assistants favor."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Why a rival got the AI citation",
+      "copy": {
+        "title": "Why Did AI Cite Your Competitor Instead of You?",
+        "text": "Ask why someone else got the citation: run the prompt, read the cited pages, compare them with yours. In this example, real price ranges in a table, FAQ markup and two industry roundups made the difference.",
+        "hashtags": [
+          "#AISearch",
+          "#ChatGPT",
+          "#SEO"
+        ],
+        "youtubeTitle": "Why Did AI Cite Your Competitor Instead of You?",
+        "youtubeDescription": "Ask why someone else got the citation: run the prompt, read the cited pages, compare them with yours. In this example, real price ranges in a table, FAQ markup and two industry roundups made the difference.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nStructuring content so AI uses you as a source: https://seo.co/ai/ai-content-citation/\nChatGPT citation statistics: https://seo.co/statistics/chatgpt-citation-statistics/\n\nGet cited by AI with search.co: https://search.co/solutions/get-cited\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Ask why someone else got the citation: run the prompt, read the cited pages, compare them with yours. In this example, real price ranges in a table, FAQ markup and two industry roundups made the difference.",
+        "tiktokCaption": "Ask why someone else got the citation: run the prompt, read the cited pages, compare them with yours. In this example, real price ranges in a table, FAQ markup and two industry roundups made the difference.",
+        "facebookCaption": "Ask why someone else got the citation: run the prompt, read the cited pages, compare them with yours. In this example, real price ranges in a table, FAQ markup and two industry roundups made the difference."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Make your pages easy for AI to quote",
+      "copy": {
+        "title": "Make Your Pages Easy for AI Assistants to Quote",
+        "text": "AI crawlers that can't reach a page, answers buried in long paragraphs, missing structured data, unclear entity details: the AI-readiness checks to run, and the two that matter most.",
+        "hashtags": [
+          "#AISearch",
+          "#TechnicalSEO",
+          "#GEO"
+        ],
+        "youtubeTitle": "Make Your Pages Easy for AI Assistants to Quote",
+        "youtubeDescription": "AI crawlers that can't reach a page, answers buried in long paragraphs, missing structured data, unclear entity details: the AI-readiness checks to run, and the two that matter most.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nStructuring content so AI uses you as a source: https://seo.co/ai/ai-content-citation/\nChatGPT citation statistics: https://seo.co/statistics/chatgpt-citation-statistics/\n\nGet cited by AI with search.co: https://search.co/solutions/get-cited\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI crawlers that can't reach a page, answers buried in long paragraphs, missing structured data, unclear entity details: the AI-readiness checks to run, and the two that matter most.",
+        "tiktokCaption": "AI crawlers that can't reach a page, answers buried in long paragraphs, missing structured data, unclear entity details: the AI-readiness checks to run, and the two that matter most.",
+        "facebookCaption": "AI crawlers that can't reach a page, answers buried in long paragraphs, missing structured data, unclear entity details: the AI-readiness checks to run, and the two that matter most."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get found in search and AI answers",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Get cited by AI",
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "youtube": {
+    "description": "When someone asks ChatGPT, Perplexity, Gemini, Claude or Google's AI Overviews a question in your field, the answer is built from a handful of sources. Samuel Edwards shows how to see which pages AI assistants cite and why, get into the sources they already trust, make your pages easy for an assistant to quote, and measure citation rate, mention rate and share of voice over time.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nStructuring content so AI uses you as a source: https://seo.co/ai/ai-content-citation/\nChatGPT citation statistics: https://seo.co/statistics/chatgpt-citation-statistics/\n\nGet cited by AI with search.co: https://search.co/solutions/get-cited\n\nChapters\n0:00 Intro\n0:17 Why citations matter\n0:48 Track who gets cited\n1:13 Your citations vs. competitors'\n1:33 Sources AI already trusts\n1:59 AI readiness\n2:30 Entities and structured data\n3:01 Why someone else got cited\n3:39 The loop\n4:02 Measuring progress\n4:21 Caveats\n4:46 Where to start\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AISearch",
+      "GEO",
+      "ChatGPT",
+      "Perplexity",
+      "AIOverviews",
+      "StructuredData",
+      "SEO",
+      "DigitalMarketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why citations matter"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Track who gets cited"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Your citations vs. competitors'"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Sources AI already trusts"
+      },
+      {
+        "segmentId": "n06",
+        "label": "AI readiness"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Entities and structured data"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why someone else got cited"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The loop"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Measuring progress"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Caveats"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Where to start"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 13,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "AI answers",
+      "figure": "Not cited?",
+      "line": "See who gets quoted",
+      "note": "ChatGPT · Perplexity · Gemini · Claude · AI Overviews"
+    },
+    "sh1": {
+      "kicker": "AI search",
+      "figure": "Cited first",
+      "line": "then recommended"
+    },
+    "sh2": {
+      "kicker": "AI cited them",
+      "figure": "Not you?",
+      "line": "Here's why"
+    },
+    "sh3": {
+      "kicker": "AI readiness",
+      "figure": "Answer first",
+      "line": "Make AI quote you"
+    }
+  }
+}
