@@ -1,0 +1,940 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "\\bMSP\\b",
+        "say": "M S P",
+        "display": "MSP"
+      },
+      {
+        "match": "\\bMRP\\b",
+        "say": "M R P",
+        "display": "MRP"
+      }
+    ]
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://erp.io/compare/netsuite",
+    "title": "erp.io vs NetSuite — an honest comparison"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/compare/netsuite",
+      "title": "ERP.io, erp.io vs NetSuite (comparison, updated August 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/pricing",
+      "title": "ERP.io pricing: $20/user/month"
+    }
+  ],
+  "titleOptions": [
+    "NetSuite vs ERP.io: An Honest Comparison (When to Choose NetSuite)",
+    "NetSuite vs ERP.io: The Differences That Actually Decide It",
+    "Should You Buy NetSuite? An ERP Vendor's Honest Answer"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "NetSuite or ERP.io? We sell against NetSuite, so weigh what follows with that in mind. I'm Eric Lamanna with ERP.io. These are the differences that actually decide it, including the cases where NetSuite is the right answer and we are not. Because a comparison that never concedes anything is marketing, and you can tell.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with time to first value. A typical NetSuite implementation takes six to twelve months before it pays off. With ERP.io, reporting lands inside two weeks, on the ledger you already run, because nothing has to be replaced first. You see results before you've made the big decision, not after.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Then the money. NetSuite is priced per seat, plus modules, plus an implementation that a partner scopes separately, commonly landing at one to two times the first-year licence. There is no public list price, and that alone is a meaningful difference. ERP.io implements on a fixed scope, delivered by us, at a published price. Users are 20 dollars each per month, with no quote required.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Migration risk works differently too. NetSuite goes live as a cutover event, after a parallel-run window. ERP.io runs a shadow ledger: a parallel ledger that reconciles to your existing system every morning, to the penny, per account, per period. It ties out for months before you switch anything, so by the time you cut over, the numbers have already been proven.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "On AI, NetSuite layers assistive features onto existing workflows. ERP.io is agentic by design, with a published authority model, and automating the accounts payable and close work is the thing we built first. It's also the thing incumbents are now retrofitting. Customisation splits the same way. SuiteScript is powerful, and a common source of upgrade debt. ERP.io is configuration first, with custom modules hosted and versioned by us.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, where NetSuite is simply bigger. Its functionality is very broad: manufacturing, warehouse management, global tax, and more than 20 years of depth. It handles more than 190 currencies with local statutory compliance, it has a large partner and app ecosystem with a deep talent pool, and it has more than 44,000 customers. ERP.io covers the financial core, projects and procurement, with multi-entity, multi-currency and US-centric statutory depth. Our partner network is small, and our history is shorter.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "So, choose NetSuite if any of these are true. You manufacture things, with bills of material, routings, work orders and MRP. We don't build that, and may never. You need real warehouse management, with bin-level control and wave picking across sites. You file statutory returns in many countries: local compliance in twenty jurisdictions is two decades of accumulated work, and we haven't done it. You're above roughly 500 million dollars in revenue, where you want mature controls, a deep talent pool and a large vendor. That's a rational preference, not a failure of nerve. Or your board requires an established vendor, and no demo changes that. Choosing us in those cases would be a mistake you'd discover in month four.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07b",
+      "role": "explain",
+      "text": "Even then, we often work with NetSuite customers rather than against them: implementing, integrating or rescuing a NetSuite deployment, and running a shadow ledger alongside it for reporting NetSuite doesn't produce natively. That's a large share of what we actually do. If NetSuite is the right system for you, we'd rather be paid to make it work than lose you entirely.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Choose ERP.io if you're a service business: an agency, a consultancy, a software company or an MSP, where projects and utilisation matter more than inventory. If you've been quoted a six to twelve month implementation that doesn't fit your year. If you want accounts payable and the close automated, not just recorded. Or if you're not ready to commit to a ledger migration, because the shadow ledger lets you defer that decision for a year while it builds proof.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "And if your last ERP project failed, you're in good company. Roughly 70 percent of them miss their original business case. Restarting the same motion with a different logo is not a plan.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "Already on NetSuite? Leaving it is a bigger decision than leaving QuickBooks, and we don't recommend it lightly. The honest sequence: don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. You can start without committing to anything, and stop at any point having lost nothing but a read-only connection.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "In practice, most NetSuite customers who come to us don't leave at all. They keep NetSuite as the ledger and use ERP.io for the automation and the reporting layer on top. That's a perfectly good outcome, and we price for it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Not sure which way it goes? Send us your NetSuite quote or your current contract, and we'll tell you plainly whether switching is worth it, including when it isn't. Or tell us your size, your industry and what broke, and we'll give you a straight recommendation, even when that's a competitor. Start at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business calendar planning",
+          "calendar schedule planning desk",
+          "team planning project timeline"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Time to first value",
+        "nodes": [
+          "NetSuite — 6–12 months — typical implementation",
+          "ERP.io — 2 weeks — reporting on your current ledger"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "The ten differences · erp.io/compare/netsuite",
+        "selector": ".ctable",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What you pay, and how it's set",
+        "nodes": [
+          "NetSuite — 1–2× — first-year licence, for a partner-scoped implementation. No public list price",
+          "ERP.io — $20/user — per month, published, no quote. Fixed-scope implementation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How you switch",
+        "nodes": [
+          "NetSuite — Cutover — after a parallel-run window",
+          "ERP.io — Shadow ledger — ties for months before you switch"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.38,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The shadow ledger",
+        "nodes": [
+          "Reconciles to your existing system every morning",
+          "To the penny",
+          "Per account, per period",
+          "Ties out for months before you switch"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.578,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AI automation",
+        "nodes": [
+          "NetSuite — Assistive — features layered onto existing workflows",
+          "ERP.io — Agentic — by design, with a published authority model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.578,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "factory production line machines",
+          "manufacturing assembly line",
+          "warehouse shelves boxes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "NetSuite customers, over two decades",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "NetSuite customers, over two decades",
+            "value": 44000,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Breadth and track record",
+        "nodes": [
+          "NetSuite — Very broad — manufacturing, WMS, global tax, 190+ currencies, 20+ years",
+          "ERP.io — Focused — financial core, projects, procurement; multi-entity, US-centric statutory depth"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "Choose NetSuite if · erp.io/compare/netsuite",
+        "selector": ".withrail .prose",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.32,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Choose NetSuite if",
+        "nodes": [
+          "You manufacture things: BOMs, routings, work orders, MRP",
+          "You need real warehouse management",
+          "You file statutory returns in many countries",
+          "You're above roughly $500M in revenue",
+          "Your board requires an established vendor"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07b",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Already on NetSuite? We still help",
+        "nodes": [
+          "Implement a NetSuite deployment",
+          "Integrate it with the rest of your stack",
+          "Rescue a stalled one",
+          "Run a shadow ledger alongside, for reporting NetSuite lacks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07b",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business consultants meeting laptop",
+          "it consultant working with client office",
+          "team discussing project computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "creative agency team meeting office",
+          "consultants team working laptops office",
+          "software team office collaboration"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Choose ERP.io if",
+        "nodes": [
+          "You're a service business: projects and utilisation matter",
+          "You were quoted 6–12 months and it doesn't fit your year",
+          "You want accounts payable and the close automated",
+          "You're not ready to commit to a ledger migration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of ERP projects miss their original business case (roughly)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of ERP projects miss their original business case (roughly)",
+            "value": 70,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "frustrated businessman laptop office",
+          "stressed office worker computer",
+          "business team problem meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant reviewing financial report",
+          "finance team spreadsheet office",
+          "accounting documents laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Already on NetSuite?",
+        "nodes": [
+          "Read-only connection",
+          "Shadow ledger ties to your NetSuite trial balance",
+          "3 consecutive closed months",
+          "Then decide, having committed to nothing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What most NetSuite customers do",
+        "nodes": [
+          "NetSuite stays the ledger",
+          "ERP.io automation on top",
+          "ERP.io reporting layer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, erp.io vs NetSuite (Aug 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people handshake office",
+          "team meeting successful agreement office",
+          "colleagues working together office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.655,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.655,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "ERP software with AI agents inside it",
+        "attribution": "Straight recommendation: erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "cta": {
+    "text": "ERP software with AI agents inside it",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "NetSuite vs ERP.io: An Honest Comparison (When to Choose NetSuite)",
+    "description": "NetSuite or ERP.io? Eric Lamanna walks through the differences that actually decide it: time to first value, what you pay and how it's set, migration risk and the shadow ledger, AI and customisation, and where NetSuite is simply bigger. Then the honest part: when to choose NetSuite, when ERP.io fits better, and what to do if you're already on NetSuite. We sell against NetSuite, so weigh this with that in mind.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nChapters\n0:00 Intro\n0:17 Time to first value\n0:35 What you pay\n0:58 Migration risk and the shadow ledger\n1:19 AI and customisation\n1:45 Where NetSuite is bigger\n2:17 Choose NetSuite if\n2:58 Working alongside NetSuite\n3:17 Choose ERP.io if\n3:43 When the last project failed\n3:53 Already on NetSuite?\n4:12 Most don't leave\n4:25 Get a straight answer\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "NetSuite",
+      "NetSuite alternative",
+      "NetSuite vs",
+      "ERP comparison",
+      "ERP selection",
+      "shadow ledger",
+      "AI ERP",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Time to first value"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What you pay"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Migration risk and the shadow ledger"
+      },
+      {
+        "segmentId": "n05",
+        "label": "AI and customisation"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Where NetSuite is bigger"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Choose NetSuite if"
+      },
+      {
+        "segmentId": "n07b",
+        "label": "Working alongside NetSuite"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Choose ERP.io if"
+      },
+      {
+        "segmentId": "n09",
+        "label": "When the last project failed"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Already on NetSuite?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Most don't leave"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Get a straight answer"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02",
+        "n03"
+      ],
+      "hook": "6–12 months vs 2 weeks to first value",
+      "copy": {
+        "youtubeTitle": "NetSuite: 6–12 Months to First Value. ERP.io: 2 Weeks",
+        "youtubeDescription": "A typical NetSuite implementation takes six to twelve months, and a partner-scoped implementation commonly lands at one to two times the first-year licence, with no public list price. ERP.io reporting lands inside two weeks on the ledger you already run, at a published $20 per user per month.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A typical NetSuite implementation takes six to twelve months, and a partner-scoped implementation commonly lands at one to two times the first-year licence, with no public list price. ERP.io reporting lands inside two weeks on the ledger you already run, at a published $20 per user per month.",
+        "tiktokCaption": "A typical NetSuite implementation takes six to twelve months, and a partner-scoped implementation commonly lands at one to two times the first-year licence, with no public list price. ERP.io reporting lands inside two weeks on the ledger you already run, at a published $20 per user per month.",
+        "facebookCaption": "A typical NetSuite implementation takes six to twelve months, and a partner-scoped implementation commonly lands at one to two times the first-year licence, with no public list price. ERP.io reporting lands inside two weeks on the ledger you already run, at a published $20 per user per month.",
+        "hashtags": [
+          "#NetSuite",
+          "#ERP",
+          "#Finance"
+        ],
+        "title": "NetSuite: 6–12 Months to First Value. ERP.io: 2 Weeks",
+        "text": "A typical NetSuite implementation takes six to twelve months, and a partner-scoped implementation commonly lands at one to two times the first-year licence, with no public list price. ERP.io reporting lands inside two weeks on the ledger you already run, at a published $20 per user per month.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "When we'd tell you to buy NetSuite",
+      "copy": {
+        "youtubeTitle": "5 Times You Should Buy NetSuite, Not Us",
+        "youtubeDescription": "We sell against NetSuite, and these are the cases where we'd still tell you to buy it: you manufacture things, you need real warehouse management, you file statutory returns in many countries, you're above roughly $500M in revenue, or your board requires an established vendor.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "We sell against NetSuite, and these are the cases where we'd still tell you to buy it: you manufacture things, you need real warehouse management, you file statutory returns in many countries, you're above roughly $500M in revenue, or your board requires an established vendor.",
+        "tiktokCaption": "We sell against NetSuite, and these are the cases where we'd still tell you to buy it: you manufacture things, you need real warehouse management, you file statutory returns in many countries, you're above roughly $500M in revenue, or your board requires an established vendor.",
+        "facebookCaption": "We sell against NetSuite, and these are the cases where we'd still tell you to buy it: you manufacture things, you need real warehouse management, you file statutory returns in many countries, you're above roughly $500M in revenue, or your board requires an established vendor.",
+        "hashtags": [
+          "#NetSuite",
+          "#ERP",
+          "#CFO"
+        ],
+        "title": "5 Times You Should Buy NetSuite, Not Us",
+        "text": "We sell against NetSuite, and these are the cases where we'd still tell you to buy it: you manufacture things, you need real warehouse management, you file statutory returns in many countries, you're above roughly $500M in revenue, or your board requires an established vendor.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10",
+        "n11"
+      ],
+      "hook": "Already on NetSuite? Don't switch yet",
+      "copy": {
+        "youtubeTitle": "Already on NetSuite? Don't Switch Until This Ties Out",
+        "youtubeDescription": "Leaving NetSuite is a bigger decision than leaving QuickBooks. Don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. Most NetSuite customers who come to ERP.io keep NetSuite as the ledger and use ERP.io for automation and reporting on top.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Leaving NetSuite is a bigger decision than leaving QuickBooks. Don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. Most NetSuite customers who come to ERP.io keep NetSuite as the ledger and use ERP.io for automation and reporting on top.",
+        "tiktokCaption": "Leaving NetSuite is a bigger decision than leaving QuickBooks. Don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. Most NetSuite customers who come to ERP.io keep NetSuite as the ledger and use ERP.io for automation and reporting on top.",
+        "facebookCaption": "Leaving NetSuite is a bigger decision than leaving QuickBooks. Don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. Most NetSuite customers who come to ERP.io keep NetSuite as the ledger and use ERP.io for automation and reporting on top.",
+        "hashtags": [
+          "#NetSuite",
+          "#Accounting",
+          "#ERP"
+        ],
+        "title": "Already on NetSuite? Don't Switch Until This Ties Out",
+        "text": "Leaving NetSuite is a bigger decision than leaving QuickBooks. Don't switch until a shadow ledger has tied to your NetSuite trial balance for at least three consecutive closed months. Most NetSuite customers who come to ERP.io keep NetSuite as the ledger and use ERP.io for automation and reporting on top.\n\nERP.io: https://erp.io/\nFull comparison: https://erp.io/compare/netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12
+    },
+    "master": {
+      "kicker": "Time to first value",
+      "from": "6–12 mo",
+      "figure": "2 weeks",
+      "line": "NetSuite or ERP.io?",
+      "note": "Typical NetSuite implementation vs ERP.io reporting · erp.io"
+    },
+    "sh1": {
+      "kicker": "NetSuite implementation",
+      "figure": "1–2×",
+      "line": "the first-year licence",
+      "note": "Partner-scoped, commonly · erp.io/compare/netsuite"
+    },
+    "sh2": {
+      "kicker": "Revenue above roughly",
+      "figure": "$500M",
+      "line": "Buy NetSuite, not us",
+      "note": "One of five cases · erp.io/compare/netsuite"
+    },
+    "sh3": {
+      "kicker": "Before leaving NetSuite",
+      "figure": "3 months",
+      "line": "of tie-out first",
+      "note": "Shadow ledger vs your NetSuite trial balance · erp.io"
+    }
+  }
+}
