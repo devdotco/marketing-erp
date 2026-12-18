@@ -1,0 +1,990 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "S&P",
+        "say": "S and P",
+        "display": "S&P"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://dev.co/ai-agent-development-cost",
+    "title": "AI Agent Development Cost in 2026 (Real Numbers) | DEV.co",
+    "hash": "devco-ai-agent-development-cost-2026-12-18"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/ai-agent-development-cost",
+      "title": "DEV.co, How Much Does It Cost to Build a Custom AI Agent (read Dec 18, 2026): four tiers (task agent 4–8 weeks; workflow automation agent, 3–8 internal APIs, 8–16 weeks; multi-agent system 4–8 months; enterprise autonomous agent 6–12 months, build a minority of cost with year-one ops); tier 3 budget lines (discovery, engineering largest, vector DB/RAG, integrations to 5–8 systems, security incl. SSO/PII/prompt-injection tests, eval harness, hosting) with runtime separate and recurring; 14-token question 1,339× more per message by turn 260 from context growth; GPT-4-class pricing fell roughly 10x over two years; prompt caching 50–90% off repeated system prompts, bill down another 30–50%; reasoning/tool-calling tokens up per task; uncapped debate loops 5–10× expected tokens; LangGraph predictable (discrete node calls), CrewAI fast to prototype, hierarchical crews can surprise, AutoGen maintenance mode, custom orchestration 20–40% more initial engineering; RAG first, fine-tuning for tone/format/vocabulary; self-hosting pencils out above ~500M–1B tokens/month; on-prem 2–4× cloud TCO year one; S&P Global 42% abandoned most AI initiatives in 2025 vs 17% in 2024; Carnegie Mellon/Salesforce 30–35% task completion on multi-step work; model 40–60% automation; ROI template; 240,000 tickets/yr, 12 min, 50% automation, payback ~7–9 months; pick smallest tier, framework by statefulness, worst-case token math, eval harness before second agent. Dollar figures on the page are deliberately not used (DEV.co: no prices)."
+    },
+    {
+      "id": "c2",
+      "url": "https://dev.co/",
+      "title": "DEV.co homepage"
+    }
+  ],
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "6f6de147824b45cd9617257032065b5f"
+  },
+  "cta": {
+    "text": "Size the right tier at DEV.co",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Ask what it costs to build a custom AI agent, and the honest answer is: which agent? An AI agent is a tier, not a product. I'm Nate Nead with DEV.co. Here are the four tiers, where the budget goes, the token math nobody shows you, and how to model a return you can defend.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "There are four honest tiers. Tier one is a task agent. One model, one or two tools, a prompt and a thin interface. Expect 4 to 8 weeks. Tier two is a workflow automation agent inside a defined business process, like lead qualification, invoice coding or support triage. It calls 3 to 8 internal APIs, with human approval gates and audit logs. That's 8 to 16 weeks.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Tier three is a multi-agent system. Specialist agents coordinated by a planner, retrieval over your own data, and an evaluation harness. Plan on 4 to 8 months. Tier four is an enterprise autonomous agent, with write access to systems of record, financial controls, red-team testing and dedicated reliability engineers. That takes 6 to 12 months, and the build is a minority of the cost once you add year-one operations. The difference between tiers isn't model quality. It's the engineering around the model.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So where does the budget go in a tier three build? Discovery and process mapping come first. Then the software engineering itself, which is the biggest line by far. Then a vector database and retrieval pipeline, integrations to 5 to 8 internal systems, a security review with single sign-on and prompt-injection tests, an evaluation harness with regression suites, and hosting setup. And runtime is separate. Inference, the vector database, hosting and observability recur every year.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Which brings us to the token math nobody shows you. Inference surprises almost always trace back to one place: conversation history. In one analyzed session, a 14-token question cost 1,339 times more per message by turn 260 than it did at turn one, purely because the context kept growing. Agents that re-feed the full history on every tool call pay that tax on every single step. So when you budget an agent, model the token math on the worst-case conversation length, not the average one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "There is good news. GPT-4-class pricing has fallen roughly ten times over the last two years. Add prompt caching, which takes roughly 50 to 90 percent off repeated system prompts, and the bill drops another 30 to 50 percent. But reasoning and tool-calling tokens have gone the other way per task. And an agent-to-agent debate loop with no termination cap can burn 5 to 10 times the tokens you expected.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Your framework choice moves the cost too. LangGraph keeps token costs predictable, because each node is a discrete call. CrewAI is fast to prototype, but hierarchical crews can surprise your bill. AutoGen is in maintenance mode, a weak choice for a new production build. And custom orchestration gives you the most control and the least lock-in, for roughly 20 to 40 percent more initial engineering.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "For most agents, retrieval is the right first move. Fine-tuning ages poorly as base models update. Use it for tone, output format or domain vocabulary, not to teach new facts. Cloud APIs win year one for almost everyone. Self-hosting an open-weight model starts to pencil out above roughly 500 million to a billion tokens a month. And on-prem is a compliance decision more than a cost decision. Budget 2 to 4 times the cloud cost of ownership for its first year.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now the return, which is where buyers get in trouble. S&P Global found that 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024. And Carnegie Mellon and Salesforce measured agent task completion at roughly 30 to 35 percent on multi-step work. So a defensible model never assumes full deflection. It assumes 40 to 60 percent automation on the tasks the agent is scoped for, human review on the rest, and a measured error rate with a cost attached.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Here's a template you can argue with in a budget meeting. Take tasks per year, times hours saved per task, times the fully loaded hourly cost, times a realistic automation rate. Then subtract the build amortization, the annual run cost, and the cost of errors. For a support team handling 240,000 tickets a year at 12 minutes each, with half of them automated, that math pays back in roughly 7 to 9 months. That is the kind of number that survives a hard question, because every input is one you can check.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "So what does this mean for your next build? Pick the smallest tier that solves the real problem. Choose your framework by how stateful the work is, not by GitHub stars. Model your tokens on the worst-case conversation. And build the evaluation harness before you build the second agent. If none of that is in the statement of work, you're buying a demo, not a system.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "If you want a sober look at scope and architecture before you commit, start at DEV.co, and we'll help you size the right tier. Thanks for watching.",
+      "citationIds": [
+        "c2"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team planning project whiteboard",
+          "developers discussing project in office",
+          "team meeting planning software"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Task agent: 1 model, 1–2 tools · 4–8 weeks",
+          "2 · Workflow agent: 3–8 internal APIs · 8–16 weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Task agent · 4–8 weeks",
+          "2 · Workflow automation agent · 8–16 weeks",
+          "3 · Multi-agent system · 4–8 months",
+          "4 · Enterprise autonomous agent · 6–12 months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The difference between tiers isn't model quality. It's the engineering around the model.",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers writing code office",
+          "programmer coding multiple monitors",
+          "developer typing code laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where a tier 3 budget goes",
+        "nodes": [
+          "Discovery and process mapping",
+          "Software engineering → the biggest line",
+          "Vector database + retrieval pipeline",
+          "Integrations to 5–8 internal systems",
+          "Security: SSO, prompt-injection tests",
+          "Evaluation harness + regression suites",
+          "Hosting setup"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Runtime is separate, every year",
+        "nodes": [
+          "Inference",
+          "Vector database",
+          "Hosting",
+          "Observability"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks",
+          "server room blinking lights",
+          "computer servers data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.72,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more per message by turn 260 than at turn 1, from growing context alone",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Per-message cost increase",
+            "value": 1339,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Model the token math on worst-case conversation length, not average.",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What pushes the bill down",
+        "nodes": [
+          "GPT-4-class pricing — ~10× — cheaper over two years",
+          "Prompt caching — 30–50% — more off the bill"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What pushes it up",
+        "nodes": [
+          "Reasoning + tool-calling — Rising — tokens per task",
+          "Debate loop, no cap — 5–10× — the tokens you expected"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen closeup",
+          "programming code scrolling screen",
+          "software code monitor dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Framework choice moves the cost",
+        "nodes": [
+          "LangGraph → predictable token costs",
+          "CrewAI → fast to prototype; hierarchical crews can surprise",
+          "AutoGen → maintenance mode",
+          "Custom → most control, +20–40% initial engineering"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.405,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.405,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "RAG vs fine-tuning",
+        "nodes": [
+          "Retrieval (RAG) — First move — for most agents",
+          "Fine-tuning — Tone & format — not new facts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cloud vs self-hosted vs on-prem",
+        "nodes": [
+          "Self-hosting pays off — 500M–1B — tokens a month and up",
+          "On-prem, year one — 2–4× — the cloud cost of ownership"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business executives meeting boardroom discussion",
+          "team reviewing business results meeting",
+          "business people discussing charts"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Companies that abandoned most of their AI initiatives",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "2024",
+            "value": 17,
+            "citationId": "c1"
+          },
+          {
+            "label": "2025",
+            "value": 42,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "S&P Global, via dev.co/ai-agent-development-cost"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Measured task completion — 30–35% — on multi-step work",
+          "Model instead — 40–60% — automation on scoped tasks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Complexity vs realistic automation (illustrative)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/ai-agent-development-cost",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A defensible ROI model",
+        "nodes": [
+          "Tasks/year × hours saved",
+          "× hourly cost × automation rate",
+          "− build, run and error costs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Support team — 240,000 — tickets a year, 12 min each",
+          "Half automated — 7–9 months — to pay back"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers discussing code laptop",
+          "programmers team meeting computer",
+          "developers collaborating office monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before your next build",
+        "nodes": [
+          "Pick the smallest tier that solves it",
+          "Choose the framework by statefulness",
+          "Model tokens on the worst case",
+          "Build the eval harness before agent #2"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: dev.co/ai-agent-development-cost (read Dec 18, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26b",
+      "segmentId": "n11",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.86,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Size the right tier at DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "AI Agent Development Cost: 4 Tiers, the Token Math and an Honest ROI",
+    "How Much Does a Custom AI Agent Cost? What Actually Drives the Budget",
+    "Why AI Agent Token Costs Explode (1,339× by Turn 260)"
+  ],
+  "youtube": {
+    "title": "AI Agent Development Cost: 4 Tiers, the Token Math and an Honest ROI",
+    "description": "What a custom AI agent costs depends on which tier you're building: a task agent ships in 4–8 weeks, an enterprise autonomous agent takes 6–12 months, and the difference is the engineering around the model, not model quality. Nate Nead walks through where a tier 3 budget goes, why token costs can grow 1,339× per message by turn 260, how framework, RAG and hosting choices move the bill, and how to build an ROI model that survives a budget meeting.\n\nDEV.co: https://dev.co/\nFull breakdown: https://dev.co/ai-agent-development-cost\n\nChapters\n0:00 Intro\n0:17 Tiers 1–2: task and workflow agents\n0:44 Tiers 3–4: multi-agent and enterprise\n1:15 Where a tier 3 budget goes\n1:45 The token math nobody shows you\n2:18 What moves the token bill\n2:44 LangGraph, CrewAI, AutoGen or custom\n3:08 RAG vs fine-tuning, cloud vs on-prem\n3:38 Why AI projects get abandoned\n4:10 A defensible ROI model\n4:42 What this means for your next build\n5:03 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIAgents",
+      "#AIDevelopment",
+      "#SoftwareDevelopment",
+      "#LLM",
+      "#GenerativeAI",
+      "#AIROI",
+      "#CustomSoftware"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Tiers 1–2: task and workflow agents"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Tiers 3–4: multi-agent and enterprise"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where a tier 3 budget goes"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The token math nobody shows you"
+      },
+      {
+        "segmentId": "n06",
+        "label": "What moves the token bill"
+      },
+      {
+        "segmentId": "n07",
+        "label": "LangGraph, CrewAI, AutoGen or custom"
+      },
+      {
+        "segmentId": "n08",
+        "label": "RAG vs fine-tuning, cloud vs on-prem"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Why AI projects get abandoned"
+      },
+      {
+        "segmentId": "n10",
+        "label": "A defensible ROI model"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What this means for your next build"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "1,339× more per message by turn 260",
+      "copy": {
+        "youtubeTitle": "Why AI Agent Token Costs Explode: 1,339× by Turn 260",
+        "youtubeDescription": "In one analyzed session, a 14-token question cost 1,339× more per message by turn 260 than at turn one, purely from growing context. Agents that re-feed full history on every tool call pay that tax on every step, so model token costs on the worst-case conversation, not the average.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nFull breakdown: https://dev.co/ai-agent-development-cost\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In one analyzed session, a 14-token question cost 1,339× more per message by turn 260 than at turn one, purely from growing context. Agents that re-feed full history on every tool call pay that tax on every step, so model token costs on the worst-case conversation, not the average.",
+        "tiktokCaption": "In one analyzed session, a 14-token question cost 1,339× more per message by turn 260 than at turn one, purely from growing context. Agents that re-feed full history on every tool call pay that tax on every step, so model token costs on the worst-case conversation, not the average.",
+        "facebookCaption": "In one analyzed session, a 14-token question cost 1,339× more per message by turn 260 than at turn one, purely from growing context. Agents that re-feed full history on every tool call pay that tax on every step, so model token costs on the worst-case conversation, not the average.",
+        "title": "Why AI Agent Token Costs Explode: 1,339× by Turn 260",
+        "text": "In one analyzed session, a 14-token question cost 1,339× more per message by turn 260 than at turn one, purely from growing context. Agents that re-feed full history on every tool call pay that tax on every step, so model token costs on the worst-case conversation, not the average.",
+        "hashtags": [
+          "#AIAgents",
+          "#LLM",
+          "#AIDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "42% abandoned most AI initiatives",
+      "copy": {
+        "youtubeTitle": "42% of Companies Abandoned Most AI Initiatives in 2025",
+        "youtubeDescription": "S&P Global found 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024, and agents completed roughly 30–35% of multi-step tasks in Carnegie Mellon and Salesforce testing. A defensible model assumes 40–60% automation on scoped tasks, human review on the rest, and a measured error rate.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nFull breakdown: https://dev.co/ai-agent-development-cost\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "S&P Global found 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024, and agents completed roughly 30–35% of multi-step tasks in Carnegie Mellon and Salesforce testing. A defensible model assumes 40–60% automation on scoped tasks, human review on the rest, and a measured error rate.",
+        "tiktokCaption": "S&P Global found 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024, and agents completed roughly 30–35% of multi-step tasks in Carnegie Mellon and Salesforce testing. A defensible model assumes 40–60% automation on scoped tasks, human review on the rest, and a measured error rate.",
+        "facebookCaption": "S&P Global found 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024, and agents completed roughly 30–35% of multi-step tasks in Carnegie Mellon and Salesforce testing. A defensible model assumes 40–60% automation on scoped tasks, human review on the rest, and a measured error rate.",
+        "title": "42% of Companies Abandoned Most AI Initiatives in 2025",
+        "text": "S&P Global found 42% of companies abandoned most of their AI initiatives in 2025, up from 17% in 2024, and agents completed roughly 30–35% of multi-step tasks in Carnegie Mellon and Salesforce testing. A defensible model assumes 40–60% automation on scoped tasks, human review on the rest, and a measured error rate.",
+        "hashtags": [
+          "#AIAgents",
+          "#AIROI",
+          "#ArtificialIntelligence"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "An AI agent ROI model you can defend",
+      "copy": {
+        "youtubeTitle": "AI Agent ROI: A Model That Survives the Budget Meeting",
+        "youtubeDescription": "Tasks per year × hours saved × fully loaded hourly cost × a realistic automation rate, minus build amortization, run cost and error cost. For a support team handling 240,000 tickets a year at 12 minutes each, with half automated, that pays back in roughly 7–9 months.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nFull breakdown: https://dev.co/ai-agent-development-cost\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Tasks per year × hours saved × fully loaded hourly cost × a realistic automation rate, minus build amortization, run cost and error cost. For a support team handling 240,000 tickets a year at 12 minutes each, with half automated, that pays back in roughly 7–9 months.",
+        "tiktokCaption": "Tasks per year × hours saved × fully loaded hourly cost × a realistic automation rate, minus build amortization, run cost and error cost. For a support team handling 240,000 tickets a year at 12 minutes each, with half automated, that pays back in roughly 7–9 months.",
+        "facebookCaption": "Tasks per year × hours saved × fully loaded hourly cost × a realistic automation rate, minus build amortization, run cost and error cost. For a support team handling 240,000 tickets a year at 12 minutes each, with half automated, that pays back in roughly 7–9 months.",
+        "title": "AI Agent ROI: A Model That Survives the Budget Meeting",
+        "text": "Tasks per year × hours saved × fully loaded hourly cost × a realistic automation rate, minus build amortization, run cost and error cost. For a support team handling 240,000 tickets a year at 12 minutes each, with half automated, that pays back in roughly 7–9 months.",
+        "hashtags": [
+          "#AIAgents",
+          "#AIROI",
+          "#Automation"
+        ]
+      }
+    }
+  ],
+  "thumbnailText": "1,339× by turn 260",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6
+    },
+    "master": {
+      "kicker": "AI agent token bill",
+      "figure": "1,339×",
+      "line": "per message by turn 260",
+      "note": "via dev.co/ai-agent-development-cost"
+    },
+    "sh1": {
+      "kicker": "Same 14-token question",
+      "figure": "1,339×",
+      "line": "per message, by turn 260",
+      "note": "via dev.co/ai-agent-development-cost"
+    },
+    "sh2": {
+      "kicker": "Abandoned most AI initiatives",
+      "from": "17%",
+      "figure": "42%",
+      "line": "of companies, in 2025",
+      "note": "S&P Global, via dev.co/ai-agent-development-cost"
+    },
+    "sh3": {
+      "kicker": "Support agent example",
+      "figure": "7–9 mo",
+      "line": "to pay back",
+      "note": "via dev.co/ai-agent-development-cost"
+    }
+  }
+}
