@@ -1,0 +1,870 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bKPI\\b",
+        "say": "K P I",
+        "display": "KPI"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "blue-shirt",
+    "lookId": "63330e9788834eb487234336263860fa"
+  },
+  "source": {
+    "url": "https://mergersandacquisitions.net/insights/earnouts",
+    "title": "Earnouts in M&A: Avoiding Pitfalls",
+    "hash": "vdrai-earnouts-2026-12-17"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://mergersandacquisitions.net/insights/earnouts",
+      "title": "Earnouts in M&A: Avoiding Pitfalls, MergersandAcquisitions.net (retrieved Dec 17, 2026), including its Earnout Metrics chart (revenue 65%, earnings 17%, regulatory milestone 2%, other 33%)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Earnouts in M&A: How They Work and the 4 Pitfalls That Sink Them",
+    "Earnouts Explained: Benefits, Pitfalls and What 65% of Them Measure",
+    "How Earnouts Work in M&A, and Why They End in Disputes"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "An earnout lets a buyer pay part of the price later, and only if the business hits agreed targets. Structured well, it bridges the gap between buyer and seller. Structured badly, it becomes the dispute nobody planned for. I'm Nate Nead with VDR.ai. Here's how earnouts work, and the pitfalls that sink them.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "An earnout is a contingent payment structure in mergers and acquisitions. The seller and the acquirer enter into an agreement. Financial goals are set. The seller works toward those goals, performance is reviewed, and additional compensation is paid if the targets are met. It's one of several tools buyers use to avoid paying the full price upfront, alongside escrows and deferred payments. Think of it as a price adjustment in slow motion: part of the consideration rides on future performance, instead of a closing-day balance sheet. Its cousin in public-company deals, the contingent value right, bridges the same kind of valuation gap.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The first benefit is shared risk. By tying future payments to specific performance metrics, both parties can be confident that expected outcomes will be addressed fairly. A contingent arrangement like this gives both sides more clarity on what happens when circumstances move beyond their immediate control. The buyer avoids paying in full for results that may never arrive. And the seller gets a defined path to a larger share of the final sale proceeds, over an extended period.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Second, earnouts align incentives. Because part of the payment is only triggered by hitting financial targets, a buyer can offer a potentially higher purchase price without taking on additional risk. And the seller has every reason to keep pushing after closing, because the upside depends on reaching the agreed goals and milestones. It can even encourage both sides to hit integration milestones sooner, so the benefits reach every stakeholder faster.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Third, the potential for a higher valuation. The earnout adjusts total purchase consideration based on performance over a defined period. The buyer pays less cash upfront than in a traditional sale. The seller can earn more if the business performs in line with the agreed metrics. That flexibility is what bridges a valuation gap that would otherwise stall the deal.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So what do earnouts actually measure? Revenue is the most common metric, at 65%. Earnings come next at 17%. Regulatory milestones account for 2%, and other measures for 33%. Whatever the metric, the definition is where the trouble usually starts.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Pitfall one: ambiguous performance metrics. If the benchmarks aren't written into the contract with a measurable basis, trust erodes, disputes surface later, and claims for payment can be heavily contested, or denied altogether. Measured how, and by whom? Clarity on expectations upfront keeps both sides reading the same number.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Pitfall two: integration and collaboration. Buyers who underestimate integration during the earnout period can miss the value the deal was meant to deliver. Getting it right means aligned strategic objectives and a transition plan, performance measures that matter to both parties, thorough due diligence on both companies, including litigation risk, and strong lines of communication from the start until exit.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Pitfall three: disagreements on targets and achievements. Each side can arrive with very different expectations about thresholds and performance targets, and about how success should be judged, by short-term measurements or long-term actions. Without an agreement that spells out each side's objectives and trigger points as exactly as possible, completing an earnout becomes close to impossible.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Pitfall four: accounting and financial reporting. Defining the KPI thresholds that trigger payment is harder than it looks. Cash inflows get anticipated wrong. Collections run late. Goals and resources fall out of sync. Auditors can disagree on calculation methods. And tax doesn't wait: a payment made years after closing can still trigger a duty to withhold. Weak revenue forecasting makes recognizing the liability harder still. The answer is to anticipate those contingencies from the drafting stage, all the way through to the final payment.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Two more things to plan for. An earnout only pays if the business hits its numbers, and that won't happen if the people who run the business walk out the door. That's where a well-structured retention bonus program earns its keep. And earnout disputes and representation breaches often show up in the same post-closing conversation. Finally, a deferred payment is only worth as much as the mechanics behind it, so build in the safeguards that turn a future promise into real cash.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Earnouts can align buyers and sellers and unlock a higher valuation. But they only work with clear metrics, agreed targets, and terms settled before closing. Handled with that care, both sides can come out ahead. This is general information, not legal or tax advice. To keep your deal documents organized and access controlled through diligence, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business handshake office deal",
+          "executives signing contract",
+          "business partners shaking hands meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "How an earnout works",
+        "nodes": [
+          "1 · Seller and acquirer agree",
+          "2 · Financial goals are set",
+          "3 · Seller works toward the goals",
+          "4 · Performance is reviewed",
+          "5 · Extra payment if targets are met"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A price adjustment in slow motion",
+        "nodes": [
+          "Closing day — Balance sheet — part of the price",
+          "After closing — Future performance — the earnout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "businessman reviewing financial report",
+          "investor reading documents desk",
+          "financial analyst charts office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Benefit 1 · Shared risk",
+        "nodes": [
+          "Buyer — Pays for results — that actually arrive",
+          "Seller — A defined path — to more of the proceeds"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business team meeting strategy",
+          "colleagues discussing project office",
+          "team planning whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Benefit 2 · Aligned incentives",
+        "nodes": [
+          "Financial targets",
+          "Higher purchase price",
+          "Seller keeps pushing",
+          "Agreed goals met"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Benefit 3 · Potential for a higher valuation",
+        "nodes": [
+          "Buyer — Less cash upfront — than a traditional sale",
+          "Seller — Can earn more — if performance meets the metrics"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people reviewing growth chart",
+          "financial report graph paper desk",
+          "business growth chart tablet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Earnout metrics",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/insights/earnouts",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "img[alt=\"Earnout metrics\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.465,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0.465,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pitfall 1 · Ambiguous metrics",
+        "nodes": [
+          "No measurable basis → trust erodes",
+          "Disputes surface later",
+          "Payment claims contested or denied",
+          "Fix → define the metric upfront"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office team collaboration laptops",
+          "business integration meeting",
+          "employees working together office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pitfall 2 · Integration and collaboration",
+        "nodes": [
+          "Aligned objectives and a transition plan",
+          "Performance measures that matter to both",
+          "Due diligence on both companies → litigation risk",
+          "Strong communication until exit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business negotiation tense meeting",
+          "people arguing meeting table",
+          "negotiation business people"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Pitfall 3 · Targets and achievements",
+        "nodes": [
+          "Expectations — Thresholds and targets — often far apart",
+          "Judging success — Short-term or long-term? — spell it out"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant calculator financial statements",
+          "accounting paperwork desk calculator",
+          "auditor reviewing spreadsheets"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Pitfall 4 · Accounting and reporting",
+        "nodes": [
+          "KPI thresholds that trigger payment",
+          "Cash inflows anticipated wrong",
+          "Late collections",
+          "Auditors disagree on methods",
+          "Withholding tax → years after closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "employee carrying box leaving office",
+          "people walking out office door",
+          "colleagues leaving office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Plan for these too",
+        "nodes": [
+          "Key people — Retention bonus — keeps the team in place",
+          "Disputes — Rep and warranty breaches — often arrive together"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business documents folder desk",
+          "signing documents office pen",
+          "businessman office window"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0.4,
+      "to": 0.88,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Deal documents, organized and controlled",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06",
+        "n07"
+      ],
+      "hook": "65% of earnouts measure revenue",
+      "copy": {
+        "title": "Earnouts Mostly Measure Revenue. Here's the Catch",
+        "text": "Revenue is the most common earnout metric at 65%, then earnings at 17%, regulatory milestones at 2% and other measures at 33%. Whatever the metric, an ambiguous definition is where disputes start.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#Earnout",
+          "#DealMaking"
+        ],
+        "youtubeTitle": "Earnouts Mostly Measure Revenue. Here's the Catch",
+        "youtubeDescription": "Revenue is the most common earnout metric at 65%, then earnings at 17%, regulatory milestones at 2% and other measures at 33%. Whatever the metric, an ambiguous definition is where disputes start.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Part of the price, paid later",
+      "copy": {
+        "title": "How an Earnout Works in M&A",
+        "text": "An earnout is a contingent payment: goals are set, performance is reviewed, and additional compensation is paid if the targets are met. Think of it as a price adjustment in slow motion, tied to future performance instead of a closing-day balance sheet.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#Earnout",
+          "#DealStructure"
+        ],
+        "youtubeTitle": "How an Earnout Works in M&A",
+        "youtubeDescription": "An earnout is a contingent payment: goals are set, performance is reviewed, and additional compensation is paid if the targets are met. Think of it as a price adjustment in slow motion, tied to future performance instead of a closing-day balance sheet.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "The earnout pitfall in the accounting",
+      "copy": {
+        "title": "The Accounting Pitfall Hiding in Your Earnout",
+        "text": "KPI thresholds that trigger payment, cash inflows anticipated wrong, late collections, auditors who disagree on calculation methods, and withholding tax on a payment made years after closing. Anticipate those contingencies from the drafting stage on.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#Earnout",
+          "#Accounting"
+        ],
+        "youtubeTitle": "The Accounting Pitfall Hiding in Your Earnout",
+        "youtubeDescription": "KPI thresholds that trigger payment, cash inflows anticipated wrong, late collections, auditors who disagree on calculation methods, and withholding tax on a payment made years after closing. Anticipate those contingencies from the drafting stage on.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Deal documents, organized and controlled",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Earnouts in M&A: How They Work and the 4 Pitfalls That Sink Them",
+  "youtube": {
+    "title": "Earnouts in M&A: How They Work and the 4 Pitfalls That Sink Them",
+    "description": "How does an earnout work in M&A? Nate Nead of VDR.ai walks through how a contingent payment is structured, the three benefits (shared risk, aligned incentives and the potential for a higher valuation), what earnouts measure, and the four pitfalls that sink them: ambiguous metrics, integration, disagreements on targets, and accounting and tax.\n\nVDR.ai: https://vdr.ai/\nEarnouts in M&A: https://mergersandacquisitions.net/insights/earnouts\n\nChapters\n0:00 Intro\n0:18 How an earnout works\n0:55 Shared risk\n1:23 Aligned incentives\n1:48 A higher valuation\n2:10 What earnouts measure\n2:27 Ambiguous metrics\n2:48 Integration and collaboration\n3:13 Targets and achievements\n3:36 Accounting and reporting\n4:08 People and post-closing disputes\n4:35 Getting earnouts right\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "earnouts",
+      "earnout M&A",
+      "M&A deal structure",
+      "contingent consideration",
+      "earnout pitfalls",
+      "purchase price",
+      "mergers and acquisitions",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "How an earnout works"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Shared risk"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Aligned incentives"
+      },
+      {
+        "segmentId": "n05",
+        "label": "A higher valuation"
+      },
+      {
+        "segmentId": "n06",
+        "label": "What earnouts measure"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Ambiguous metrics"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Integration and collaboration"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Targets and achievements"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Accounting and reporting"
+      },
+      {
+        "segmentId": "n11",
+        "label": "People and post-closing disputes"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Getting earnouts right"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5,
+      "crop": "860:960:530:0"
+    },
+    "master": {
+      "kicker": "Earnouts",
+      "figure": "65%",
+      "line": "measure revenue. Defined how?",
+      "note": "Earnout metrics · mergersandacquisitions.net"
+    },
+    "sh1": {
+      "kicker": "Earnout metrics",
+      "figure": "65%",
+      "line": "measure revenue",
+      "note": "Earnout metrics · mergersandacquisitions.net"
+    },
+    "sh2": {
+      "kicker": "Earnouts",
+      "figure": "Paid later?",
+      "line": "If the targets are met",
+      "note": "Earnouts in M&A"
+    },
+    "sh3": {
+      "kicker": "Earnout pitfall",
+      "figure": "Years later",
+      "line": "Tax can still bite",
+      "note": "Withholding on post-closing payments"
+    }
+  },
+  "thumbnailText": "65%"
+}

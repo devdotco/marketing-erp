@@ -40,6 +40,8 @@ const Hook: React.FC<{ text: string; top?: number; bottom?: number }> = ({ text,
   );
 };
 
+const host = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+
 const EndCard: React.FC<{ line: string; url: string }> = ({ line, url }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -48,7 +50,8 @@ const EndCard: React.FC<{ line: string; url: string }> = ({ line, url }) => {
     <Paper>
       <AbsoluteFill style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 36, opacity: s, transform: `scale(${0.94 + s * 0.06})`, paddingBottom: 300 }}>
         <LogoTile size={190} />
-        <div style={{ fontSize: 96, fontWeight: 850, letterSpacing: "-0.03em" }}>{url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</div>
+        {/* A deep link ("account.digital.marketing/p/guides/…") is too long for one line at 96 px: wrap it smaller. */}
+        <div style={{ fontSize: host(url).length > 22 ? 64 : 96, fontWeight: 850, letterSpacing: "-0.03em", maxWidth: 940, textAlign: "center", overflowWrap: "anywhere", lineHeight: 1.1 }}>{host(url).replace(/\//g, "/\u200B")}</div>
         <div style={{ fontSize: 50, fontWeight: 650, color: theme.grey1 }}>{line}</div>
       </AbsoluteFill>
     </Paper>
