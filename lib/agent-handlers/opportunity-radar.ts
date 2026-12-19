@@ -170,7 +170,7 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
 
   // One query per line — not lines(), which also splits on commas.
   const queryText = str(config, "searchQueries") || DEFAULT_QUERIES;
-  const queries = [...new Set(queryText.split("\n").map((q) => q.trim()).filter(Boolean))].slice(0, 30);
+  const queries = [...new Set(queryText.split("\n").map((q) => q.trim()).filter(Boolean))].slice(0, 40);
   const brands = str(config, "brands") || DEFAULT_BRANDS;
   const recency = str(config, "searchWindow", "Past week");
   const tbs = recency === "Past 24 hours" ? "qdr:d" : recency === "Past month" ? "qdr:m" : "qdr:w";
@@ -323,7 +323,7 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
 Our brands:
 ${brands}
 
-A post is an opportunity ONLY when the author (or their company) is a buyer asking for outside help that one of our brands sells: someone wants software/an app/a CRM/ERP/an AI agent or AI system built or chosen, wants a software or AI development company, developer or consultant for a project, or wants an SEO/marketing agency. Reject: people offering services or advertising their own product; recruiters and job postings for employees; job seekers; generic thought-leadership; posts asking for free help only; anything where the need is unclear. When in doubt, reject.
+A post is an opportunity ONLY when the author (or their company) is a buyer asking for outside help that one of our brands sells: someone wants software/an app/a CRM/ERP/an AI agent, voice agent or AI system built or chosen, wants a virtual data room, wants a software or AI development company, developer or consultant for a project, or wants an SEO/marketing agency. Reject: people offering services or advertising their own product; recruiters and job postings for employees; job seekers; generic thought-leadership; posts asking for free help only; anything where the need is unclear. When in doubt, reject.
 
 Score 0–100 for how likely a fast, relevant DM turns into a sales conversation (clear need + recent + few competing replies + business buyer = high).
 

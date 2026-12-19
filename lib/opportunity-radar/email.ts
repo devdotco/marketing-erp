@@ -34,6 +34,7 @@ const BRAND_COLORS: Record<string, string> = {
   "SEO.co": "#7C3AED",
   "Link.Build": "#C2410C",
   "Digital.Marketing": "#0E7490",
+  "VDR.ai": "#111827",
 };
 
 export function esc(s: string | undefined | null): string {
