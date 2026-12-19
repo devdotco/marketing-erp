@@ -323,7 +323,7 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
 Our brands:
 ${brands}
 
-A post is an opportunity ONLY when the author (or their company) is a buyer asking for outside help that one of our brands sells: someone wants software/an app/a CRM/ERP built or chosen, or wants an SEO/marketing agency. Reject: people offering services or advertising their own product; recruiters and job postings for employees; job seekers; generic thought-leadership; posts asking for free help only; anything where the need is unclear. When in doubt, reject.
+A post is an opportunity ONLY when the author (or their company) is a buyer asking for outside help that one of our brands sells: someone wants software/an app/a CRM/ERP/an AI agent or AI system built or chosen, wants a software or AI development company, developer or consultant for a project, or wants an SEO/marketing agency. Reject: people offering services or advertising their own product; recruiters and job postings for employees; job seekers; generic thought-leadership; posts asking for free help only; anything where the need is unclear. When in doubt, reject.
 
 Score 0–100 for how likely a fast, relevant DM turns into a sales conversation (clear need + recent + few competing replies + business buyer = high).
 
