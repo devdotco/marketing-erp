@@ -16,6 +16,8 @@ import {
   parsePostPage,
   parsePostUrl,
   parseRelativeDate,
+  isLinkedInWall,
+  linkedinEmbedUrls,
   type PostPage,
   type PostRef,
 } from "@/lib/opportunity-radar/posts";
@@ -69,6 +71,8 @@ interface Candidate {
   query: string;
   postedAt?: Date;
   page?: PostPage;
+  /** LinkedIn post that neither the page nor the embed would show (wall, deleted, connections-only). */
+  unreadable?: boolean;
 }
 
 interface Verdict {
@@ -105,8 +109,7 @@ async function serperSearch(apiKey: string, q: string, tbs: string): Promise<Ser
   return body.organic ?? [];
 }
 
-/** The logged-out post page. Best effort: LinkedIn sometimes serves an auth wall to datacenter IPs. */
-async function fetchPostPage(url: string): Promise<PostPage | undefined> {
+async function fetchHtml(url: string): Promise<{ html: string; finalUrl: string } | undefined> {
   try {
     const res = await fetch(url, {
       headers: {
@@ -119,11 +122,36 @@ async function fetchPostPage(url: string): Promise<PostPage | undefined> {
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     });
     if (!res.ok) return undefined;
-    const page = parsePostPage(await res.text());
-    return page.text || page.author ? page : undefined;
+    return { html: await res.text(), finalUrl: res.url || url };
   } catch {
     return undefined;
   }
+}
+
+/**
+ * The logged-out post. LinkedIn swaps the /posts/ page for a sign-up wall on
+ * and off (any IP), and the wall's description used to be read as the post, so
+ * real buyers were rejected as "boilerplate". On a wall, the public embed card
+ * is tried; if that fails too (deleted or connections-only), the post is
+ * `unreadable` and judged on Google's title and snippet instead.
+ */
+async function fetchPostPage(ref: PostRef): Promise<{ page?: PostPage; via?: "page" | "embed"; unreadable?: boolean }> {
+  const got = await fetchHtml(ref.url);
+  if (ref.platform !== "linkedin") {
+    const page = got ? parsePostPage(got.html) : undefined;
+    return page && (page.text || page.author) ? { page, via: "page" } : {};
+  }
+  if (got) {
+    const page = parsePostPage(got.html);
+    if (!isLinkedInWall(got.finalUrl, page)) return { page, via: "page" };
+  }
+  for (const embed of linkedinEmbedUrls(ref.url)) {
+    const e = await fetchHtml(embed);
+    if (!e) continue;
+    const page = parsePostPage(e.html);
+    if (page.text) return { page, via: "embed" };
+  }
+  return { unreadable: true };
 }
 
 async function previouslySeen(agentConfigId: string, currentRunId: string): Promise<Set<string>> {
@@ -273,6 +301,10 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
     evaluated: batch.length,
     leads: 0,
     emailed: false,
+    /** LinkedIn posts read from the embed card because the post page was a login wall. */
+    readViaEmbed: 0,
+    /** LinkedIn posts neither would show; judged on the search snippet. */
+    unreadable: 0,
   };
 
   if (batch.length === 0) {
@@ -292,7 +324,11 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
   // ── 3. Read the posts (full text, author, comment count) ─────────────────
   await Promise.all(
     batch.map(async (c) => {
-      c.page = await fetchPostPage(c.ref.url);
+      const r = await fetchPostPage(c.ref);
+      c.page = r.page;
+      c.unreadable = r.unreadable;
+      if (r.via === "embed") stats.readViaEmbed += 1;
+      if (r.unreadable) stats.unreadable += 1;
     }),
   );
 
@@ -310,7 +346,10 @@ export const opportunityRadarHandler: AgentHandler = async (run, updateStatus) =
         c.page?.author ? `author: ${c.page.author}` : c.ref.authorSlug ? `author profile slug: ${c.ref.authorSlug}` : "",
         c.page?.commentCount !== undefined ? `comments so far: ${c.page.commentCount}` : "",
         `search title: ${clip(c.title, 200)}`,
-        `text: ${clip(c.page?.text || c.snippet, 2500)}`,
+        c.snippet ? `search snippet: ${clip(c.snippet, 500)}` : "",
+        c.unreadable
+          ? `text: (UNREADABLE — LinkedIn would not show this post logged out; judge it from the search title and snippet)`
+          : `text: ${clip(c.page?.text || c.snippet, 2500)}`,
         `</post>`,
       ]
         .filter(Boolean)
@@ -324,6 +363,8 @@ Our brands:
 ${brands}
 
 A post is an opportunity ONLY when the author (or their company) is a buyer asking for outside help that one of our brands sells: someone wants software/an app/a CRM/ERP/an AI agent, voice agent or AI system built or chosen, wants a virtual data room, wants a software or AI development company, developer or consultant for a project, or wants an SEO/marketing agency. Reject: people offering services or advertising their own product; recruiters and job postings for employees; job seekers; generic thought-leadership; posts asking for free help only; anything where the need is unclear. When in doubt, reject.
+
+Posts marked UNREADABLE are the exception: LinkedIn hid the full text, which says nothing about the post. Never reject one just because its text is missing or short. If the search title or snippet shows a buyer asking for something we sell, accept it and score it on what is visible; reject it only if the title/snippet itself shows it is not a buyer (a vendor, recruiter, job post, thought-leadership).
 
 Score 0–100 for how likely a fast, relevant DM turns into a sales conversation (clear need + recent + few competing replies + business buyer = high).
 
@@ -383,6 +424,7 @@ Respond ONLY with JSON: {"verdicts":[{"key":"...","isOpportunity":true|false,"sc
       whyFit: asStr(v.whyFit),
       dmDraft: asStr(v.dmDraft),
       commentDraft: asStr(v.commentDraft) || undefined,
+      unverified: c.unreadable || undefined,
     });
   }
   leads.sort((a, b) => b.score - a.score);

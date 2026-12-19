@@ -172,13 +172,58 @@ export function parsePostPage(html: string): PostPage {
 
   const ogTitle = meta(html, "og:title");
   if (!out.author && ogTitle) {
-    // "Ezra Allen Gould on LinkedIn: Hey LinkedIn friends…"
-    const m = ogTitle.match(/^(.+?) on LinkedIn:/);
+    // "Ezra Allen Gould on LinkedIn: Hey LinkedIn friends…" (post page) or
+    // "Seeking Marketing Agency | Robert Campbell posted on the topic | LinkedIn" (embed).
+    const m = ogTitle.match(/^(.+?) on LinkedIn:/) ?? ogTitle.match(/(?:^|\|\s*)([^|]+?) posted on the topic/);
     if (m) out.author = m[1].trim();
   }
-  if (!out.text) out.text = meta(html, "og:description") ?? meta(html, "description");
+
+  // The embed card (linkedinEmbedUrls) has no JSON-LD: the text and the actor link are in the markup.
+  if (!out.text) {
+    const c = html.match(/data-test-id=["']main-feed-activity-embed-card__commentary["'][^>]*>([\s\S]*?)<\/p>/i);
+    if (c) out.text = decodeEntities(c[1].replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "")).trim() || undefined;
+  }
+  if (!out.authorUrl) {
+    const a = html.match(/href=["'](https:\/\/[a-z]{2,3}\.linkedin\.com\/in\/[^"'?#]+)[^"']*["'][^>]*data-tracking-control-name=["']public_post_embed_feed-actor-name/i);
+    if (a) out.authorUrl = a[1].replace(/^https:\/\/[a-z]{2,3}\./, "https://www.");
+  }
+
+  if (!out.text) {
+    const d = meta(html, "og:description") ?? meta(html, "description");
+    // A login/sign-up wall's description is LinkedIn's own pitch, not the post.
+    if (d && !LINKEDIN_BOILERPLATE.test(d)) out.text = d;
+  }
 
   return out;
+}
+
+/** LinkedIn's own marketing copy, which a login or sign-up wall carries in place of a post. */
+const LINKEDIN_BOILERPLATE =
+  /500 million\+ members|Manage your professional identity|Build and engage with your professional network|Join now to see|Sign in to (?:view|see)|LinkedIn: Log In or Sign Up/i;
+
+/**
+ * Logged-out LinkedIn post pages are sometimes swapped for a sign-up or login
+ * wall (a redirect to /signup/cold-join, /authwall or /login, or a 200 with no
+ * post in it). Seen from both datacenter and home IPs, on and off for the same post.
+ */
+export function isLinkedInWall(finalUrl: string, page: PostPage): boolean {
+  if (/linkedin\.com\/(?:signup|authwall|login|uas\/login|checkpoint)/i.test(finalUrl)) return true;
+  return !page.text;
+}
+
+/**
+ * The public embed card for a post (linkedin.com/embed/feed/update/urn:li:…).
+ * It is served without the login wall that the /posts/ page throws, and carries
+ * the author, profile link and full text. The URN type has to match the id in
+ * the URL (an activity id under urn:li:share 404s), so the URL's own type is
+ * tried first. Deleted and connections-only posts 404 under every type.
+ */
+export function linkedinEmbedUrls(postUrl: string): string[] {
+  const m = decodeURIComponent(postUrl).match(/(activity|share|ugcPost|ugcpost)[-:](\d{18,20})/);
+  if (!m) return [];
+  const own = m[1].toLowerCase() === "ugcpost" ? "ugcPost" : m[1];
+  const types = [own, ...["activity", "ugcPost", "share"].filter((t) => t !== own)];
+  return types.map((t) => `https://www.linkedin.com/embed/feed/update/urn:li:${t}:${m[2]}`);
 }
 
 /**

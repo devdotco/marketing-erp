@@ -32,6 +32,7 @@ interface Lead {
     location?: string;
   };
   contactChecked?: boolean;
+  unverified?: boolean;
 }
 
 interface Rejected {
@@ -117,6 +118,11 @@ export function OpportunityLeads({ output }: { output: Record<string, unknown> }
             </div>
           ) : lead.contactChecked ? (
             <p style={{ fontSize: 12, color: "var(--text-dim)", marginBottom: 10 }}>No email or phone on file (LeadOcean).</p>
+          ) : null}
+          {lead.unverified ? (
+            <p style={{ fontSize: 12, color: "var(--text-muted)", background: "var(--surface-2)", borderRadius: "var(--radius)", padding: "8px 10px", marginBottom: 10 }}>
+              Google snippet only: LinkedIn would not show this post logged out. Open it and read it before sending the DM.
+            </p>
           ) : null}
           <blockquote style={{ fontSize: 13, color: "var(--text-muted)", borderLeft: "3px solid var(--border)", paddingLeft: 10, margin: "0 0 10px" }}>
             {lead.excerpt}

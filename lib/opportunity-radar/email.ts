@@ -26,6 +26,8 @@ export interface LeadCard {
   contact?: PosterContact;
   /** The lookup ran and answered (so no contact means none on file). */
   contactChecked?: boolean;
+  /** LinkedIn would not show the post logged out; it was judged on Google's snippet only. */
+  unverified?: boolean;
 }
 
 const BRAND_COLORS: Record<string, string> = {
@@ -129,6 +131,7 @@ function card(lead: LeadCard): string {
         <h2 style="font-size:17px;line-height:1.35;color:#09090c;margin:12px 0 4px;letter-spacing:-0.01em">${esc(lead.need)}</h2>
         <p style="font-size:13px;color:#5c6070;margin:0 0 14px">${poster}${lead.posterHeadline ? ` · ${esc(lead.posterHeadline)}` : ""}</p>
         ${contactHtml(lead)}
+        ${lead.unverified ? `<p style="font-size:12px;color:#3d404d;background:#f3f4f8;border-radius:6px;padding:8px 10px;margin:0 0 10px">Google snippet only — LinkedIn would not show this post logged out. Open it and read it before sending the DM.</p>` : ""}
         <p style="font-size:13px;color:#3d404d;line-height:1.6;margin:0 0 14px;padding-left:12px;border-left:3px solid #e2e4ec">“${nl2br(lead.excerpt)}”</p>
         <p style="font-size:13px;color:#3d404d;line-height:1.6;margin:0 0 14px"><strong>Why it fits:</strong> ${esc(lead.whyFit)}</p>
         <p style="font-size:11px;font-weight:700;color:#9ea1b4;letter-spacing:.06em;margin:0 0 6px">DRAFT DM — EDIT, THEN SEND FROM YOUR OWN ACCOUNT</p>
@@ -185,6 +188,7 @@ export function renderLeadsEmail({ leads, runUrl }: { leads: LeadCard[]; runUrl:
       `[${l.brand}] ${l.need}`,
       `${l.poster}${l.posterHeadline ? ` — ${l.posterHeadline}` : ""} · ${l.ageLabel}`,
       `Post: ${l.sourceUrl}`,
+      ...(l.unverified ? ["(Google snippet only: LinkedIn hid the post. Read it before sending.)"] : []),
       ...contactText(l),
       `Why: ${l.whyFit}`,
       "Draft DM:",

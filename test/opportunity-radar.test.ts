@@ -2,7 +2,7 @@
  * Opportunity Radar's pure layer: URL → key/time/author, page parsing, email.
  * No network, no database.
  */
-import { aliasKeys, formatAge, ownAlias, linkedinIdToDate, parsePostPage, parsePostUrl, parseRelativeDate } from "@/lib/opportunity-radar/posts";
+import { aliasKeys, formatAge, ownAlias, linkedinIdToDate, parsePostPage, parsePostUrl, parseRelativeDate, isLinkedInWall, linkedinEmbedUrls } from "@/lib/opportunity-radar/posts";
 import { esc, renderLeadsEmail, subjectFor } from "@/lib/opportunity-radar/email";
 import { failureStreak, shouldAlert } from "@/lib/opportunity-radar/streak";
 import { contactFromRecord, linkedinProfileUrl } from "@/lib/opportunity-radar/contact";
@@ -123,6 +123,31 @@ check("email formats US phone", withContact.html.includes("(832) 555-0100") && w
 check("text part has contact", withContact.text.includes("Email: rob@acme.com (work, verified)") && withContact.text.includes("Phone: (832) 555-0100"));
 check("checked but nothing on file says so", renderLeadsEmail({ leads: [{ ...lead, contactChecked: true }], runUrl: "x" }).html.includes("No email or phone on file"));
 check("not checked shows no contact block", !html.includes("CONTACT DETAILS") && !html.includes("No email or phone"));
+
+// ── LinkedIn login wall + embed fallback (markup trimmed from real responses, 2026-12-19) ──
+const wallHtml = `<html><head><title>Sign Up | LinkedIn</title><meta property="og:description" content="500 million+ members | Manage your professional identity. Build and engage with your professional network. Access knowledge, insights and opportunities."></head><body></body></html>`;
+const wall = parsePostPage(wallHtml);
+check("wall description is not read as the post", wall.text === undefined, wall.text);
+check("signup redirect is a wall", isLinkedInWall("https://www.linkedin.com/signup/cold-join?session_redirect=x", { text: "anything" }));
+check("200 with no post text is a wall", isLinkedInWall("https://www.linkedin.com/posts/x-activity-7539386434605121536-eqU3", wall));
+check("a readable post page is not a wall", !isLinkedInWall("https://www.linkedin.com/posts/x", { text: "Looking for a dev shop" }));
+const embedHtml = `<html><head><meta property="og:title" content="Seeking Marketing Agency for Startup | Robert Campbell posted on the topic | LinkedIn"><meta property="og:description" content="Thanks everyone, the response has been overwhelming."></head><body>
+<div data-test-id="main-feed-activity-embed-card__entity-lockup"><a href="https://www.linkedin.com/in/robert-campbell-b8004125?trk=public_post_embed_feed-actor-image" data-tracking-control-name="public_post_embed_feed-actor-image"></a>
+<a class="text-sm" href="https://www.linkedin.com/in/robert-campbell-b8004125?trk=public_post_embed_feed-actor-name" target="_blank" data-tracking-control-name="public_post_embed_feed-actor-name" aria-label="View profile for Robert Campbell"> Robert Campbell </a></div>
+<p class="attributed-text-segment-list__content" dir="ltr" data-test-id="main-feed-activity-embed-card__commentary">Thanks everyone, the response has been overwhelming.
+
+Does anyone know of a good marketing agency that works startups? We need someone to do the marketing strategy &amp; ad campaigns.</p></body></html>`;
+const emb = parsePostPage(embedHtml);
+check("embed: author from og:title", emb.author === "Robert Campbell", emb.author);
+check("embed: full text from the commentary block", !!emb.text?.includes("good marketing agency that works startups") && emb.text.includes("strategy & ad"), emb.text);
+check("embed: profile URL from the actor link", emb.authorUrl === "https://www.linkedin.com/in/robert-campbell-b8004125", emb.authorUrl);
+const eu = linkedinEmbedUrls("https://www.linkedin.com/posts/robert-campbell-b8004125_does-anyone-activity-7538783434865926144-dj7z");
+check("embed URLs try the URL's own type first", eu[0] === "https://www.linkedin.com/embed/feed/update/urn:li:activity:7538783434865926144" && eu.length === 3, eu);
+check("embed URLs for a share id start with share", linkedinEmbedUrls("https://www.linkedin.com/posts/x_y-share-7533927019533766656-abc")[0].endsWith("urn:li:share:7533927019533766656"));
+check("no id, no embed", linkedinEmbedUrls("https://www.linkedin.com/in/someone").length === 0);
+const unv = renderLeadsEmail({ leads: [{ ...lead, unverified: true }], runUrl: "x" });
+check("unverified lead is flagged in the email", unv.html.includes("Google snippet only") && unv.text.includes("LinkedIn hid the post"));
+check("verified lead has no flag", !html.includes("Google snippet only"));
 
 check("streak counts consecutive failures", failureStreak(["FAILED", "RUNNING", "FAILED", "COMPLETED", "FAILED"]) === 2);
 check("streak is 0 after a success", failureStreak(["COMPLETED", "FAILED", "FAILED"]) === 0);
