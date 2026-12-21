@@ -1,0 +1,1052 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "ASC 606",
+        "say": "A S C six oh six",
+        "display": "ASC 606"
+      }
+    ],
+    "assets": {}
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://erp.io/solutions/small-business",
+    "title": "ERP for $5–25M businesses: at this size you probably do not need an ERP",
+    "hash": "erpio-solutions-small-business-2026-12-20"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/solutions/small-business",
+      "title": "ERP.io, $5–25M revenue: At this size you probably do not need an ERP (read Dec 20, 2026)"
+    }
+  ],
+  "titleOptions": [
+    "$5–25M in Revenue? You Probably Don't Need an ERP",
+    "Do You Need an ERP at $5–25M? The Four Real Signals",
+    "Revenue Is the Worst Reason to Buy an ERP"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "If your company does between $5 million and $25 million a year, here's something you rarely hear from an ERP vendor: you probably don't need an ERP. I'm Eric Lamanna with ERP.io. Let's look at what actually signals you're ready, and what to fix first.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Between $5 million and $25 million, QuickBooks or Xero, run with disciplined process, is genuinely adequate for most companies. A lot of what gets sold into this band is premature. And the most common mistake at this size is being sold an ERP on revenue alone. Revenue is the worst predictor of whether you need one. Entity count, close duration and bill volume predict it far better, and none of them track reliably with turnover.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So what does change things? Four specific conditions, and you want at least two of them before an ERP conversation is warranted. The first is a second or third entity. It's the single strongest signal. Consolidation in a spreadsheet is fine at two entities and stops being fine at four, because the workbook becomes infrastructure nobody else can run.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Bill volume is another signal. Above about 200 bills a month, the manual work justifies a hire, and that's the point where automating it is cheaper than staffing it. But that's a workflow fix, not an ERP. Then there's a close that takes more than ten days. And somebody external coming: a first audit, a lender covenant, a growth round, or an acquisition approach. Internal adequacy and external scrutiny are different standards. One of these alone isn't enough: you want at least two before an ERP conversation is warranted. And notice that revenue isn't on this list.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "For software companies, the forcing event is usually contracts. Multi-element deals, ramps or usage billing mean ASC 606 stops being a formality. And two warning signs aren't about size at all. If nobody but your controller could produce the statements, the system is a person, and that's worth fixing regardless of revenue. And if department or project profit and loss gets rebuilt in Excel every month, your dimensions were never captured. That's fixable at entry, not in the report.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the thing. Most of what companies at this size want from an ERP is really one of two things, and neither one requires replacing the ledger. Fix number one: automate accounts payable. If the pain is keying volume, that's a workflow problem. Bills get read, coded, matched and approved on top of QuickBooks or Xero, and the finished bills are written back.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Fix number two: build reporting above the ledger. If the pain is department, project or entity reporting, that's a dimensions problem. Where the data is recoverable, the reporting comes from a graph that reads your existing system. Both fixes are live in weeks, both are reversible, and together they cost a small fraction of an implementation. If they resolve the pain, and at this size they frequently do, the ledger conversation waits a year or two. That's a better outcome than an unnecessary project.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Now the part that surprises people. Roughly a third of our assessments at this size conclude that the right answer is to change nothing structural. The advice is usually unglamorous. Tighten the accounts payable cut-off. Enforce dimensions at entry. Document the close so it survives a holiday. And revisit in a year. That advice costs us a sale, and it's the correct one. A company that implements an ERP at $12 million, because a salesperson framed revenue as the trigger, tends to spend the following year regretting it. The implementation gets remembered as a failure, even though it was delivered as specified.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "People ask us: are you really telling us not to buy? About a third of the time at this size, yes. It costs us a sale and it saves you a year of regret, and the referrals from having said it have been worth more than the deals. We do work with companies this size, mostly on reporting, accounts payable automation and foundations, rather than on replacing the ledger. And we say no reasonably often, which is why the yeses are worth something.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "There's one exception worth naming. If you're growing quickly and expect to reach $40 million within two years, factor that in. Fixing the chart of accounts and the entity model at $15 million is materially cheaper than at $40 million. There's less history to restate, and fewer people whose habits have formed around the current setup. That's not an argument for a full ERP now. It's an argument for getting the foundations right early: the chart of accounts, dimensions and close discipline. And that's work we do as an engagement, without selling you a platform. Get the foundations right at $15 million, and the platform question can wait.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So where should the money go instead? Chart of accounts design. Enforcing dimensions at entry. Documenting the close. And accounts payable automation, if your volume warrants it. All of it is cheaper than an implementation, and none of it is wasted if you move to a new system later. And remember the real triggers: more than two entities, a close over ten days, more than 200 bills a month, or outside scrutiny on the way. Wait until you see at least two.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Want to know whether you need anything at all? ERP.io's free assessment is three questions about entities, close and volume. And about a third of the answers at this size are: keep what you have. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "At this size you probably do not need an ERP",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/solutions/small-business",
+        "selector": ".phero"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.58,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business office laptop accounting",
+          "bookkeeping laptop desk",
+          "accounting software laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Revenue is the worst predictor",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/solutions/small-business",
+        "selector": ".pullquote"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Want at least two before an ERP talk",
+        "nodes": [
+          "More than two entities",
+          "A close longer than ten days",
+          "More than 200 bills a month",
+          "An audit, lender, raise or buyer coming"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What actually changes things",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/small-business",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/solutions/small-business",
+        "selector": "#situation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet laptop closeup",
+          "accountant working on spreadsheet",
+          "budget spreadsheet computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "bills a month: where automating gets cheaper than hiring",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "bills a month",
+            "value": 200,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.33,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of invoices paperwork desk",
+          "paper invoices office desk",
+          "paperwork documents pile"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Somebody external is coming",
+        "nodes": [
+          "A first audit",
+          "A lender covenant",
+          "A growth round",
+          "An acquisition approach"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "When ASC 606 stops being a formality",
+        "nodes": [
+          "Multi-element deals",
+          "Ramps",
+          "Usage billing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 0.68,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial statements documents desk",
+          "accounting documents calculator desk",
+          "financial report paper desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not a size issue",
+        "nodes": [
+          "One person holds the close — Key-person risk — worth fixing regardless of revenue",
+          "Reporting rebuilt monthly — Missing dimensions — fixable at entry, not in the report"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.497,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.497,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Fix 1: automate accounts payable",
+        "nodes": [
+          "Read",
+          "Code",
+          "Match",
+          "Approve",
+          "Write back to QuickBooks or Xero"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two fixes, same ledger",
+        "nodes": [
+          "Fix 1 — Automate AP — a workflow problem",
+          "Fix 2 — Reporting above the ledger — a dimensions problem"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.48,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business report charts laptop",
+          "sales report on laptop screen",
+          "data report laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.48,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Both fixes",
+        "nodes": [
+          "Live in weeks",
+          "Reversible",
+          "A small fraction of an implementation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing in planner notebook",
+          "desk calendar flipping pages",
+          "planner notebook pen desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Roughly a third of assessments at this size: change nothing structural.",
+        "attribution": "erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The unglamorous advice",
+        "nodes": [
+          "Tighten the AP cut-off",
+          "Enforce dimensions at entry",
+          "Document the close",
+          "Revisit in a year"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.52,
+      "to": 0.72,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "That advice costs us a sale, and it is the correct one.",
+        "attribution": "erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty office desk computer",
+          "office desk keyboard closeup",
+          "laptop closing desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents on office table",
+          "signing documents pen closeup",
+          "laptop and documents on desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What we do at this size",
+        "nodes": [
+          "Mostly — Reporting, AP automation, foundations — on the ledger you run",
+          "Rarely — Ledger replacement — and we say no reasonably often"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Expect to be $40M within two years? Factor that in.",
+        "attribution": "erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Fix the foundations early",
+        "nodes": [
+          "At $15M — Cheaper — less history to restate",
+          "At $40M — Harder — more history, settled habits"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Foundations first, not a full ERP",
+        "nodes": [
+          "Chart of accounts",
+          "Dimensions",
+          "Close discipline"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant hands calculator documents",
+          "hands typing laptop finance",
+          "hands calculator desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Spend here instead",
+        "nodes": [
+          "Chart of accounts design",
+          "Dimensions enforced at entry",
+          "A documented close",
+          "AP automation, if volume warrants it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Wait for at least two",
+        "nodes": [
+          "More than two entities",
+          "A close over ten days",
+          "More than 200 bills a month",
+          "Outside scrutiny on the way"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io, $5–25M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.637,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.637,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Find out if you need anything",
+        "attribution": "Free assessment: three questions"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "1 in 3 should change nothing",
+      "copy": {
+        "youtubeTitle": "1 in 3 Small Businesses We Assess Don't Need an ERP",
+        "youtubeDescription": "Roughly a third of ERP.io's assessments of $5–25M companies conclude the right answer is to change nothing structural: tighten the AP cut-off, enforce dimensions at entry, document the close, and revisit in a year.\n\nERP.io: https://erp.io/\nFind out if you need anything: https://erp.io/solutions/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Roughly a third of ERP.io's assessments of $5–25M companies conclude the right answer is to change nothing structural: tighten the AP cut-off, enforce dimensions at entry, document the close, and revisit in a year.",
+        "tiktokCaption": "Roughly a third of ERP.io's assessments of $5–25M companies conclude the right answer is to change nothing structural: tighten the AP cut-off, enforce dimensions at entry, document the close, and revisit in a year.",
+        "facebookCaption": "Roughly a third of ERP.io's assessments of $5–25M companies conclude the right answer is to change nothing structural: tighten the AP cut-off, enforce dimensions at entry, document the close, and revisit in a year.",
+        "hashtags": [
+          "#ERP",
+          "#SmallBusiness",
+          "#Accounting"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "200 bills a month is the line",
+      "copy": {
+        "youtubeTitle": "200 Bills a Month: When Manual AP Stops Making Sense",
+        "youtubeDescription": "Above about 200 bills a month, automating accounts payable gets cheaper than hiring for it. That's a workflow fix, not an ERP. The other signals: a close over ten days, more than two entities, and an audit, lender, raise or buyer on the way.\n\nERP.io: https://erp.io/\nFind out if you need anything: https://erp.io/solutions/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Above about 200 bills a month, automating accounts payable gets cheaper than hiring for it. That's a workflow fix, not an ERP. The other signals: a close over ten days, more than two entities, and an audit, lender, raise or buyer on the way.",
+        "tiktokCaption": "Above about 200 bills a month, automating accounts payable gets cheaper than hiring for it. That's a workflow fix, not an ERP. The other signals: a close over ten days, more than two entities, and an audit, lender, raise or buyer on the way.",
+        "facebookCaption": "Above about 200 bills a month, automating accounts payable gets cheaper than hiring for it. That's a workflow fix, not an ERP. The other signals: a close over ten days, more than two entities, and an audit, lender, raise or buyer on the way.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#ERP",
+          "#Finance"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Fix your chart at $15M, not $40M",
+      "copy": {
+        "youtubeTitle": "Growing Fast? Fix Your Chart of Accounts at $15M, Not $40M",
+        "youtubeDescription": "Fixing the chart of accounts and entity model at $15M is materially cheaper than at $40M: less history to restate, fewer settled habits. That's an argument for foundations early, not for a full ERP now.\n\nERP.io: https://erp.io/\nFind out if you need anything: https://erp.io/solutions/small-business\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Fixing the chart of accounts and entity model at $15M is materially cheaper than at $40M: less history to restate, fewer settled habits. That's an argument for foundations early, not for a full ERP now.",
+        "tiktokCaption": "Fixing the chart of accounts and entity model at $15M is materially cheaper than at $40M: less history to restate, fewer settled habits. That's an argument for foundations early, not for a full ERP now.",
+        "facebookCaption": "Fixing the chart of accounts and entity model at $15M is materially cheaper than at $40M: less history to restate, fewer settled habits. That's an argument for foundations early, not for a full ERP now.",
+        "hashtags": [
+          "#ERP",
+          "#CFO",
+          "#Accounting"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Find out if you need anything",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Probably not an ERP",
+  "youtube": {
+    "description": "Between $5M and $25M in revenue, QuickBooks or Xero with disciplined process is genuinely adequate for most companies, and revenue is the worst predictor of whether you need an ERP. Eric Lamanna walks through the four conditions that do matter, the two fixes that cost a small fraction of an implementation, and why roughly a third of ERP.io's assessments at this size end with: change nothing structural.\n\nERP.io: https://erp.io/\nFind out if you need anything: https://erp.io/solutions/small-business\n\nChapters\n0:00 Intro\n0:15 Revenue is the wrong trigger\n0:40 Signal 1: more entities\n0:59 Bills, close and outside scrutiny\n1:31 Contracts, key people, reporting\n1:58 Fix 1: automate AP\n2:18 Fix 2: reporting above the ledger\n2:45 A third should change nothing\n3:18 Are you telling us not to buy?\n3:41 The exception: fast growth\n4:16 Where to spend instead\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP for small business",
+      "do I need an ERP",
+      "QuickBooks vs ERP",
+      "outgrowing QuickBooks",
+      "accounts payable automation",
+      "chart of accounts",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Revenue is the wrong trigger"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Signal 1: more entities"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Bills, close and outside scrutiny"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Contracts, key people, reporting"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Fix 1: automate AP"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Fix 2: reporting above the ledger"
+      },
+      {
+        "segmentId": "n08",
+        "label": "A third should change nothing"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Are you telling us not to buy?"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The exception: fast growth"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Where to spend instead"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 9
+    },
+    "master": {
+      "kicker": "$5–25M revenue?",
+      "figure": "No ERP",
+      "line": "You probably don't need one",
+      "note": "Revenue is the wrong trigger · erp.io"
+    },
+    "sh1": {
+      "kicker": "Assessments at $5–25M",
+      "figure": "1 in 3",
+      "line": "should change nothing",
+      "note": "Roughly a third · erp.io"
+    },
+    "sh2": {
+      "kicker": "Accounts payable",
+      "figure": "200 bills",
+      "line": "a month? Automate, don't hire",
+      "note": "A workflow fix, not an ERP · erp.io"
+    },
+    "sh3": {
+      "kicker": "Fix your chart of accounts at",
+      "figure": "$15M",
+      "line": "not $40M",
+      "note": "Less history to restate · erp.io"
+    }
+  }
+}
