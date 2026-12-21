@@ -1,0 +1,1005 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bIOI\\b",
+        "say": "I O I",
+        "display": "IOI"
+      },
+      {
+        "match": "\\bLOI\\b",
+        "say": "L O I",
+        "display": "LOI"
+      },
+      {
+        "match": "\\bRWI\\b",
+        "say": "R W I",
+        "display": "RWI"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      },
+      {
+        "match": "\\bGAAP\\b",
+        "say": "gap",
+        "display": "GAAP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "blue-shirt",
+    "lookId": "63330e9788834eb487234336263860fa"
+  },
+  "source": {
+    "url": "https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price",
+    "title": "Comparing IOIs and LOIs Beyond the Headline Price",
+    "hash": "vdrai-comparing-iois-lois-beyond-headline-price-2026-12-21"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price",
+      "title": "Comparing IOIs and LOIs Beyond the Headline Price, InvestmentBank.com (Dec 9, 2026; retrieved Dec 21, 2026), citing Mercer Capital / Goodwin Private Equity Deal Database (rollover), Harvard Law School Forum on Corporate Governance 2018 (reverse termination fees), and the 2025 ABA Private Target Deal Points Study via Goulston & Storrs (provision prevalence chart)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Comparing IOIs and LOIs Beyond the Headline Price: How to Score Competing Bids",
+    "Same Price, Different Cash: How to Compare IOIs and LOIs",
+    "How to Rank Competing LOIs: Rollover, Certainty of Close, Escrow and the Peg"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Two bids can carry the same headline price and leave a seller with very different cash at close. The number on an IOI or LOI isn't the figure that ranks competing bids. I'm Nate Nead with VDR.ai. Here's how to score bids on what actually decides net proceeds, timing to close, and whether the deal closes at the number you signed.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The headline price is a gross, pre-adjustment input. Consideration mix, closing conditions, escrow, the working capital peg and the reps all pull against it before any cash reaches the sellers. So score each live bid across eight to ten non-price dimensions, in four groups.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with what sits between price and proceeds. In a cash-free, debt-free structure, funded debt comes off, balance-sheet cash is added, and the working capital peg makes the final adjustment. Transaction expenses, change-in-control payments, retention bonuses, prepayment penalties on refinanced debt and tax leakage all compress the net figure further.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then the consideration mix. All cash transfers value at close. Stock leaves the seller exposed to the acquirer's share performance and any registration restrictions. The composition of the price defines the risk the seller accepts on day one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Private equity bids increasingly require sellers to roll part of their proceeds into the post-close capital structure. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023, per Mercer Capital. A 20% rollover on a $100 million enterprise value is $20 million held as subordinated equity in a leveraged sponsor vehicle. It's illiquid, it carries management-fee drag, and it's exposed to the sponsor's exit timing and multiple.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Closing conditions carry most of the variance, and financing is the first filter. A sponsor with equity commitment letters and signed debt commitments closes with materially higher certainty than one subject to a financing contingency or ongoing credit approval. It shows up at the retrade: a conditioned buyer can reopen price on diligence findings a fully committed buyer typically has to absorb.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Reverse termination fees reshape that risk. A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value from 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market private equity deals including one. Exclusivity length turns financing risk into opportunity cost. A longer window gives the buyer more time to retrade terms after competing bidders have been released.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Next, the risk-transfer stack: escrow, indemnification scope and representations and warranties insurance decide how much of the price is still at risk after close. On a $50 million deal, a 10% indemnity escrow released over 18 months versus a 0.5% RWI retention released at 12 months is a seven-figure difference. Price it in before exclusivity, while the seller still has leverage.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Representations and warranties insurance is now the default for primary recovery in middle-market deals, and terms differ widely across bids. Watch sandbagging, too. A pro-sandbagging clause keeps the buyer's indemnity right even when diligence surfaced the breach before signing. Anti-sandbagging removes it. Silence, the most common setting, leaves it to state-law defaults.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "A net working capital target set at a trailing twelve-month average cuts proceeds dollar for dollar if working capital at close falls below it. GAAP line selection, the trailing period and seasonal adjustments each move the peg, and can shift final proceeds by millions. Earnouts add asymmetry. One tied to revenue favors the seller. One tied to EBITDA, with buyer-defined accounting and buyer-controlled operations, favors the buyer.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Put it together as a weighted scorecard that gives each bid a risk-adjusted expected proceeds figure. A working weighting for middle-market processes: 20% each for consideration mix and rollover, and for financing certainty. 15% for escrow, indemnity and insurance. 10% each for the working capital peg, reps scope, exclusivity and earnouts. And 5% for non-economic terms like management roles.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "When bids cluster, three conditions decide the ranking. Within 5% on headline price, more cash at close and a shorter exclusivity window carry higher expected proceeds. If financing certainty differs materially, rank the certain bid above a conditioned higher offer by up to a 10% discount, with the reverse termination fee as partial compensation, not a substitute. And above 25% rollover, the sponsor's track record and the governance of the rolled equity decide whether the deferred dollars are worth it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "cta",
+      "text": "Rank bids on what the seller actually keeps, and when. This is general information, not investment advice. To keep your bid letters and diligence files organized and access controlled, take a look at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing business documents desk close up",
+          "contract papers on desk pen",
+          "documents on boardroom table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Score bids on four groups",
+        "nodes": [
+          "Consideration mix and rollover",
+          "Financing and conditionality",
+          "Escrow, indemnity and reps",
+          "Working capital and earnouts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator spreadsheet financial statements close up",
+          "accounting documents calculator desk",
+          "financial spreadsheet on monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "From headline price to seller proceeds",
+        "nodes": [
+          "Headline price",
+          "− Funded debt, + cash",
+          "± Working capital peg",
+          "− Expenses, bonuses, leakage",
+          "Cash to sellers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stock market graph animation",
+          "financial graph on tablet screen",
+          "stock chart printed paper close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Consideration mix",
+        "nodes": [
+          "All cash — At close — value transfers on day one",
+          "Stock — Depends — on the acquirer's share performance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Rollover equity, deals valued $25M–$500M",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "2020",
+            "value": 46,
+            "citationId": "c0"
+          },
+          {
+            "label": "2023",
+            "value": 57,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Mercer Capital, Goodwin Private Equity Deal Database"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A 20% rollover on $100M",
+        "nodes": [
+          "Enterprise value — $100M",
+          "Rolled — $20M — subordinated, illiquid, exposed to the sponsor's exit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.455,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n07",
+      "from": 0.455,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Certainty of close",
+        "nodes": [
+          "Committed — Equity + debt letters — must absorb diligence findings",
+          "Conditioned — Financing contingency — leverage to retrade"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Average reverse termination fee, PE buyers",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "2013–14",
+            "value": 6.5,
+            "citationId": "c0"
+          },
+          {
+            "label": "2015–17",
+            "value": 4.5,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Harvard Law School Forum on Corporate Governance, 2018"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hourglass on desk",
+          "calendar pages close up",
+          "clock ticking close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lock on documents folder",
+          "safe deposit vault door",
+          "documents in folder on desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "On a $50M deal",
+        "nodes": [
+          "Indemnity escrow — 10% — released over 18 months",
+          "RWI retention — 0.5% — released at 12 months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Prevalence of key non-price provisions",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Sandbagging clauses",
+        "nodes": [
+          "Pro-sandbagging — Keeps — the buyer's indemnity right",
+          "Anti-sandbagging — Removes — that right",
+          "Silent — Most common — state-law default rules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What moves the working capital peg",
+        "nodes": [
+          "GAAP line selection",
+          "Length of the trailing period",
+          "Seasonal adjustments"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Earnout metric",
+        "nodes": [
+          "Revenue — Favors the seller — harder to manipulate",
+          "EBITDA — Favors the buyer — buyer-defined accounting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "A working weighting for middle-market bids",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Mix & rollover",
+            "value": 20,
+            "citationId": "c0"
+          },
+          {
+            "label": "Financing",
+            "value": 20,
+            "citationId": "c0"
+          },
+          {
+            "label": "Escrow & RWI",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Working capital",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Reps scope",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Exclusivity",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Earnouts",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Non-economic",
+            "value": 5,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n12",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "people shaking hands office close up",
+          "business handshake meeting",
+          "team meeting conference table documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Bids within 5% on price",
+        "nodes": [
+          "Rank higher — More cash at close",
+          "Rank higher — Shorter exclusivity"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n13",
+      "from": 0.35,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Financing certainty differs",
+        "nodes": [
+          "Certain bid — Ranks above — by up to a 10% discount",
+          "Reverse termination fee — Partial compensation — not a substitute"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n13",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Rollover above 25%",
+        "nodes": [
+          "Sponsor's track record",
+          "Governance of the rolled equity",
+          "Then the headline figure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.81,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n14",
+      "from": 0.81,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Bid letters and diligence files, organized",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Rollover: 46% → 57%",
+      "copy": {
+        "title": "Rollover Equity: Why the Top PE Bid May Pay Less Cash",
+        "text": "Private equity bids increasingly require sellers to roll part of their proceeds. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023 (Mercer Capital, Goodwin Private Equity Deal Database). A 20% rollover on a $100 million enterprise value is $20 million of illiquid, subordinated equity.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#PrivateEquity",
+          "#SellSide"
+        ],
+        "youtubeTitle": "Rollover Equity: Why the Top PE Bid May Pay Less Cash",
+        "youtubeDescription": "Private equity bids increasingly require sellers to roll part of their proceeds. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023 (Mercer Capital, Goodwin Private Equity Deal Database). A 20% rollover on a $100 million enterprise value is $20 million of illiquid, subordinated equity.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Private equity bids increasingly require sellers to roll part of their proceeds. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023 (Mercer Capital, Goodwin Private Equity Deal Database). A 20% rollover on a $100 million enterprise value is $20 million of illiquid, subordinated equity.",
+        "tiktokCaption": "Private equity bids increasingly require sellers to roll part of their proceeds. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023 (Mercer Capital, Goodwin Private Equity Deal Database). A 20% rollover on a $100 million enterprise value is $20 million of illiquid, subordinated equity.",
+        "facebookCaption": "Private equity bids increasingly require sellers to roll part of their proceeds. In deals valued between $25 million and $500 million, rollover equity rose from 46% in 2020 to 57% in 2023 (Mercer Capital, Goodwin Private Equity Deal Database). A 20% rollover on a $100 million enterprise value is $20 million of illiquid, subordinated equity."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Reverse termination fees: 6.5% → 4.5%",
+      "copy": {
+        "title": "Reverse Termination Fees and Certainty of Close in an LOI",
+        "text": "A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value in 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market PE deals including one. A longer exclusivity window gives a buyer more time to retrade.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#PrivateEquity",
+          "#DealMaking"
+        ],
+        "youtubeTitle": "Reverse Termination Fees and Certainty of Close in an LOI",
+        "youtubeDescription": "A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value in 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market PE deals including one. A longer exclusivity window gives a buyer more time to retrade.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value in 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market PE deals including one. A longer exclusivity window gives a buyer more time to retrade.",
+        "tiktokCaption": "A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value in 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market PE deals including one. A longer exclusivity window gives a buyer more time to retrade.",
+        "facebookCaption": "A Harvard Law review of private equity buyers of public targets put the average single-tier reverse termination fee at 4.5% of equity value in 2015 to 2017, down from 6.5% in 2013 and 2014, with 86% of large-market PE deals including one. A longer exclusivity window gives a buyer more time to retrade."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n13"
+      ],
+      "hook": "Two bids within 5%?",
+      "copy": {
+        "title": "Two Bids Within 5% on Price: How to Rank Them",
+        "text": "When bids cluster, three conditions decide the ranking: cash at close and exclusivity length, certainty of financing, and, above 25% rollover, the sponsor's track record and the governance of the rolled equity.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#SellSide",
+          "#LOI"
+        ],
+        "youtubeTitle": "Two Bids Within 5% on Price: How to Rank Them",
+        "youtubeDescription": "When bids cluster, three conditions decide the ranking: cash at close and exclusivity length, certainty of financing, and, above 25% rollover, the sponsor's track record and the governance of the rolled equity.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "When bids cluster, three conditions decide the ranking: cash at close and exclusivity length, certainty of financing, and, above 25% rollover, the sponsor's track record and the governance of the rolled equity.",
+        "tiktokCaption": "When bids cluster, three conditions decide the ranking: cash at close and exclusivity length, certainty of financing, and, above 25% rollover, the sponsor's track record and the governance of the rolled equity.",
+        "facebookCaption": "When bids cluster, three conditions decide the ranking: cash at close and exclusivity length, certainty of financing, and, above 25% rollover, the sponsor's track record and the governance of the rolled equity."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Bid letters and diligence files, organized",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Comparing IOIs and LOIs Beyond the Headline Price: How to Score Competing Bids",
+  "youtube": {
+    "title": "Comparing IOIs and LOIs Beyond the Headline Price: How to Score Competing Bids",
+    "description": "Two bids at the same headline price can leave a seller with very different cash at close. Nate Nead of VDR.ai walks through how to score competing IOIs and LOIs beyond price: consideration mix and rollover equity, financing certainty and reverse termination fees, escrow and RWI, the working capital peg, earnouts, and a weighted scorecard for ranking bids that cluster.\n\nVDR.ai: https://vdr.ai/\nComparing IOIs and LOIs beyond the headline price: https://investmentbank.com/insights/comparing-iois-lois-beyond-headline-price\n\nChapters\n0:00 Intro\n0:21 Price is only an input\n0:39 From price to proceeds\n1:01 Cash or stock\n1:16 Rollover equity\n1:50 Certainty of close\n2:13 Reverse termination fees and exclusivity\n2:46 Escrow and RWI\n3:12 RWI terms and sandbagging\n3:34 Working capital peg and earnouts\n4:00 A weighted bid scorecard\n4:27 Ranking bids that cluster\n4:57 What the seller keeps\n\nGeneral information, not investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "comparing IOIs and LOIs",
+      "letter of intent",
+      "indication of interest",
+      "rollover equity",
+      "reverse termination fee",
+      "working capital peg",
+      "sell-side M&A",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Price is only an input"
+      },
+      {
+        "segmentId": "n03",
+        "label": "From price to proceeds"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Cash or stock"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Rollover equity"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Certainty of close"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Reverse termination fees and exclusivity"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Escrow and RWI"
+      },
+      {
+        "segmentId": "n10",
+        "label": "RWI terms and sandbagging"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Working capital peg and earnouts"
+      },
+      {
+        "segmentId": "n12",
+        "label": "A weighted bid scorecard"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Ranking bids that cluster"
+      },
+      {
+        "segmentId": "n14",
+        "label": "What the seller keeps"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.5,
+      "crop": "860:960:530:0"
+    },
+    "master": {
+      "kicker": "Sell-side M&A",
+      "figure": "Same price?",
+      "line": "Different cash at close",
+      "note": "Comparing IOIs and LOIs · investmentbank.com"
+    },
+    "sh1": {
+      "kicker": "PE rollover equity",
+      "from": "46%",
+      "figure": "57%",
+      "line": "Less cash at close?",
+      "note": "2020 vs 2023, $25M–$500M deals · Mercer Capital"
+    },
+    "sh2": {
+      "kicker": "Reverse termination fee",
+      "from": "6.5%",
+      "figure": "4.5%",
+      "line": "Less seller cushion",
+      "note": "Average, PE buyers · Harvard Law Forum, 2018"
+    },
+    "sh3": {
+      "kicker": "Competing bids",
+      "figure": "Within 5%?",
+      "line": "What decides the rank?",
+      "note": "Comparing IOIs and LOIs"
+    }
+  },
+  "thumbnailText": "Same price?"
+}
