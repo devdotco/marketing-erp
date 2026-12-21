@@ -1,0 +1,935 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://law.co/autonomous-legal-operations",
+    "title": "Autonomous Legal Operations",
+    "hash": "lawco-autonomous-legal-operations-2026-12-21"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/autonomous-legal-operations",
+      "title": "Law.co, Autonomous Legal Operations"
+    }
+  ],
+  "titleOptions": [
+    "Autonomous Legal Operations: How AI Moves Work Through a Law Firm",
+    "Legal AI Isn't Another Chatbot: AI-Powered Legal Operations Explained",
+    "AI Legal Operations: Six Use Cases and the Controls That Keep Them Safe"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most law firms don't need another chatbot. The real value of legal AI is moving legal work through the firm faster, with better context, stronger controls and clearer accountability. I'm Eric Lamanna with Law.co. Today: what AI-powered legal operations actually look like, the six places they create value, and the controls that keep them safe.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "So what are AI-powered legal operations? They use private AI systems to coordinate a firm's legal workflows: intake, documents, approvals, knowledge retrieval, task routing, reporting and handoffs, all inside a governed system. How is that different from a legal AI chatbot? A chatbot answers prompts. AI-powered legal operations connect those outputs to workflows, documents, people, systems, review gates, audit trails and operational processes. The chatbot gives you an answer. The operations system moves the work to its next step, and keeps a record of who reviewed it. All without turning legal work into unmanaged automation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Picture a legal operations command center. At the top, an operational pulse: tasks routed, documents ready for review, approval gates active, matter workflows flagged. Below it, a governed queue. A new matter routes to the litigation team. Contract risk flags go to attorney approval. Precedents surface for a clause comparison. And the audit log stores the prompt, the source, the output and the reviewer.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Law.co focuses on six operational use cases, built to reduce manual coordination and keep humans involved where judgment matters. Intake operations summarize new matters, collect missing facts and route work. Document operations classify, extract, compare and review legal documents. Knowledge operations retrieve precedents, policies, templates and clauses inside the workflow.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Matter workflow coordination moves tasks between attorneys, staff, calendars and document repositories. Approval management routes AI outputs and client-facing materials through attorney review gates. And operational governance tracks prompts, sources, approvals, revisions and retention across the system.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the design choice that matters most. AI legal operations needs an operating layer, not a pile of scattered tools. One system combining private LLMs, legal RAG, document intelligence, agentic workflows, human review, permissions and audit logging. It works in three layers. A workflow layer routes work across matters, users and approvals. A knowledge layer brings firm context, precedents and templates into each workflow. And a governance layer enforces permissions, review gates, audit trails and action limits.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Follow one piece of work through it. It arrives as intake: a client inquiry, an uploaded document, a deadline or a matter event. The AI processing layer summarizes, classifies, retrieves, drafts and recommends where it goes. The human review layer handles attorney approval, escalation, source verification and exceptions. The systems layer connects document management, CRM, email, calendar and practice management. And the governance layer keeps the logs, access controls, source records and workflow history.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "The control layer is what makes legal AI operationally safe. The point isn't to automate blindly. It's to accelerate work while preserving supervision, security and accountability. Role-based routing sends work to the right attorney, staff member, practice group or reviewer. Permissioned access restricts what documents and workflows each user, or each AI process, can reach. Attorney review gates require human approval before sensitive outputs, filings or communications move forward. Source records preserve the documents, prompts and outputs behind every action. Exception handling sends low-confidence, high-risk or conflicting outputs to manual review. And operational reporting tracks task flow, review bottlenecks and turnaround time.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Does attorney review stay in the process? Yes. Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. Take a contract review: the AI flags the risks, the flags go to an attorney for approval, and the log keeps the prompt, the source, the output and the reviewer. Can the system include private LLMs and RAG? Yes, along with document intelligence, workflow orchestration and access controls. Legal operations AI should make work faster, clearer and more controlled. If it creates unmanaged automation, it's the wrong design.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So how does a firm get there? Four steps, built around its actual workflows, staff roles, systems and risk tolerance. One, an operations and workflow audit that maps intake, document flow, review, routing and approval points. Two, AI operating model design: use cases, roles, data access, exception paths and governance controls. Three, the buildout, connecting private LLMs, RAG, documents, orchestration and review gates to firm systems. Four, testing, rollout and refinement, validating reliability, source grounding and permissions before scaling.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Legal AI shouldn't be another chatbot on the side. Build legal operations where AI, people, documents and workflows actually work together, with attorneys at the gate. To map your firm's operations, start at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer working laptop office",
+          "attorney reviewing documents desk",
+          "law office desk laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Legal AI chatbot vs AI-powered legal operations",
+        "nodes": [
+          "Legal AI chatbot — answers prompts",
+          "AI-powered legal operations — connects outputs to workflows, documents, people, systems, review gates and audit trails"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The real value of legal AI is not another chatbot.",
+        "attribution": "Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal operations command center",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/autonomous-legal-operations",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/autonomous-legal-operations",
+        "selector": ".ops-command",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A governed workflow queue",
+        "nodes": [
+          "New matter → litigation team",
+          "Contract risk flags → attorney approval",
+          "Precedents → clause comparison",
+          "Audit log: prompt, source, output, reviewer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office documents folders desk",
+          "paperwork files office",
+          "stack of documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.17,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six operational use cases",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/autonomous-legal-operations",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/autonomous-legal-operations",
+        "selector": "section.ops-usecases",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Use cases 1–3",
+        "nodes": [
+          "Intake operations: summarize, classify, route",
+          "Document operations: extract, compare, review",
+          "Knowledge operations: precedents, policies, templates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Use cases 4–6",
+        "nodes": [
+          "Matter workflow coordination",
+          "Approval management: attorney review gates",
+          "Operational governance: prompts, sources, approvals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning laptop",
+          "team meeting office laptop",
+          "colleagues discussing documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "One operating layer",
+        "nodes": [
+          "Private LLMs",
+          "Legal RAG",
+          "Document intelligence",
+          "Agentic workflows",
+          "Human review & permissions",
+          "Audit logging & system handoffs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Three layers",
+        "nodes": [
+          "Workflow layer: routes work across matters, users, documents, approvals",
+          "Knowledge layer: firm context, precedents, policies, templates",
+          "Governance layer: permissions, review gates, audit trails, action limits"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "computer screen data dashboard",
+          "typing on laptop keyboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.12,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal ops architecture",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/autonomous-legal-operations",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/autonomous-legal-operations",
+        "selector": "section.ops-system",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One piece of work, five layers",
+        "nodes": [
+          "Legal work intake",
+          "AI processing",
+          "Human review",
+          "Systems + tasks",
+          "Governance + audit"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server room",
+          "server room",
+          "cyber security lock screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Operating controls",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/autonomous-legal-operations",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/autonomous-legal-operations",
+        "selector": "section.ops-controls",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six operating controls",
+        "nodes": [
+          "Role-based routing",
+          "Permissioned access",
+          "Attorney review gates",
+          "Source records",
+          "Exception handling",
+          "Operational reporting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer signing document",
+          "attorney reading contract",
+          "pen signing contract desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Contract review with an attorney gate",
+        "nodes": [
+          "AI flags risks",
+          "Attorney approval",
+          "Audit log: prompt, source, output, reviewer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "If it creates unmanaged automation, it is the wrong design.",
+        "attribution": "Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "whiteboard planning workflow",
+          "business process planning sticky notes",
+          "team planning whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.12,
+      "to": 0.48,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/autonomous-legal-operations",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/autonomous-legal-operations",
+        "selector": "section.ops-implementation",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.48,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From manual coordination to AI-assisted operations",
+        "nodes": [
+          "1 · Operations & workflow audit",
+          "2 · AI operating model design",
+          "3 · System buildout",
+          "4 · Testing, rollout & refinement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Autonomous Legal Operations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.76,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI-powered legal operations",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Legal AI chatbot or legal operations?",
+      "copy": {
+        "youtubeTitle": "Legal AI Chatbot vs. AI-Powered Legal Operations",
+        "youtubeDescription": "A chatbot answers prompts. AI-powered legal operations connect AI outputs to workflows, documents, people, systems, review gates and audit trails, so the work moves to its next step with a record of who reviewed it.\n\nLaw.co: https://law.co/\nAutonomous Legal Operations: https://law.co/autonomous-legal-operations\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A chatbot answers prompts. AI-powered legal operations connect AI outputs to workflows, documents, people, systems, review gates and audit trails, so the work moves to its next step with a record of who reviewed it. General information, not legal advice.",
+        "tiktokCaption": "A chatbot answers prompts. AI-powered legal operations connect AI outputs to workflows, documents, people, systems, review gates and audit trails, so the work moves to its next step with a record of who reviewed it. General information, not legal advice.",
+        "facebookCaption": "A chatbot answers prompts. AI-powered legal operations connect AI outputs to workflows, documents, people, systems, review gates and audit trails, so the work moves to its next step with a record of who reviewed it. General information, not legal advice.",
+        "title": "Legal AI Chatbot vs. AI-Powered Legal Operations",
+        "text": "A chatbot answers prompts. AI-powered legal operations connect AI outputs to workflows, documents, people, systems, review gates and audit trails, so the work moves to its next step with a record of who reviewed it.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "What makes legal AI operationally safe?",
+      "copy": {
+        "youtubeTitle": "The Control Layer That Makes Legal AI Operationally Safe",
+        "youtubeDescription": "Operational AI needs boundaries: role-based routing, permissioned access, attorney review gates, source records, exception handling and operational reporting. The point isn't to automate blindly; it's to accelerate work while preserving supervision, security and accountability.\n\nLaw.co: https://law.co/\nAutonomous Legal Operations: https://law.co/autonomous-legal-operations\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Operational AI needs boundaries: role-based routing, permissioned access, attorney review gates, source records, exception handling and operational reporting. The point isn't to automate blindly; it's to accelerate work while preserving supervision, security and accountability. General information, not legal advice.",
+        "tiktokCaption": "Operational AI needs boundaries: role-based routing, permissioned access, attorney review gates, source records, exception handling and operational reporting. The point isn't to automate blindly; it's to accelerate work while preserving supervision, security and accountability. General information, not legal advice.",
+        "facebookCaption": "Operational AI needs boundaries: role-based routing, permissioned access, attorney review gates, source records, exception handling and operational reporting. The point isn't to automate blindly; it's to accelerate work while preserving supervision, security and accountability. General information, not legal advice.",
+        "title": "The Control Layer That Makes Legal AI Operationally Safe",
+        "text": "Operational AI needs boundaries: role-based routing, permissioned access, attorney review gates, source records, exception handling and operational reporting. The point isn't to automate blindly; it's to accelerate work while preserving supervision, security and accountability.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#AIGovernance"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Does attorney review stay in?",
+      "copy": {
+        "youtubeTitle": "Does Attorney Review Stay in AI Legal Operations?",
+        "youtubeDescription": "Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. If legal operations AI creates unmanaged automation, it's the wrong design.\n\nLaw.co: https://law.co/\nAutonomous Legal Operations: https://law.co/autonomous-legal-operations\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. If legal operations AI creates unmanaged automation, it's the wrong design. General information, not legal advice.",
+        "tiktokCaption": "Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. If legal operations AI creates unmanaged automation, it's the wrong design. General information, not legal advice.",
+        "facebookCaption": "Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. If legal operations AI creates unmanaged automation, it's the wrong design. General information, not legal advice.",
+        "title": "Does Attorney Review Stay in AI Legal Operations?",
+        "text": "Sensitive outputs, client-facing work, legal analysis and high-impact workflow actions should route through attorney review gates and audit logs. If legal operations AI creates unmanaged automation, it's the wrong design.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI-powered legal operations",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Not a chatbot",
+  "youtube": {
+    "title": "Autonomous Legal Operations: How AI Moves Work Through a Law Firm",
+    "description": "Most law firms don't need another chatbot. AI-powered legal operations use private AI to coordinate intake, documents, approvals, knowledge retrieval, task routing and reporting inside a governed system. This video covers the six operational use cases, why legal operations needs one operating layer instead of scattered tools, the controls that keep attorneys in charge, and the four-step path from manual coordination to AI-assisted operations.\n\nLaw.co: https://law.co/\nAutonomous Legal Operations: https://law.co/autonomous-legal-operations\n\nChapters\n0:00 Intro\n0:20 Legal operations vs. a chatbot\n0:57 The command center\n1:21 Six operational use cases\n2:02 An operating layer, not scattered tools\n2:33 Following one piece of work\n3:04 The control layer\n3:46 Attorney review stays in\n4:22 Four-step implementation\n4:58 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI legal operations",
+      "autonomous legal operations",
+      "legal operations",
+      "legal AI",
+      "law firm AI",
+      "attorney review gates",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Legal operations vs. a chatbot"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The command center"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six operational use cases"
+      },
+      {
+        "segmentId": "n06",
+        "label": "An operating layer, not scattered tools"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Following one piece of work"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The control layer"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Attorney review stays in"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Four-step implementation"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.0
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Not a chatbot",
+      "line": "It moves the work",
+      "note": "Law.co · Autonomous Legal Operations"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "Chatbot?",
+      "line": "Or legal operations",
+      "note": "Law.co · Autonomous Legal Operations"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Boundaries",
+      "line": "What keeps legal AI safe?",
+      "note": "Law.co · Autonomous Legal Operations"
+    },
+    "sh3": {
+      "kicker": "Legal AI",
+      "figure": "Attorney gate",
+      "line": "Still in the loop?",
+      "note": "Law.co · Autonomous Legal Operations"
+    }
+  }
+}
