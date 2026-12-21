@@ -1,0 +1,1396 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bn8n\\b",
+        "say": "n eight n",
+        "display": "n8n"
+      },
+      {
+        "match": "\\bLLM\\b",
+        "say": "L L M",
+        "display": "LLM"
+      },
+      {
+        "match": "\\bAPIs\\b",
+        "say": "A P Is",
+        "display": "APIs"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bSMS\\b",
+        "say": "S M S",
+        "display": "SMS"
+      },
+      {
+        "match": "\\bSMB\\b",
+        "say": "S M B",
+        "display": "SMB"
+      },
+      {
+        "match": "\\bMCP\\b",
+        "say": "M C P",
+        "display": "MCP"
+      },
+      {
+        "match": "\\bROI\\b",
+        "say": "R O I",
+        "display": "ROI"
+      },
+      {
+        "match": "\\bSaaS\\b",
+        "say": "sass",
+        "display": "SaaS"
+      },
+      {
+        "match": "MarOps",
+        "say": "mar ops",
+        "display": "MarOps"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation",
+    "title": "HubSpot vs GoHighLevel vs Custom AI Marketing Automation Cost Breakdown | Digital.Marketing",
+    "hash": "digitalmarketing-hubspot-vs-gohighlevel-vs-custom-ai-automation-2026-12-20"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation",
+      "title": "Digital.Marketing blog: HubSpot vs GoHighLevel vs Custom AI Marketing Automation Cost Breakdown (Timothy Carter, Nov 6, 2026, updated Dec 8, 2026; read Dec 20, 2026): base rates ~$800, $297, $1,500/mo; HubSpot Starter $20/seat/mo, Professional $800/mo with 3 seats, $45/added seat, $3,000 onboarding; Enterprise $3,600/mo with 5 seats, $75/seat, $7,000 onboarding; GoHighLevel Starter $97 (3 sub-accounts), Unlimited $297, SaaS $497, users unlimited, SMS/voice/email at cost; custom: CRM $20\u2013$200/seat, LLM API $200\u2013$2,500/mo, orchestration $0\u2013$150, engineer $3,000\u2013$8,000/mo amortized; HubSpot customers install 7 apps on average, more than a quarter 10+, $2,000\u2013$8,000/mo third-party fees at ten integrations; HubSpot 306,446 customers as of June 2026; HighLevel 2M+ businesses, 1.6B messages/month; 24-month totals for a five-person team: HubSpot Pro $24,360 ($28K\u2013$45K real world), Enterprise $93,400, GoHighLevel Unlimited $7,128 ($12K\u2013$43K with usage), custom $36,000 tooling + $144,000 engineering, cheap build $80K\u2013$160K; ranking GoHighLevel, HubSpot Pro, HubSpot Enterprise, custom AI; Nucleus Research $5.44 per $1 over three years"
+    },
+    {
+      "id": "c2",
+      "url": "https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation",
+      "title": "HubSpot customers install seven apps on average; more than a quarter install ten or more. Source: HubSpot, 2024, as cited on the page"
+    },
+    {
+      "id": "c3",
+      "url": "https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation",
+      "title": "Chart on the page: Top Marketing Automation Platforms by Observed Install Base: HubSpot 219,395 companies, GoHighLevel 12,840 companies. Source: TheirStack, 2026"
+    }
+  ],
+  "titleOptions": [
+    "HubSpot vs GoHighLevel vs Custom AI: The 24-Month Cost Math",
+    "The Sticker Price Is Not the Bill: HubSpot vs GoHighLevel vs Custom AI",
+    "Why a Custom AI Marketing Stack Costs the Most by Month 24"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "HubSpot, GoHighLevel, or a custom AI stack. The sticker prices say roughly $800, $297, and $1,500 a month. But run the bill out to 24 months, and the ranking rearranges itself twice. I'm Samuel Edwards with Digital.Marketing, and this is the cost math to run before you sign anything.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Start with HubSpot. Professional is $800 a month with three seats included, $45 for each added seat, and a mandatory $3,000 onboarding fee. Enterprise is $3,600 a month with five seats, $75 per added seat, and $7,000 to onboard. And contact tiers are billed on top of all of it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "GoHighLevel prices flat. Starter is $97 a month. Unlimited is $297, with unlimited sub-accounts and users, which is why the economics work for agencies running dozens of client workspaces under one subscription. SMS, voice and email usage passes through at cost.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "A custom AI stack has no base rate. Only line items. A lean CRM runs $20 to $200 per seat. LLM API spend lands between $200 and $2,500 a month for a mid-size team. Self-hosted orchestration, like n8n or Temporal, runs zero to $150. And the line most build-versus-buy decks leave out: the engineer who owns the stack. That's $3,000 to $8,000 a month, amortized.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Then come the integrations. HubSpot customers install seven apps on average, and more than a quarter install ten or more. Each one is usually its own subscription with its own seat pricing. By ten integrations, another $2,000 to $8,000 a month in third-party fees has stacked up behind the HubSpot bill. That's the number most buyers forget to add.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "GoHighLevel bundles most of what HubSpot users wire in: SMS, scheduling, funnels, reputation management and call tracking, with less depth per feature. A custom stack has no integration ceiling. MCP, Zapier or Make can bridge almost anything. The ceiling moves to engineering time, where every new connection is a build and a maintenance item.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "So which one is actually cheaper? That depends less on the price list, and more on what each system assumes about the way your team operates.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "HubSpot had 306,446 customers as of June 2026. It assumes a MarOps hire, a CRM budget, and a contact base that clears its tier curve within eighteen months. HighLevel powers over two million businesses, and assumes you're an agency reselling it under your own brand, or a local business that prefers conversational, task-oriented workflows.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "A custom AI stack assumes engineering capacity, and a workflow packaged software doesn't fit. That means prompt-ops discipline, an eval harness, and a sprawl of LLM APIs, vector databases and observability tools. The builds that work are the ones where the team was going to hire that engineer anyway.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Now run 24 months for a five-person team. HubSpot Professional comes to $24,360 before contact overages, and real-world numbers land between $28,000 and $45,000 once tiers escalate. Enterprise is $93,400 before overages.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "GoHighLevel Unlimited is $7,128, plus SMS, voice and email usage. Call it $12,000 to $43,000 across two years. The custom stack: $36,000 in tooling, plus $144,000 for a $6,000-a-month engineer. Even a cheap build lands between $80,000 and $160,000.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "So at month 24, from cheapest to most expensive: GoHighLevel, HubSpot Pro, HubSpot Enterprise, then custom AI. It's engineering amortization, not vendor pricing, that pushes the custom path to the top of the cost column.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "Adoption follows the same shapes. TheirStack sees HubSpot at 219,395 companies, and GoHighLevel at 12,840, concentrated in agencies, real estate and small-business services.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "explain",
+      "text": "The decision rule. Pick HubSpot if sales, marketing and customer success will share one platform, your contact base will clear its tier curve, and you can absorb the integration sprawl. Pick GoHighLevel if you're agency-model, SMB, or built around SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity, a workflow no packaged platform fits, and the patience to maintain it as models and APIs change.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n15",
+      "role": "explain",
+      "text": "Nucleus Research puts marketing automation ROI at $5.44 returned for every $1 invested over the first three years. So the question is rarely whether to buy automation. It's which model matches the shape of your operation.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n16",
+      "role": "explain",
+      "text": "Every pick closes doors. HubSpot's integration habit compounds into a stack you can't unwind in a quarter. GoHighLevel's feature ceiling pushes you toward a migration if you move up-market. And a custom stack hands you the roadmap, the on-call rotation, and a rewrite every time a model deprecates.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n17",
+      "role": "cta",
+      "text": "What you give up, in all three cases, is optionality. What you get is a cost structure that matches how your operation actually runs. To map yours, start at Digital.Marketing.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards \u00b7 Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics charts on laptop screen office",
+          "spreadsheet on laptop screen office",
+          "laptop charts graphs desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "HubSpot Marketing Hub",
+        "nodes": [
+          "Professional \u2014 $800/mo \u2014 3 seats \u00b7 $45 per added seat \u00b7 $3,000 onboarding",
+          "Enterprise \u2014 $3,600/mo \u2014 5 seats \u00b7 $75 per added seat \u00b7 $7,000 onboarding"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "paying invoice laptop credit card",
+          "online payment laptop credit card",
+          "invoice paperwork desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "GoHighLevel",
+        "nodes": [
+          "Starter \u2014 $97/mo \u2014 flat rate",
+          "Unlimited \u2014 $297/mo \u2014 unlimited sub-accounts and users"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing agency team working computers",
+          "creative agency office team laptops",
+          "agency team working in office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programming code on screen",
+          "code on computer monitor close up",
+          "software code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Custom AI stack: line items",
+        "nodes": [
+          "Lean CRM: $20\u2013$200 per seat",
+          "LLM API spend: $200\u2013$2,500/mo",
+          "Orchestration (n8n, Temporal): $0\u2013$150",
+          "The engineer who owns it: $3,000\u2013$8,000/mo"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer typing code laptop night",
+          "hands typing on keyboard code",
+          "programmer working at desk monitors"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "installed by the average HubSpot customer; more than a quarter install 10+",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Apps per HubSpot customer",
+            "value": 7,
+            "citationId": "c2"
+          }
+        ],
+        "unit": " apps",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: HubSpot, 2024, via Digital.Marketing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 0.72,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "plugging cables into ports",
+          "puzzle pieces connecting",
+          "connecting network cable"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "At ten integrations",
+        "nodes": [
+          "Third-party fees \u2014 $2,000\u2013$8,000/mo \u2014 stacked behind the HubSpot bill"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Bundled in GoHighLevel",
+        "nodes": [
+          "SMS",
+          "Scheduling",
+          "Funnels",
+          "Reputation management",
+          "Call tracking"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.38,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server connections",
+          "data center cables",
+          "ethernet cables network switch"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the ceiling sits",
+        "nodes": [
+          "Packaged \u2014 Software \u2014 fewer, shallower integrations",
+          "Custom \u2014 Engineering time \u2014 every connection is a build and a maintenance item"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team meeting office",
+          "business team discussion laptop",
+          "office team planning meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.22,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "HubSpot assumes",
+        "nodes": [
+          "306,446 customers (June 2026)",
+          "A MarOps hire",
+          "A CRM budget",
+          "Contacts that clear the tier curve in 18 months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "HighLevel assumes",
+        "nodes": [
+          "Scale \u2014 2M+ businesses \u2014 powered by HighLevel",
+          "Fit \u2014 Agencies and local businesses \u2014 conversational, task-oriented workflows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software engineer working multiple monitors",
+          "developer working code office",
+          "programmer desk monitors"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A custom AI stack assumes",
+        "nodes": [
+          "Engineering capacity",
+          "Prompt-ops discipline",
+          "An eval harness",
+          "LLM APIs, vector databases, observability"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center server racks lights",
+          "server racks corridor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator spreadsheet budget desk",
+          "calculating budget calculator paperwork",
+          "financial spreadsheet on laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "HubSpot Pro, 24 months",
+        "nodes": [
+          "$19,200 base",
+          "+ $2,160 for 2 seats",
+          "+ $3,000 onboarding",
+          "= $24,360 before overages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "HubSpot, 24 months",
+        "nodes": [
+          "Professional \u2014 $28K\u2013$45K \u2014 real world, as tiers escalate",
+          "Enterprise \u2014 $93,400 \u2014 before overages"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "24 months",
+        "nodes": [
+          "GoHighLevel Unlimited \u2014 $12K\u2013$43K \u2014 $7,128 plus SMS, voice and email",
+          "Custom AI stack \u2014 $80K\u2013$160K \u2014 even a cheap build"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 0.68,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "engineer working laptop code office",
+          "developer coding laptop cafe",
+          "young developer laptop code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Custom stack, 24 months",
+        "nodes": [
+          "$36,000 tooling",
+          "+ $144,000 engineering",
+          "Cheap build: $80K\u2013$160K"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Cheapest to most expensive at month 24",
+        "nodes": [
+          "GoHighLevel",
+          "HubSpot Pro",
+          "HubSpot Enterprise",
+          "Custom AI"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of coins growing",
+          "coins stacks money growth",
+          "piggy bank coins"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Observed install base",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "Chart: Digital.Marketing \u00b7 data: TheirStack, 2026",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "small business owner laptop shop",
+          "small shop owner working laptop",
+          "cafe owner laptop counter"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n14",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business decision whiteboard planning",
+          "team planning whiteboard sticky notes",
+          "strategy planning whiteboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n14",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A decision rule",
+        "nodes": [
+          "HubSpot \u2014 One shared platform \u2014 sales, marketing and CS",
+          "GoHighLevel \u2014 Agency or SMB \u2014 SMS, voice and funnels",
+          "Custom AI \u2014 Engineering capacity \u2014 a workflow nothing packaged fits"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n14",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman working laptop office thinking",
+          "marketing manager laptop office",
+          "business person reviewing laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n15",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Marketing automation ROI",
+        "nodes": [
+          "Nucleus Research \u2014 $5.44 \u2014 returned per $1 invested, first three years"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n15",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "automated workflow laptop screen",
+          "laptop dashboard charts office",
+          "analytics dashboard monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n16",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "closing door office",
+          "door closing slowly",
+          "office door closing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n16",
+      "from": 0.25,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What each pick commits you to",
+        "nodes": [
+          "HubSpot \u2014 Integration habit \u2014 can't unwind it in a quarter",
+          "GoHighLevel \u2014 Feature ceiling \u2014 a migration if you move up-market",
+          "Custom AI \u2014 The roadmap \u2014 on-call, and a rewrite when a model deprecates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Digital.Marketing blog (read Dec 20, 2026)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s40",
+      "segmentId": "n16",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on screen scrolling",
+          "programming code monitor dark",
+          "computer code screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s41",
+      "segmentId": "n17",
+      "from": 0,
+      "to": 0.88,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s42",
+      "segmentId": "n17",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Pick the stack that fits",
+        "attribution": "Full breakdown: digital.marketing/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05",
+        "n06"
+      ],
+      "hook": "The bill behind the HubSpot bill",
+      "copy": {
+        "youtubeTitle": "The Hidden HubSpot Cost: $2,000\u2013$8,000 a Month in Integrations",
+        "youtubeDescription": "HubSpot customers install seven apps on average, and more than a quarter install ten or more. By ten integrations, $2,000 to $8,000 a month in third-party fees sits behind the HubSpot bill. GoHighLevel bundles most of that natively, with less depth; a custom AI stack has no ceiling, but every connection is a build.\n\nFull cost breakdown: https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nCustom CRM cost ranges: https://ppc.co/blog/google-ads-offline-conversions-custom-crm-costs\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "HubSpot customers install seven apps on average, and more than a quarter install ten or more. By ten integrations, $2,000 to $8,000 a month in third-party fees sits behind the HubSpot bill. GoHighLevel bundles most of that natively, with less depth; a custom AI stack has no ceiling, but every connection is a build.",
+        "tiktokCaption": "HubSpot customers install seven apps on average, and more than a quarter install ten or more. By ten integrations, $2,000 to $8,000 a month in third-party fees sits behind the HubSpot bill. GoHighLevel bundles most of that natively, with less depth; a custom AI stack has no ceiling, but every connection is a build.",
+        "facebookCaption": "HubSpot customers install seven apps on average, and more than a quarter install ten or more. By ten integrations, $2,000 to $8,000 a month in third-party fees sits behind the HubSpot bill. GoHighLevel bundles most of that natively, with less depth; a custom AI stack has no ceiling, but every connection is a build.",
+        "title": "The Hidden HubSpot Cost: $2,000\u2013$8,000 a Month in Integrations",
+        "text": "HubSpot customers install seven apps on average, and more than a quarter install ten or more. By ten integrations, $2,000 to $8,000 a month in third-party fees sits behind the HubSpot bill. GoHighLevel bundles most of that natively, with less depth; a custom AI stack has no ceiling, but every connection is a build.",
+        "hashtags": [
+          "#HubSpot",
+          "#MarketingAutomation",
+          "#MarTech"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10",
+        "n11"
+      ],
+      "hook": "24 months: what each stack costs",
+      "copy": {
+        "youtubeTitle": "HubSpot vs GoHighLevel vs Custom AI: The 24-Month Bill",
+        "youtubeDescription": "Over 24 months for a five-person team: HubSpot Professional is $24,360 before contact overages ($28,000 to $45,000 in the real world), Enterprise $93,400, GoHighLevel Unlimited $12,000 to $43,000 with usage, and even a cheap custom AI build $80,000 to $160,000, mostly engineering.\n\nFull cost breakdown: https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nCustom CRM cost ranges: https://ppc.co/blog/google-ads-offline-conversions-custom-crm-costs\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Over 24 months for a five-person team: HubSpot Professional is $24,360 before contact overages ($28,000 to $45,000 in the real world), Enterprise $93,400, GoHighLevel Unlimited $12,000 to $43,000 with usage, and even a cheap custom AI build $80,000 to $160,000, mostly engineering.",
+        "tiktokCaption": "Over 24 months for a five-person team: HubSpot Professional is $24,360 before contact overages ($28,000 to $45,000 in the real world), Enterprise $93,400, GoHighLevel Unlimited $12,000 to $43,000 with usage, and even a cheap custom AI build $80,000 to $160,000, mostly engineering.",
+        "facebookCaption": "Over 24 months for a five-person team: HubSpot Professional is $24,360 before contact overages ($28,000 to $45,000 in the real world), Enterprise $93,400, GoHighLevel Unlimited $12,000 to $43,000 with usage, and even a cheap custom AI build $80,000 to $160,000, mostly engineering.",
+        "title": "HubSpot vs GoHighLevel vs Custom AI: The 24-Month Bill",
+        "text": "Over 24 months for a five-person team: HubSpot Professional is $24,360 before contact overages ($28,000 to $45,000 in the real world), Enterprise $93,400, GoHighLevel Unlimited $12,000 to $43,000 with usage, and even a cheap custom AI build $80,000 to $160,000, mostly engineering.",
+        "hashtags": [
+          "#GoHighLevel",
+          "#HubSpot",
+          "#MarketingAutomation"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n14",
+        "n15"
+      ],
+      "hook": "HubSpot, GoHighLevel or custom AI?",
+      "copy": {
+        "youtubeTitle": "HubSpot, GoHighLevel or Custom AI? A Decision Rule",
+        "youtubeDescription": "Pick HubSpot if sales, marketing and CS will share one platform. Pick GoHighLevel if you're agency-model, SMB, or built on SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity and a workflow nothing packaged fits. Nucleus Research puts marketing automation ROI at $5.44 per $1 over three years.\n\nFull cost breakdown: https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nCustom CRM cost ranges: https://ppc.co/blog/google-ads-offline-conversions-custom-crm-costs\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Pick HubSpot if sales, marketing and CS will share one platform. Pick GoHighLevel if you're agency-model, SMB, or built on SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity and a workflow nothing packaged fits. Nucleus Research puts marketing automation ROI at $5.44 per $1 over three years.",
+        "tiktokCaption": "Pick HubSpot if sales, marketing and CS will share one platform. Pick GoHighLevel if you're agency-model, SMB, or built on SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity and a workflow nothing packaged fits. Nucleus Research puts marketing automation ROI at $5.44 per $1 over three years.",
+        "facebookCaption": "Pick HubSpot if sales, marketing and CS will share one platform. Pick GoHighLevel if you're agency-model, SMB, or built on SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity and a workflow nothing packaged fits. Nucleus Research puts marketing automation ROI at $5.44 per $1 over three years.",
+        "title": "HubSpot, GoHighLevel or Custom AI? A Decision Rule",
+        "text": "Pick HubSpot if sales, marketing and CS will share one platform. Pick GoHighLevel if you're agency-model, SMB, or built on SMS, voice and funnels. Pick a custom AI stack if you have engineering capacity and a workflow nothing packaged fits. Nucleus Research puts marketing automation ROI at $5.44 per $1 over three years.",
+        "hashtags": [
+          "#MarketingAutomation",
+          "#GoHighLevel",
+          "#HubSpot"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Pick the stack that fits",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "samuel",
+    "setting": "agency",
+    "lookId": "be2ed4634cb645628cf7c6eb1aa12bb5"
+  },
+  "youtube": {
+    "title": "HubSpot vs GoHighLevel vs Custom AI: The 24-Month Cost Math",
+    "description": "The sticker price on HubSpot, GoHighLevel or a custom AI marketing stack says little about what you'll pay over two years. Samuel Edwards runs the 24-month cost math for a five-person team: seats and onboarding fees, integration sprawl, pass-through usage, and the engineer a custom stack needs. Then a decision rule for picking the model that matches how your operation runs.\n\nFull cost breakdown: https://digital.marketing/blog/hubspot-vs-gohighlevel-vs-custom-ai-automation\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nCustom CRM cost ranges: https://ppc.co/blog/google-ads-offline-conversions-custom-crm-costs\n\nChapters\n0:00 Intro\n0:18 HubSpot pricing\n0:38 GoHighLevel pricing\n0:57 Custom AI line items\n1:24 The integration bill\n2:04 What each system assumes\n2:51 The 24-month math\n3:33 Cheapest to most expensive\n4:01 A decision rule\n4:40 The trade-off\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "HubSpot vs GoHighLevel",
+      "GoHighLevel",
+      "HubSpot pricing",
+      "marketing automation",
+      "AI marketing automation",
+      "marketing automation cost",
+      "CRM",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "HubSpot pricing"
+      },
+      {
+        "segmentId": "n03",
+        "label": "GoHighLevel pricing"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Custom AI line items"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The integration bill"
+      },
+      {
+        "segmentId": "n07",
+        "label": "What each system assumes"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The 24-month math"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Cheapest to most expensive"
+      },
+      {
+        "segmentId": "n14",
+        "label": "A decision rule"
+      },
+      {
+        "segmentId": "n16",
+        "label": "The trade-off"
+      }
+    ]
+  },
+  "thumbnailText": "The sticker price isn't the bill",
+  "thumbnails": {
+    "face": {
+      "scene": "s41",
+      "atSec": 2.0,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "Custom AI, 24 months",
+      "from": "$1,500/mo",
+      "figure": "$80K+",
+      "line": "The price isn't the bill",
+      "note": "Even a cheap build, 5-person team \u00b7 via Digital.Marketing"
+    },
+    "sh1": {
+      "kicker": "Extra fees per month",
+      "figure": "$2K\u2013$8K",
+      "line": "The bill behind HubSpot",
+      "note": "At ten integrations \u00b7 via Digital.Marketing"
+    },
+    "sh2": {
+      "kicker": "HubSpot Enterprise, 24 mo",
+      "figure": "$93,400",
+      "line": "Before contact overages",
+      "note": "5 seats + $7,000 onboarding \u00b7 via Digital.Marketing"
+    },
+    "sh3": {
+      "kicker": "Marketing automation ROI",
+      "figure": "$5.44",
+      "line": "back per $1 invested",
+      "note": "First three years \u00b7 Nucleus Research"
+    }
+  }
+}
