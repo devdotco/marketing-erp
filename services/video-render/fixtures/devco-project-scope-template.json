@@ -1,0 +1,898 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "7345954865384e9792d3111dc80e228b"
+  },
+  "source": {
+    "url": "https://dev.co/project-scope-template",
+    "title": "Project Scope Template | Write a Scope That Prevents Scope Creep",
+    "hash": "devco-project-scope-template-2026-12-20"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/project-scope-template",
+      "title": "DEV.co, Project Scope Template: Write a Scope That Prevents Scope Creep"
+    },
+    {
+      "id": "c1",
+      "url": "https://dev.co/resources/project-scope-template.md",
+      "title": "DEV.co, Software Project Scope Template (Markdown, fourteen sections)"
+    }
+  ],
+  "titleOptions": [
+    "Project Scope Template: Write a Scope That Prevents Scope Creep",
+    "Scope Creep Isn't an Accident. It's a Missing Document.",
+    "How to Write a Software Project Scope (Free Template)"
+  ],
+  "cta": {
+    "text": "Out of scope, in writing.",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Scope creep?",
+  "youtube": {
+    "title": "Project Scope Template: Write a Scope That Prevents Scope Creep",
+    "description": "Most software overruns trace back to a vague scope. Tim Carter of DEV.co walks through what a project scope has to include, from the objective and testable deliverables to an explicit out-of-scope list, assumptions, acceptance criteria and milestones, and shows how a written change process keeps a fixed price fixed.\n\nDEV.co: https://dev.co/\nProject scope template: https://dev.co/project-scope-template\n\nChapters\n0:00 Intro\n0:18 Scope creep is a missing document\n0:40 Objective, users and deliverables\n1:14 Out of scope does the heavy lifting\n1:45 Integrations, data and assumptions\n2:17 Non-functional requirements and acceptance\n2:38 Milestones and roles\n3:04 The change process\n3:36 Isn't a scope just bureaucracy?\n4:09 When requirements change\n4:31 How we scope every build\n4:49 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "project scope template",
+      "scope creep",
+      "software project scope",
+      "statement of work",
+      "change order process",
+      "acceptance criteria",
+      "software project management",
+      "DEV.co"
+    ],
+    "chapters": [
+      "0:00 Intro",
+      "0:18 Scope creep is a missing document",
+      "0:40 Objective, users and deliverables",
+      "1:14 Out of scope does the heavy lifting",
+      "1:45 Integrations, data and assumptions",
+      "2:17 Non-functional requirements and acceptance",
+      "2:38 Milestones and roles",
+      "3:04 The change process",
+      "3:36 Isn't a scope just bureaucracy?",
+      "4:09 When requirements change",
+      "4:31 How we scope every build",
+      "4:49 Wrap-up"
+    ]
+  },
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most software overruns trace back to a vague scope. Scope creep isn't an accident. It's a missing document. I'm Tim Carter with DEV.co. Today: what a project scope has to include, why the out-of-scope list does the heavy lifting, and how a change process keeps a fixed price fixed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "When scope lives in everyone's head, every request feels small and reasonable, and the project quietly doubles. A written scope makes the trade-offs visible. And the most important part of a scope isn't what you're building. It's what you're explicitly not building, and what happens when someone wants to change it. Put both in writing, and a quick addition becomes a conscious decision, with a cost attached.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with the objective: the business outcome the project exists to achieve, in plain language. Not features. The result. Cut quote turnaround from 3 days to same-day beats build a quoting tool. Add how you'll know it worked, with a metric and a target, and why now. Then list the users and roles, and what each of them needs to do. And name one decision owner: the person who can say, yes, this is done.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "In-scope deliverables should be specific and testable. User can reset a password by email, not just auth. Miss one, and you've left a door open for overruns.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "The out-of-scope section does the heavy lifting. Naming what you're not building, and what a change costs, is what actually protects the project. List the things people will assume are included unless you say otherwise, and mark each one: future phase, not planned, or needs separate discovery. Single sign-on? Future phase. Native mobile apps? Not planned. Real-time collaboration? That needs its own discovery first. Write those calls down before work starts, so nobody finds out at launch that something they assumed was never in the build.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Then integrations and data: every system you connect, which way the data flows, and who owns access. Is a data migration needed? Is sensitive data involved, like health, payment or financial records, and which compliance framework applies? Next, assumptions and dependencies: what must be true for the estimate and the timeline to hold. The client provides CRM credentials by week 2. Content is supplied, not written by the build team. If one of those turns out false, it's a change, not a surprise.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Non-functional requirements go in writing too: performance, availability, security and compliance, accessibility, browsers and devices, and hosting. Be concrete. Pages load in under 2 seconds on 4G. Then set the acceptance criteria: how done is decided for each deliverable, and who signs off, so sign-off isn't a debate.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Plan the timeline as milestones: phases with dates, not one distant finish line. Discovery complete, with the architecture and the final scope. Then the build phases. Then launch. If it's relevant, tie payments to milestones. And spell out roles and responsibilities: who makes the final decisions on scope, who provides content and data, who reviews and approves each milestone, and who handles hosting and production access.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now the change process. Agree on it before work starts, because it's what keeps a fixed price fixed. Here's how it runs. First, any request outside the in-scope list is written down as a change request. Second, the build team estimates its cost and its schedule impact. Third, the decision owner approves it, defers it or declines it, in writing. And fourth, approved changes are added as new numbered deliverables, with their own acceptance criteria. Changes follow a process, instead of slipping in for free, and nobody argues about them after the fact.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Isn't a detailed scope just bureaucracy? No. A scope can be one page. Its job isn't paperwork. It's making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep. Here's what that buys you. Quick adds become priced decisions. Sign-off isn't a surprise. And the budget and timeline stay defensible. A change order isn't bureaucracy. It's what keeps a fixed price fixed, and a working relationship healthy. It protects both sides. So keep the scope short if you like, but keep it in writing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "And what if requirements change mid-project? They will. That's why the change process exists. New requests get estimated and scheduled, rather than absorbed for free, which protects both sides. To finish the document, list the risks and open questions, each with its impact, an owner and a due date. Then close with sign-off: names, roles and dates.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "We scope every engagement this way. A tight scope is why our fixed-price sprints stay fixed-price. We write it with you, in a scoping session, before any code. You bring the goals. We translate them into testable deliverables and an explicit out-of-scope list, so expectations are shared from day one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Fourteen sections, one document, and far fewer surprises. Use the free template yourself, or have us review your scope before development starts. Learn more at DEV.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A scope that prevents overruns",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-scope-template",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/project-scope-template",
+        "selector": "section.sp-hero",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Scope creep is a missing document",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-scope-template",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/project-scope-template",
+        "selector": "section.sp-section--light",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Start with the objective",
+        "nodes": [
+          "Objective: the outcome, not features",
+          "How you'll know it worked: metric + target",
+          "Why now",
+          "Users and roles",
+          "One decision owner"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sticky notes planning board",
+          "business planning whiteboard",
+          "team brainstorming sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer typing code laptop",
+          "programmer writing code computer",
+          "software developer coding"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What a scope document must include",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-scope-template",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/project-scope-template",
+        "selector": "section.sp-section--dark",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.365,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.365,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Out of scope, in writing",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-scope-template",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/project-scope-template",
+        "selector": "section.sp-section--light",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Integrations and data",
+        "nodes": [
+          "Every system you connect",
+          "Which way the data flows",
+          "Who owns access",
+          "Data migration?",
+          "Sensitive data + compliance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 0.58,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers racks",
+          "network cables server"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Assumptions + dependencies",
+        "nodes": [
+          "Client provides CRM credentials by week 2",
+          "Content supplied, not written by the build team",
+          "A false assumption = a change, not a surprise"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Non-functional requirements",
+        "nodes": [
+          "Performance: pages load in under 2 s on 4G",
+          "Availability",
+          "Security + compliance",
+          "Accessibility",
+          "Browsers, devices + hosting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Acceptance criteria",
+        "nodes": [
+          "How 'done' is decided, per deliverable",
+          "Who signs off"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Milestones, not one finish line",
+        "nodes": [
+          "Discovery complete: architecture + final scope",
+          "Build phases",
+          "Launch"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Roles + responsibilities",
+        "nodes": [
+          "Final decisions on scope",
+          "Provides content + data",
+          "Reviews and approves milestones",
+          "Hosting + production access"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing notes notebook close up",
+          "pen writing on paper close up",
+          "hand writing document desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.18,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Change process",
+        "nodes": [
+          "Write it down as a change request",
+          "Estimate cost + schedule impact",
+          "Decision owner: approve, defer or decline",
+          "Add as a numbered deliverable"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of papers desk",
+          "documents on office desk close up",
+          "paperwork folders office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.32,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why it works",
+        "nodes": [
+          "'Quick adds' become priced decisions",
+          "Sign-off isn't a surprise",
+          "Budget + timeline stay defensible"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "kanban board sticky notes close up",
+          "task board sticky notes",
+          "project board post it notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Close the document",
+        "nodes": [
+          "Risks + open questions: impact, owner, due date",
+          "Sign-off: names, roles, dates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Scope, then build",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-scope-template",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/project-scope-template",
+        "selector": "section.sp-section--dark",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team meeting laptop",
+          "developers discussing project",
+          "team collaborating office computers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.81,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n13",
+      "from": 0.81,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Out of scope, in writing.",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04",
+        "n05"
+      ],
+      "hook": "What you're NOT building matters most",
+      "copy": {
+        "youtubeTitle": "The Out-of-Scope List Is What Protects a Software Project",
+        "youtubeDescription": "Naming what you're not building, and what a change costs, is what protects the project. Mark each item: future phase, not planned, or needs separate discovery.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nProject scope template: https://dev.co/project-scope-template\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Naming what you're not building, and what a change costs, is what protects the project. Mark each item: future phase, not planned, or needs separate discovery.",
+        "tiktokCaption": "Naming what you're not building, and what a change costs, is what protects the project. Mark each item: future phase, not planned, or needs separate discovery.",
+        "facebookCaption": "Naming what you're not building, and what a change costs, is what protects the project. Mark each item: future phase, not planned, or needs separate discovery.",
+        "title": "The Out-of-Scope List Is What Protects a Software Project",
+        "text": "Naming what you're not building, and what a change costs, is what protects the project. Mark each item: future phase, not planned, or needs separate discovery.",
+        "hashtags": [
+          "#ScopeCreep",
+          "#SoftwareDevelopment",
+          "#ProjectManagement"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "How to keep a fixed price fixed",
+      "copy": {
+        "youtubeTitle": "The 4-Step Change Process That Keeps a Fixed Price Fixed",
+        "youtubeDescription": "Agree on the change process before work starts: write the request down, estimate cost and schedule impact, get a written decision, and add approved changes as numbered deliverables.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nProject scope template: https://dev.co/project-scope-template\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Agree on the change process before work starts: write the request down, estimate cost and schedule impact, get a written decision, and add approved changes as numbered deliverables.",
+        "tiktokCaption": "Agree on the change process before work starts: write the request down, estimate cost and schedule impact, get a written decision, and add approved changes as numbered deliverables.",
+        "facebookCaption": "Agree on the change process before work starts: write the request down, estimate cost and schedule impact, get a written decision, and add approved changes as numbered deliverables.",
+        "title": "The 4-Step Change Process That Keeps a Fixed Price Fixed",
+        "text": "Agree on the change process before work starts: write the request down, estimate cost and schedule impact, get a written decision, and add approved changes as numbered deliverables.",
+        "hashtags": [
+          "#ProjectManagement",
+          "#ChangeOrder",
+          "#SoftwareDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Is a detailed scope just bureaucracy?",
+      "copy": {
+        "youtubeTitle": "Is a Detailed Project Scope Just Bureaucracy?",
+        "youtubeDescription": "A scope can be one page. Its job is making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nProject scope template: https://dev.co/project-scope-template\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A scope can be one page. Its job is making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep.",
+        "tiktokCaption": "A scope can be one page. Its job is making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep.",
+        "facebookCaption": "A scope can be one page. Its job is making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep.",
+        "title": "Is a Detailed Project Scope Just Bureaucracy?",
+        "text": "A scope can be one page. Its job is making trade-offs explicit, so a small addition is a conscious, priced decision rather than silent creep.",
+        "hashtags": [
+          "#ScopeCreep",
+          "#ProjectScope",
+          "#SoftwareDevelopment"
+        ]
+      }
+    }
+  ],
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5.0,
+      "crop": "760:840:560:0"
+    },
+    "master": {
+      "kicker": "Software projects",
+      "figure": "Scope creep?",
+      "line": "It's a missing document",
+      "note": "via dev.co"
+    },
+    "sh1": {
+      "kicker": "Project scope",
+      "figure": "Out of scope",
+      "line": "does the heavy lifting",
+      "note": "via dev.co"
+    },
+    "sh2": {
+      "kicker": "Change orders",
+      "figure": "Fixed price",
+      "line": "stays fixed",
+      "note": "via dev.co"
+    },
+    "sh3": {
+      "kicker": "Project scope",
+      "figure": "Bureaucracy?",
+      "line": "It can be one page",
+      "note": "via dev.co"
+    }
+  }
+}
