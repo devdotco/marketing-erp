@@ -1,0 +1,1142 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bIC\\b",
+        "say": "I C",
+        "display": "IC"
+      },
+      {
+        "match": "\\bQoE\\b",
+        "say": "Q O E",
+        "display": "QoE"
+      },
+      {
+        "match": "\\bCIM\\b",
+        "say": "C I M",
+        "display": "CIM"
+      },
+      {
+        "match": "\\bLP\\b",
+        "say": "L P",
+        "display": "LP"
+      },
+      {
+        "match": "\\bAI-native\\b",
+        "say": "A I native",
+        "display": "AI-native"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "polo",
+    "lookId": "07a2263134194301b443d940b1eb2bcc"
+  },
+  "source": {
+    "url": "https://vdr.ai/use-cases/private-equity-firms",
+    "title": "Virtual Data Rooms for Private Equity Firms | VDR.ai",
+    "hash": "vdrai-private-equity-firms-2026-12-23"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/use-cases/private-equity-firms",
+      "title": "VDR.ai, Private Equity Firms use case: One data room standard for every deal your fund is running at once (retrieved Dec 22, 2026). Figures: 3 platforms + 6 add-ons = 9 parallel diligence processes (illustrative); orient in minutes, not days; 7 reconciliation findings and the deal scorecard (illustrative); FY2024 reconciliation example; six months before a sale."
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Private Equity Data Rooms: One Standard for Every Deal Your Fund Runs",
+    "Nine Deals, Nine Folder Structures: Fixing PE Diligence Sprawl",
+    "How PE Funds Standardize Data Rooms Across Platforms and Add-Ons"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most private equity funds don't run one deal at a time. Platforms, add-ons, portfolio reporting and exit prep all land on the same deal team, and too often each deal gets its own homemade process. I'm Nate Nead with VDR.ai. Here's what one data room standard across the whole fund looks like.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Take a mid-market fund with three platforms and six add-ons in market at once. That's really nine parallel diligence processes, often in nine different folder structures, with findings that live in someone's inbox instead of the deal record. Add-on diligence gets compressed into weeks, yet the checklist and the risk log still get rebuilt from scratch each time. And when an associate rotates off a live deal, the next one inherits folders, not the knowledge of what was flagged and what was resolved. The fix isn't working harder. It's one standard that every deal in the fund opens with.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The strain shows up in three places. First, the investment committee memo. Drafting it eats senior associate time, pulling the same facts out of the data room a second time, by hand. Second, portfolio company reporting. Monthly packs, quarterly updates and LP letters compete with live deal work for the same people. Third, reconciliation. Quality of earnings findings, legal red flags and management representations get checked against each other manually, across the CIM, the model and the QoE report.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Then, years after the acquisition, the fund gets ready to sell. Exit prep for a portfolio company means rebuilding a clean data room under time pressure, often long after the original deal team has moved on. Platform deals, add-ons, reporting and exits end up pulling the same team in five directions at once.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "VDR.ai starts from the other end. Every deal, whether it's a platform, an add-on or an exit, opens in the same AI-native structure. One indexing standard across the fund means any deal team member can orient in a new room in minutes, not days. Each deal still gets its own room, with its own permissions and its own index. But fund-level users move across rooms without losing the folder standard, and the whole portfolio sits in one fund-level view instead of a folder per deal per person.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's where the agents earn their keep. Cross-document reconciliation agents read the room continuously and check the CIM, the financial model, the quality of earnings report and the legal documents against each other. They parse the figures and representations in each one and flag where they diverge. Say the revenue recognition in the CIM doesn't match the 2024 audited financials. That surfaces as a finding, with a severity and a source citation, for a person to review. The point is timing: those findings land before the investment committee meeting, not during it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Picture a room with seven open findings. The debt schedule against the loan agreement: critical. The financial model against the 2024 tax return: high. The CIM against the customer contracts: high. The cap table against the board minutes: medium. Each finding points back to the two documents that disagree, so associates spend less time re-extracting facts and more time on the judgment calls the committee actually needs.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Then there's the memo itself. The Data Room to IC Memo agent drafts a source-cited first pass of the investment memo, straight from the room's documents. You get an executive summary, the thesis and the diligence findings, with each claim traceable to the document underneath it. It drafts only from what's already in the room, and it's built as a first-draft and fact-extraction aid. Investment judgment and the final sign-off stay with your deal team.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "After close, the room doesn't get archived. It becomes the portfolio company's reporting workspace. Monthly and quarterly updates and board materials build on the same structure, and a quarterly reporting package can be assembled straight from it. That's how the room carries institutional memory through team rotations and multi-year hold periods. When the next add-on comes along, its target folder can be pre-populated from the platform company's existing diligence checklist, so nobody rebuilds a framework for every tuck-in. And ahead of an add-on raise, an agent can summarize the covenants in the platform's existing credit facility.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "With that many deals in one account, access matters. Role-based permissions scope access at the deal-room level. Operating partners, deal team members and outside advisors on one transaction don't automatically see materials from another, so each engagement stays scoped to what it requires.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Now fast-forward a few years, to the exit. Because the room was maintained through the whole hold period, sell-side prep starts from an already-indexed data set instead of a rebuild. Exit prep begins with a data room that's already organized, not a scramble six months before a sale. Reconciliation agents can even compare the current state of the business against the original acquisition diligence. That's what exit-ready from day one looks like: the same structure that ran the acquisition, the portfolio reporting and each add-on is the one you take to market.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "To be clear, none of this replaces your investment committee's judgment or your quality of earnings provider. VDR.ai surfaces findings and drafts outputs faster, and your committee and advisors still make the calls, after reviewing what the AI produced. One data room standard for every deal your fund is running at once. See how it works at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office desk laptop spreadsheet",
+          "financial documents desk",
+          "computer screen spreadsheet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.14,
+      "to": 0.41,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "parallel diligence processes: 3 platforms + 6 add-ons in market at once",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Diligence processes",
+            "value": 9
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative mid-market fund · Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.41,
+      "to": 0.84,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Rebuilt on every deal",
+        "nodes": [
+          "Nine different folder structures",
+          "Findings in someone's inbox, not the deal record",
+          "Checklist and risk log rebuilt from scratch",
+          "Next associate inherits folders, not knowledge"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "One standard every deal opens with.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents on desk",
+          "paper documents office",
+          "binders on office shelf"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the strain shows up",
+        "nodes": [
+          "IC memo — Facts pulled out a second time — by hand",
+          "Portfolio reporting — Monthly, quarterly, LP updates — vs. live deals",
+          "Reconciliation — CIM, model, QoE report — checked manually"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Reconciled by hand",
+        "nodes": [
+          "CIM",
+          "Financial model",
+          "QoE report"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar deadline clock office",
+          "hourglass desk",
+          "clock ticking close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five directions at once",
+        "nodes": [
+          "Platform acquisitions",
+          "Add-ons",
+          "Portfolio company reporting",
+          "Exit and sell-side prep"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.315,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Every deal, one structure",
+        "nodes": [
+          "Platform",
+          "Add-on",
+          "Exit",
+          "Same AI-native structure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.315,
+      "to": 0.54,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Minutes, not days",
+        "attribution": "To orient in a new deal room, with one indexing standard across the fund"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.54,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Fund-wide view across simultaneous deals",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/use-cases/private-equity-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Private Equity Firms",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents comparing side by side desk",
+          "reviewing documents highlighter",
+          "paper documents review desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.2,
+      "to": 0.51,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Checked against each other",
+        "nodes": [
+          "CIM",
+          "Financial model",
+          "QoE report",
+          "Legal documents"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.51,
+      "to": 0.835,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Example flag",
+        "nodes": [
+          "CIM — Revenue recognition — as presented",
+          "2024 audited financials — Don't match — flagged with severity and citation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.835,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Before the IC meeting, not during it.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.65,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Cross-document reconciliation · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/use-cases/private-equity-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Private Equity Firms",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Less re-extracting, more judgment",
+        "nodes": [
+          "Each finding cites both documents",
+          "Severity and status for human review",
+          "Time goes to the calls the IC needs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.352,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.352,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Data Room → IC Memo agent",
+        "nodes": [
+          "Executive summary",
+          "Investment thesis",
+          "Diligence findings",
+          "Each claim traceable to its source document"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Illustrative deal scorecard",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/use-cases/private-equity-firms",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Private Equity Firms",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "bar chart printed paper close up",
+          "graphs on paper desk pen",
+          "stock chart monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.18,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The room keeps working after close",
+        "nodes": [
+          "Close",
+          "Monthly and quarterly reporting",
+          "Board materials",
+          "Next add-on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What deal teams generate",
+        "nodes": [
+          "Quarterly portfolio reporting package",
+          "Add-on folder seeded from the platform's checklist",
+          "Covenant summary ahead of an add-on raise",
+          "Change-of-control consent in the risk register"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Institutional memory through rotations and multi-year holds.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "keyboard typing close up",
+          "laptop login screen",
+          "office door access card"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Scoped at the deal-room level",
+        "nodes": [
+          "Deal A — Operating partners, deal team — its own advisors",
+          "Deal B — Doesn't see Deal A — unless granted"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing documents pen",
+          "business handshake office",
+          "contract signing desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.1,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Exit prep",
+        "nodes": [
+          "Rebuild — Scramble six months — before a sale",
+          "Exit-ready — Already-indexed data set — from day one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.52,
+      "to": 0.705,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Compare then and now",
+        "nodes": [
+          "Original acquisition diligence",
+          "Reconciliation agents",
+          "Current state of the business"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.705,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Exit-ready from day one.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.47,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Not a replacement for",
+        "nodes": [
+          "Your investment committee's judgment",
+          "Your quality of earnings provider",
+          "Human review of AI-assisted output"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Private Equity Firms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0.47,
+      "to": 0.858,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.858,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "One data room standard for every deal",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "9 deals, 9 folder structures?",
+      "copy": {
+        "title": "Three Platforms, Six Add-Ons: Your Fund Is Running Nine Diligence Processes",
+        "text": "A mid-market fund with three platforms and six add-ons in market at once is really running nine parallel diligence processes, often in nine folder structures, with findings in someone's inbox instead of the deal record. One standard that every deal opens with fixes that.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#DueDiligence",
+          "#VirtualDataRoom"
+        ],
+        "youtubeTitle": "Three Platforms, Six Add-Ons: Your Fund Is Running Nine Diligence Processes",
+        "youtubeDescription": "A mid-market fund with three platforms and six add-ons in market at once is really running nine parallel diligence processes, often in nine folder structures, with findings in someone's inbox instead of the deal record. One standard that every deal opens with fixes that.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A mid-market fund with three platforms and six add-ons in market at once is really running nine parallel diligence processes, often in nine folder structures, with findings in someone's inbox instead of the deal record. One standard that every deal opens with fixes that.",
+        "tiktokCaption": "A mid-market fund with three platforms and six add-ons in market at once is really running nine parallel diligence processes, often in nine folder structures, with findings in someone's inbox instead of the deal record. One standard that every deal opens with fixes that.",
+        "facebookCaption": "A mid-market fund with three platforms and six add-ons in market at once is really running nine parallel diligence processes, often in nine folder structures, with findings in someone's inbox instead of the deal record. One standard that every deal opens with fixes that."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Does the CIM match the audit?",
+      "copy": {
+        "title": "Catch CIM vs. Audited Financials Mismatches Before the IC Meeting",
+        "text": "Cross-document reconciliation agents check the CIM, the financial model, the quality of earnings report and the legal documents against each other, and flag where they diverge with a severity and a source citation for human review, before the investment committee meets.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#DueDiligence",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "Catch CIM vs. Audited Financials Mismatches Before the IC Meeting",
+        "youtubeDescription": "Cross-document reconciliation agents check the CIM, the financial model, the quality of earnings report and the legal documents against each other, and flag where they diverge with a severity and a source citation for human review, before the investment committee meets.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Cross-document reconciliation agents check the CIM, the financial model, the quality of earnings report and the legal documents against each other, and flag where they diverge with a severity and a source citation for human review, before the investment committee meets.",
+        "tiktokCaption": "Cross-document reconciliation agents check the CIM, the financial model, the quality of earnings report and the legal documents against each other, and flag where they diverge with a severity and a source citation for human review, before the investment committee meets.",
+        "facebookCaption": "Cross-document reconciliation agents check the CIM, the financial model, the quality of earnings report and the legal documents against each other, and flag where they diverge with a severity and a source citation for human review, before the investment committee meets."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Exit-ready from day one",
+      "copy": {
+        "title": "Exit Prep Shouldn't Start Six Months Before the Sale",
+        "text": "When a portfolio company's data room is maintained through the hold period, sell-side prep starts from an already-indexed data set instead of a rebuild, and reconciliation agents can compare the business today against the original acquisition diligence.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#ExitPlanning",
+          "#VirtualDataRoom"
+        ],
+        "youtubeTitle": "Exit Prep Shouldn't Start Six Months Before the Sale",
+        "youtubeDescription": "When a portfolio company's data room is maintained through the hold period, sell-side prep starts from an already-indexed data set instead of a rebuild, and reconciliation agents can compare the business today against the original acquisition diligence.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "When a portfolio company's data room is maintained through the hold period, sell-side prep starts from an already-indexed data set instead of a rebuild, and reconciliation agents can compare the business today against the original acquisition diligence.",
+        "tiktokCaption": "When a portfolio company's data room is maintained through the hold period, sell-side prep starts from an already-indexed data set instead of a rebuild, and reconciliation agents can compare the business today against the original acquisition diligence.",
+        "facebookCaption": "When a portfolio company's data room is maintained through the hold period, sell-side prep starts from an already-indexed data set instead of a rebuild, and reconciliation agents can compare the business today against the original acquisition diligence."
+      }
+    }
+  ],
+  "cta": {
+    "text": "One data room standard for every deal",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Private Equity Data Rooms: One Standard for Every Deal Your Fund Runs",
+  "youtube": {
+    "title": "Private Equity Data Rooms: One Standard for Every Deal Your Fund Runs",
+    "description": "A fund with three platforms and six add-ons in market is really running nine parallel diligence processes, often in nine different folder structures. Nate Nead shows how VDR.ai gives every deal the same data room standard: cross-document reconciliation agents that flag where the CIM, model and QoE report disagree, a source-cited first-draft IC memo, portfolio company rooms that persist after close, and an exit-ready structure from day one.\n\nVDR.ai: https://vdr.ai/\nVirtual data rooms for private equity firms: https://vdr.ai/use-cases/private-equity-firms\n\nChapters\n0:00 Intro\n0:19 Nine deals, nine processes\n0:53 Where the strain shows up\n1:26 The exit rebuild\n1:46 One standard across the fund\n2:17 Cross-document reconciliation\n2:51 Seven findings, one room\n3:17 Data room to IC memo\n3:42 Rooms that persist after close\n4:19 Deal-team permissions\n4:37 Exit-ready from day one\n5:08 Judgment stays with you\n\nAI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The fund example, scorecard and findings shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private equity data room",
+      "virtual data room for private equity",
+      "PE due diligence",
+      "add-on acquisitions",
+      "IC memo",
+      "cross-document reconciliation",
+      "portfolio company reporting",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Nine deals, nine processes"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where the strain shows up"
+      },
+      {
+        "segmentId": "n04",
+        "label": "The exit rebuild"
+      },
+      {
+        "segmentId": "n05",
+        "label": "One standard across the fund"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Cross-document reconciliation"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Seven findings, one room"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Data room to IC memo"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Rooms that persist after close"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Deal-team permissions"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Exit-ready from day one"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Judgment stays with you"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 10,
+      "crop": "780:860:570:20"
+    },
+    "master": {
+      "kicker": "Private equity data rooms",
+      "figure": "Minutes, not days",
+      "line": "To orient in a new room",
+      "note": "One indexing standard across the fund"
+    },
+    "sh1": {
+      "kicker": "3 platforms + 6 add-ons",
+      "figure": "9 processes",
+      "line": "Nine folder structures?",
+      "note": "Illustrative mid-market fund"
+    },
+    "sh2": {
+      "kicker": "Before the IC meeting",
+      "figure": "CIM ≠ audit?",
+      "line": "Flag it before the IC meets",
+      "note": "Cross-document reconciliation"
+    },
+    "sh3": {
+      "kicker": "Portfolio company exits",
+      "figure": "Exit-ready",
+      "line": "From day one, no scramble",
+      "note": "Not six months before a sale"
+    }
+  },
+  "thumbnailText": "Minutes, not days"
+}
