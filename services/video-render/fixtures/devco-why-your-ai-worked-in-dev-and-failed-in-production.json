@@ -1,0 +1,1300 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bAPI\\b",
+        "say": "A P I",
+        "display": "API"
+      },
+      {
+        "match": "2:13",
+        "say": "two thirteen",
+        "display": "2:13"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "f51e8798820c4d6c92b9e7432ceb9ebe"
+  },
+  "source": {
+    "url": "https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production",
+    "title": "Why Your AI Worked in Dev and Failed in Production",
+    "hash": "devco-why-your-ai-worked-in-dev-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production",
+      "title": "LLM.co, Why Your AI Worked in Dev and Failed in Production"
+    }
+  ],
+  "titleOptions": [
+    "Why Your AI Worked in Dev and Failed in Production (and How to Fix It)",
+    "AI Demo to Production: Why It Breaks and How to Close the Gap",
+    "Your AI Demo Worked. Production Didn't. Here's Why"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Your AI worked beautifully in the demo. Then it went live, real users showed up, and it started to stumble. I'm Nate Nead with DEV.co. The problem is rarely one dramatic failure. It's a stack of small assumptions that development hides and production exposes. Here's where they hide, and how to close the gap before launch.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "In development, your AI behaves like a polite intern with no exposure to chaos. Then production arrives, spills coffee on the data pipeline, and asks the system to explain a blurry invoice at 2:13 in the morning. A model that looks brilliant in a controlled setup can wobble once real users, messy inputs and business pressure show up.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Start with the inputs. Development data is trimmed, labeled and picked by people who know what the system should do. Real users arrive with typos, half-questions, missing context, copied spreadsheets and files named final, final, version seven. AI systems are sensitive to the shape and quality of what they receive. Feed one partial information, odd phrasing or conflicting instructions, and you can get answers that sound confident but land sideways.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Test data has the same blind spot. It's built from examples the team already understands: fine for early checks, dangerous as the final one. If it has no edge cases, duplicate records, strange formatting or empty fields, it isn't telling the whole story. The model may not be broken. It was just tested in a narrow lane. On an illustrative 100-point scale, clean, well-formatted input scores 85 in development and just 25 in production.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Production also adds pressure development never shows. First, speed. In development, teams test one request at a time while engineers watch the logs. In production, every extra second makes the system feel clumsy. The delay can come from model size, retrieval, API calls, tool use, routing logic or overloaded infrastructure. Users don't care which part caused it. They only see the spinner.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "Next, scale makes tiny problems loud. A prompt that fails once in fifty tests can look acceptable when the team is moving fast. At production scale, that same small failure rate turns into hundreds or thousands of bad experiences. Scale exposes cost, too. A workflow that calls several models, pulls in long documents and retries failed requests is fine for a demo. Once usage grows, the bill grows with it, and that elegant pipeline starts to look like it ordered room service every night.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "And AI rarely lives alone. It connects to databases, sign-in systems, knowledge bases, ticketing tools, analytics platforms and the legacy system nobody wants to touch. In development, those connections are often mocked or tested with friendly permissions. Production brings expiring tokens, inconsistent schemas, rate limits and unavailable services. The model can still be capable while the plumbing around it turns a smart system into a confused one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Here's the uncomfortable part. Most of the time, the model was ready. The system around it wasn't, and that's a different kind of problem. Many teams evaluate AI before launch, then only start monitoring after something breaks. But production keeps changing. Users ask new questions, documents get updated, policies shift, and behavior drifts. Good monitoring tracks more than uptime. It watches failed prompts, poor retrieval matches, user corrections, latency spikes, cost jumps and repeated confusion on the same topics.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Guardrails fall into the same trap. They look sturdy when the test prompts are predictable. Then real users arrive with indirect wording, vague goals and competing instructions, and they find the gaps nobody tested. Production guardrails have to handle ambiguity, not just obvious misuse. They should define what the AI can answer, when it asks for clarification, when it refuses, and when it hands the task to a person. Otherwise, an AI that always tries to help becomes the office overachiever answering legal, medical and financial questions after reading one memo.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Then there's ownership. Engineering owns deployment, product owns the user experience, data owns the sources, security owns access, and operations owns the headache. When something breaks and those lines are fuzzy, everyone points politely at another department, and problems linger because nobody has the full map. AI systems are living products, not decorative demos. Someone has to decide how prompts get updated, how feedback gets reviewed, how risk is handled and how performance is judged over time. Without that, the model keeps running, but improving it becomes a group project where everyone forgot the due date.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "So how do you close the gap before launch? Test like production is already grumpy. Feed the system messy inputs, missing context, conflicting documents, vague prompts and angry questions. Then test the whole workflow, not just the model: retrieval quality, permissions, latency, fallback behavior, cost, logging, and the handoff when the AI can't answer safely. The goal is to find where the system bends before your customers do.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "point",
+      "text": "And treat deployment as a product decision, not a switch from off to on. Define success in business terms: resolution quality, user satisfaction, escalation rate, response time, groundedness and task completion. Decide what the AI should never do, even if it technically can. Give the system a job, a boundary, a supervisor and a maintenance plan. Then launch with monitoring already live, and review it on a schedule.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "Development is tidy, patient and forgiving. Production is louder, stranger and faster. The goal isn't an AI that never stumbles. It's one that knows where the floor is and notices when it slips. If you're taking AI to production, talk to us at DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop notebook desk coffee",
+          "empty desk laptop notebook",
+          "workspace laptop coffee cup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen dark office night",
+          "computer screen night dark room",
+          "monitor glowing dark room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing keyboard close up",
+          "hands typing laptop keyboard",
+          "keyboard typing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What real users send",
+        "nodes": [
+          "Typos and half-questions",
+          "Missing context",
+          "Copied spreadsheets",
+          "Files named “final_FINAL_v7”"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pile of paper documents desk",
+          "stack of documents office",
+          "paperwork pile"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on laptop screen",
+          "excel spreadsheet computer",
+          "data table on screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Dev vs. production, scored",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative scoring · llm.co",
+        "selector": "svg[aria-label=\"Development Environment vs. Production Reality\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center server racks",
+          "server racks lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the delay comes from",
+        "nodes": [
+          "Model size",
+          "Retrieval",
+          "API calls and tool use",
+          "Routing logic",
+          "Overloaded infrastructure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "loading screen computer",
+          "hourglass sand timer",
+          "clock ticking close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programming code screen",
+          "source code scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.45,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Fails once in fifty tests? At scale, that's hundreds or thousands of bad experiences.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server rack close up",
+          "server rack cables lights",
+          "data center server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What grows the bill",
+        "nodes": [
+          "Calls to several models",
+          "Long documents pulled in",
+          "Retries on failed requests"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator bills desk",
+          "calculator receipts",
+          "counting coins calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server",
+          "ethernet cables network switch",
+          "network server cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.22,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What AI connects to",
+        "nodes": [
+          "Databases and sign-in systems",
+          "Knowledge bases",
+          "Ticketing and analytics tools",
+          "The legacy system nobody touches"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Integrations: dev vs. production",
+        "nodes": [
+          "Development — mocked, simplified, friendly permissions",
+          "Production — expiring tokens, inconsistent schemas, rate limits, services down"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "industrial pipes valves",
+          "metal pipes factory",
+          "pipeline valves industrial"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.39,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.39,
+      "to": 0.58,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer monitors code dark room",
+          "server monitoring screen",
+          "programmer screens code dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.58,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Monitor more than uptime",
+        "nodes": [
+          "Failed prompts",
+          "Poor retrieval matches",
+          "User corrections",
+          "Latency spikes and cost jumps",
+          "Repeated confusion"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where the gap bites hardest",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative ranking · llm.co",
+        "selector": "svg[aria-label=\"Where the Dev-to-Production Gap Bites Hardest\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing message smartphone",
+          "typing on phone close up",
+          "texting smartphone hands"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.48,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "road barrier guardrail",
+          "highway guardrail",
+          "guard rail road curve"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.48,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Production guardrails define",
+        "nodes": [
+          "What the AI can answer",
+          "When it asks for clarification",
+          "When it refuses",
+          "When it hands off to a person"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of papers office desk",
+          "documents folders office",
+          "paper files desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s41",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office building exterior glass",
+          "modern office building",
+          "office corridor empty"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.13,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Who owns what?",
+        "nodes": [
+          "Engineering — deployment",
+          "Product — user experience",
+          "Data — the sources",
+          "Security — access",
+          "Operations — the headache"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.4,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "blank sticky notes",
+          "empty whiteboard office",
+          "office desk empty"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Someone has to decide",
+        "nodes": [
+          "How prompts get updated",
+          "How feedback gets reviewed",
+          "How risk is handled",
+          "How performance is judged"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n10",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty meeting room",
+          "empty conference room chairs",
+          "office meeting room empty"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing fast keyboard",
+          "programmer typing code",
+          "developer keyboard"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test the whole workflow",
+        "nodes": [
+          "Retrieval quality",
+          "Permissions",
+          "Latency and fallback",
+          "Cost and logging",
+          "Safe handoff to a person"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Closing the gap before launch",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production",
+        "queries": [],
+        "text": "",
+        "attribution": "llm.co",
+        "selector": "svg[aria-label=\"Closing the Dev-to-Production Gap Before Launch\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "rocket launch",
+          "launch button",
+          "switch turning on"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Define success in business terms",
+        "nodes": [
+          "Resolution quality",
+          "User satisfaction",
+          "Escalation rate",
+          "Response time",
+          "Groundedness",
+          "Task completion"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Give the system",
+        "nodes": [
+          "A job",
+          "A boundary",
+          "A supervisor",
+          "A maintenance plan"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.725,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s40",
+      "segmentId": "n13",
+      "from": 0.725,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "From demo to production",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "1 failure in 50 tests. Now scale it.",
+      "copy": {
+        "youtubeTitle": "Why Small AI Failures Get Loud in Production",
+        "youtubeDescription": "A prompt that fails once in fifty tests can look fine in development. At production scale it becomes hundreds or thousands of bad experiences, and the bill grows with usage.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nWhy your AI worked in dev and failed in production: https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A prompt that fails once in fifty tests can look fine in development. At production scale it becomes hundreds or thousands of bad experiences, and the bill grows with usage.",
+        "tiktokCaption": "A prompt that fails once in fifty tests can look fine in development. At production scale it becomes hundreds or thousands of bad experiences, and the bill grows with usage.",
+        "facebookCaption": "A prompt that fails once in fifty tests can look fine in development. At production scale it becomes hundreds or thousands of bad experiences, and the bill grows with usage.",
+        "title": "Why Small AI Failures Get Loud in Production",
+        "text": "A prompt that fails once in fifty tests can look fine in development. At production scale it becomes hundreds or thousands of bad experiences, and the bill grows with usage.",
+        "hashtags": [
+          "#AI",
+          "#MLOps",
+          "#SoftwareEngineering"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Your AI guardrails passed the test. Then users arrived.",
+      "copy": {
+        "youtubeTitle": "AI Guardrails Have to Handle Ambiguity, Not Just Misuse",
+        "youtubeDescription": "Guardrails look sturdy when test prompts are predictable. Production guardrails define what the AI can answer, when it asks for clarification, when it refuses and when it hands off to a person.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nWhy your AI worked in dev and failed in production: https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Guardrails look sturdy when test prompts are predictable. Production guardrails define what the AI can answer, when it asks for clarification, when it refuses and when it hands off to a person.",
+        "tiktokCaption": "Guardrails look sturdy when test prompts are predictable. Production guardrails define what the AI can answer, when it asks for clarification, when it refuses and when it hands off to a person.",
+        "facebookCaption": "Guardrails look sturdy when test prompts are predictable. Production guardrails define what the AI can answer, when it asks for clarification, when it refuses and when it hands off to a person.",
+        "title": "AI Guardrails Have to Handle Ambiguity, Not Just Misuse",
+        "text": "Guardrails look sturdy when test prompts are predictable. Production guardrails define what the AI can answer, when it asks for clarification, when it refuses and when it hands off to a person.",
+        "hashtags": [
+          "#AI",
+          "#AIGuardrails",
+          "#LLM"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Who owns your AI when it breaks?",
+      "copy": {
+        "youtubeTitle": "Who Owns Your AI in Production?",
+        "youtubeDescription": "Engineering, product, data, security and operations each own a piece. When ownership is fuzzy, production problems linger because nobody has the full map.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nWhy your AI worked in dev and failed in production: https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Engineering, product, data, security and operations each own a piece. When ownership is fuzzy, production problems linger because nobody has the full map.",
+        "tiktokCaption": "Engineering, product, data, security and operations each own a piece. When ownership is fuzzy, production problems linger because nobody has the full map.",
+        "facebookCaption": "Engineering, product, data, security and operations each own a piece. When ownership is fuzzy, production problems linger because nobody has the full map.",
+        "title": "Who Owns Your AI in Production?",
+        "text": "Engineering, product, data, security and operations each own a piece. When ownership is fuzzy, production problems linger because nobody has the full map.",
+        "hashtags": [
+          "#AI",
+          "#ProductManagement",
+          "#SoftwareEngineering"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "From demo to production",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Worked in dev",
+  "youtube": {
+    "title": "Why Your AI Worked in Dev and Failed in Production (and How to Fix It)",
+    "description": "Your AI worked in the demo and stumbled once real users arrived. The cause is rarely one dramatic failure: it's messy inputs, latency, scale, fragile integrations, missing monitoring, untested guardrails and fuzzy ownership. Nate Nead of DEV.co walks through each gap and how to close it before launch.\n\nDEV.co: https://dev.co/\nWhy your AI worked in dev and failed in production: https://llm.co/blog/why-your-ai-worked-in-dev-and-failed-in-production\n\nChapters\n0:00 Intro\n0:19 Dev vs. production\n0:40 Clean inputs hide reality\n1:09 Test data that isn't weird enough\n1:37 Latency\n2:03 Scale and cost\n2:34 Integrations\n3:03 Monitoring\n3:35 Guardrails\n4:09 Ownership\n4:47 Test like production is grumpy\n5:15 Deployment is a product decision\n5:42 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI in production",
+      "AI deployment",
+      "LLM production",
+      "MLOps",
+      "AI guardrails",
+      "AI monitoring",
+      "AI demo to production",
+      "enterprise AI"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Dev vs. production"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Clean inputs hide reality"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Test data that isn't weird enough"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Latency"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Scale and cost"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Integrations"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Monitoring"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Guardrails"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Ownership"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Test like production is grumpy"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Deployment is a product decision"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11,
+      "crop": "700:780:600:0"
+    },
+    "master": {
+      "kicker": "Worked in dev ✓",
+      "figure": "Prod ✗",
+      "line": "Why your AI broke live",
+      "note": "via llm.co"
+    },
+    "sh1": {
+      "kicker": "AI at scale",
+      "figure": "Tiny bugs",
+      "line": "get loud at scale",
+      "note": "via llm.co"
+    },
+    "sh2": {
+      "kicker": "AI guardrails",
+      "figure": "Ambiguity",
+      "line": "is the real test",
+      "note": "via llm.co"
+    },
+    "sh3": {
+      "kicker": "AI in production",
+      "figure": "Who owns it?",
+      "line": "when your AI breaks",
+      "note": "via llm.co"
+    }
+  }
+}
