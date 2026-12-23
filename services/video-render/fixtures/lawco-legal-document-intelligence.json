@@ -1,0 +1,974 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      },
+      {
+        "match": "MSA",
+        "say": "M S A",
+        "display": "MSA"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://law.co/legal-document-intelligence",
+    "title": "Legal Document Intelligence",
+    "hash": "lawco-legal-document-intelligence-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/legal-document-intelligence",
+      "title": "Law.co, Legal Document Intelligence"
+    }
+  ],
+  "titleOptions": [
+    "Legal Document Intelligence: How AI Classifies, Extracts and Flags Risk",
+    "Legal Document Intelligence Explained: More Than OCR",
+    "AI for Legal Documents: Six Use Cases and the Controls That Keep Them Safe"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most legal AI value starts with documents. The firm that can classify, retrieve, analyze, compare and route them faster has a practical operating advantage. I'm Samuel Edwards with Law.co. Today: what legal document intelligence does, how it fits together, and the controls that keep attorneys in charge.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "So what is legal document intelligence? It uses AI to classify documents, extract key terms, summarize obligations, identify risks, compare clauses, route workflows and make documents searchable by legal meaning. Isn't that just OCR? No. OCR converts images into text, and that's where it stops. Document intelligence interprets legal meaning. It extracts structured data, identifies clauses and risks, and connects the results to workflows and review processes. The text is only the raw material. What a legal team needs is the meaning: the parties, the obligations, the dates, the governing law, and the provision that doesn't look standard. That's the difference between a searchable scan and an intelligence layer an attorney can act on.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Picture one agreement moving through a document intelligence scanner. First, classification: it's an MSA, an indemnity-heavy commercial agreement. Next, clause extraction pulls out payment, termination, liability, venue and confidentiality. Then risk detection flags non-standard limitation of liability language. That flag sets the route: attorney review before client delivery. And the output is a structured memo with a source-linked issue list, so the attorney can go straight from each issue to the language behind it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Law.co designs these systems around real legal workflows: contracts, diligence, discovery, intake, compliance and matter operations. Six jobs stand out. One, document classification: document type, matter relevance, parties, jurisdiction and practice area. Two, clause extraction: key clauses, dates, obligations, governing law, termination rights and commercial terms. Three, risk detection: unusual provisions, missing clauses, inconsistent language and the triggers that call for attorney review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Four, document search. Contracts, discovery files, matter records and firm precedents become searchable by issue, entity, topic and legal meaning. Five, workflow routing: each document goes to the right reviewer, system or approval gate, based on its content and risk profile. And six, structured summaries: source-grounded summaries, issue lists, obligation tables and review memos.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Here's the part that's easy to miss. Document AI needs more than extraction. It needs workflow context. So Law.co connects document intelligence to legal RAG, private LLMs, workflow orchestration, attorney review, permissions and audit logging. Three capabilities carry it. Semantic understanding analyzes documents by issue, risk, obligation, party and matter context. Workflow integration moves the extracted intelligence into review, approvals, tasks and system handoffs. And governed review respects permissions, review gates, source tracking and confidentiality.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Stack it up and you get five layers. Document ingestion takes in contracts, discovery, correspondence, policies, briefs and matter documents. Classification and extraction identify document type, entities, clauses, obligations, dates and metadata. The risk and comparison layer checks each document against playbooks, approved clauses, precedent and firm standards. The summary layer generates structured memos, issue lists and obligation tables. And the review and workflow layer handles attorney approval, routing, audit logs and permissions.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Document intelligence has to be accurate, traceable and reviewable. The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly. Source visibility shows the document sections behind extractions, risk flags and summaries. Attorney review routes sensitive findings, risk flags and client-facing summaries through a human. Permission controls restrict access by matter, role, team, client and workflow. Retrieval grounding ties the analysis to trusted precedents, templates, playbooks and firm knowledge. Routing logic sends outputs to the right reviewer or queue. And knowledge reuse turns reviewed documents and approved outputs into searchable institutional knowledge.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Does attorney review still matter? Yes. Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs should route through attorney approval gates before client delivery. Can it connect to private LLMs and legal RAG? Also yes. It can connect with private LLMs, legal RAG systems, firm repositories, workflow orchestration and human review gates. Put together, the AI classifies, extracts and flags, and the attorney keeps the decision. The right system reduces document friction without creating unsupported outputs or hidden review risk. In practice, a risk flag on a contract goes to an attorney with the source language attached, and the client-facing summary waits for that attorney's approval.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So how does a firm build one? Four steps. One, a document and workflow audit: document types, repositories, review processes, matter flows and risk categories. Two, extraction and classification design: the fields, clauses, metadata, risk signals, output formats and routing logic. Three, system buildout: connecting document intelligence to legal RAG, private LLMs, workflows, approvals and firm systems. And four, testing and controlled rollout: validating extraction quality, source grounding, permissions and review flows.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Documents are the data layer of legal AI. Make them easier to classify, search, review and act on, while preserving attorney review. To map your firm's document workflows, start at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents office",
+          "paper documents folders desk",
+          "contract papers on desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "OCR vs. legal document intelligence",
+        "nodes": [
+          "OCR — converts images into text",
+          "Document intelligence — interprets legal meaning, extracts structured data, identifies clauses and risks, connects results to workflows"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What it does",
+        "nodes": [
+          "Classify documents",
+          "Extract key terms",
+          "Summarize obligations",
+          "Identify risks",
+          "Compare clauses",
+          "Route workflows · search by legal meaning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Legal document intelligence scanner",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-document-intelligence",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-document-intelligence",
+        "selector": ".ldi-scanner",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One agreement, five steps",
+        "nodes": [
+          "Classification: MSA",
+          "Clause extraction",
+          "Risk flag: limitation of liability",
+          "Route: attorney review",
+          "Summary: source-linked issue list"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading contract document closeup",
+          "document scanning office",
+          "paperwork contract pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Document intelligence use cases",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-document-intelligence",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-document-intelligence",
+        "selector": "section.ldi-usecases",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Use cases 1–3",
+        "nodes": [
+          "Document classification: type, matter, parties, jurisdiction",
+          "Clause extraction: dates, obligations, governing law, termination rights",
+          "Risk detection: unusual, missing or inconsistent terms"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Use cases 4–6",
+        "nodes": [
+          "Document search: by issue, entity, topic, legal meaning",
+          "Workflow routing: by content and risk profile",
+          "Structured summaries: issue lists, obligation tables, review memos"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office binders shelf archive",
+          "filing cabinet folders office",
+          "archive folders shelves"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.31,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.31,
+      "to": 0.44,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Connected to the workflow",
+        "nodes": [
+          "Legal RAG",
+          "Private LLMs",
+          "Workflow orchestration",
+          "Attorney review",
+          "Permissions",
+          "Audit logging"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.44,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "Three capabilities",
+        "nodes": [
+          "Semantic understanding: issue, risk, obligation, party, matter context",
+          "Workflow integration: review, approvals, tasks, system handoffs",
+          "Governed review: permissions, review gates, source tracking, confidentiality"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.15,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Intelligence architecture",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-document-intelligence",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-document-intelligence",
+        "selector": ".ldi-stack-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Five layers",
+        "nodes": [
+          "Document ingestion",
+          "Classification + extraction",
+          "Risk + comparison",
+          "Summary + output",
+          "Review + workflow"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer code screen closeup",
+          "programming code monitor",
+          "data on computer screen closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quality controls",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-document-intelligence",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-document-intelligence",
+        "selector": "section.ldi-controls",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six quality controls",
+        "nodes": [
+          "Source visibility",
+          "Attorney review",
+          "Permission controls",
+          "Retrieval grounding",
+          "Routing logic",
+          "Knowledge reuse"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.06,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pen signing contract desk",
+          "signing document closeup",
+          "hand signing paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.06,
+      "to": 0.26,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Accelerate analysis and review, not eliminate professional judgment.",
+        "attribution": "Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.26,
+      "to": 0.53,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Connects with",
+        "nodes": [
+          "Private LLMs",
+          "Legal RAG systems",
+          "Firm repositories",
+          "Workflow orchestration",
+          "Human review gates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23b",
+      "segmentId": "n09",
+      "from": 0.53,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI flags, the attorney decides",
+        "nodes": [
+          "AI classifies, extracts, flags",
+          "Attorney approval gate",
+          "Client delivery"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "whiteboard planning workflow",
+          "sticky notes planning board",
+          "business process planning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.14,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/legal-document-intelligence",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/legal-document-intelligence",
+        "selector": "section.ldi-implementation",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From document pile to intelligence layer",
+        "nodes": [
+          "1 · Document & workflow audit",
+          "2 · Extraction & classification design",
+          "3 · System buildout",
+          "4 · Testing & controlled rollout"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Legal Document Intelligence"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.69,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.69,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Legal document intelligence",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "OCR isn't document intelligence",
+      "copy": {
+        "youtubeTitle": "OCR vs. Legal Document Intelligence",
+        "youtubeDescription": "OCR converts images into text. Legal document intelligence interprets legal meaning: it extracts structured data, identifies clauses and risks, and connects the results to workflows and attorney review.\n\nLaw.co: https://law.co/\nLegal Document Intelligence: https://law.co/legal-document-intelligence\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "OCR converts images into text. Legal document intelligence interprets legal meaning: it extracts structured data, identifies clauses and risks, and connects the results to workflows and attorney review. General information, not legal advice.",
+        "tiktokCaption": "OCR converts images into text. Legal document intelligence interprets legal meaning: it extracts structured data, identifies clauses and risks, and connects the results to workflows and attorney review. General information, not legal advice.",
+        "facebookCaption": "OCR converts images into text. Legal document intelligence interprets legal meaning: it extracts structured data, identifies clauses and risks, and connects the results to workflows and attorney review. General information, not legal advice.",
+        "title": "OCR vs. Legal Document Intelligence",
+        "text": "OCR converts images into text. Legal document intelligence interprets legal meaning: it extracts structured data, identifies clauses and risks, and connects the results to workflows and attorney review.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Can AI read a contract? Wrong question",
+      "copy": {
+        "youtubeTitle": "Six Controls for Legal Document AI",
+        "youtubeDescription": "The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly: source visibility, attorney review, permission controls, retrieval grounding, routing logic and knowledge reuse.\n\nLaw.co: https://law.co/\nLegal Document Intelligence: https://law.co/legal-document-intelligence\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly: source visibility, attorney review, permission controls, retrieval grounding, routing logic and knowledge reuse. General information, not legal advice.",
+        "tiktokCaption": "The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly: source visibility, attorney review, permission controls, retrieval grounding, routing logic and knowledge reuse. General information, not legal advice.",
+        "facebookCaption": "The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly: source visibility, attorney review, permission controls, retrieval grounding, routing logic and knowledge reuse. General information, not legal advice.",
+        "title": "Six Controls for Legal Document AI",
+        "text": "The risk isn't just whether AI can read a document. It's whether the output is grounded, permissioned and routed correctly: source visibility, attorney review, permission controls, retrieval grounding, routing logic and knowledge reuse.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Does attorney review still matter?",
+      "copy": {
+        "youtubeTitle": "Does Attorney Review Still Matter with Legal AI?",
+        "youtubeDescription": "Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs route through attorney approval gates before client delivery.\n\nLaw.co: https://law.co/\nLegal Document Intelligence: https://law.co/legal-document-intelligence\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs route through attorney approval gates before client delivery. General information, not legal advice.",
+        "tiktokCaption": "Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs route through attorney approval gates before client delivery. General information, not legal advice.",
+        "facebookCaption": "Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs route through attorney approval gates before client delivery. General information, not legal advice.",
+        "title": "Does Attorney Review Still Matter with Legal AI?",
+        "text": "Document intelligence should accelerate analysis and review, not eliminate professional judgment. Sensitive outputs route through attorney approval gates before client delivery.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#LawFirms"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Legal document intelligence",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Beyond OCR",
+  "youtube": {
+    "title": "Legal Document Intelligence: How AI Classifies, Extracts and Flags Risk",
+    "description": "Most legal AI value starts with documents. Legal document intelligence uses AI to classify documents, extract key terms, summarize obligations, identify risks, compare clauses, route workflows and make documents searchable by legal meaning. This video covers how it differs from OCR, the six use cases, the five-layer architecture, the quality controls that keep attorneys in charge, and a four-step implementation path.\n\nLaw.co: https://law.co/\nLegal Document Intelligence: https://law.co/legal-document-intelligence\n\nChapters\n0:00 Intro\n0:18 Document intelligence vs. OCR\n0:59 One agreement, start to finish\n1:29 Six use cases\n2:25 It needs workflow context\n3:01 Five layers\n3:34 Quality controls\n4:15 Attorney review stays in\n4:57 Four-step implementation\n5:32 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal document intelligence",
+      "legal AI",
+      "contract review AI",
+      "clause extraction",
+      "legal document review",
+      "law firm AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Document intelligence vs. OCR"
+      },
+      {
+        "segmentId": "n03",
+        "label": "One agreement, start to finish"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six use cases"
+      },
+      {
+        "segmentId": "n06",
+        "label": "It needs workflow context"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Five layers"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Quality controls"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Attorney review stays in"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Four-step implementation"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.0
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Beyond OCR",
+      "line": "AI that reads legal meaning",
+      "note": "Law.co · Legal Document Intelligence"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "Just OCR?",
+      "line": "Text isn't meaning",
+      "note": "Law.co · Legal Document Intelligence"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Traceable?",
+      "line": "Can you see the source?",
+      "note": "Law.co · Legal Document Intelligence"
+    },
+    "sh3": {
+      "kicker": "Legal AI",
+      "figure": "Attorney review",
+      "line": "Does it still matter?",
+      "note": "Law.co · Legal Document Intelligence"
+    }
+  }
+}
