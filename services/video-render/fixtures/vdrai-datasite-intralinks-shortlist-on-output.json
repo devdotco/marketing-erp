@@ -1,0 +1,1167 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bSS&C\\b",
+        "say": "S S and C",
+        "display": "SS&C"
+      },
+      {
+        "match": "\\bQ&A\\b",
+        "say": "Q and A",
+        "display": "Q&A"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bMCP\\b",
+        "say": "M C P",
+        "display": "MCP"
+      },
+      {
+        "match": "\\bLOI\\b",
+        "say": "L O I",
+        "display": "LOI"
+      },
+      {
+        "match": "\\bEU\\b",
+        "say": "E U",
+        "display": "EU"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "519369c2e0834cfd98f6350752e76669"
+  },
+  "source": {
+    "url": "https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison",
+    "title": "Datasite, Intralinks, and VDR.ai Compared on AI Diligence",
+    "hash": "vdrai-datasite-intralinks-shortlist-on-output-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison",
+      "title": "Datasite, Intralinks, and VDR.ai Compared on AI Diligence (Timothy Carter, Nov 12, 2026; retrieved Dec 22, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Datasite vs Intralinks vs VDR.ai: Shortlist on Output, Not Brand",
+    "Datasite, Intralinks or VDR.ai? Judge the AI Output, Not the Brand",
+    "Choosing an AI Data Room: Memo or Reading Pile?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most data room shortlists still start with the brand. Datasite. Intralinks. But on AI diligence, the better test is what actually leaves the room. Is it a draft the investment committee can read, or search results an analyst still has to turn into a pack? I'm Tim Carter with VDR.ai. Let's sort the three on output.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Here's the sorting question. Is file control plus assistant access the same thing as a committee-ready draft? The two incumbents took a file-tracking backbone and added generative layers on top. VDR.ai was built the other way around, around agents that produce decision-ready output.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with Intralinks. It pioneered the virtual data room in 1996, and SS&C Technologies acquired it in 2018 for approximately $1.5 billion. Its depth is in syndicated lending, capital markets and regulated sell-side work. Its AI story has been incremental: smart tagging, Q&A acceleration and intelligent folder structure. For syndicate agents and lenders, that conservatism is a feature. The AI layer never writes a claim the audit trail can't reproduce.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Datasite came to generative AI through acquisition. It bought the agentic AI firm Blueflame on June 20, 2025. Then, in April 2026, it shipped the first MCP server from a virtual data room. It pipes live deal content into Claude, ChatGPT, Copilot and Blueflame, without moving documents off the platform. So the question shifts from, does the data room have AI, to, which assistant are you bringing? And that assistant needs its own vetting, against outside counsel, the clean team protocol and your AI governance policy.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "VDR.ai was built in the opposite order: AI first, document store second. Diligence agents reconcile across documents, rather than summarize one file at a time. They check the debt schedule against the credit agreements, quality of earnings against general ledger exports, and reps and warranties against the data room index. Each reconciliation is cited to the specific source page, and each draft is gated by permissions.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, the part most comparisons skip: what the diligence output actually looks like. A file activity dashboard tells you who opened what, and when. That's useful after close, as evidence of disclosure, and in a dispute. But it doesn't shrink the committee's reading pile. On the two incumbents, the output is still shaped by the advisors reading the room. The AI speeds up search, tagging and redaction, but it stops short of producing the memo.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "On VDR.ai, the agents produce drafts gated by role. The clean team sees competitively sensitive reconciliations that other working-group members don't, with each figure cited to the document that fed it. On a typical sell-side process, that means the Q&A log, the risk register and a first-pass investment committee memo are produced continuously, as documents land in the room. They're not assembled in the two weeks before the committee meets. That's the difference between search results an analyst still has to turn into a pack, and a draft the committee can actually read.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Auditability matters more now. For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. On a cross-border deal, that exposure is part of the vendor decision. Per-claim source citation lines up with those obligations. And any outside assistant piped into the room needs its own model-specific vetting. If you're staying on an incumbent room, press the vendor on model retention and AI change management under that deadline.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then there's pricing. Legacy data rooms still price mostly on things you can't forecast at the start of a deal: pages uploaded, users invited, storage overage and project length. That gets painful when the room grows faster than the LOI predicted. Datasite is generally quoted per project, and Intralinks negotiates terms against deal size and syndicate structure. Neither publishes AI access tiers, retention windows or model-choice controls on a rate card. VDR.ai publishes a flat per-deal rate, and lists its AI inclusions on the pricing page. That predictable number is the one that goes into the deal-fee budget.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So how do you build the shortlist? Weigh four things. AI capability depth. Auditability of each AI output. Pricing structure against expected deal scope. And exposure under the EU AI Act on cross-border deals. On that frame, Datasite leads on breadth of assistant integration through MCP. Intralinks leads on syndicate-scale lifecycle depth and regulator-facing audit posture. And VDR.ai leads on per-claim source citation, and agentic output that leaves the room as a draft the committee can read.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Shortlisting on brand recognition still works for sell-side mandates, where the advisor's preference carries the room. Shortlisting on output changes the calculus. The question becomes whether the AI layer produces memos, registers and reconciliations the committee will actually use, or search results an analyst still has to turn into a pack. And the AI pitch is under more scrutiny than it was a year ago. The 2025 Deloitte M&A Trends Survey shows dealmaker reliance on digital process actually slipped year over year in several stages. So judge each vendor on the output, not the feature list.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Which one fits depends on the deal in front of you. A public-company sell-side process already on a legacy room can add AI through Datasite's MCP server, without a mid-deal switch. Syndicated lending, where the audit trail outweighs novel AI output, still suits Intralinks. A mid-deal switch is harder than most buyers expect. But when the committee's reading pile is the bottleneck, the agentic approach is the one that moves it. To size the fit for your deal, talk to the team at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Datasite, Intralinks and VDR.ai compared",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Datasite, Intralinks and VDR.ai Compared",
+        "selector": "article img",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Built in opposite orders",
+        "nodes": [
+          "Incumbents — File tracking first — generative layers added on top",
+          "VDR.ai — Agents first — decision-ready output"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial district skyscrapers",
+          "bank office building exterior",
+          "city skyline office towers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.33,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Intralinks",
+        "nodes": [
+          "Pioneered the virtual data room in 1996",
+          "Acquired by SS&C Technologies in 2018",
+          "For approximately $1.5 billion",
+          "Syndicated lending, capital markets, regulated sell-side"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Intralinks AI: incremental",
+        "nodes": [
+          "Smart tagging",
+          "Q&A acceleration",
+          "Intelligent folder structure",
+          "Audit trail first"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Datasite: AI through acquisition",
+        "nodes": [
+          "Bought agentic AI firm Blueflame, June 20, 2025",
+          "First MCP server from a VDR, April 2026"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 0.56,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Documents stay on the platform",
+        "nodes": [
+          "Live deal content",
+          "MCP server",
+          "Claude, ChatGPT, Copilot, Blueflame"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.56,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The vendor question shifts",
+        "nodes": [
+          "Before — Does the room have AI?",
+          "Now — Which assistant are you bringing?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Vet the assistant against",
+        "nodes": [
+          "Outside counsel",
+          "The clean team protocol",
+          "Your AI governance policy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop code screen dark office",
+          "server room data center",
+          "computer screen data analysis"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.28,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Agents reconcile across documents",
+        "nodes": [
+          "Debt schedule vs. credit agreements",
+          "Quality of earnings vs. general ledger exports",
+          "Reps and warranties vs. data room index"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Cited to the source page",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, Datasite, Intralinks and VDR.ai Compared",
+        "selector": "article img",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.359,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.359,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents on desk",
+          "paper documents pile office desk",
+          "office binders shelf documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The AI layer on the incumbents",
+        "nodes": [
+          "Speeds up — Search, tagging — and redaction",
+          "Stops short — Of the memo — advisors still build the pack"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "On VDR.ai: drafts gated by role",
+        "nodes": [
+          "Documents land",
+          "Agents reconcile",
+          "Role-gated, source-cited drafts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Produced continuously",
+        "nodes": [
+          "Q&A log",
+          "Risk register",
+          "First-pass investment committee memo",
+          "Not assembled in the final two weeks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A draft the committee can actually read.",
+        "attribution": "Not search results an analyst still turns into a pack"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "european union flags building",
+          "court building columns",
+          "government building exterior columns"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "EU AI Act, August 2026 deadline",
+        "nodes": [
+          "Conformity assessment",
+          "Logging",
+          "Human-oversight obligations",
+          "On high-risk AI deployments"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Per-claim source citation",
+        "attribution": "Lines up with the logging and oversight obligations"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ask an incumbent about",
+        "nodes": [
+          "Model retention",
+          "AI change management",
+          "Under the August 2026 deadline"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Legacy pricing: hard to forecast",
+        "nodes": [
+          "Pages uploaded",
+          "Users invited",
+          "Storage overage",
+          "Project length"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.36,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Incumbent pricing",
+        "nodes": [
+          "Datasite — Per project — generally quoted",
+          "Intralinks — Negotiated — deal size and syndicate structure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Not on a rate card",
+        "nodes": [
+          "AI access tiers",
+          "Retention windows",
+          "Model-choice controls"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A flat per-deal rate",
+        "attribution": "VDR.ai lists its AI inclusions on the pricing page"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.44,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weigh four things",
+        "nodes": [
+          "AI capability depth",
+          "Auditability of each AI output",
+          "Pricing structure vs. expected deal scope",
+          "EU AI Act exposure on cross-border deals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.44,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where each one leads",
+        "nodes": [
+          "Datasite — MCP — breadth of assistant integration",
+          "Intralinks — Audit — syndicate-scale lifecycle depth",
+          "VDR.ai — Citations — per-claim sourcing, agentic drafts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting conference room documents",
+          "finance team meeting office",
+          "boardroom table meeting"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two ways to shortlist",
+        "nodes": [
+          "On brand — Advisor's preference — still works for sell-side mandates",
+          "On output — Memos, registers, reconciliations — the committee will use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.55,
+      "to": 0.85,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Reliance on digital process slipped year over year",
+        "attribution": "In several deal stages · 2025 Deloitte M&A Trends Survey, via VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Judge the output, not the feature list.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.554,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Which fits the deal in front of you",
+        "nodes": [
+          "Public sell-side, mid-process — Datasite — add AI via MCP, no switch",
+          "Syndicated lending — Intralinks — audit trail first",
+          "Reading pile is the bottleneck — VDR.ai — agentic, source-cited"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, Datasite, Intralinks and VDR.ai Compared"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.554,
+      "to": 0.886,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.886,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI diligence output, cited to the source",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "A memo, or a reading pile?",
+      "copy": {
+        "title": "Does Your Data Room's AI Produce a Memo, or a Reading Pile?",
+        "text": "On VDR.ai, diligence agents produce drafts gated by role, with each figure cited to the document that fed it. On a typical sell-side process, the Q&A log, the risk register and a first-pass investment committee memo are produced continuously as documents land in the room, not assembled in the two weeks before the committee meets.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#VirtualDataRoom",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "Does Your Data Room's AI Produce a Memo, or a Reading Pile?",
+        "youtubeDescription": "On VDR.ai, diligence agents produce drafts gated by role, with each figure cited to the document that fed it. On a typical sell-side process, the Q&A log, the risk register and a first-pass investment committee memo are produced continuously as documents land in the room, not assembled in the two weeks before the committee meets.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "On VDR.ai, diligence agents produce drafts gated by role, with each figure cited to the document that fed it. On a typical sell-side process, the Q&A log, the risk register and a first-pass investment committee memo are produced continuously as documents land in the room, not assembled in the two weeks before the committee meets.",
+        "tiktokCaption": "On VDR.ai, diligence agents produce drafts gated by role, with each figure cited to the document that fed it. On a typical sell-side process, the Q&A log, the risk register and a first-pass investment committee memo are produced continuously as documents land in the room, not assembled in the two weeks before the committee meets.",
+        "facebookCaption": "On VDR.ai, diligence agents produce drafts gated by role, with each figure cited to the document that fed it. On a typical sell-side process, the Q&A log, the risk register and a first-pass investment committee memo are produced continuously as documents land in the room, not assembled in the two weeks before the committee meets."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "August 2026: can your AI show its work?",
+      "copy": {
+        "title": "The EU AI Act Deadline and Your Data Room's AI",
+        "text": "For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. Per-claim source citation lines up with those obligations, any outside assistant piped into the room needs its own vetting, and incumbent rooms should be pressed on model retention and AI change management.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#EUAIAct",
+          "#VirtualDataRoom"
+        ],
+        "youtubeTitle": "The EU AI Act Deadline and Your Data Room's AI",
+        "youtubeDescription": "For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. Per-claim source citation lines up with those obligations, any outside assistant piped into the room needs its own vetting, and incumbent rooms should be pressed on model retention and AI change management.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. Per-claim source citation lines up with those obligations, any outside assistant piped into the room needs its own vetting, and incumbent rooms should be pressed on model retention and AI change management.",
+        "tiktokCaption": "For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. Per-claim source citation lines up with those obligations, any outside assistant piped into the room needs its own vetting, and incumbent rooms should be pressed on model retention and AI change management.",
+        "facebookCaption": "For buyers operating inside the EU, the EU AI Act's August 2026 deadline triggers conformity assessment, logging and human-oversight obligations on high-risk AI deployments. Per-claim source citation lines up with those obligations, any outside assistant piped into the room needs its own vetting, and incumbent rooms should be pressed on model retention and AI change management."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Shortlist on output, not brand",
+      "copy": {
+        "title": "Choose a Data Room on Output, Not Brand Recognition",
+        "text": "Shortlisting a data room on brand recognition still works for sell-side mandates where the advisor's preference carries the room. Shortlisting on output asks whether the AI layer produces memos, registers and reconciliations the committee will use, or search results an analyst still has to turn into a pack.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#DueDiligence",
+          "#VirtualDataRoom",
+          "#PrivateEquity"
+        ],
+        "youtubeTitle": "Choose a Data Room on Output, Not Brand Recognition",
+        "youtubeDescription": "Shortlisting a data room on brand recognition still works for sell-side mandates where the advisor's preference carries the room. Shortlisting on output asks whether the AI layer produces memos, registers and reconciliations the committee will use, or search results an analyst still has to turn into a pack.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Shortlisting a data room on brand recognition still works for sell-side mandates where the advisor's preference carries the room. Shortlisting on output asks whether the AI layer produces memos, registers and reconciliations the committee will use, or search results an analyst still has to turn into a pack.",
+        "tiktokCaption": "Shortlisting a data room on brand recognition still works for sell-side mandates where the advisor's preference carries the room. Shortlisting on output asks whether the AI layer produces memos, registers and reconciliations the committee will use, or search results an analyst still has to turn into a pack.",
+        "facebookCaption": "Shortlisting a data room on brand recognition still works for sell-side mandates where the advisor's preference carries the room. Shortlisting on output asks whether the AI layer produces memos, registers and reconciliations the committee will use, or search results an analyst still has to turn into a pack."
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI diligence output, cited to the source",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Datasite vs Intralinks vs VDR.ai: Shortlist on Output, Not Brand",
+  "youtube": {
+    "title": "Datasite vs Intralinks vs VDR.ai: Shortlist on Output, Not Brand",
+    "description": "Most data room shortlists start with the brand. Tim Carter of VDR.ai sorts Datasite, Intralinks and VDR.ai on what actually leaves the room instead: file controls plus assistant access, or a source-cited draft the investment committee can read. Covers each platform's AI stack, auditability under the EU AI Act, how pricing is structured, and a four-part frame for the shortlist.\n\nVDR.ai: https://vdr.ai/\nThe full comparison: https://vdr.ai/blog/datasite-intralinks-vdr-ai-comparison\n\nChapters\n{CHAPTERS}\n\nVendor details as of November 2026.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "virtual data room comparison",
+      "Datasite vs Intralinks",
+      "AI due diligence",
+      "choosing a virtual data room",
+      "M&A due diligence",
+      "data room pricing",
+      "EU AI Act due diligence",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The sorting question"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Intralinks"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Datasite and its MCP server"
+      },
+      {
+        "segmentId": "n05",
+        "label": "VDR.ai: AI first"
+      },
+      {
+        "segmentId": "n06",
+        "label": "What the output looks like"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Role-gated, source-cited drafts"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Auditability and the EU AI Act"
+      },
+      {
+        "segmentId": "n09",
+        "label": "How pricing is structured"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Four things to weigh"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Brand vs. output"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Which one fits your deal"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3,
+      "crop": "800:900:500:0"
+    },
+    "master": {
+      "kicker": "AI diligence",
+      "figure": "Brand or output?",
+      "line": "Datasite · Intralinks · VDR.ai",
+      "note": "Vendor details as of Nov 2026"
+    },
+    "sh1": {
+      "kicker": "Data room AI",
+      "figure": "Memo?",
+      "line": "Or just a reading pile?",
+      "note": "Datasite, Intralinks, VDR.ai · Nov 2026"
+    },
+    "sh2": {
+      "kicker": "EU AI Act deadline",
+      "figure": "Aug 2026",
+      "line": "Can your AI show its work?",
+      "note": "Conformity, logging, human oversight"
+    },
+    "sh3": {
+      "kicker": "Choosing a data room",
+      "figure": "Brand?",
+      "line": "Shortlist on output instead",
+      "note": "Datasite, Intralinks, VDR.ai · Nov 2026"
+    }
+  },
+  "thumbnailText": "Brand or output?"
+}
