@@ -1,0 +1,984 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://law.co/contract-review-automation",
+    "title": "Contract Review Automation",
+    "hash": "lawco-contract-review-automation-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/contract-review-automation",
+      "title": "Law.co, Contract Review Automation"
+    }
+  ],
+  "titleOptions": [
+    "Contract Review Automation: AI Flags the Risk, the Attorney Makes the Call",
+    "AI Contract Review Against Your Firm's Playbook",
+    "How Contract Review Automation Works, From Upload to Attorney Decision"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A contract lands at five o'clock, and the other side wants comments by morning. The hard part isn't the judgment. It's the line-by-line read you have to get through before you can use it. I'm Tim Carter with Law.co. Today: how contract review automation handles that first pass, and why the final call stays with the attorney.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the idea in one sentence. Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, and then they make the call. The first pass gets faster. The judgment stays human. Three principles hold it together. It's clause-cited: every finding links to the specific clause that triggered it. It's playbook-driven: risks are flagged against your firm's own standards and positions. And it's confidential: contracts are reviewed inside your secured environment, and never shared.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start with the playbook, because everything runs on it. A playbook is your firm's standard positions and preferred terms: what you accept, what you push back on, and how you like a clause to read. Contract review automation puts that playbook to work. Instead of checking a contract against a generic standard, Law.co checks it against your firm's own playbook and preferred positions. That's an important difference. A term that's routine for one firm can be a flag for another, because the standard being applied is yours.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "So what does it actually do? Six things. One, playbook checks. It compares a contract against your firm's positions and flags the terms that fall outside your standard playbook. Two, missing-term detection. It identifies clauses that should be present but are absent, and it explains each gap for attorney review. That one matters, because a missing clause doesn't stand out the way a bad clause does. Three, risk flagging. It surfaces off-market or high-risk provisions and ranks them, so counsel reviews the most important items first.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Four, clause-level citations. Every finding links to the exact clause that triggered it, so attorneys verify against the source text. Five, redline suggestions. It proposes edits aligned to your playbook, for the attorney to accept, adjust or reject. And six, confidential by design. Contracts and playbooks stay within your environment, and they're never used to train shared models.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Notice what ties those six together. Nothing on that list makes the decision for you. Each one finds something, explains it, or suggests a fix, and then it waits for an attorney. Law.co handles the line-by-line read and surfaces what needs attention, so attorneys can focus on the calls that matter. That's the design: a faster first pass on every contract, with a person making each decision.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Picture a services agreement coming in. Your playbook has a standard position on limitation of liability. If the contract's language falls outside that position, it's flagged, ranked by importance, and linked to the clause itself. If a clause your playbook expects is missing entirely, that gap is flagged too, with an explanation of why it matters. And where your playbook points to a better version, a suggested redline is ready for the attorney to accept, adjust or reject. The attorney sees all of it in one prioritized review, with the source clause attached to every finding.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's how a review runs, from upload to attorney decision. Step one: set your playbook. You define your firm's standard positions and preferred terms, so Law.co reviews against your own standards. Step two: upload the contract. You bring in the agreement to be reviewed, and Law.co reads it clause by clause, inside your environment. Step three: review the prioritized findings. You see flagged risks, gaps and off-market terms, ranked by importance, each linked to its source clause. Instead of starting at the top and reading straight through, you start with what matters most.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "And step four: the attorney decides. Counsel accepts, adjusts or rejects each finding, and applies final judgment before responding to the other side. That's the whole pipeline. It prioritizes risk, and it keeps the final judgment with counsel.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Attorneys usually ask the same questions about this. Does the AI decide what's acceptable? No. Law.co flags terms against your playbook and explains why, but the attorney decides what's acceptable. It assists review. It doesn't provide legal advice, and it doesn't replace counsel's judgment. Can I see why something was flagged? Yes. Every finding links to the exact clause that triggered it, so you verify against the source text before you act. The flag and the language behind it sit side by side, so the attorney checks each finding against the clause itself.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Does it review against our own standards? Yes. It checks contracts against your firm's playbook and preferred positions, rather than a generic standard. And are the contracts kept confidential? Yes. Contracts and playbooks stay within your secured environment, and they're never used to train shared models. Put those answers side by side and you get the shape of it: your standards, your environment, your decision, with a source on every finding.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Contract review automation doesn't take the judgment out of contract review. It takes the slog out of the first pass. To see playbook-driven review for your firm, start at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract papers on desk",
+          "paper documents folders desk",
+          "stack of documents office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Contract review automation",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/contract-review-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/contract-review-automation",
+        "selector": "div.svc-hero-panel",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three principles",
+        "nodes": [
+          "Clause-cited: every finding links to the clause that triggered it",
+          "Playbook-driven: flagged against your firm's own standards",
+          "Confidential: reviewed inside your secured environment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "open binder documents desk",
+          "notebook pen desk closeup",
+          "printed document pages closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.25,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Your playbook",
+        "nodes": [
+          "Standard positions",
+          "Preferred terms",
+          "What you accept",
+          "What you push back on"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Generic standard vs. your playbook",
+        "nodes": [
+          "Generic standard: one benchmark for everyone",
+          "Your playbook: your firm's own positions and preferred terms"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading contract document closeup",
+          "paperwork contract pen",
+          "document pages turning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.15,
+      "to": 0.45,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A faster first pass on every contract",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/contract-review-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/contract-review-automation",
+        "selector": "div.svc-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What it does: 1–3",
+        "nodes": [
+          "Playbook checks: terms outside your standard playbook",
+          "Missing-term detection: absent clauses, each gap explained",
+          "Risk flagging: off-market or high-risk terms, ranked"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What it does: 4–6",
+        "nodes": [
+          "Clause-level citations: every finding links to its clause",
+          "Redline suggestions: accept, adjust or reject",
+          "Confidential by design: never used to train shared models"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI does the first pass, the attorney decides",
+        "nodes": [
+          "Finds",
+          "Explains",
+          "Suggests",
+          "Attorney decides"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract pen closeup",
+          "pen on contract paper",
+          "document on desk with pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.18,
+      "to": 0.59,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One services agreement",
+        "nodes": [
+          "Liability term outside your position",
+          "Flagged, ranked, linked to the clause",
+          "Expected clause missing",
+          "Gap flagged and explained"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.59,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Then the attorney",
+        "nodes": [
+          "Suggested redline: accept, adjust or reject",
+          "One prioritized review",
+          "Source clause on every finding"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop typing office desk",
+          "computer screen documents",
+          "laptop screen closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.12,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From upload to attorney decision",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/contract-review-automation",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/contract-review-automation",
+        "selector": "section.svc-process",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "From upload to attorney decision",
+        "nodes": [
+          "1 · Set your playbook",
+          "2 · Upload the contract",
+          "3 · Review prioritized findings",
+          "4 · Attorney decides"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The first pass is faster; the judgment stays human.",
+        "attribution": "Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pen signing contract desk",
+          "signing document closeup",
+          "hand signing paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law books library shelf",
+          "legal books shelf",
+          "bookshelf books closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.12,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Does the AI decide what's acceptable?",
+        "nodes": [
+          "The AI: flags terms against your playbook and explains why",
+          "The attorney: decides what's acceptable"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Can I see why something was flagged?",
+        "nodes": [
+          "Yes: every finding links to the exact clause",
+          "Verify against the source text before acting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Questions attorneys ask",
+        "nodes": [
+          "Our own standards? Yes: your firm's playbook",
+          "Kept confidential? Yes: inside your secured environment",
+          "Used to train shared models? No"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Contract Review Automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 0.66,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office desk documents laptop",
+          "closed folder on desk",
+          "locked filing cabinet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Contract review automation",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "AI flags it. The attorney decides.",
+      "copy": {
+        "youtubeTitle": "Contract Review Automation in One Sentence",
+        "youtubeDescription": "Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, then make the call.\n\nLaw.co: https://law.co/\nContract Review Automation: https://law.co/contract-review-automation\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, then make the call. General information, not legal advice.",
+        "tiktokCaption": "Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, then make the call. General information, not legal advice.",
+        "facebookCaption": "Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, then make the call. General information, not legal advice.",
+        "title": "Contract Review Automation in One Sentence",
+        "text": "Law.co reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. Attorneys see a prioritized review with sources attached, then make the call.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#ContractReview"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "What happens to a missing clause?",
+      "copy": {
+        "youtubeTitle": "How AI Contract Review Handles a Missing Clause",
+        "youtubeDescription": "A liability term outside your playbook is flagged, ranked and linked to the clause. A clause your playbook expects but the contract lacks is flagged and explained. A suggested redline waits for the attorney to accept, adjust or reject.\n\nLaw.co: https://law.co/\nContract Review Automation: https://law.co/contract-review-automation\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A liability term outside your playbook is flagged, ranked and linked to the clause. A clause your playbook expects but the contract lacks is flagged and explained. A suggested redline waits for the attorney to accept, adjust or reject. General information, not legal advice.",
+        "tiktokCaption": "A liability term outside your playbook is flagged, ranked and linked to the clause. A clause your playbook expects but the contract lacks is flagged and explained. A suggested redline waits for the attorney to accept, adjust or reject. General information, not legal advice.",
+        "facebookCaption": "A liability term outside your playbook is flagged, ranked and linked to the clause. A clause your playbook expects but the contract lacks is flagged and explained. A suggested redline waits for the attorney to accept, adjust or reject. General information, not legal advice.",
+        "title": "How AI Contract Review Handles a Missing Clause",
+        "text": "A liability term outside your playbook is flagged, ranked and linked to the clause. A clause your playbook expects but the contract lacks is flagged and explained. A suggested redline waits for the attorney to accept, adjust or reject.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#ContractReview"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Does the AI decide what's acceptable?",
+      "copy": {
+        "youtubeTitle": "Does AI Decide What's Acceptable in a Contract?",
+        "youtubeDescription": "No. AI contract review flags terms against your firm's playbook and explains why, but the attorney decides what's acceptable. Every finding links to the exact clause that triggered it, so attorneys verify against the source text.\n\nLaw.co: https://law.co/\nContract Review Automation: https://law.co/contract-review-automation\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "No. AI contract review flags terms against your firm's playbook and explains why, but the attorney decides what's acceptable. Every finding links to the exact clause that triggered it, so attorneys verify against the source text. General information, not legal advice.",
+        "tiktokCaption": "No. AI contract review flags terms against your firm's playbook and explains why, but the attorney decides what's acceptable. Every finding links to the exact clause that triggered it, so attorneys verify against the source text. General information, not legal advice.",
+        "facebookCaption": "No. AI contract review flags terms against your firm's playbook and explains why, but the attorney decides what's acceptable. Every finding links to the exact clause that triggered it, so attorneys verify against the source text. General information, not legal advice.",
+        "title": "Does AI Decide What's Acceptable in a Contract?",
+        "text": "No. AI contract review flags terms against your firm's playbook and explains why, but the attorney decides what's acceptable. Every finding links to the exact clause that triggered it, so attorneys verify against the source text.",
+        "hashtags": [
+          "#LegalTech",
+          "#LegalAI",
+          "#ContractReview"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Contract review automation",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Clause-cited",
+  "youtube": {
+    "title": "Contract Review Automation: AI Flags the Risk, the Attorney Makes the Call",
+    "description": "Contract review automation reads incoming contracts against your firm's playbook, flags missing or off-market terms, and points to the exact clause behind every finding. This video covers the playbook that sets the standard, the six things the review does, one agreement start to finish, the four steps from upload to attorney decision, and the questions attorneys ask. The first pass gets faster; the judgment stays with counsel.\n\nLaw.co: https://law.co/\nContract Review Automation: https://law.co/contract-review-automation\n\nChapters\n0:00 Intro\n0:18 The idea in one sentence\n0:53 Your playbook is the standard\n1:23 Six things it does\n2:19 Nothing is decided for you\n2:42 One agreement, start to finish\n3:15 From upload to attorney decision\n4:05 Questions attorneys ask\n5:03 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "contract review automation",
+      "AI contract review",
+      "legal AI",
+      "contract playbook",
+      "redline",
+      "law firm AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The idea in one sentence"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Your playbook is the standard"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Six things it does"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Nothing is decided for you"
+      },
+      {
+        "segmentId": "n07",
+        "label": "One agreement, start to finish"
+      },
+      {
+        "segmentId": "n08",
+        "label": "From upload to attorney decision"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Questions attorneys ask"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Clause-cited",
+      "line": "AI flags it. You decide.",
+      "note": "Law.co · Contract Review Automation"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "AI flags it",
+      "line": "The attorney makes the call",
+      "note": "Law.co · Contract Review Automation"
+    },
+    "sh2": {
+      "kicker": "Contract review",
+      "figure": "Missing clause?",
+      "line": "Flagged and explained",
+      "note": "Law.co · Contract Review Automation"
+    },
+    "sh3": {
+      "kicker": "Legal AI",
+      "figure": "Who decides?",
+      "line": "Not the AI",
+      "note": "Law.co · Contract Review Automation"
+    }
+  }
+}
