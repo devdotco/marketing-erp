@@ -1,0 +1,1137 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "CMOs",
+        "say": "C M Os",
+        "display": "CMOs"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+    "title": "What a Solo Marketer Should Actually Automate First (digitalmarketers.ai)",
+    "hash": "digitalmarketing-what-to-automate-first-solo-marketer-2026-12-23"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "digitalmarketers.ai, What a Solo Marketer Should Actually Automate First (Samuel Edwards, 2026-10-01). Quadrant chart is labelled illustrative"
+    },
+    {
+      "id": "c1",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "12 hours weekly (~624 a year) lost to repetitive tasks, solo marketers and fractional CMOs (Ellavator, via the page)"
+    },
+    {
+      "id": "c2",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "63% of marketing teams bogged down by manual tasks; content creation and approvals ~5 hrs/week, data analysis and reporting 3.8 hrs (Sprout Social, via the page)"
+    },
+    {
+      "id": "c3",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "86.4% of marketers use AI tools; roughly a third save 10-14 hrs/week, another third over 15 (HubSpot 2026 State of Marketing, via the page)"
+    },
+    {
+      "id": "c4",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "Kate Spade automated personalized new-arrival emails: 50% increase in conversion rates, 174% revenue increase (via the page)"
+    },
+    {
+      "id": "c5",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "Buffer consistency study: highly consistent posters earned 450% more engagement than sporadic ones (via the page)"
+    },
+    {
+      "id": "c6",
+      "url": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+      "title": "67% of marketing teams save 10+ hours weekly from generative AI (HubSpot State of Generative AI, via the page)"
+    }
+  ],
+  "titleOptions": [
+    "What a Solo Marketer Should Automate First (and What to Leave Alone)",
+    "Solo Marketer? Turn On These AI Agents First",
+    "The Order Matters: Which AI Agents a Solo Marketer Should Switch On First"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Solo marketers who adopt AI agents tend to make the same mistake. They switch on too many at once, and end up approving drafts in three queues at midnight. The order you switch them on matters more than the roster you picked. I'm Tim Carter with Digital.Marketing, and this is what to automate first.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with an honest frame. You have a finite approval budget each week, measured in the minutes before your eyes glaze over, and every agent you turn on spends against it. So your first three or four agents have to pay back fast enough that you keep approving. They should cover work that costs you revenue when it slips. And they should fail in ways you can see, before anything embarrassing goes out the door.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Start where the hours are already leaking. Solo marketers and fractional CMOs lose about 12 hours a week to repetitive tasks. That's roughly 624 hours a year, and it's the time you're trying to buy back. It isn't spread evenly, either. Sprout Social found that 63% of marketing teams are bogged down by manual tasks. Content creation and approvals eat about five hours a week, and data analysis and reporting take another 3.8 hours. Those two buckets, content and reporting, are where the payoff shows up first.",
+      "citationIds": [
+        "c0",
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Among marketers using AI tools, roughly a third say it saves them 10 to 14 hours a week, and another third say more than 15. To sort your own list, picture a two-by-two. On one axis, how often a task recurs. On the other, how long each instance takes you today. The frequent, slow tasks in the top-right corner get the first agents. Everything else waits its turn.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "The first agent should be the blog writer. Long-form content is the highest-return automation for a solo operator, because the input is cheap and the output is immediately usable. You hand it a brief, a transcript or a competitor URL. You get back a 1,200-word draft that you edit for 20 minutes, instead of writing for three hours. Payback is the same week. And when it fails, you can see it: a bad draft is bad on screen, before it ever reaches a reader. Fast payback and visible failure are exactly what you want from the first agent you switch on.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Scope it tightly on day one. Point it at one content type you publish regularly, feed it your three best posts as a voice reference, and keep the approval gate on. The trap is switching on drafting, images, meta descriptions, internal linking and distribution in the same week. Pick drafting, and add the rest once you trust the drafts. Hold off on content refresh, too. It only matters once posts are indexed and decaying.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The second agent belongs on your highest-revenue channel. Automate the channel that already brings in the most revenue, not the one you wish brought in more. If your pipeline runs on email, that's lifecycle email. If it runs on paid, it's ad creative: creative fatigue is the real reason acquisition costs drift on Meta and Google, and a steady queue of fresh variations, approved in batches, is cheaper than the budget cut that follows. If it runs on organic social, it's captions and clips.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Email is often the right second pick for a lean team, because the economics work in your favour. Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. An email agent earns its slot by drafting segment-specific variants against your product feed, the exact work that never happens when you're the only marketer. On social, cadence is what counts: Buffer found highly consistent posters earned 450% more engagement than sporadic ones.",
+      "citationIds": [
+        "c0",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The third agent should watch something you can't. This slot goes to monitoring, not more production, because solo operators miss things, and a missed traffic drop, lost backlink or new competitor page compounds faster than a slow week of content. If you depend on search, run a Search Console analyst with sensible alert thresholds. If you build links, flag lost ones while recovery is still realistic. In a competitive category, watch competitors weekly, not daily. Monitoring often takes four to six weeks to pay back. That's fine: it's insurance, and the premium is cheap.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "The fourth agent is optional. If everything runs smoothly after a month, aim it at whichever queue still eats your evenings: usually the inbox, reporting or landing pages. An inbox responder makes sense if repetitive replies cost you more than an hour a day, but keep approval mandatory for anything that quotes a price or commits to a timeline. Landing page copy is the pick if you ship fewer than two landing pages a month because you can't find the time.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Just as important is what to defer in your first 60 days. Attribution is powerful at volume, and pointless at three conversions a week. Experiments need traffic: under roughly 10,000 monthly visitors on the page you want to test, wait. Keep internal linking in draft mode until you've reviewed 20 or 30 of its proposals. And use digital PR and community agents to draft, never to send. These are high-stakes or data-hungry, and neither suits month one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Then give every agent a review, 30 days after it goes live. How many hours did it actually give back, against your baseline for the same task? How often did you reject or heavily rewrite its output? Above roughly 40%, the brief is wrong, not the agent. And did it ever push something you wouldn't have approved? If so, tighten the approval gate before you add anything else. 67% of marketing teams say generative AI saves them 10 or more hours a week. That's believable with three or four well-chosen agents, and impossible with twelve.",
+      "citationIds": [
+        "c0",
+        "c6"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So start with the blog writer, add an agent on your highest-revenue channel, put a monitor on what you can't watch, and leave the fourth slot open until a real bottleneck fills it. For more, visit Digital.Marketing.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop email inbox screen",
+          "notifications on laptop screen night",
+          "desk laptop late night working"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Your first agents should",
+        "nodes": [
+          "Pay back fast → so you keep approving",
+          "Cover work that costs revenue → when it slips",
+          "Fail where you can see it → before anything ships"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "You have a finite approval budget each week.",
+        "attribution": "Every agent you turn on spends against it"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "clock ticking office desk",
+          "wall clock time passing",
+          "hourglass sand timer desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 0.42,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Hours a week solo marketers lose to repetitive tasks",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Hours a week solo marketers lose to repetitive tasks",
+            "value": 12,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "hrs",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ellavator, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.42,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Marketing teams bogged down by manual tasks",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Marketing teams bogged down by manual tasks",
+            "value": 63,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Sprout Social, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Hours a week lost to manual work",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Content & approvals",
+            "value": 5,
+            "citationId": "c2"
+          },
+          {
+            "label": "Data & reporting",
+            "value": 3.8,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "h",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Sprout Social, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Time saved by marketers using AI tools",
+        "nodes": [
+          "About a third — 10–14 hrs — saved each week",
+          "Another third — 15+ hrs — saved each week"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: HubSpot State of Marketing, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative, not measured data · digitalmarketers.ai",
+        "selector": "figure.onsite-chart",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard writing",
+          "writing article laptop",
+          "hands typing laptop closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.2,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "One long-form draft",
+        "nodes": [
+          "Writing it yourself — 3 hrs — from a blank page",
+          "Editing the agent's draft — 20 min — on a 1,200-word draft"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A bad draft is bad on screen, before it ever reaches a reader.",
+        "attribution": "Payback is the same week"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Scope the blog writer on day one",
+        "nodes": [
+          "One content type → that you publish regularly",
+          "Your three best posts → as a voice reference",
+          "Approval gate → on",
+          "Drafting only → add the rest once you trust it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "red pen editing paper document",
+          "editing printed text with pen",
+          "proofreading document pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.287,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.287,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Automate the channel that already earns the most",
+        "nodes": [
+          "Email — Lifecycle email — Segment-specific variants",
+          "Paid — Ad creative — Fresh variations, approved in batches",
+          "Organic social — Captions & clips — Cadence over any single post"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "email newsletter on smartphone",
+          "opening email on phone",
+          "smartphone inbox scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.18,
+      "to": 0.48,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Kate Spade's automated new-arrival emails",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Conversion rate",
+            "value": 50,
+            "citationId": "c4"
+          },
+          {
+            "label": "Revenue",
+            "value": 174,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Increase, as reported via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.48,
+      "to": 0.75,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing email on laptop",
+          "composing email laptop screen",
+          "typing email laptop closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "More engagement for highly consistent posters",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "More engagement for highly consistent posters",
+            "value": 450,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Buffer consistency study, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "line graph on laptop screen",
+          "analytics charts on monitor",
+          "business graph computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.22,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Pick the monitor for where you're vulnerable",
+        "nodes": [
+          "Search-dependent — Search Console analyst — With sensible alert thresholds",
+          "Link building — Backlink monitor — Flag lost links early",
+          "Competitive category — Competitor watch — Weekly, not daily"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "It's insurance, and the premium is cheap.",
+        "attribution": "Monitoring often takes 4–6 weeks to pay back"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person working laptop at night home",
+          "working late laptop evening",
+          "laptop evening home desk lamp"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The optional fourth agent",
+        "nodes": [
+          "Inbox responder → if replies cost you 1+ hour a day",
+          "Keep approval mandatory → for prices and timelines",
+          "Landing page copy → if you ship fewer than 2 pages a month"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Defer these for the first 60 days",
+        "nodes": [
+          "Attribution → pointless at 3 conversions a week",
+          "Experiments → under ~10,000 monthly visitors, wait",
+          "Internal linking → draft mode until 20–30 reviews",
+          "Digital PR & community → draft, never send"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "to do list notebook pen",
+          "writing checklist notebook",
+          "crossing off list notebook"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marking calendar date pen",
+          "circling date on calendar",
+          "writing in planner calendar"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.12,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "The 30-day review",
+        "nodes": [
+          "1 · Hours given back, against your baseline",
+          "2 · Rejection rate: above ~40%, fix the brief",
+          "3 · Anything you wouldn't have approved? Tighten the gate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Marketing teams saving 10+ hours a week with generative AI",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Marketing teams saving 10+ hours a week with generative AI",
+            "value": 67,
+            "citationId": "c6"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: HubSpot State of Generative AI, via digitalmarketers.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.768,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n13",
+      "from": 0.768,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Automate the right things first",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "12 hours a week, gone to repetitive tasks",
+      "copy": {
+        "youtubeTitle": "Solo Marketers Lose About 12 Hours a Week to Repetitive Tasks",
+        "youtubeDescription": "Solo marketers and fractional CMOs lose about 12 hours a week, roughly 624 hours a year, to repetitive tasks. Content and reporting eat the most, so that's where AI agents pay back first.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nContent automation: https://seo.co/content-automation/\nPPC automation: https://ppc.co/blog/ppc-automation\n\nWhat a solo marketer should automate first: https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Solo marketers and fractional CMOs lose about 12 hours a week, roughly 624 hours a year, to repetitive tasks. Content and reporting eat the most, so that's where AI agents pay back first.",
+        "tiktokCaption": "Solo marketers and fractional CMOs lose about 12 hours a week, roughly 624 hours a year, to repetitive tasks. Content and reporting eat the most, so that's where AI agents pay back first.",
+        "facebookCaption": "Solo marketers and fractional CMOs lose about 12 hours a week, roughly 624 hours a year, to repetitive tasks. Content and reporting eat the most, so that's where AI agents pay back first.",
+        "hashtags": [
+          "#MarketingAutomation",
+          "#AIAgents",
+          "#SoloMarketer"
+        ],
+        "title": "Solo Marketers Lose About 12 Hours a Week to Repetitive Tasks",
+        "text": "Solo marketers and fractional CMOs lose about 12 hours a week, roughly 624 hours a year, to repetitive tasks. Content and reporting eat the most, so that's where AI agents pay back first."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "3 hours of writing, or 20 minutes of editing",
+      "copy": {
+        "youtubeTitle": "The First AI Agent a Solo Marketer Should Turn On",
+        "youtubeDescription": "Start with the blog writer: hand it a brief and edit a 1,200-word draft for 20 minutes instead of writing for three hours. Payback is the same week, and a bad draft is easy to spot.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nContent automation: https://seo.co/content-automation/\nPPC automation: https://ppc.co/blog/ppc-automation\n\nWhat a solo marketer should automate first: https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Start with the blog writer: hand it a brief and edit a 1,200-word draft for 20 minutes instead of writing for three hours. Payback is the same week, and a bad draft is easy to spot.",
+        "tiktokCaption": "Start with the blog writer: hand it a brief and edit a 1,200-word draft for 20 minutes instead of writing for three hours. Payback is the same week, and a bad draft is easy to spot.",
+        "facebookCaption": "Start with the blog writer: hand it a brief and edit a 1,200-word draft for 20 minutes instead of writing for three hours. Payback is the same week, and a bad draft is easy to spot.",
+        "hashtags": [
+          "#ContentMarketing",
+          "#AIAgents",
+          "#SoloMarketer"
+        ],
+        "title": "The First AI Agent a Solo Marketer Should Turn On",
+        "text": "Start with the blog writer: hand it a brief and edit a 1,200-word draft for 20 minutes instead of writing for three hours. Payback is the same week, and a bad draft is easy to spot."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Automated emails: 174% more revenue for one brand",
+      "copy": {
+        "youtubeTitle": "Why Email Is the Second Agent for a Lean Marketing Team",
+        "youtubeDescription": "Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. Automate the channel that already earns the most.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nContent automation: https://seo.co/content-automation/\nPPC automation: https://ppc.co/blog/ppc-automation\n\nWhat a solo marketer should automate first: https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. Automate the channel that already earns the most.",
+        "tiktokCaption": "Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. Automate the channel that already earns the most.",
+        "facebookCaption": "Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. Automate the channel that already earns the most.",
+        "hashtags": [
+          "#EmailMarketing",
+          "#MarketingAutomation",
+          "#AIAgents"
+        ],
+        "title": "Why Email Is the Second Agent for a Lean Marketing Team",
+        "text": "Kate Spade's automated, personalized new-arrival emails produced a 50% increase in conversion rates and a 174% increase in revenue. Automate the channel that already earns the most."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Automate the right things first",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "thumbnailText": "12 hrs a week",
+  "youtube": {
+    "description": "Solo marketers who adopt AI agents tend to switch on too many at once. The order matters more than the roster: start with the blog writer, put the second agent on your highest-revenue channel, make the third a monitor, and leave the fourth slot open until a real bottleneck fills it. This video covers your weekly approval budget, where the hours leak, what to defer for the first 60 days, and the 30-day review that decides whether an agent stays on.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMarketing automation tools: https://seo.co/marketing-automation/\nContent automation: https://seo.co/content-automation/\nPPC automation: https://ppc.co/blog/ppc-automation\n\nWhat a solo marketer should automate first: https://digitalmarketers.ai/blog/what-to-automate-first-solo-marketer/\n\nChapters\n0:00 Intro\n0:16 Your approval budget\n0:38 Where the hours leak\n1:10 Frequent and slow first\n1:34 Agent 1: the blog writer\n2:07 Scope it tightly\n2:32 Agent 2: your top revenue channel\n3:01 Why email often wins\n3:33 Agent 3: a monitor\n4:07 Agent 4 is optional\n4:33 What to defer\n5:01 The 30-day review\n5:32 Wrap-up\n\nThe quadrant chart shown is illustrative, not measured data. Third-party figures are as reported by their sources.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "marketing automation",
+      "AI agents",
+      "solo marketer",
+      "AI for marketing",
+      "content marketing",
+      "email marketing",
+      "fractional CMO",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Your approval budget"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where the hours leak"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Frequent and slow first"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Agent 1: the blog writer"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Scope it tightly"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Agent 2: your top revenue channel"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why email often wins"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Agent 3: a monitor"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Agent 4 is optional"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What to defer"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The 30-day review"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.5
+    },
+    "master": {
+      "kicker": "Solo marketer?",
+      "figure": "12 hrs",
+      "line": "lost weekly. Automate what first?",
+      "note": "Repetitive tasks · Ellavator, via digitalmarketers.ai"
+    },
+    "sh1": {
+      "kicker": "Solo marketers lose",
+      "figure": "624 hrs",
+      "line": "a year to repetitive tasks",
+      "note": "~12 hrs a week · Ellavator"
+    },
+    "sh2": {
+      "kicker": "One blog draft",
+      "from": "3 hrs",
+      "figure": "20 min",
+      "line": "with an AI first draft",
+      "note": "Edit a 1,200-word draft"
+    },
+    "sh3": {
+      "kicker": "Automated emails",
+      "figure": "+174%",
+      "line": "revenue, for one brand",
+      "note": "Kate Spade new-arrival emails"
+    }
+  }
+}
