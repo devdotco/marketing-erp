@@ -1,0 +1,914 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "source": {
+    "url": "https://erp.io/ai/agents/accounts-payable",
+    "title": "The Accounts Payable Agent",
+    "hash": "erpio-ai-agents-accounts-payable-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/ai/agents/accounts-payable",
+      "title": "ERP.io, The Accounts Payable Agent"
+    }
+  ],
+  "titleOptions": [
+    "AI Accounts Payable Agent: 11:50 per Bill by Hand vs 6 Seconds",
+    "How an AI Accounts Payable Agent Reads, Codes, Matches and Posts a Bill",
+    "AP Automation With an AI Agent: Accuracy, Authority and the Audit Trail"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Eleven minutes and 50 seconds. That's the human touch time on one ordinary vendor bill, keyed by hand. With an accounts payable agent, it's 6 seconds. I'm Samuel Edwards with ERP.io. Here's what the agent does, how it earns trust, and where it always stops for a person.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "The accounts payable agent reads the bill, identifies the vendor, codes the expense, matches the purchase order, checks policy, routes approval, and posts a balanced entry. Your team stops doing data entry and starts handling only what genuinely needs a person. Each of those is a step a payables clerk does by hand today. The agent does them in sequence, and it stops at the first thing it isn't confident about.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Start with reading. A bill can arrive as a PDF, a scanned image, text in the body of an email, an electronic data file, or a vendor portal download. Line items, tax, terms, remit-to and the purchase order reference come out structured. Next, the vendor. The agent matches against your existing vendor master, including aliases, trade names, and the twelve ways a vendor writes its own name, and it flags likely duplicates before they're created. Then the coding: account, department, location, class and project, learned from how your team has coded this vendor before, not from a generic model.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Then matching. Two-way and three-way matching against the purchase order, with a tolerance you configure. Quantity and price variances are itemized, not silently accepted. Duplicate detection catches the same invoice number, a near-identical amount and date, or a re-sent statement, before it enters the approval queue, not after payment. And routing follows your approval matrix by amount, department and vendor. The agent chases the approver, and escalates when an approval stalls.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "evidence",
+      "text": "Here's the same bill, both ways. A $4,180 cloud hosting invoice against an open purchase order: the most ordinary bill your team will process today. By hand, it's nine steps. Open the email and save the PDF. Find the vendor. Key the header and lines, which alone takes 3 minutes and 10 seconds. Look up the account code. Find and open the purchase order, compare quantities and price, email the approver, chase the approver on Thursday, and post the entry. Total touch time: 11 minutes and 50 seconds.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "evidence",
+      "text": "With the agent, those 11 minutes and 50 seconds become 6 seconds of human time. The bill is parsed, the vendor is matched, the lines are extracted, the expense is coded to cloud hosting, the purchase order matches within 2%, the duplicate check clears, and policy is checked against a $2,500 limit. The controller approves in 6 seconds, and the entry posts balanced. The by-hand times were observed while onboarding three professional services clients in 2026. A bill with no purchase order, a new vendor, or a variance outside tolerance goes to a person. That's the design.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "evidence",
+      "text": "So is it that accurate on day one? No, and that's deliberate. A rate that starts at 90% is a warning sign, not a feature: it means the model is guessing confidently on a chart of accounts it has never seen. Straight-through rate is the share of bills that reach a posted entry with zero human edit, measured per customer, per week, against that customer's own corrections. On the published curve, it starts at 31% in week 1, reaches 62% by week 4, 84% by week 12, and 91% by week 20. Better to be visibly cautious for a fortnight, and earn the number.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Why start low? The agent doesn't arrive knowing your chart of accounts, your vendors, or the conventions your controller has applied for six years. Week one is deliberately conservative: it proposes, a person confirms, and every correction becomes a labelled example. By week twelve, it's coding the recurring 80% of your vendor base without intervention. Model changes are gated, too. Prompt and model changes run against a held-out set of your historical bills before they ship. A change that lowers the straight-through rate, or raises confidently wrong coding, doesn't deploy.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Who decides what the agent may do? You do, in levels. Level 1 is the default: the agent drafts everything, and a person commits it. Every new customer starts there, for every vendor. Level 2 is earned: posting within policy, enabled per vendor and per threshold by your controller, typically once a vendor has 30 clean drafts behind it. Level 3 is payment release. The agent can schedule and propose a payment run, but it can't release funds. Moving money needs a named human approver, without exception, and that can't be configured downward.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Do you have to leave QuickBooks? No, and that's the common case. The agent reads and codes in ERP.io, then writes the finished bill back into QuickBooks, NetSuite, Sage Intacct, Acumatica, Dynamics, Odoo or Xero. A bill it's unsure about goes to an exception queue with the reason stated: a new vendor, no matching purchase order, a variance outside tolerance, ambiguous coding, or low extraction confidence. Nothing is posted on a guess. And the audit trail captures the agent, the model and version, every source record read, a reasoning summary, the confidence score, the policy applied, the approver, the timestamp and the resulting journal entry. It's exportable, and built to hand to an auditor.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "So that's the accounts payable agent: six jobs end to end, a published accuracy rate, and a named person on every payment. Want to see it on your own invoices? Send 50 real bills, and ERP.io will show you what the agent would have done, next to what your team actually did. No connection required.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of invoices paper desk",
+          "paper invoices office desk",
+          "documents paperwork desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The agent, start to posted",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": ".flow-stage",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.34,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six jobs, end to end",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": "#does .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.34,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "document scanner scanning paper",
+          "scanning documents office",
+          "printer paper documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Coded the way your team codes",
+        "nodes": [
+          "GL account",
+          "Department",
+          "Location",
+          "Class",
+          "Project",
+          "Learned from this vendor's history"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Match, check, route",
+        "nodes": [
+          "Two- or three-way PO match",
+          "Variances itemised",
+          "Duplicate check",
+          "Approval matrix",
+          "Chase · escalate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop spreadsheet numbers screen",
+          "financial data on computer screen",
+          "calculator invoice desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "email inbox laptop screen",
+          "laptop typing office",
+          "computer screen email"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.22,
+      "to": 0.82,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The same bill, both ways",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": "#ba .ba",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "11:50 touch time per bill, by hand",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "One $4,180 hosting bill",
+        "nodes": [
+          "By hand — 11:50 — touch time per bill",
+          "With the agent — 0:06 — human touch time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Posted, balanced",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": ".flow-je",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant office desk computer",
+          "finance team office",
+          "office desk computer work"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.33,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Straight-through rate",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": "#accuracy .graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Straight-through rate, by week",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Week 1",
+            "value": 31,
+            "citationId": "c0"
+          },
+          {
+            "label": "Week 4",
+            "value": 62,
+            "citationId": "c0"
+          },
+          {
+            "label": "Week 12",
+            "value": 84,
+            "citationId": "c0"
+          },
+          {
+            "label": "Week 20",
+            "value": 91,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing keyboard spreadsheet",
+          "accounting ledger computer",
+          "keyboard typing close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How a model change is gated",
+        "nodes": [
+          "Prompt or model change",
+          "Run on your held-out bills",
+          "Straight-through drops?",
+          "Confidently wrong rises?",
+          "Doesn't deploy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Authority levels",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/agents/accounts-payable",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/ai/agents/accounts-payable",
+        "selector": "#authority .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Moving money is never delegated to an agent.",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Writes back to your system",
+        "nodes": [
+          "QuickBooks",
+          "NetSuite",
+          "Sage Intacct",
+          "Acumatica",
+          "Dynamics",
+          "Odoo · Xero"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Exception queue: the reason, stated",
+        "nodes": [
+          "New vendor",
+          "No matching PO",
+          "Variance outside tolerance",
+          "Ambiguous coding",
+          "Low extraction confidence"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The audit trail",
+        "nodes": [
+          "Agent, model and version",
+          "Every source record read",
+          "Reasoning summary · confidence",
+          "Policy applied · approver",
+          "Timestamp · journal entry"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, Accounts Payable Agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Send 50 real bills",
+        "attribution": "Learn more: erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "11:50 by hand. 6 seconds with the agent.",
+      "copy": {
+        "youtubeTitle": "One Vendor Bill: 11:50 by Hand, 6 Seconds With an AI Agent",
+        "youtubeDescription": "One ordinary $4,180 hosting bill takes 11 minutes and 50 seconds of touch time by hand. With the ERP.io accounts payable agent, a person spends 6 seconds approving it, and anything unusual still goes to a person.\n\nERP.io: https://erp.io/\nAccounts Payable Agent: https://erp.io/ai/agents/accounts-payable\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "One ordinary $4,180 hosting bill takes 11 minutes and 50 seconds of touch time by hand. With the ERP.io accounts payable agent, a person spends 6 seconds approving it, and anything unusual still goes to a person.",
+        "tiktokCaption": "One ordinary $4,180 hosting bill takes 11 minutes and 50 seconds of touch time by hand. With the ERP.io accounts payable agent, a person spends 6 seconds approving it, and anything unusual still goes to a person.",
+        "facebookCaption": "One ordinary $4,180 hosting bill takes 11 minutes and 50 seconds of touch time by hand. With the ERP.io accounts payable agent, a person spends 6 seconds approving it, and anything unusual still goes to a person.",
+        "title": "One Vendor Bill: 11:50 by Hand, 6 Seconds With an AI Agent",
+        "text": "One ordinary $4,180 hosting bill takes 11 minutes and 50 seconds of touch time by hand. With the ERP.io accounts payable agent, a person spends 6 seconds approving it, and anything unusual still goes to a person.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#APAutomation",
+          "#AIAgents"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Why 90% on day one is a red flag",
+      "copy": {
+        "youtubeTitle": "Why an AP Agent Should Start at 31%, Not 90%",
+        "youtubeDescription": "Straight-through rate is the share of bills posted with zero human edit. On ERP.io's published curve it climbs from 31% in week 1 to 91% by week 20, and a rate that starts at 90% is a warning sign.\n\nERP.io: https://erp.io/\nAccounts Payable Agent: https://erp.io/ai/agents/accounts-payable\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Straight-through rate is the share of bills posted with zero human edit. On ERP.io's published curve it climbs from 31% in week 1 to 91% by week 20, and a rate that starts at 90% is a warning sign.",
+        "tiktokCaption": "Straight-through rate is the share of bills posted with zero human edit. On ERP.io's published curve it climbs from 31% in week 1 to 91% by week 20, and a rate that starts at 90% is a warning sign.",
+        "facebookCaption": "Straight-through rate is the share of bills posted with zero human edit. On ERP.io's published curve it climbs from 31% in week 1 to 91% by week 20, and a rate that starts at 90% is a warning sign.",
+        "title": "Why an AP Agent Should Start at 31%, Not 90%",
+        "text": "Straight-through rate is the share of bills posted with zero human edit. On ERP.io's published curve it climbs from 31% in week 1 to 91% by week 20, and a rate that starts at 90% is a warning sign.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#AIinFinance",
+          "#FinanceOps"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Can an AI agent release payments?",
+      "copy": {
+        "youtubeTitle": "Can an AI Agent Release Payments? Never.",
+        "youtubeDescription": "The ERP.io accounts payable agent drafts by default, posts within policy once a vendor earns it, and never releases funds: moving money needs a named human approver.\n\nERP.io: https://erp.io/\nAccounts Payable Agent: https://erp.io/ai/agents/accounts-payable\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The ERP.io accounts payable agent drafts by default, posts within policy once a vendor earns it, and never releases funds: moving money needs a named human approver.",
+        "tiktokCaption": "The ERP.io accounts payable agent drafts by default, posts within policy once a vendor earns it, and never releases funds: moving money needs a named human approver.",
+        "facebookCaption": "The ERP.io accounts payable agent drafts by default, posts within policy once a vendor earns it, and never releases funds: moving money needs a named human approver.",
+        "title": "Can an AI Agent Release Payments? Never.",
+        "text": "The ERP.io accounts payable agent drafts by default, posts within policy once a vendor earns it, and never releases funds: moving money needs a named human approver.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#FinanceControls",
+          "#AIAgents"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI accounts payable agent",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "6 sec per bill",
+  "youtube": {
+    "title": "AI Accounts Payable Agent: 11:50 per Bill by Hand vs 6 Seconds",
+    "description": "An ordinary vendor bill takes 11 minutes and 50 seconds of touch time by hand. The ERP.io accounts payable agent reads, codes, matches, checks and routes it, so a person spends 6 seconds approving it. Here is how it handles each step, how its straight-through rate climbs from 31% in week 1 to 91% by week 20, and why releasing a payment always stays with a named human approver.\n\nERP.io: https://erp.io/\nAccounts Payable Agent: https://erp.io/ai/agents/accounts-payable\n\nChapters\n0:00 Intro\n0:15 What the agent does\n0:38 Read, identify, code\n1:13 Match, check, route\n1:39 The same bill, by hand\n2:09 The same bill, with the agent\n2:42 Straight-through rate\n3:16 Why it starts low\n3:47 Authority levels\n4:18 QuickBooks, exceptions, audit trail\n4:59 Try it on your bills\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "accounts payable automation",
+      "AI accounts payable",
+      "AP automation",
+      "AI agents for finance",
+      "invoice processing",
+      "three-way match",
+      "straight-through processing",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What the agent does"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Read, identify, code"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Match, check, route"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The same bill, by hand"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The same bill, with the agent"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Straight-through rate"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why it starts low"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Authority levels"
+      },
+      {
+        "segmentId": "n10",
+        "label": "QuickBooks, exceptions, audit trail"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Try it on your bills"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 9.0,
+      "crop": "620:680:730:20"
+    },
+    "master": {
+      "kicker": "AI accounts payable",
+      "from": "11:50",
+      "figure": "6 sec",
+      "line": "Human time per vendor bill",
+      "note": "ERP.io · Accounts Payable Agent"
+    },
+    "sh1": {
+      "kicker": "AI accounts payable",
+      "from": "11:50",
+      "figure": "6 sec",
+      "line": "To approve one bill?",
+      "note": "ERP.io · Accounts Payable Agent"
+    },
+    "sh2": {
+      "kicker": "AI accounts payable",
+      "from": "31%",
+      "figure": "91%",
+      "line": "Bills with zero human edits",
+      "note": "ERP.io · straight-through rate, week 1 to week 20"
+    },
+    "sh3": {
+      "kicker": "AI accounts payable",
+      "figure": "Humans only",
+      "line": "Who releases the payment?",
+      "note": "ERP.io · Accounts Payable Agent"
+    }
+  }
+}
