@@ -1,0 +1,898 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://dev.co/dedicated-teams",
+    "title": "Dedicated Development Teams",
+    "hash": "devco-dedicated-teams-2026-12-23"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://dev.co/dedicated-teams",
+      "title": "DEV.co, Dedicated Development Teams"
+    }
+  ],
+  "titleOptions": [
+    "Dedicated Development Teams: A Senior Team That's Effectively Yours",
+    "Staff Augmentation vs a Dedicated Team: People or Delivery?",
+    "Skip the 6-Month Hiring Cycle: How a Dedicated Dev Team Works"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Building a senior engineering team the usual way means a 6-month hiring cycle, while your roadmap waits. I'm Eric Lamanna with DEV.co. There's a faster way to get the output of an in-house team, without the hiring runway. It's called a dedicated team, and I'll walk you through what it is, who's on it, and how it works.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with the difference that matters most. Staff augmentation gives you people. A team gives you delivery. When you hire individual contractors, the coordination, the standards and the delivery risk all stay with you. You become the glue that holds the work together, on top of your actual job. A dedicated team works the other way round. It owns the outcome. It works exclusively on your product, and it's led by a delivery lead who runs the cadence and is accountable for shipping. So you're not managing a handful of individuals. You're working with one team that answers for the result.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Why does that beat the alternatives? Because you get the strongest parts of both. From an in-house team, you get focus and continuity: people who work only on your product and stay with it. From a partner, you get speed, flexibility and a senior bench to draw on. And you can scale the team as your roadmap demands, rather than only as fast as you can recruit. That combination is the whole point. Focus without the hiring runway, and flexibility without losing the people who know your product. It's the output of an in-house team, without the months of hiring it takes to build one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Here's what a dedicated team looks like, written down. Think of it as a short config file for your team, where every line answers a question you'd otherwise have to chase. One lead, who owns delivery and the cadence. Three engineers, senior and dedicated to you. And one designer. The cadence is a daily standup, with shipping weekly to production. Reporting happens on your board and in your repos. And the size is flexible: you can scale up or down each month. That's a real, accountable cadence. You know who leads, who builds, how often the team meets and when work ships, and you can see every part of it in your own tools.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "The word that matters there is dedicated. Your team runs your process and ships against your roadmap. It isn't working through a queue shared with five other clients. That's what lets it build deep context on your product, instead of context-switching across accounts. So what you get is simple. One accountable delivery lead. Weekly shipping against your roadmap. And continuity: the same people, retained. The engineers who learn how your product works are the ones who keep building it. Over months, that's the difference between a team that's still learning your product and a team that already knows it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "So who's actually on the team? Six areas are covered. The delivery lead runs the cadence, manages the backlog with you, and owns shipping. Senior engineers, both full-stack and AI, are dedicated to your product. Product design covers the user experience and the interface, so what ships is usable and on-brand. DevOps and platform engineering handle continuous integration and delivery, infrastructure and observability, so releases stay smooth. Quality is built in, with testing and review baked into the cadence, not bolted on at the end. And the team scales on demand, growing or shrinking month to month as your priorities change.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "Here's the part that's easy to underestimate. The team is embedded, not arms-length. It works inside your Slack, your repos and your project board. That means it's visible and accountable, every day. It isn't a distant vendor sending you status decks. The work happens in the same places your own people already work, so you can see it as it happens. There's no separate reporting layer to maintain, because the reporting is your board and your repos. You get the transparency of an in-house team, with the flexibility of a partner you can scale at will.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "There are three ways to engage, and all of them run monthly. A Pod is a lead plus two engineers, with weekly delivery in your tools and on your cadence. It's the lightest way to start. A Full Team brings a lead, engineers, design and DevOps, for end-to-end delivery, with roadmap ownership shared with you. And a Scale Team is custom: multiple pods working to a shared architecture and shared standards, for program-level delivery. You pick the shape that fits the work in front of you, and change it as the work changes.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "A few questions come up every time. How is this different from a fractional team? A dedicated team is full-time, and it works only on your product. A fractional team is part-time, shared senior capacity. We offer both, and the right fit depends on your volume and your budget. Do you have to manage the team yourself? No. The delivery lead handles the day-to-day coordination, and is accountable to you. You set the priorities. We run delivery. So the choice really comes down to how much work you have in front of you. A roadmap that keeps a full team busy every week points to dedicated. Lighter or occasional volume points to shared senior capacity. Either way, you aren't the one coordinating the engineers.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Can the team scale? Yes, month to month. Add capacity for a push, then scale back when things settle. Your team follows the shape of your roadmap, not the length of a hiring process. And who owns the work? You do. Everything is built in your repos and in your accounts, and it's fully yours. Because it lives in your own accounts, it stays yours whatever size the team is.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "So if your roadmap is waiting on a hiring plan, it doesn't have to wait six months. Tell us your roadmap and the gaps. We'll propose a dedicated team that can start fast and ship weekly. If you'd rather talk first, that works too. Start at DEV.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen close up",
+          "programming code monitor",
+          "software code screen dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "People or delivery?",
+        "nodes": [
+          "Staff augmentation — people — coordination and risk stay with you",
+          "Dedicated team — delivery — the team owns the outcome"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Staff augmentation gives you people. A team gives you delivery.",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.38,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software team working together office",
+          "developers collaborating laptops",
+          "team meeting whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.38,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The strongest parts of both",
+        "nodes": [
+          "In-house — focus · continuity — only your product",
+          "A partner — speed · flexibility — a senior bench"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "A dedicated team, written down",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/dedicated-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/dedicated-teams",
+        "selector": ".sp-section--dark"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The cadence",
+        "nodes": [
+          "Daily standup",
+          "Ship weekly to production",
+          "Your board, your repos",
+          "Scale up or down each month"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Your roadmap. Not a queue shared with five other clients.",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.36,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "developer typing code laptop",
+          "programmer writing code",
+          "hands typing laptop code"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "You get",
+        "nodes": [
+          "One accountable delivery lead",
+          "Weekly shipping against your roadmap",
+          "Continuity — the same people, retained"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers office monitors",
+          "engineers working computers office",
+          "programmers working at desks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.16,
+      "to": 0.78,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What a dedicated team covers",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/dedicated-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/dedicated-teams",
+        "selector": ".sp-section--light",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software testing code on monitor",
+          "developer debugging code screen",
+          "code review computer monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.37,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.37,
+      "to": 0.64,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "kanban board laptop screen",
+          "project management board computer",
+          "sticky notes board planning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.64,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Embedded, not arms-length",
+        "nodes": [
+          "Distant vendor — status decks — you wait to hear",
+          "Embedded team — your Slack · repos · board — you see it as it happens"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Ways to engage",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/dedicated-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "dev.co/dedicated-teams",
+        "selector": ".sp-section--light",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Three ways to engage, all monthly",
+        "nodes": [
+          "Pod: lead + 2 engineers",
+          "Full Team: lead, engineers, design, DevOps",
+          "Scale Team: multiple pods, shared standards"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.48,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Dedicated or fractional?",
+        "nodes": [
+          "Dedicated team — full-time — only your product",
+          "Fractional team — part-time — shared senior capacity"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.48,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop video call office desk",
+          "office desk laptop notebook",
+          "planning notebook laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "You set the priorities. We run delivery.",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Scale and ownership",
+        "nodes": [
+          "Scale month to month",
+          "Add capacity for a push",
+          "Scale back when things settle"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "git commit code screen",
+          "source code repository screen",
+          "code editor screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Built in your repos and accounts. Fully yours.",
+        "attribution": "Source: DEV.co, Dedicated Development Teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get a team without the 6-month hiring cycle",
+        "attribution": "Learn more: dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Staff augmentation gives you people. A team gives you delivery.",
+      "copy": {
+        "youtubeTitle": "Staff Augmentation vs a Dedicated Team: People or Delivery?",
+        "youtubeDescription": "Hiring individual contractors leaves the coordination, the standards and the delivery risk with you. A dedicated team works only on your product, with a delivery lead who is accountable for shipping.\n\nFull video on the DEV.co channel.\n\nDEV.co: https://dev.co/\nDedicated Development Teams: https://dev.co/dedicated-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Hiring individual contractors leaves the coordination, the standards and the delivery risk with you. A dedicated team works only on your product, with a delivery lead who is accountable for shipping.",
+        "tiktokCaption": "Hiring individual contractors leaves the coordination, the standards and the delivery risk with you. A dedicated team works only on your product, with a delivery lead who is accountable for shipping.",
+        "facebookCaption": "Hiring individual contractors leaves the coordination, the standards and the delivery risk with you. A dedicated team works only on your product, with a delivery lead who is accountable for shipping.",
+        "title": "Staff Augmentation vs a Dedicated Team: People or Delivery?",
+        "text": "Hiring individual contractors leaves the coordination, the standards and the delivery risk with you. A dedicated team works only on your product, with a delivery lead who is accountable for shipping.",
+        "hashtags": [
+          "#DedicatedTeam",
+          "#StaffAugmentation",
+          "#SoftwareDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "One lead. Three engineers. One designer. Shipping weekly.",
+      "copy": {
+        "youtubeTitle": "What a Dedicated Dev Team Looks Like, Written Down",
+        "youtubeDescription": "One lead who owns delivery, three senior engineers, one designer. A daily standup, weekly shipping to production, reporting on your board and in your repos, and a team you can scale up or down each month.\n\nFull video on the DEV.co channel.\n\nDEV.co: https://dev.co/\nDedicated Development Teams: https://dev.co/dedicated-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "One lead who owns delivery, three senior engineers, one designer. A daily standup, weekly shipping to production, reporting on your board and in your repos, and a team you can scale up or down each month.",
+        "tiktokCaption": "One lead who owns delivery, three senior engineers, one designer. A daily standup, weekly shipping to production, reporting on your board and in your repos, and a team you can scale up or down each month.",
+        "facebookCaption": "One lead who owns delivery, three senior engineers, one designer. A daily standup, weekly shipping to production, reporting on your board and in your repos, and a team you can scale up or down each month.",
+        "title": "What a Dedicated Dev Team Looks Like, Written Down",
+        "text": "One lead who owns delivery, three senior engineers, one designer. A daily standup, weekly shipping to production, reporting on your board and in your repos, and a team you can scale up or down each month.",
+        "hashtags": [
+          "#DedicatedTeam",
+          "#SoftwareEngineering",
+          "#DevTeam"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Dedicated team or fractional team?",
+      "copy": {
+        "youtubeTitle": "Dedicated Team or Fractional Team? The Difference",
+        "youtubeDescription": "A dedicated team is full-time and works only on your product. A fractional team is part-time, shared senior capacity. The right fit depends on your volume and your budget, and either way the delivery lead runs the day-to-day.\n\nFull video on the DEV.co channel.\n\nDEV.co: https://dev.co/\nDedicated Development Teams: https://dev.co/dedicated-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A dedicated team is full-time and works only on your product. A fractional team is part-time, shared senior capacity. The right fit depends on your volume and your budget, and either way the delivery lead runs the day-to-day.",
+        "tiktokCaption": "A dedicated team is full-time and works only on your product. A fractional team is part-time, shared senior capacity. The right fit depends on your volume and your budget, and either way the delivery lead runs the day-to-day.",
+        "facebookCaption": "A dedicated team is full-time and works only on your product. A fractional team is part-time, shared senior capacity. The right fit depends on your volume and your budget, and either way the delivery lead runs the day-to-day.",
+        "title": "Dedicated Team or Fractional Team? The Difference",
+        "text": "A dedicated team is full-time and works only on your product. A fractional team is part-time, shared senior capacity. The right fit depends on your volume and your budget, and either way the delivery lead runs the day-to-day.",
+        "hashtags": [
+          "#DedicatedTeam",
+          "#FractionalTeam",
+          "#SoftwareDevelopment"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build a dedicated team",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "6 months",
+  "youtube": {
+    "title": "Dedicated Development Teams: A Senior Team That's Effectively Yours",
+    "description": "A dedicated development team is a senior, cross-functional team (engineers, design and a delivery lead) that works only on your product, in your tools and on your cadence. Staff augmentation gives you people; a dedicated team gives you delivery: one accountable lead, weekly shipping against your roadmap, and the same people retained, without the 6-month hiring cycle. Here's who's on the team, how it works inside your Slack, repos and board, the three ways to engage, and how it differs from a fractional team.\n\nDEV.co: https://dev.co/\nDedicated Development Teams: https://dev.co/dedicated-teams\n\nChapters\n0:00 Intro\n0:17 People or delivery\n0:48 The strongest parts of both\n1:19 A team, written down\n1:53 Dedicated, not shared\n2:25 Who's on the team\n3:01 Embedded, not arms-length\n3:31 Ways to engage\n3:59 Dedicated or fractional\n4:38 Scaling and ownership\n4:58 Get a team\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "dedicated development team",
+      "dedicated software team",
+      "staff augmentation vs dedicated team",
+      "fractional team",
+      "software development team",
+      "outsourced engineering team",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "People or delivery"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The strongest parts of both"
+      },
+      {
+        "segmentId": "n04",
+        "label": "A team, written down"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Dedicated, not shared"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Who's on the team"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Embedded, not arms-length"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Ways to engage"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Dedicated or fractional"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Scaling and ownership"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Get a team"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 10.0,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Dedicated dev teams",
+      "figure": "6 months",
+      "line": "of hiring you can skip",
+      "note": "DEV.co · the hiring cycle a dedicated team skips"
+    },
+    "sh1": {
+      "kicker": "Staff aug vs a team",
+      "figure": "Delivery",
+      "line": "Not just more people",
+      "note": "DEV.co · dedicated development teams"
+    },
+    "sh2": {
+      "kicker": "A dedicated team",
+      "figure": "Weekly",
+      "line": "Shipping to production",
+      "note": "DEV.co · 1 lead, 3 engineers, 1 designer"
+    },
+    "sh3": {
+      "kicker": "Dedicated or fractional?",
+      "figure": "Full-time",
+      "line": "Only on your product",
+      "note": "DEV.co · dedicated vs fractional teams"
+    }
+  }
+}

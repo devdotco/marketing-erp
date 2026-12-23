@@ -15,8 +15,8 @@
  * Nothing here publishes anything.
  */
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from "node:fs";
-import { homedir } from "node:os";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, readdirSync, rmSync, statSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
@@ -51,27 +51,27 @@ const HEYGEN_ENGINE = "avatar_v";
  */
 const LOOKS = [
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "17bdbe4034844962ae2ccb8390a5f68f", setting: "couch", note: "blue shirt, leaning on the couch", faceCrop: "560:620:690:50" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "171050d5b0b5419f9eca2ed6f3b09ac0", setting: "couch", note: "grey tee, centre of the couch", faceCrop: "600:660:718:40" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "8b6f9da2580e42feb9ca43476265bae9", setting: "couch", note: "grey tee and cap, centre of the couch", faceCrop: "520:580:730:40" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "47b81c68d29647bbabac433fa13e1633", setting: "kitchen", note: "grey suit at the kitchen island", faceCrop: "520:580:820:30" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f31d768fed9246bbadbd821345e4ca63", setting: "kitchen", note: "grey suit at the kitchen island, wider", faceCrop: "500:556:770:40" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "c6c0fb2fc6b64d58870e320ef273e0fa", setting: "studio", note: "grey suit on black, close", faceCrop: "760:840:550:0" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "a682aa18ba024f2ea86c9be662d3caea", setting: "office", note: "navy tee, home office, close" },
   { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "5ed0782079604caab2ca3f65631c7501", setting: "wall", note: "grey tee, plain wall", faceCrop: "560:620:632:150" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant" },
-  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)" },
-  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "73b40d0eb5654fc3baf1e62580d0eae1", setting: "plant", note: "blue shirt, standing by a plant", faceCrop: "760:840:580:0" },
+  { person: "nate", group: "636fc8b4d9e5425f833dfa25f2d6023e", kind: "video", id: "f51e8798820c4d6c92b9e7432ceb9ebe", setting: "plant", note: "black tee, standing by a plant", faceCrop: "700:780:600:0" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "video", id: "6f6de147824b45cd9617257032065b5f", setting: "plant", note: "light blue shirt by a plant, 4K", faceCrop: "700:780:632:40" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "07a2263134194301b443d940b1eb2bcc", setting: "polo", note: "navy polo, plain grey wall (photo avatar)", faceCrop: "780:860:570:20" },
+  { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "63330e9788834eb487234336263860fa", setting: "blue-shirt", note: "blue button-down, plain grey wall (photo avatar)", faceCrop: "860:960:530:0" },
   { person: "nate", group: "4e35e121df0c4b6f986b7765b6a188fe", kind: "photo", id: "0253e001d06a44d19e50d718e01f8e16", setting: "suit", note: "navy suit and tie (photo avatar, PORTRAIT image: check the 16:9 framing)", portrait: true },
   { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "video", id: "4cc6350429d44d568d46176e3bde4b37", setting: "podcast", note: "Hawaiian shirt at a mic, grey backdrop" },
-  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)" },
-  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)" },
-  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant" },
-  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "7345954865384e9792d3111dc80e228b", setting: "office", note: "tropical shirt, office with a city view (photo avatar)" },
-  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "519369c2e0834cfd98f6350752e76669", setting: "office", note: "floral shirt, office with a city view (photo avatar)" },
-  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant" },
-  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "413f3aaff15c4f72bf4c80f35de74a43", setting: "studio", note: "navy polo, lit studio wall (photo avatar)", faceCrop: "900:1000:470:0" },
+  { person: "eric", group: "b0a7cb52295a42a08100b69b37a6bc17", kind: "photo", id: "9d48c923d80942188a5435a62394b946", setting: "grey", note: "navy polo, plain grey (photo avatar)", faceCrop: "760:840:580:10" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "video", id: "a2f7f9cbd1e44ce096f5892949aa5685", setting: "plant", note: "Hawaiian shirt, standing by a plant", faceCrop: "760:840:700:0" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "7345954865384e9792d3111dc80e228b", setting: "office", note: "tropical shirt, office with a city view (photo avatar)", faceCrop: "800:900:525:0" },
+  { person: "tim", group: "9004853279534664baa8fe885538db80", kind: "photo", id: "519369c2e0834cfd98f6350752e76669", setting: "office", note: "floral shirt, office with a city view (photo avatar)", faceCrop: "800:900:500:0" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "video", id: "30b5d644900e4e18b01f2b9d11de5ba9", setting: "plant", note: "white polo, standing by a plant", faceCrop: "760:840:660:0" },
+  { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "34b56e6c34694d738045408fe743a609", setting: "office", note: "navy polo, open office (photo avatar)", faceCrop: "720:800:540:0" },
   { person: "samuel", group: "1fa086262c864bc59b480142f2215310", kind: "photo", id: "be2ed4634cb645628cf7c6eb1aa12bb5", setting: "agency", note: "navy polo, agency office with a marketing slogan on the wall (photo avatar)" },
 ];
 for (const l of LOOKS) if (!PEOPLE[l.person]?.groups.includes(l.group) || NEVER_GROUPS.includes(l.group)) throw new Error(`LOOKS: ${l.id} is not in ${l.person}'s groups`);
@@ -252,12 +252,13 @@ const segmentWav = (seg) =>
 function displayWords(words) {
   const out = [];
   outer: for (let i = 0; i < words.length; i++) {
-    for (const r of BRAND.speak) {
-      const said = r.say.split(/\s+/);
+    // The voice's timestamps may split "twenty-five" into "twenty", "five": try both readings.
+    for (const r of BRAND.speak) for (const said of [r.say.split(/\s+/), r.say.split(/[\s-]+/)]) {
       const n = said.length;
-      const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.toLowerCase());
+      const head = said.slice(0, -1).every((s, k) => (words[i + k]?.text ?? "").replace(/[^\w]/g, "").toLowerCase() === s.replace(/[^\w]/g, "").toLowerCase());
       const last = words[i + n - 1]?.text ?? "";
-      if (head && last.toLowerCase().startsWith(said[n - 1].toLowerCase())) {
+      // Only punctuation or a possessive may follow ("a rolling" is not "A R" + "olling").
+      if (head && last.toLowerCase().startsWith(said[n - 1].toLowerCase()) && /^(?:['’]?s)?[^\p{L}\p{N}]*$/u.test(last.slice(said[n - 1].length))) {
         out.push({ text: `${r.display}${last.slice(said[n - 1].length)}`, start: words[i].start, end: words[i + n - 1].end });
         i += n - 1;
         continue outer;
@@ -299,8 +300,16 @@ async function narration() {
   for (const s of segs) {
     const ms = (s.pcm.length / 2 / rate) * 1000;
     timeline.segments.push({ id: s.id, startMs: Math.round(at), durationMs: Math.round(ms) });
+    // The voice's timestamps drop the "$" of "$50,000": put it back on the captions, in script order.
+    const money = [...String(manifest.segments.find((x) => x.id === s.id).text).matchAll(/\$(\d[\d,.]*\d|\d)/g)].map((m) => m[1]);
+    // Same for the "%" of "13%".
+    const pct = [...String(manifest.segments.find((x) => x.id === s.id).text).matchAll(/(\d[\d,.]*)%/g)].map((m) => m[1]);
     for (const w of displayWords((s.meta.words ?? []).map((x) => ({ text: x.text, start: x.start_time, end: x.end_time })))) {
-      timeline.words.push({ segmentId: s.id, text: w.text, startMs: Math.round(at + w.start * 1000), endMs: Math.round(at + w.end * 1000) });
+      let text = w.text;
+      if (money.length && !text.startsWith("$") && text.replace(/[^\d,.]+$/, "") === money[0]) { text = `$${text}`; money.shift(); }
+      const num = text.match(/^(\d[\d,.]*?)([^\d%]*)$/);
+      if (pct.length && num && num[1] === pct[0]) { text = `${num[1]}%${num[2]}`; pct.shift(); }
+      timeline.words.push({ segmentId: s.id, text, startMs: Math.round(at + w.start * 1000), endMs: Math.round(at + w.end * 1000) });
     }
     parts.push(s.pcm, gap);
     at += ms + GAP_MS;
@@ -552,9 +561,38 @@ function copyBrandFiles() {
   }
 }
 
+// ── Remotion bundles ───────────────────────────────────────────────────────
+// bundle() writes a 300–600 MB remotion-webpack-bundle-* dir to the OS temp dir and never deletes it;
+// they filled the Mac mini's disk (87 dirs = 20 GB by 2026-12-07). Every stage bundles through
+// withBundle(), which deletes its bundle when the stage ends, and startup sweeps bundles left by killed runs.
+const BUNDLE_PREFIX = "remotion-webpack-bundle-";
+
+function dropBundle(dir) {
+  // Only ever a direct child of the temp dir with Remotion's prefix.
+  if (path.dirname(path.resolve(dir)) !== path.resolve(tmpdir()) || !path.basename(dir).startsWith(BUNDLE_PREFIX)) return;
+  try { rmSync(dir, { recursive: true, force: true }); } catch (e) { log(`could not delete bundle ${dir}: ${e.message}`); }
+}
+
+function sweepStaleBundles(maxAgeMs = 3 * 3600_000) {
+  let freed = 0;
+  for (const name of readdirSync(tmpdir())) {
+    if (!name.startsWith(BUNDLE_PREFIX)) continue;
+    const dir = path.join(tmpdir(), name);
+    try { if (Date.now() - statSync(dir).mtimeMs < maxAgeMs) continue; } catch { continue; } // younger: another render may be using it
+    dropBundle(dir);
+    freed++;
+  }
+  if (freed) log(`deleted ${freed} stale Remotion bundle(s) from ${tmpdir()}`);
+}
+
+async function withBundle(fn) {
+  const { bundle } = await import("@remotion/bundler");
+  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  try { return await fn(serveUrl); } finally { dropBundle(serveUrl); }
+}
+
 // ── Stage 5: render ────────────────────────────────────────────────────────
 async function render() {
-  const { bundle } = await import("@remotion/bundler");
   const { renderMedia, selectComposition } = await import("@remotion/renderer");
   const timeline = readJson(path.join(WORK, "timeline.json"));
   const broll = readJson(path.join(WORK, "broll", "chosen.json"), {});
@@ -563,7 +601,7 @@ async function render() {
 
   log("bundling compositions");
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   const baseProps = { manifest, timeline, broll, avatarClips, brand: brandProps };
 
   const only = flag("only", "all");
@@ -593,11 +631,11 @@ async function render() {
     process.stdout.write("\n");
     log(`render ${job.out}: done in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
   }
+  });
 }
 
 // ── Stills: one frame from the middle of chosen scenes, to check layouts cheaply ──
 async function stills() {
-  const { bundle } = await import("@remotion/bundler");
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   const timeline = readJson(path.join(WORK, "timeline.json"));
   const props = {
@@ -607,7 +645,7 @@ async function stills() {
     brand: brandProps,
   };
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   mkdirSync(path.join(WORK, "stills"), { recursive: true });
   const ids = (flag("scenes", "") || manifest.scenes.map((s) => s.id).join(",")).split(",");
   const master = await selectComposition({ serveUrl, id: "Master", inputProps: props });
@@ -628,6 +666,7 @@ async function stills() {
       log(`still ${sh.id} ${platform} @ ${f}`);
     }
   }
+  });
 }
 
 // ── Thumbnails: one 1280×720 for the master, one 1080×1920 per Short ───────
@@ -641,7 +680,6 @@ async function stills() {
 async function thumbnails() {
   const spec = manifest.thumbnails;
   if (!spec) throw new Error("manifest has no thumbnails block");
-  const { bundle } = await import("@remotion/bundler");
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   let face = "";
   if (spec.face) {
@@ -654,7 +692,7 @@ async function thumbnails() {
     ff("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.face.atSec ?? 1), "-i", clip, "-frames:v", "1", ...crop, path.join(WORK, "public", face)]);
   }
   copyBrandFiles();
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "remotion/index.ts"), publicDir: path.join(WORK, "public") });
+  await withBundle(async (serveUrl) => {
   const jobs = [["master", "Thumbnail"], ...manifest.shorts.map((s) => [s.id, "ThumbnailShort"])].filter(([k]) => spec[k]);
   for (const [k, id] of jobs) {
     const inputProps = { brand: brandProps, thumb: spec[k], face };
@@ -663,9 +701,11 @@ async function thumbnails() {
     await renderStill({ composition, serveUrl, inputProps, frame: 0, output, imageFormat: "png", licenseKey: key("remotion/REMOTION_LICENSE_KEY.txt") });
     log(`thumbnail ${path.basename(output)} ${composition.width}x${composition.height}`);
   }
+  });
 }
 
 const stages = { narration, avatar, broll, images, render, stills, thumbnails };
+sweepStaleBundles();
 const order = STAGE === "all" ? ["narration", "avatar", "broll", "images", "render"] : [STAGE];
 for (const s of order) {
   log(`── ${s}`);
