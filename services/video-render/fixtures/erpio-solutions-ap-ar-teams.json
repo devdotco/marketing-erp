@@ -1,0 +1,981 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://erp.io/solutions/ap-ar-teams",
+    "title": "For AP and AR teams",
+    "hash": "erpio-solutions-ap-ar-teams-2026-12-23"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/solutions/ap-ar-teams",
+      "title": "ERP.io, For AP and AR teams"
+    }
+  ],
+  "titleOptions": [
+    "AI for AP and AR Teams: What Changes for the People Doing the Work",
+    "AP Automation Didn't Shrink 23 Finance Teams. Here's What Changed",
+    "11:50 per Bill by Hand vs 6 Seconds: AI for AP and AR Teams"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Eleven minutes and 50 seconds. That's the touch time on one ordinary vendor bill, done by hand. With an agent doing the work, your part is 6 seconds. I'm Samuel Edwards with ERP.io. This one is for the people who actually process the transactions: what changes for you in payables and receivables, and what stays yours.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Most software in this category is sold to a CFO on a headcount argument. That's a strange pitch to hear if you're the person doing the work: the one keying the bills, matching the orders and chasing the approvers. So let's talk about what changes for you, the people who process the transactions, starting with one finding. In 23 deployments we measured, nobody's finance team got smaller. Hold on to that, because we'll come back to it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "First, the six things that make the job harder than it needs to be. Keying the same vendors forever. The same 40 vendors send the same layouts every month, and you type them in every month. It's the most obviously automatable work in finance, and the last to get automated. Then chasing approvers: the fourth reminder to the same person about the same invoice. Nobody enjoys it, and in most payables teams it's a large share of the week. And hunting for the purchase order, opening three screens to see whether a bill matches an order, then comparing the lines by eye. That's structured comparison work, done manually.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "On the receivables side, there's the lump-sum payment. One wire covers 11 invoices, with a short payment on one of them. That's 20 minutes of puzzle, several times a week. There are duplicates found too late: a statement paid as an invoice, discovered at reconciliation or by the vendor. It's preventable at intake, and rarely prevented there. And there's the month-end pile-up. Everything arrives at once because upstream cut-offs aren't enforced, so the last three days of the month are unmanageable, no matter how the rest went. Most of that list is structured work, done by hand.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Now follow one bill. By hand, you open the email and save the PDF. You find the vendor. You key the header and the lines, which alone takes 3 minutes and 10 seconds. You look up the general ledger code. Finding and opening the purchase order takes another minute and 35 seconds. Then you compare quantity and price, email the approver, chase them on Thursday, and post the entry. That's 11 minutes and 50 seconds of touch time. With the agent, the bill is parsed, the vendor matched, the lines extracted and coded from history, then matched to the purchase order and checked for duplicates and policy. You confirm it in 6 seconds, and it posts.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "So what happens to the job? Software that automates payables is usually sold on cutting headcount, so it's reasonable to be suspicious. Here's what we saw. Across 23 deployments, in the first year, no finance team got smaller. Four grew, because the company grew and finance stopped being the constraint. What changed was the mix. The keying largely went. The time went into exception handling, collections follow-up, and the month-end work that used to spill into the second week. Whether your company turns that into growth or savings is a management decision, not an automatic consequence. We'd rather say that plainly than promise either.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "What reaches you is an exception queue, not a to-do list. That's the thing that makes this bearable rather than annoying: what lands in it is genuinely uncertain. A bill where every field is confident except the purchase order reference arrives with that one field highlighted, and it takes about 4 seconds. One field, one glance. You are not reviewing 400 items a week to catch three problems. If you are, the policy threshold is wrong, and that's worth raising. Your attention should go to the bills that genuinely need it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "How much will still reach you? For accounts payable at a settled Level 2, typically 10 to 20% of bills. If it's more than a third, the policy is too tight. Under 5%, it's probably too loose. Both are adjustable, and you should say which it is. Approval rate and time per item are reported precisely, so an unreasonable queue is visible instead of endured. And if the queue ever does become unmanageable, raise it. The fix is upstream, in the policy threshold, not in you working faster. A queue that's too big is a setting to change, not a pace to keep up with.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Here's a detail that matters under time pressure. In most systems, approving is one click, but rejecting needs a reason, a routing choice, and a comment. That asymmetry means people approve, and the control quietly stops existing. Here, rejecting is one action, with a reason picked from a short list. Will it code things wrong? Sometimes, especially in the first few weeks while it learns your conventions. But every rejection and every correction becomes a labelled example. You're training the thing that will bother you less next month, which is the only incentive that survives a busy week. That's also why the accuracy curve climbs instead of staying flat.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "And what doesn't change? You still release the payments. Always. Releasing a payment requires a named person. That's human at any amount and any confidence. It's absent from the agent's permission model rather than switched off, so there's no setting that changes it. You still handle the vendor who calls, the dispute, and the exception nobody anticipated. The agent takes the keying, the matching and the chasing. The judgement stays with you.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Want to see what would come off your desk? Send 50 real bills. That's enough to show you exactly what the agent would have done. You'll see what it would have coded next to what you actually did, and what would still reach you. Start at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant working laptop office",
+          "finance office desk computer",
+          "office desk paperwork computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "deployments measured: no finance team got smaller",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Deployments",
+            "value": 23,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Six things that make the job worse",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/ap-ar-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/solutions/ap-ar-teams",
+        "selector": "#situation .grid-3"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.36,
+      "to": 0.66,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on keyboard close up",
+          "hands typing keyboard spreadsheet",
+          "keyboard typing data entry"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the AP week goes",
+        "nodes": [
+          "The same 40 vendors, keyed every month",
+          "The fourth reminder to the same approver",
+          "Three screens to find the PO",
+          "Lines compared by eye"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator invoices desk close up",
+          "bank statement paper close up",
+          "receipts and calculator"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.32,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "And on the AR side",
+        "nodes": [
+          "One wire, 11 invoices, one short-paid",
+          "20 minutes of puzzle, several times a week",
+          "Duplicates found at reconciliation",
+          "The last three days of the month"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents office desk",
+          "pile of papers office",
+          "paperwork stack desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "email on computer screen",
+          "inbox on laptop screen",
+          "typing email laptop close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.18,
+      "to": 0.8,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "One bill, both ways",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/solutions/ap-ar-teams",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io/solutions/ap-ar-teams",
+        "selector": ".ba"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Touch time, one vendor bill",
+        "nodes": [
+          "By hand — 11:50 — touch time per bill",
+          "With the agent — 0:06 — human touch time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2272,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office desk computer documents",
+          "desk with laptop and papers",
+          "empty office desk computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.2272,
+      "to": 0.58,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "In 23 deployments, nobody's finance team got smaller in the first year. Four got bigger.",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.58,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the time went",
+        "nodes": [
+          "Exception handling",
+          "Collections follow-up",
+          "Month-end work that used to spill into week two"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office team working together",
+          "colleagues working office laptops",
+          "business meeting office table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2946,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.2946,
+      "to": 0.5,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "What reaches you is genuinely uncertain.",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "What reaches you",
+        "nodes": [
+          "Every field confident but one",
+          "That field highlighted",
+          "About 4 seconds",
+          "Not 400 items to catch three"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of invoices on desk",
+          "paper documents desk close up",
+          "invoices and receipts table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.13,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How many bills should still reach you",
+        "nodes": [
+          "Probably too loose — under 5% — of bills reach you",
+          "Typical — 10–20% — AP at a settled Level 2",
+          "Policy too tight — over a third — of bills reach you"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "If the queue is wrong",
+        "nodes": [
+          "Both are adjustable",
+          "Approval rate and time per item, reported",
+          "Unmanageable? Raise it",
+          "The fix is the threshold, not working faster"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Rejecting should be as fast as approving",
+        "nodes": [
+          "Most systems — reason · routing · comment — to reject",
+          "Here — one action — reason from a short list"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.45,
+      "to": 0.75,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accounting spreadsheet monitor close up",
+          "numbers on computer screen",
+          "financial spreadsheet screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Every correction becomes a labelled example.",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "You still release the payments. Human at any amount and any confidence.",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.4,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing papers pen close up desk",
+          "pen and documents on desk",
+          "documents on office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Still yours",
+        "nodes": [
+          "Releasing payments",
+          "The vendor who calls",
+          "The dispute",
+          "The exception nobody anticipated"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ERP.io, For AP and AR teams"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.6882,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.6882,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Send 50 real bills",
+        "attribution": "Learn more: erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "11:50 by hand. 6 seconds with the agent.",
+      "copy": {
+        "youtubeTitle": "One Vendor Bill: 11:50 by Hand, 6 Seconds for You",
+        "youtubeDescription": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time. With an AI agent parsing, coding, matching and checking it, your part is a 6-second confirmation.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nFor AP and AR teams: https://erp.io/solutions/ap-ar-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time. With an AI agent parsing, coding, matching and checking it, your part is a 6-second confirmation.",
+        "tiktokCaption": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time. With an AI agent parsing, coding, matching and checking it, your part is a 6-second confirmation.",
+        "facebookCaption": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time. With an AI agent parsing, coding, matching and checking it, your part is a 6-second confirmation.",
+        "title": "One Vendor Bill: 11:50 by Hand, 6 Seconds for You",
+        "text": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time. With an AI agent parsing, coding, matching and checking it, your part is a 6-second confirmation.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#APAutomation",
+          "#FinanceTeams"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "23 deployments. No finance team got smaller.",
+      "copy": {
+        "youtubeTitle": "Did AI Shrink the AP Team? 23 Deployments Say No",
+        "youtubeDescription": "Across 23 deployments in the first year, no finance team got smaller and four grew. The keying went; the time went into exceptions, collections and month-end work.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nFor AP and AR teams: https://erp.io/solutions/ap-ar-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Across 23 deployments in the first year, no finance team got smaller and four grew. The keying went; the time went into exceptions, collections and month-end work.",
+        "tiktokCaption": "Across 23 deployments in the first year, no finance team got smaller and four grew. The keying went; the time went into exceptions, collections and month-end work.",
+        "facebookCaption": "Across 23 deployments in the first year, no finance team got smaller and four grew. The keying went; the time went into exceptions, collections and month-end work.",
+        "title": "Did AI Shrink the AP Team? 23 Deployments Say No",
+        "text": "Across 23 deployments in the first year, no finance team got smaller and four grew. The keying went; the time went into exceptions, collections and month-end work.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#FinanceJobs",
+          "#AIinFinance"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "How many bills should still reach you?",
+      "copy": {
+        "youtubeTitle": "AI in Accounts Payable: 10–20% of Bills Should Still Reach You",
+        "youtubeDescription": "For accounts payable at a settled Level 2, typically 10 to 20% of bills still reach a person. More than a third means the policy is too tight; under 5% is probably too loose.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nFor AP and AR teams: https://erp.io/solutions/ap-ar-teams\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "For accounts payable at a settled Level 2, typically 10 to 20% of bills still reach a person. More than a third means the policy is too tight; under 5% is probably too loose.",
+        "tiktokCaption": "For accounts payable at a settled Level 2, typically 10 to 20% of bills still reach a person. More than a third means the policy is too tight; under 5% is probably too loose.",
+        "facebookCaption": "For accounts payable at a settled Level 2, typically 10 to 20% of bills still reach a person. More than a third means the policy is too tight; under 5% is probably too loose.",
+        "title": "AI in Accounts Payable: 10–20% of Bills Should Still Reach You",
+        "text": "For accounts payable at a settled Level 2, typically 10 to 20% of bills still reach a person. More than a third means the policy is too tight; under 5% is probably too loose.",
+        "hashtags": [
+          "#AccountsPayable",
+          "#APAutomation",
+          "#FinanceOps"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "AI for AP and AR teams",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "0 of 23",
+  "youtube": {
+    "title": "AI for AP and AR Teams: What Changes for the People Doing the Work",
+    "description": "Keyed by hand, one vendor bill takes 11 minutes and 50 seconds of touch time; with an agent doing the work, your part is a 6-second confirmation. This is what AI changes for the people who process the transactions in accounts payable and receivable: in 23 deployments measured, no finance team got smaller in the first year and four grew, while the keying gave way to exception handling, collections and month-end work. Payment release stays with a named person at any amount.\n\nERP.io: https://erp.io/\nFor AP and AR teams: https://erp.io/solutions/ap-ar-teams\n\nChapters\n0:00 Intro\n0:18 Sold on headcount\n0:40 Where the AP week goes\n1:13 The AR side and month-end\n1:44 One bill, both ways\n2:19 What happens to the job\n2:54 An exception queue\n3:21 How much still reaches you\n3:52 Rejecting and training\n4:28 What doesn't change\n4:51 Send 50 real bills\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "accounts payable automation",
+      "accounts receivable automation",
+      "AP automation",
+      "AI in finance",
+      "finance team jobs",
+      "exception queue",
+      "AI agents for accounting",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Sold on headcount"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where the AP week goes"
+      },
+      {
+        "segmentId": "n04",
+        "label": "The AR side and month-end"
+      },
+      {
+        "segmentId": "n05",
+        "label": "One bill, both ways"
+      },
+      {
+        "segmentId": "n06",
+        "label": "What happens to the job"
+      },
+      {
+        "segmentId": "n07",
+        "label": "An exception queue"
+      },
+      {
+        "segmentId": "n08",
+        "label": "How much still reaches you"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Rejecting and training"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What doesn't change"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Send 50 real bills"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8.0,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "AI for AP & AR teams",
+      "figure": "0 of 23",
+      "line": "Finance teams shrank",
+      "note": "ERP.io · 23 deployments, first year"
+    },
+    "sh1": {
+      "kicker": "AI accounts payable",
+      "from": "11:50",
+      "figure": "6 sec",
+      "line": "Your part of each bill",
+      "note": "ERP.io · touch time per vendor bill"
+    },
+    "sh2": {
+      "kicker": "AI for AP & AR teams",
+      "figure": "0 of 23",
+      "line": "Teams cut in year one?",
+      "note": "ERP.io · 23 deployments, first year"
+    },
+    "sh3": {
+      "kicker": "AI accounts payable",
+      "figure": "10–20%",
+      "line": "Bills that still reach you",
+      "note": "ERP.io · AP at a settled Level 2"
+    }
+  }
+}
