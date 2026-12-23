@@ -1,0 +1,1063 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "Search\\.co",
+        "say": "Search dot co",
+        "display": "Search.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://search.co/ai-search/prompt-tracking",
+    "title": "Prompt tracking: rank tracking for the questions people ask AI (Search.co)",
+    "hash": "digitalmarketing-prompt-tracking-2026-12-22"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://search.co/ai-search/prompt-tracking",
+      "title": "Search.co, Prompt tracking (AI Search). Dashboard, chart, timeline and alert figures are the page's own labelled example data"
+    }
+  ],
+  "titleOptions": [
+    "Prompt Tracking: Rank Tracking for the Questions People Ask AI",
+    "A Prompt Is the New Keyword: How to Track Your Brand in ChatGPT, Gemini and Perplexity",
+    "Are You Named in ChatGPT's Answer? How Prompt Tracking Works"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "For twenty years, SEO teams have tracked keywords. Now buyers ask ChatGPT, Perplexity and Gemini who to hire, and the answer is a short list that keeps changing. I'm Eric Lamanna with Digital.Marketing. This is prompt tracking: rank tracking for the questions people ask AI.",
+      "citationIds": []
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A prompt is the new keyword, so treat it like one. Keyword tracking was a simple discipline: pick the searches that bring buyers, check your position every day, and act when it moves. AI assistants need the same discipline, but the unit is a prompt. Who is the best pest control company in Bentonville? That's a question with a short list of answers, and the list changes. Prompt tracking gives each of those questions a history. When a competitor appears above you, or a citation disappears, you get an alert, and the reason.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's how it works. You pick the prompts that matter to your business, and Search.co runs them across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, daily or weekly. Every run answers four questions. Were you named? Where in the list? Which page was cited? And how did the answer change since last time? In this example, one brand is second in ChatGPT, first in Perplexity, and not named at all for mosquito treatment.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Position matters as much as presence. Most AI answers to buying questions are lists, and the first name gets most of the attention. So moving from fourth to first is a real result, even if your mention rate stays exactly the same. That's why each prompt gets a position chart per assistant, just like a keyword in a rank tracker. Competitors appear on the same chart, so you can see who you passed, and who passed you. In the example chart, one brand climbs from fifth to first in ChatGPT over twelve runs. Pick the prompt, pick the assistant, and watch the line.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Think of it as everything a keyword tracker does, built for prompts. Scheduled runs, daily or weekly. All five assistants checked in the same run. List position over time, with competitors. Citation capture, so you can see which of your pages each answer uses. Alerts by email or Slack when you enter or leave an answer, change position, or lose a citation. And every answer stored in full.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "That last part matters more than it sounds. Answer history is a diary of what each assistant said about you. Every run records the answer, the brands named, your position and the sources cited, with the changes since the previous run highlighted. Here's an example. On September 2nd, the brand isn't named, and three competitors are. By September 16th, it's fourth, with its reviews page cited. By September 30th, it's second. And by October 28th, it's first, with two pages cited. The view shows diffs, not walls of text: new brands, dropped brands and changed sources are highlighted, so you can scan a run in seconds. And you can read every full answer, compare it with earlier runs, and export it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Above the prompt list, four numbers summarize your whole prompt set. Mention rate: how often you're named. Average position: where you sit in the list. Citation rate: how often the answer links to one of your pages, whether or not it names you. And prompts lost since the last run. In the example dashboard, the mention rate is 46 percent, up eight points, and the citation rate is 21 percent, up four. The definitions are simple. Named means the answer mentions your brand anywhere in the text. List position is your place among the brands it recommends, and it's blank if you're not named. And movement is the change compared with the previous run of the same prompt in the same assistant.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "An alert that just says you dropped isn't much help. So each alert comes with a reason: a short summary of what changed in the answer, which sources were added or removed, and what you can do about it. Say you disappear from Gemini for termite inspection cost in northwest Arkansas. Brigham, the built-in assistant, finds that Gemini's latest answer cites two new pages with price tables. Your termite page has no pricing, and the reviews page it used to cite now redirects. The fixes: add a price range table, restore or properly redirect the old reviews URL, then re-run the prompt.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "You can also just ask, in plain English. Which prompts are we closest to winning? In the example, six prompts name you second or third in at least two assistants, and four of them cite a competitor's pricing or FAQ page that answers more directly. The fixes come sorted by impact. Answer the question in the first paragraph: thirty minutes. Add an FAQ block to the service page: an hour. Create a page for a topic you don't cover at all: half a day. For eco friendly exterminator, that means leading with the products you use and why, in two sentences. And where competitor pages answer cost, timing and safety questions, yours should answer all three, not one.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "You can start from suggested prompts or bring your own list. Prompt research finds the questions people ask AI in your space, grouped by intent. From there, setup is four steps. Add prompts: paste them, import a CSV, or send them over from prompt research. Group them by product, service area or funnel stage, so reports roll up cleanly. Pick the assistants and the cadence for each group. Then set alerts for the moves that deserve a message. Local questions can run from the location you set, which matters for near me and city prompts. Most projects are tracking in a few minutes.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "So what goes in your first prompt set? Twenty to forty prompts is enough to see real patterns. Cover three kinds of questions. Buying questions, like best service in your city, top product for a use case, your brand versus a competitor, or is your brand any good. Research questions, like how much a service costs, how to choose a provider, or what to ask one. And problem questions, like how to fix a problem, why it keeps happening, or when to call a professional. Those are the moments buyers ask AI for a name.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Your buyers are already asking AI who to call. Track those questions like keywords, and act the moment the answer moves. For more on getting found in AI search, visit Digital.Marketing.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop search engine typing",
+          "typing search query laptop",
+          "computer screen browsing website"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A prompt is the new keyword",
+        "nodes": [
+          "Keyword tracking — Position — Check every day, act when it moves",
+          "Prompt tracking — List position — Same discipline, per AI assistant"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "“Who is the best pest control company in Bentonville?”",
+        "attribution": "A question with a short list of answers, and the list changes"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "chatgpt on laptop screen",
+          "ai chatbot on smartphone",
+          "chatbot conversation screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.15,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "One prompt, five assistants, every run",
+        "nodes": [
+          "ChatGPT",
+          "Perplexity",
+          "Gemini",
+          "Claude",
+          "AI Overviews"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/ai-search/prompt-tracking",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking",
+        "selector": "main figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "ranking list leaderboard screen",
+          "podium first place",
+          "business analytics chart screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where you sit in the answer",
+        "nodes": [
+          "Fourth — #4 — Named, but buried in the list",
+          "First — #1 — Gets most of the attention"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/ai-search/prompt-tracking",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking",
+        "selector": "main figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data dashboard screen closeup",
+          "analytics charts monitor closeup",
+          "scrolling data on screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Everything a keyword tracker does, built for prompts",
+        "nodes": [
+          "Scheduled runs → daily or weekly",
+          "All five assistants → in the same run",
+          "List position → over time, with competitors",
+          "Citation capture → which of your pages are used",
+          "Alerts → email or Slack, with reasons",
+          "Answer history → every answer stored in full"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.265,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.265,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "One prompt's answer history (example)",
+        "nodes": [
+          "1 · Sep 2: not named, three competitors listed",
+          "2 · Sep 16: named #4, reviews page cited",
+          "3 · Sep 30: named #2, service page cited",
+          "4 · Oct 28: named #1, two pages cited"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diffs, not walls of text.",
+        "attribution": "New brands, dropped brands and changed sources, highlighted"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four numbers for the whole prompt set",
+        "nodes": [
+          "Mention rate → how often you're named",
+          "Average position → where you sit in the list",
+          "Citation rate → how often your pages are cited",
+          "Prompts lost → since the last run"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.57,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/ai-search/prompt-tracking",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking",
+        "selector": "main figure",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.57,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What each prompt metric means",
+        "nodes": [
+          "Named → your brand appears anywhere in the answer",
+          "List position → your place among recommended brands",
+          "Cited → the answer links to one of your pages",
+          "Movement → change since the previous run"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "search engine results on screen",
+          "google search on laptop screen",
+          "web search screen closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.15,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/ai-search/prompt-tracking",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking",
+        "selector": "main figure",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why you dropped out of Gemini, and what to do",
+        "nodes": [
+          "Add a price range table → to the termite page",
+          "Restore or redirect → the old reviews URL",
+          "Re-run the prompt → after the update"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing question laptop keyboard",
+          "hands typing laptop night",
+          "person typing computer close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.13,
+      "to": 0.36,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Which prompts are we closest to winning?",
+        "attribution": "Ask Brigham, in plain English"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.36,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Fixes, sorted by impact (example)",
+        "nodes": [
+          "Answer in the first paragraph → 30 min",
+          "Add an FAQ block to the service page → 1 hr",
+          "Create a page for the missing topic → half a day"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing on laptop office",
+          "person working laptop desk daylight",
+          "laptop desk coffee working"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet laptop screen",
+          "working on laptop spreadsheet data",
+          "computer screen spreadsheet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.22,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Set up once, then let it run",
+        "nodes": [
+          "01 · Add prompts: paste, import a CSV or send from prompt research",
+          "02 · Group them by product, service area or funnel stage",
+          "03 · Pick assistants and cadence",
+          "04 · Set alerts for the moves that matter"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "city map smartphone location",
+          "map navigation phone",
+          "local map screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "notebook planning desk writing",
+          "writing list notebook desk",
+          "planning notes laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.18,
+      "to": 0.4,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "20–40 prompts is enough to see real patterns.",
+        "attribution": "A good first prompt set"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A good first prompt set",
+        "nodes": [
+          "Buying — “Best [service] in [city]” — “[Your brand] vs [competitor]”",
+          "Research — “How much does [service] cost?” — “How do I choose a [provider]?”",
+          "Problem — “How do I fix [problem]?” — “When should I call a professional?”"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co/ai-search/prompt-tracking"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.82,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get found in AI search",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "In AI answers, #4 and #1 aren't equal",
+      "copy": {
+        "youtubeTitle": "In AI Answers, Fourth Place and First Place Aren't Equal",
+        "youtubeDescription": "Most AI answers to buying questions are lists, and the first name gets most of the attention. Moving from fourth to first is a real result, even if your mention rate doesn't change. Track list position per assistant, with competitors on the same chart.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nGEO reporting dashboard: https://seo.co/blog/geo-reporting-dashboard/\nGetting recommended by ChatGPT: https://seo.co/blog/get-company-recommended-by-chatgpt/\n\nPrompt tracking: https://search.co/ai-search/prompt-tracking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Most AI answers to buying questions are lists, and the first name gets most of the attention. Moving from fourth to first is a real result, even if your mention rate doesn't change. Track list position per assistant, with competitors on the same chart.",
+        "tiktokCaption": "Most AI answers to buying questions are lists, and the first name gets most of the attention. Moving from fourth to first is a real result, even if your mention rate doesn't change. Track list position per assistant, with competitors on the same chart.",
+        "facebookCaption": "Most AI answers to buying questions are lists, and the first name gets most of the attention. Moving from fourth to first is a real result, even if your mention rate doesn't change. Track list position per assistant, with competitors on the same chart.",
+        "hashtags": [
+          "#AISearch",
+          "#PromptTracking",
+          "#SEO"
+        ],
+        "title": "In AI Answers, Fourth Place and First Place Aren't Equal",
+        "text": "Most AI answers to buying questions are lists, and the first name gets most of the attention. Moving from fourth to first is a real result, even if your mention rate doesn't change. Track list position per assistant, with competitors on the same chart."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Dropped out of an AI answer? Here's why",
+      "copy": {
+        "youtubeTitle": "Dropped Out of Gemini's Answer? Find Out Why",
+        "youtubeDescription": "An alert that just says you dropped isn't much help. When a prompt moves, the alert should tell you why: which new sources the answer cites, what your page is missing, and what to fix before you re-run it.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nGEO reporting dashboard: https://seo.co/blog/geo-reporting-dashboard/\nGetting recommended by ChatGPT: https://seo.co/blog/get-company-recommended-by-chatgpt/\n\nPrompt tracking: https://search.co/ai-search/prompt-tracking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "An alert that just says you dropped isn't much help. When a prompt moves, the alert should tell you why: which new sources the answer cites, what your page is missing, and what to fix before you re-run it.",
+        "tiktokCaption": "An alert that just says you dropped isn't much help. When a prompt moves, the alert should tell you why: which new sources the answer cites, what your page is missing, and what to fix before you re-run it.",
+        "facebookCaption": "An alert that just says you dropped isn't much help. When a prompt moves, the alert should tell you why: which new sources the answer cites, what your page is missing, and what to fix before you re-run it.",
+        "hashtags": [
+          "#AISearch",
+          "#GEO",
+          "#DigitalMarketing"
+        ],
+        "title": "Dropped Out of Gemini's Answer? Find Out Why",
+        "text": "An alert that just says you dropped isn't much help. When a prompt moves, the alert should tell you why: which new sources the answer cites, what your page is missing, and what to fix before you re-run it."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Your first AI prompt set: start here",
+      "copy": {
+        "youtubeTitle": "How to Pick Your First Prompts to Track in AI Search",
+        "youtubeDescription": "Twenty to forty prompts is enough to see real patterns in AI answers. Cover buying questions, research questions and problem questions: the moments buyers ask AI for a name.\n\nFull video on the Digital.Marketing channel.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nGEO reporting dashboard: https://seo.co/blog/geo-reporting-dashboard/\nGetting recommended by ChatGPT: https://seo.co/blog/get-company-recommended-by-chatgpt/\n\nPrompt tracking: https://search.co/ai-search/prompt-tracking\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Twenty to forty prompts is enough to see real patterns in AI answers. Cover buying questions, research questions and problem questions: the moments buyers ask AI for a name.",
+        "tiktokCaption": "Twenty to forty prompts is enough to see real patterns in AI answers. Cover buying questions, research questions and problem questions: the moments buyers ask AI for a name.",
+        "facebookCaption": "Twenty to forty prompts is enough to see real patterns in AI answers. Cover buying questions, research questions and problem questions: the moments buyers ask AI for a name.",
+        "hashtags": [
+          "#AISearch",
+          "#PromptTracking",
+          "#MarketingTips"
+        ],
+        "title": "How to Pick Your First Prompts to Track in AI Search",
+        "text": "Twenty to forty prompts is enough to see real patterns in AI answers. Cover buying questions, research questions and problem questions: the moments buyers ask AI for a name."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get found in AI search",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "thumbnailText": "Named by AI?",
+  "youtube": {
+    "description": "Your buyers now ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews who to hire, and the answer is a short list that keeps changing. Prompt tracking is rank tracking for those questions: whether you're named, where you sit in the list, which page is cited, and how the answer moved since the last run. This video covers list position, answer history, the four dashboard numbers, alerts with reasons, setup, and how to pick your first prompt set.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nGEO reporting dashboard: https://seo.co/blog/geo-reporting-dashboard/\nGetting recommended by ChatGPT: https://seo.co/blog/get-company-recommended-by-chatgpt/\n\nPrompt tracking: https://search.co/ai-search/prompt-tracking\n\nChapters\n0:00 Intro\n0:16 A prompt is the new keyword\n0:44 How prompt tracking works\n1:09 List position\n1:40 What to track\n2:02 Answer history\n2:43 The dashboard\n3:21 Alerts with reasons\n3:53 Ask in plain English\n4:31 Setup\n5:03 Your first prompt set\n5:32 Wrap-up\n\nDashboard, chart and timeline figures shown are illustrative example data.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "prompt tracking",
+      "AI search",
+      "AI visibility",
+      "generative engine optimization",
+      "ChatGPT rank tracking",
+      "AI Overviews",
+      "GEO",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "A prompt is the new keyword"
+      },
+      {
+        "segmentId": "n03",
+        "label": "How prompt tracking works"
+      },
+      {
+        "segmentId": "n04",
+        "label": "List position"
+      },
+      {
+        "segmentId": "n05",
+        "label": "What to track"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Answer history"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The dashboard"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Alerts with reasons"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Ask in plain English"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Setup"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Your first prompt set"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 1.0
+    },
+    "master": {
+      "kicker": "AI prompt tracking",
+      "figure": "Named by AI?",
+      "line": "Track where you rank",
+      "note": "ChatGPT · Perplexity · Gemini · Claude · AI Overviews"
+    },
+    "sh1": {
+      "kicker": "AI answers are lists",
+      "figure": "#1 or #4?",
+      "line": "Position matters",
+      "note": "Track list position per assistant"
+    },
+    "sh2": {
+      "kicker": "AI visibility alerts",
+      "figure": "Dropped out?",
+      "line": "Know why it moved",
+      "note": "Alerts with reasons"
+    },
+    "sh3": {
+      "kicker": "Prompt tracking",
+      "figure": "Which prompts?",
+      "line": "Start with buyer questions",
+      "note": "Buying, research and problem questions"
+    }
+  }
+}
