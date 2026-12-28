@@ -1,0 +1,991 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "7345954865384e9792d3111dc80e228b"
+  },
+  "source": {
+    "url": "https://erp.io/ai/what-is-ai-erp",
+    "title": "What is AI ERP? — erp.io",
+    "hash": "erpio-ai-what-is-ai-erp-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/ai/what-is-ai-erp",
+      "title": "What is AI ERP?, erp.io (retrieved Dec 28, 2026). Definition (work initiated by software, governed by people); system of record vs. system of action; what it is not (chat panel, autocomplete, rules engines 'for thirty years', autonomous finance); levels L0 reporting – L4 autonomous, 'we build here' at L3; the six requirements; the objective → agent → policy → approval → engine → ledger path; retrofit argument; 'our interest, disclosed'; FAQ answers. No measured statistics on the page."
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most products sold as AI ERP today aren't AI ERP. Not if the definition has to exclude anything. I'm Tim Carter with ERP.io, and here's a definition that does. AI ERP is software where the work is started by software, and governed by people.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Start with traditional ERP. It's a system of record. It stores what people did. A person opens a screen, enters a transaction, and the system remembers it, accurately and permanently. That's genuinely valuable, and it's the entire design. AI ERP is a system of record and a system of action. It still stores what happened, with the same rigour. But a meaningful share of what happened was started by software: a bill read and coded, a reconciliation performed, a close task completed, a chase drafted.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "People move from performing the work to governing it, and handling the exceptions. A bill arrives, and an agent codes it and routes it. A bank feed updates, or a contract is signed, and something picks it up, without anyone opening a screen. So the question isn't how clever the model is. It's who is responsible for noticing the work exists.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "That makes it easy to say what AI ERP is not. It's not a chat panel. A conversational interface over your reports is useful, but it's entirely person-initiated. Nothing happens until somebody opens it and types, so it hasn't changed who does the work. It's not better autocomplete. Suggesting the account you probably want speeds up data entry. It doesn't remove it. And it's not automation in the old sense. Rules engines have been in ERP for thirty years. If X, then Y is deterministic and brittle. It fails on the first document that doesn't match the pattern, which is why nobody calls their rules engine AI.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "It's not autonomous finance, either. Nobody should want software closing periods, releasing funds or signing assertions. Those need a person, for reasons of governance, not technology. A vendor promising them is describing a liability. Picture five levels. Level zero is reporting. Level one is assistive. Level two is a copilot. Level three is agentic: software initiates, and a person governs. Level four is autonomous. AI ERP lives at level three, and that's where we build. Not at level four.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "So what does level three actually require? Six things, and you need all six, or it's a copilot. They're not features. They're the conditions under which software starting financial work is safe enough to allow. One: software initiates. Work begins without a person opening a screen. That's the load-bearing criterion. Two: an explicit authority model. What the software may do, at what threshold, in what scope, enforced in code rather than described in a prompt.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Without that, initiation is a liability, not a capability. Three: a deterministic execution layer. The model proposes, and something that isn't a model decides whether it posts. A ledger needs a guarantee, and models produce likelihoods. So the path runs from the objective, to the agent that proposes, to the policy that validates, to an approval where one is required. Then the engine executes, and the ledger records. Anything that fails policy goes to a human exception queue.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Four: an audit trail built for it. The model version, context, source records, reasoning, confidence, the policy applied, the approver and the resulting entry, in the same schema as human actions. Five: one data model. An agent reasoning about a bill needs the contract, the purchase order, the budget and the payment history. Six systems joined by a nightly sync can't supply that. Six: measured accuracy. Straight-through rate and confidently-wrong rate, per workflow, against your own corrections, with regression gates. Otherwise, \"it works well\" is just an assertion.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "That's why AI ERP is hard to retrofit. Every incumbent will ship credible AI features, and some will be better than ours in specific places. What's hard to add later is the architecture underneath: a permission model for what software may do, an audit schema that records reasoning and confidence beside the entry, and a policy engine between intention and execution. Those aren't features you add in a release. A system designed around human-initiated screens has to be substantially rebuilt. That's the real difference between AI-native and AI-enabled.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Do you need AI ERP? Honestly, not necessarily. If your close works, you have one entity, and the pain is really a reporting gap, you have a reporting problem. Agentic automation earns its place where the volume of routine financial work is genuinely consuming people. And our interest, disclosed: we sell an AI ERP platform, so this definition isn't disinterested. Judge it on whether the six requirements are the right ones, and note that it also excludes the autonomous finance that would be commercially convenient for us to promise.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "So here's the test. If a product can't start work on its own, can't express an authority model, and can't show you an audit record with the model version and the policy on it, the phrase AI ERP is doing no work. Want to know which of your workflows are ready to hand to an agent? Get a free assessment at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What is AI ERP?",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/what-is-ai-erp",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.5,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing data entry keyboard close up",
+          "hands typing on keyboard office",
+          "computer keyboard typing close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Record vs. action",
+        "nodes": [
+          "Traditional ERP — a system of record: it stores what people did",
+          "AI ERP — a system of record and a system of action: software starts a share of the work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "invoice paper documents desk",
+          "stack of invoices paperwork",
+          "paper bills documents close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Software initiates, a person governs",
+        "nodes": [
+          "A bill arrives",
+          "An agent codes it",
+          "It routes it",
+          "A person governs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Who is responsible for noticing the work exists?",
+        "attribution": "Not how clever the model is"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing smartphone close up",
+          "typing text message phone hands",
+          "hands typing on laptop close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.12,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What AI ERP is not",
+        "nodes": [
+          "A chat panel: person-initiated",
+          "Better autocomplete: data entry, faster",
+          "Old-style rules: if X, then Y"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 0.8,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "mechanical gears turning close up",
+          "clockwork gears mechanism",
+          "machine gears rotating"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Brittle: it fails on the first document that doesn't match.",
+        "attribution": "Rules engines have been in ERP for thirty years"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Not autonomous finance.",
+        "attribution": "Closing periods, releasing funds and signing assertions need a person"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Five levels: we build at level 3",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/what-is-ai-erp",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".mat",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.425,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.425,
+      "to": 0.655,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "All six, or it's a copilot",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/what-is-ai-erp",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "#requires .grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.655,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "2 · An explicit authority model",
+        "nodes": [
+          "Enforced in code — what it may do, at what threshold, in what scope",
+          "Not described in a prompt — that makes initiation a liability"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer code on screen",
+          "programming code monitor",
+          "source code screen scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.15,
+      "to": 0.42,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Models produce likelihoods. A ledger needs a guarantee.",
+        "attribution": "3 · A deterministic execution layer"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI proposes. Policy validates. The engine executes.",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/ai/what-is-ai-erp",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "4 · An audit trail built for it",
+        "nodes": [
+          "Model version and context",
+          "Source records and reasoning",
+          "Confidence and the policy applied",
+          "Approver and resulting entry"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.36,
+      "to": 0.66,
+      "visual": {
+        "type": "diagram",
+        "template": "architecture",
+        "title": "5 · One data model",
+        "nodes": [
+          "Bill",
+          "Contract",
+          "Purchase order",
+          "Budget",
+          "Payment history"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "6 · Measured accuracy",
+        "nodes": [
+          "Straight-through rate",
+          "Confidently-wrong rate",
+          "Per workflow, against your corrections",
+          "Regression gates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "construction scaffolding building",
+          "building foundation construction site",
+          "architecture blueprint plans desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.16,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Hard to add later",
+        "nodes": [
+          "A permission model for what software may do",
+          "An audit schema: reasoning and confidence beside the entry",
+          "A policy engine between intention and execution"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "AI-native vs. AI-enabled",
+        "nodes": [
+          "AI-enabled — AI features shipped in a release",
+          "AI-native — the execution path is designed for software to initiate"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Do you need AI ERP?",
+        "nodes": [
+          "Maybe not — your close works, one entity, the pain is a reporting gap",
+          "Yes, where — routine financial work is genuinely consuming people"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant calculator desk paperwork",
+          "finance documents calculator desk",
+          "calculator spreadsheet desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Our interest, disclosed: we sell an AI ERP platform.",
+        "attribution": "Judge the definition on whether the six requirements are the right ones"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The test",
+        "nodes": [
+          "Can it start work on its own?",
+          "Can it express an authority model?",
+          "Does its audit record show model version and policy?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.825,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.825,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get a free assessment",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "What Is AI ERP? Six Requirements, and What It's Not",
+    "AI ERP, Defined: Software Starts the Work, People Govern It",
+    "Is It Really AI ERP? Six Requirements to Check"
+  ],
+  "title": "What Is AI ERP? Six Requirements, and What It's Not",
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Three things AI ERP is not",
+      "copy": {
+        "title": "A Chat Panel Isn't AI ERP (Neither Is Autocomplete)",
+        "text": "AI ERP isn't a chat panel: a conversational interface over reports is person-initiated, so it hasn't changed who does the work. It isn't better autocomplete, which speeds up data entry without removing it. And it isn't old-style rules automation, which fails on the first document that doesn't match the pattern.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#AI",
+          "#Accounting"
+        ],
+        "youtubeTitle": "A Chat Panel Isn't AI ERP (Neither Is Autocomplete)",
+        "youtubeDescription": "AI ERP isn't a chat panel: a conversational interface over reports is person-initiated, so it hasn't changed who does the work. It isn't better autocomplete, which speeds up data entry without removing it. And it isn't old-style rules automation, which fails on the first document that doesn't match the pattern.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Should software close your books?",
+      "copy": {
+        "title": "Should Software Close Your Books? The Five Levels of AI ERP",
+        "text": "Nobody should want software closing periods, releasing funds or signing assertions: those need a person, for reasons of governance rather than technology. From level 0 (reporting) to level 4 (autonomous), AI ERP lives at level 3, agentic: software initiates, and a person governs.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#AIinFinance",
+          "#Finance"
+        ],
+        "youtubeTitle": "Should Software Close Your Books? The Five Levels of AI ERP",
+        "youtubeDescription": "Nobody should want software closing periods, releasing funds or signing assertions: those need a person, for reasons of governance rather than technology. From level 0 (reporting) to level 4 (autonomous), AI ERP lives at level 3, agentic: software initiates, and a person governs.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Do you even need AI ERP?",
+      "copy": {
+        "title": "Do You Need AI ERP? Not Necessarily",
+        "text": "If your close works, you have one entity, and the pain is a reporting gap, you have a reporting problem, not an AI ERP problem. Agentic automation earns its place where the volume of routine financial work is genuinely consuming people. And our interest, disclosed: ERP.io sells an AI ERP platform.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#CFO",
+          "#Accounting"
+        ],
+        "youtubeTitle": "Do You Need AI ERP? Not Necessarily",
+        "youtubeDescription": "If your close works, you have one entity, and the pain is a reporting gap, you have a reporting problem, not an AI ERP problem. Agentic automation earns its place where the volume of routine financial work is genuinely consuming people. And our interest, disclosed: ERP.io sells an AI ERP platform.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get a free assessment",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "What Is AI ERP? Six Requirements, and What It's Not",
+    "description": "AI ERP means ERP software where the work is started by software and governed by people: not ERP with a chat panel, and not ERP with better autocomplete. Tim Carter of ERP.io explains the difference between a system of record and a system of action, the five levels from reporting to autonomous, the six requirements a product needs before it can be trusted to initiate financial work, and why that architecture is hard to retrofit.\n\nERP.io: https://erp.io/\nWhat is AI ERP?: https://erp.io/ai/what-is-ai-erp\n\nChapters\n0:00 Intro\n0:16 System of record vs. system of action\n0:47 Who notices the work\n1:07 What AI ERP is not\n1:43 Not autonomous: five levels\n2:15 The six requirements\n2:42 A deterministic execution layer\n3:12 Audit trail, one data model, accuracy\n3:48 Why it can't be retrofitted\n4:21 Do you need AI ERP?\n4:53 The test\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI ERP",
+      "what is AI ERP",
+      "agentic ERP",
+      "AI in accounting",
+      "ERP AI agents",
+      "AI-native ERP",
+      "finance automation",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "System of record vs. system of action"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Who notices the work"
+      },
+      {
+        "segmentId": "n04",
+        "label": "What AI ERP is not"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Not autonomous: five levels"
+      },
+      {
+        "segmentId": "n06",
+        "label": "The six requirements"
+      },
+      {
+        "segmentId": "n07",
+        "label": "A deterministic execution layer"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Audit trail, one data model, accuracy"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Why it can't be retrofitted"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Do you need AI ERP?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The test"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4,
+      "crop": "800:900:525:0"
+    },
+    "master": {
+      "kicker": "AI ERP",
+      "figure": "Chat ≠ AI ERP",
+      "line": "Who starts the work?",
+      "note": "erp.io/ai/what-is-ai-erp"
+    },
+    "sh1": {
+      "kicker": "AI ERP",
+      "figure": "Not a chat panel",
+      "line": "Or autocomplete",
+      "note": "erp.io/ai/what-is-ai-erp"
+    },
+    "sh2": {
+      "kicker": "AI ERP",
+      "figure": "Autonomous?",
+      "line": "Nobody should want it",
+      "note": "erp.io/ai/what-is-ai-erp"
+    },
+    "sh3": {
+      "kicker": "AI ERP",
+      "figure": "Need it?",
+      "line": "Not necessarily",
+      "note": "erp.io/ai/what-is-ai-erp"
+    }
+  },
+  "thumbnailText": "Chat ≠ AI ERP"
+}
