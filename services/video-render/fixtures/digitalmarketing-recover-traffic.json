@@ -1,0 +1,991 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "Search\\.co",
+        "say": "Search dot co",
+        "display": "Search.co"
+      },
+      {
+        "match": "maid\\.co",
+        "say": "Maid dot co",
+        "display": "maid.co"
+      },
+      {
+        "match": "\\bSERP\\b",
+        "say": "serp",
+        "display": "SERP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "source": {
+    "url": "https://search.co/solutions/recover-traffic",
+    "title": "Recover Lost Search Traffic: Find the Cause | Search.co",
+    "hash": "digitalmarketing-recover-traffic-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://search.co/solutions/recover-traffic",
+      "title": "Search.co, Recover lost search traffic: find the cause (example data for a sample site, maid.co; fetched 2026-12-28)"
+    }
+  ],
+  "titleOptions": [
+    "Lost Search Traffic? Find the Cause Before You Fix Anything",
+    "Why Did My Organic Traffic Drop? How to Find the Real Cause",
+    "Traffic Recovery: Diagnose the Drop Before You Change Anything"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Say your organic clicks just fell 30 percent. The instinct is to rewrite pages or chase links. Don't, not yet. I'm Samuel Edwards with Digital.Marketing, and this is how to find what dropped, and why, before you change anything.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Most recovery work fails because it fixes the wrong thing. A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview, or a Google update. Each one calls for a different fix. When traffic falls, the instinct is to rewrite pages or build links. But if the real cause was a broken redirect, a new AI Overview, or a competitor's fresh guide, that work doesn't help. It can even make the next diagnosis harder. So diagnose first, and fix second: find what dropped, and why, before you touch a single page.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "There are six likely causes, and you can check them in one pass. Rank history: which keywords moved, by how much, and whether the ranking URL changed. Search Console: clicks and impressions by page and query, before and after. It keeps months of history, so you can compare even if you weren't tracking rankings before the drop. Crawl diff: errors, redirects, canonicals and noindex tags that changed. SERP features that appeared above you. New competitors in the top ten. And AI answers: whether assistants and AI Overviews still cite you.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Take an example: a house cleaning site, maid.co, that lost 30 percent of its organic clicks. Start with the pages and queries that lost clicks. Connect Search Console, and compare the weeks before and after the drop for every page and query. Here, that's four weeks before against four weeks after. The cost page fell from 1,240 clicks to 410, down 67 percent. The cleaning checklist post fell 43 percent. The move-out page lost 13 percent, and the Denver page barely moved. A loss spread across the whole site points one way. A loss on one section, or a handful of queries, points another.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next, put every possible cause on one timeline. On September 2, a new page template went live. On September 4, the crawl diff showed 84 pages had lost their canonical tag. On September 6, an AI Overview appeared on cost queries. On September 9, a competitor's guide entered position three. And on September 10, clicks fell 31 percent. Your changes, Google's changes and your competitors' changes, lined up against the drop, so you can see which one fits. If none of them fit, and losses are spread across many sites in your space, an update is the likely explanation.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Many drops follow a release, so compare this crawl with the last one. Look for pages that started returning errors, lost canonical tags, picked up noindex, or fell out of internal linking. Group the new, fixed and worsened issues by section, and put the issues on pages that lost clicks at the top. Here, that's 84 blog posts with the canonical removed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Sometimes the page didn't move. The results page did. If your position held but your clicks fell, something probably appeared above you. maid.co's cost page still ranks number three, on page one, for house cleaning cost. But the new AI Overview cites a competitor, a pricing guide and a local listing, and doesn't mention maid.co at all. So log the SERP features on every check: AI Overviews, snippets, video and local packs, and whether the new Overview cites you. That's not a ranking problem. If the Overview cites competitors and not you, that's the gap to close.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Put it together, and you get the cause and the fix in one answer. There were two causes. The September 2 release removed canonical tags from 84 blog posts, and those posts lost 43 percent of their clicks. Separately, the AI Overview on cost queries doesn't cite the cost page, so its clicks fell 67 percent. Then sort the fixes by impact. Restore the canonical tags on the blog template: 30 minutes, and one fix covers all 84 pages. Put a direct answer at the top of the cost page: one hour. Refresh the checklist post: half a day.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then turn the fixes into a plan with dates, not a list of hopes. Day one: fix what broke. Revert or repair the technical changes from the crawl diff, and request a recrawl of the key pages in Search Console. Week one: rework the pages that lost clicks to AI Overviews or snippets, so they lead with the answer. Weeks two to four: match competitor depth on the pages a competitor overtook. Weeks four to eight: track daily, re-crawl, and report what came back.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "And track the recovery query by query. In the example, the blog posts won back 96 percent of their clicks after the canonical fix, and the move-out page 100 percent. The checklist post is at 82 percent, and the cost page at 71. Set alerts for when lost queries recover or slip again, and re-crawl weekly, so the fix stays fixed.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Will your traffic come back? No one can promise that. Technical drops often recover once they're fixed. Drops from new competitors or AI Overviews need content work, and take longer. So find the cause first, with Search.co, linked below. And for marketing that compounds, talk to us at Digital.Marketing. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "analytics report on laptop desk",
+          "laptop on desk with charts",
+          "hands using laptop graphs"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A traffic drop has a cause",
+        "nodes": [
+          "A technical change",
+          "A new competitor",
+          "A SERP feature",
+          "An AI Overview",
+          "A Google update"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diagnose first. Fix second.",
+        "attribution": "Most recovery work fixes the wrong thing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet data laptop screen",
+          "laptop screen data close up",
+          "scrolling on laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.12,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six causes, checked in one pass",
+        "nodes": [
+          "Rank history → what moved",
+          "Search Console → clicks before vs. after",
+          "Crawl diff → what changed",
+          "SERP features → what appeared above you",
+          "Competitors → new pages in the top ten",
+          "AI answers → are you still cited?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cleaning supplies bucket",
+          "cleaning spray bottle wiping counter",
+          "wiping kitchen counter close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.62,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Clicks to the cost page, 4 weeks after vs. before the drop",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Clicks to the cost page",
+            "value": -67,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data (maid.co) · search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics laptop screen",
+          "laptop analytics charts office desk",
+          "computer monitor graphs office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Three sides of every drop",
+        "nodes": [
+          "Your side — Releases — Crawl-over-crawl changes, pages that moved or broke",
+          "Google's side — SERP changes — New SERP features and AI Overviews",
+          "Competitors — New pages — Entering the top ten for the queries you lost"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.508,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.508,
+      "to": 0.8,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "figure",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "html code on computer screen",
+          "programming code scrolling screen",
+          "web developer code monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing laptop keyboard close up",
+          "typing on laptop keyboard",
+          "laptop keyboard typing night"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.12,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "figure",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Logged on every check",
+        "nodes": [
+          "AI Overviews",
+          "Featured snippets",
+          "Video",
+          "Local packs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "If the Overview cites competitors and not you, that's the gap to close.",
+        "attribution": "search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "div[class*=\"lg:grid-cols-[0.95fr_1.2fr]\"] > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 0.55,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "blog posts lost their canonical tag in one release",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "blog posts",
+            "value": 84,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data (maid.co) · search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://search.co/solutions/recover-traffic",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data · search.co",
+        "selector": "div[class*=\"lg:grid-cols-[0.95fr_1.2fr]\"] > div",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk notebook",
+          "planner calendar writing",
+          "wall calendar planning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "",
+        "nodes": [
+          "1 · Day 1: fix what broke, request a recrawl",
+          "2 · Week 1: lead with the answer",
+          "3 · Weeks 2–4: match competitor depth",
+          "4 · Weeks 4–8: track, re-crawl, report"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Clicks recovered vs. before the drop (example data)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Blog posts",
+            "value": 96,
+            "citationId": "c0"
+          },
+          {
+            "label": "Move-out",
+            "value": 100,
+            "citationId": "c0"
+          },
+          {
+            "label": "Checklist",
+            "value": 82,
+            "citationId": "c0"
+          },
+          {
+            "label": "Cost page",
+            "value": 71,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Example data (maid.co) · search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "smartphone notification on desk",
+          "phone screen notification hand",
+          "laptop and phone on desk work"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.285,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Technical drops often recover once fixed. AI Overview drops need content work.",
+        "attribution": "search.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.285,
+      "to": 0.82,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Find what dropped, and why",
+        "attribution": "digital.marketing"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Your rank held. Your clicks didn't.",
+      "copy": {
+        "youtubeTitle": "Your Rank Held but Your Clicks Fell: Check the Results Page",
+        "youtubeDescription": "Sometimes the page doesn't move, the results page does. If your position held but clicks fell, check what appeared above you, and whether the new AI Overview cites you or your competitors.\n\nFind the cause of a traffic drop: https://search.co/solutions/recover-traffic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nTraffic dropped but rankings held: https://seo.co/traffic-dropped-keyword-rankings-remain/\nWhy Google rankings drop and how to fix it: https://seo.co/rankings-drop/\nHow to tell if there was a Google update: https://seo.co/google-update/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Sometimes the page doesn't move, the results page does. If your position held but clicks fell, check what appeared above you, and whether the new AI Overview cites you or your competitors.",
+        "tiktokCaption": "Sometimes the page doesn't move, the results page does. If your position held but clicks fell, check what appeared above you, and whether the new AI Overview cites you or your competitors.",
+        "facebookCaption": "Sometimes the page doesn't move, the results page does. If your position held but clicks fell, check what appeared above you, and whether the new AI Overview cites you or your competitors.",
+        "title": "Your Rank Held but Your Clicks Fell: Check the Results Page",
+        "text": "Sometimes the page doesn't move, the results page does. If your position held but clicks fell, check what appeared above you, and whether the new AI Overview cites you or your competitors.",
+        "hashtags": [
+          "#SEO",
+          "#AIOverviews",
+          "#TrafficDrop"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Find which pages dropped first",
+      "copy": {
+        "youtubeTitle": "Lost 30% of Your Organic Clicks? Start With Which Pages Dropped",
+        "youtubeDescription": "Before you fix a traffic drop, compare four weeks before and after, page by page. A loss spread across the whole site points one way; a loss on one section or a few queries points another. Example data from a sample site.\n\nFind the cause of a traffic drop: https://search.co/solutions/recover-traffic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nTraffic dropped but rankings held: https://seo.co/traffic-dropped-keyword-rankings-remain/\nWhy Google rankings drop and how to fix it: https://seo.co/rankings-drop/\nHow to tell if there was a Google update: https://seo.co/google-update/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Before you fix a traffic drop, compare four weeks before and after, page by page. A loss spread across the whole site points one way; a loss on one section or a few queries points another. Example data from a sample site.",
+        "tiktokCaption": "Before you fix a traffic drop, compare four weeks before and after, page by page. A loss spread across the whole site points one way; a loss on one section or a few queries points another. Example data from a sample site.",
+        "facebookCaption": "Before you fix a traffic drop, compare four weeks before and after, page by page. A loss spread across the whole site points one way; a loss on one section or a few queries points another. Example data from a sample site.",
+        "title": "Lost 30% of Your Organic Clicks? Start With Which Pages Dropped",
+        "text": "Before you fix a traffic drop, compare four weeks before and after, page by page. A loss spread across the whole site points one way; a loss on one section or a few queries points another. Example data from a sample site.",
+        "hashtags": [
+          "#SEO",
+          "#GoogleSearchConsole",
+          "#TrafficDrop"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Most traffic recovery fixes the wrong thing",
+      "copy": {
+        "youtubeTitle": "Why Most Traffic Recovery Work Fixes the Wrong Thing",
+        "youtubeDescription": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Rewriting pages won't help if the cause was a broken redirect. Diagnose first, fix second.\n\nFind the cause of a traffic drop: https://search.co/solutions/recover-traffic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nTraffic dropped but rankings held: https://seo.co/traffic-dropped-keyword-rankings-remain/\nWhy Google rankings drop and how to fix it: https://seo.co/rankings-drop/\nHow to tell if there was a Google update: https://seo.co/google-update/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Rewriting pages won't help if the cause was a broken redirect. Diagnose first, fix second.",
+        "tiktokCaption": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Rewriting pages won't help if the cause was a broken redirect. Diagnose first, fix second.",
+        "facebookCaption": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Rewriting pages won't help if the cause was a broken redirect. Diagnose first, fix second.",
+        "title": "Why Most Traffic Recovery Work Fixes the Wrong Thing",
+        "text": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Rewriting pages won't help if the cause was a broken redirect. Diagnose first, fix second.",
+        "hashtags": [
+          "#SEO",
+          "#TrafficRecovery",
+          "#DigitalMarketing"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Find what dropped, and why",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Lost Search Traffic? Find the Cause Before You Fix Anything",
+    "description": "A traffic drop has a cause: a technical change, a new competitor, a SERP feature, an AI Overview or a Google update. Samuel Edwards walks through how to find which pages dropped and why before changing anything, using an example site that lost 30% of its organic clicks, then how to sort the fixes, plan the recovery with dates and track it query by query.\n\nFind the cause of a traffic drop: https://search.co/solutions/recover-traffic\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nTraffic dropped but rankings held: https://seo.co/traffic-dropped-keyword-rankings-remain/\nWhy Google rankings drop and how to fix it: https://seo.co/rankings-drop/\nHow to tell if there was a Google update: https://seo.co/google-update/\n\nChapters\n0:00 Intro\n0:13 Diagnose first\n0:45 Six causes to check\n1:16 Where it dropped\n1:54 One timeline\n2:27 Compare crawls\n2:48 SERP and AI changes\n3:19 The cause and the fixes\n3:51 A dated recovery plan\n4:17 Track the comeback\n4:38 Will traffic come back?\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "traffic drop",
+      "recover lost traffic",
+      "organic traffic drop",
+      "Google Search Console",
+      "AI Overviews",
+      "SEO",
+      "technical SEO",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Diagnose first"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Six causes to check"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where it dropped"
+      },
+      {
+        "segmentId": "n05",
+        "label": "One timeline"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Compare crawls"
+      },
+      {
+        "segmentId": "n07",
+        "label": "SERP and AI changes"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The cause and the fixes"
+      },
+      {
+        "segmentId": "n09",
+        "label": "A dated recovery plan"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Track the comeback"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Will traffic come back?"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.0
+    },
+    "master": {
+      "kicker": "Organic clicks",
+      "figure": "−30%",
+      "line": "Find the cause first",
+      "note": "Example site, Search Console data · search.co"
+    },
+    "sh1": {
+      "kicker": "Still ranks #3",
+      "figure": "Not cited",
+      "line": "Rank held, clicks fell",
+      "note": "Example: the AI Overview cites competitors · search.co"
+    },
+    "sh2": {
+      "kicker": "Cost page clicks",
+      "from": "1,240",
+      "figure": "410",
+      "line": "Which pages dropped?",
+      "note": "Example data, 4 weeks before vs. after · search.co"
+    },
+    "sh3": {
+      "kicker": "Traffic recovery",
+      "figure": "Wrong fix?",
+      "line": "Diagnose the drop first",
+      "note": "Technical · SERP · AI Overview · competitor · update"
+    }
+  }
+}
