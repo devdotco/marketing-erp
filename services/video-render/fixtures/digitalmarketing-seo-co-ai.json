@@ -1,0 +1,952 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "SEO\\.co",
+        "say": "S E O dot co",
+        "display": "SEO.co"
+      },
+      {
+        "match": "You\\.com",
+        "say": "You dot com",
+        "display": "You.com"
+      },
+      {
+        "match": "JSON-LD",
+        "say": "Jason L D",
+        "display": "JSON-LD"
+      },
+      {
+        "match": "FAQPage",
+        "say": "F A Q page",
+        "display": "FAQPage"
+      },
+      {
+        "match": "\\bFAQ\\b",
+        "say": "F A Q",
+        "display": "FAQ"
+      },
+      {
+        "match": "\\bHowTo\\b",
+        "say": "How To",
+        "display": "HowTo"
+      },
+      {
+        "match": "\\bGEO\\b",
+        "say": "G E O",
+        "display": "GEO"
+      },
+      {
+        "match": "\\bAEO\\b",
+        "say": "A E O",
+        "display": "AEO"
+      },
+      {
+        "match": "\\bLLM\\b",
+        "say": "L L M",
+        "display": "LLM"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://seo.co/ai/",
+    "title": "AI SEO & GEO Services: Generative Engine Optimization | SEO.co",
+    "hash": "digitalmarketing-seo-co-ai-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://seo.co/ai/",
+      "title": "SEO.co, AI SEO & GEO services: generative engine optimization (fetched 2026-12-28)"
+    }
+  ],
+  "titleOptions": [
+    "AI SEO & GEO Explained: How to Get Cited by ChatGPT and AI Overviews",
+    "GEO vs. SEO: Ranking Is Not the Same as Being Cited",
+    "Generative Engine Optimization: How AI Answers Pick Their Sources"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Ask ChatGPT or Perplexity a question, and the model writes the answer and lists its sources. For 25 years, SEO meant ranking a page for a keyword. Now the game is being one of those sources. I'm Eric Lamanna with Digital.Marketing, and this is how generative engine optimization gets your brand cited.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "That discipline is called GEO, generative engine optimization. Its close cousin is AEO, answer engine optimization: making your content the answer an engine gives. Together with LLM visibility, they cover ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews, plus Microsoft Copilot, You.com, and voice assistants like Siri and Alexa.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Traditional SEO optimizes for rankings: keywords, backlinks, positions, click-through and page-level signals. GEO optimizes for being quoted inside a generated answer: entities, citations, knowledge graphs, answer quality, and how well a language model understands you. The mechanics overlap. Technical SEO, content quality and link authority still matter. But the goal is different: ranking, versus being cited. And GEO doesn't replace SEO. Google still drives most discovery, and AI Overviews sit on top of the organic results.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Every answer engine moves a question through roughly the same five stages. Entity: is your brand recognized as a real-world entity in knowledge graphs? Crawl: is your content rendered and parsed the way language-model pipelines do it? Index: is it stored as structured facts, with citations and source confidence? Retrieve: does it surface when a buyer asks? And cite: are you the named source in the answer? GEO improves your odds at every one of those steps, and SEO.co's Head of SEO agent checks each one on every scan.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "No single tactic gets you cited. GEO is six disciplines working together. First, AI-optimized content: short, self-contained answers and fact-dense sections, written to be quoted. Second, entity and knowledge-graph work: Wikidata, a Knowledge Panel, and consistent mentions everywhere, so models can tell your brand is one real thing. Third, structured data: FAQPage, HowTo, Article and Organization schema as JSON-LD, checked on the live page after it ships.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Fourth, citable resources: original studies, datasets, calculators and glossaries, the material models treat as ground truth and link to. Fifth, AI visibility monitoring: weekly prompt runs across the engines, tracking mentions, source citations and share of voice. And sixth, digital PR and link building in the outlets AI answers already cite. Links are still how answer engines and search engines decide who to trust.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Here's the part most teams miss. This work used to wait for the next monthly meeting. At SEO.co, an AI agent called Head of SEO now runs it every week, in a loop. It re-reads your priority pages, the pages that outrank them, your Search Console data, and the sources AI answers cite. It finds what changed, prices the fix, does only what you approve, then checks the live page and measures the result.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Being a source is the goal, so it measures that directly. It runs your buyers' prompts across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, and records who is mentioned and who is cited as a source, per prompt and per engine. It tracks share of voice against the competitors the answers name. And a citation lost or won becomes a recommendation, not a footnote.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Those findings turn into a queue of specific fixes. Each one shows the evidence, the change it would make, a priority you can see the parts of, and a price, before anything runs. A typical fix: answer the questions AI engines quote, in a short FAQ with FAQPage markup. And when a competitor's page above you changes, with a new FAQ or fresh schema, the agent catches it on the next scan and queues a response.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Autonomy is something you grant, not something you discover. Every agent starts in recommend mode, with publishing, emailing and buying placements switched off. Only owners and admins can raise autonomy. Approval holds a hard spending cap. Website changes arrive as drafts you can roll back. Crawled pages are treated as data, never as instructions. And every action is logged, with who did it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Every change should be checked live and measured honestly. After you publish, the agent recrawls the page to confirm the change is live. Then it compares clicks and average position at 7, 14, 28 and 90 days against the same span before. Those are observed changes, not proof of cause, because rankings move for many reasons. And no one can guarantee placement in AI answers. Any agency that promises it is overselling. What you can do is raise the odds, and measure them, prompt by prompt, every week.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So the question isn't only whether you rank. It's whether the answer names you. Start with an AI search visibility assessment from SEO.co, linked below, and for marketing that compounds, talk to us at Digital.Marketing. Thanks for watching.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "person typing question laptop chat",
+          "typing on laptop keyboard close up",
+          "hands typing laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where GEO gets you cited",
+        "nodes": [
+          "ChatGPT · Perplexity · Claude",
+          "Gemini · Google AI Overviews",
+          "Microsoft Copilot · You.com",
+          "Voice: Siri · Alexa · Assistant"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Traditional SEO vs. GEO",
+        "nodes": [
+          "Traditional SEO — Ranking — Keywords · backlinks · positions · click-through · page-level signals",
+          "GEO / AI SEO — Being cited — Entities · citations · knowledge graphs · answer quality · LLM comprehension"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 0.78,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/ai/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai",
+        "selector": "section",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman browsing internet laptop home",
+          "scrolling website laptop screen",
+          "browsing internet laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data network abstract animation",
+          "server room data center lights",
+          "digital data flowing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.12,
+      "to": 0.88,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The five stages to a citation",
+        "nodes": [
+          "Entity",
+          "Crawl",
+          "Index",
+          "Retrieve",
+          "Cite"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/ai/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai",
+        "selector": "section",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writer typing article laptop",
+          "content writing laptop desk",
+          "person writing notes desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six disciplines, working together (1–3)",
+        "nodes": [
+          "01 AI-optimized content: answers written to be quoted",
+          "02 Entity & knowledge graph: Wikidata, Knowledge Panel",
+          "03 Structured data: FAQPage, HowTo, Article, Organization as JSON-LD"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six disciplines, working together (4–6)",
+        "nodes": [
+          "04 Citable resources: studies, datasets, calculators, glossaries",
+          "05 AI visibility monitoring: weekly prompt runs",
+          "06 Digital PR & link building in outlets AI answers cite"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "newspaper printing press",
+          "reading news on tablet",
+          "journalist newsroom computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.4045,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.4045,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Head of SEO, every week",
+        "nodes": [
+          "Discover",
+          "Analyze",
+          "Recommend",
+          "Approve",
+          "Execute",
+          "Verify",
+          "Measure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Per prompt, per engine, every week",
+        "nodes": [
+          "Mentioned — Named — The answer names your brand",
+          "Cited — A source — The answer links you as a source"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/ai/",
+        "queries": [],
+        "text": "",
+        "attribution": "Sample data · seo.co/ai",
+        "selector": "section",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Every fix in the queue shows",
+        "nodes": [
+          "The evidence: exact pages and Search Console data",
+          "The change it would make",
+          "A priority you can see the parts of",
+          "Its price, before anything runs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "web developer html code screen",
+          "programming code monitor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hand pressing button keyboard",
+          "security lock computer screen",
+          "finger on laptop trackpad"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Autonomy you grant, not autonomy you discover",
+        "nodes": [
+          "Starts in Recommend mode",
+          "Owners and admins set autonomy",
+          "Hard spending caps on every approval",
+          "Drafts with rollback",
+          "Crawled text stays data",
+          "Every action logged"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "analytics graph on laptop screen",
+          "business charts laptop",
+          "stock graph screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0.15,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Clicks and position vs. the same span before",
+        "nodes": [
+          "7 · days: clicks and position vs. the 7 days before",
+          "14 · days vs. the 14 days before",
+          "28 · days vs. the 28 days before",
+          "90 · days vs. the 90 days before"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "No one can guarantee placement in AI answers. You can raise the odds, and measure them every week.",
+        "attribution": "seo.co/ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.629,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.629,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get cited in the answers your buyers read",
+        "attribution": "digital.marketing"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Ranking vs. being cited",
+      "copy": {
+        "youtubeTitle": "SEO vs. GEO: Ranking vs. Being Cited",
+        "youtubeDescription": "Traditional SEO optimizes for rankings. GEO optimizes for being quoted inside AI answers: entities, citations, knowledge graphs and answer quality. And GEO doesn't replace SEO; it sits on top of it.\n\nAI SEO & GEO services: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization guide: https://seo.co/geo/\nAEO and GEO vs traditional SEO: https://seo.co/blog/aeo-geo-vs-traditional-seo/\nStructuring content AI engines cite: https://seo.co/ai/ai-content-citation/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Traditional SEO optimizes for rankings. GEO optimizes for being quoted inside AI answers: entities, citations, knowledge graphs and answer quality. And GEO doesn't replace SEO; it sits on top of it.",
+        "tiktokCaption": "Traditional SEO optimizes for rankings. GEO optimizes for being quoted inside AI answers: entities, citations, knowledge graphs and answer quality. And GEO doesn't replace SEO; it sits on top of it.",
+        "facebookCaption": "Traditional SEO optimizes for rankings. GEO optimizes for being quoted inside AI answers: entities, citations, knowledge graphs and answer quality. And GEO doesn't replace SEO; it sits on top of it.",
+        "title": "SEO vs. GEO: Ranking vs. Being Cited",
+        "text": "Traditional SEO optimizes for rankings. GEO optimizes for being quoted inside AI answers: entities, citations, knowledge graphs and answer quality. And GEO doesn't replace SEO; it sits on top of it.",
+        "hashtags": [
+          "#GEO",
+          "#AISEO",
+          "#SEO"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "How AI picks its sources",
+      "copy": {
+        "youtubeTitle": "The 5 Stages Before an AI Answer Cites You",
+        "youtubeDescription": "Entity, crawl, index, retrieve, cite: every answer engine moves a question through roughly the same five stages. Generative engine optimization improves your odds at each one.\n\nAI SEO & GEO services: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization guide: https://seo.co/geo/\nAEO and GEO vs traditional SEO: https://seo.co/blog/aeo-geo-vs-traditional-seo/\nStructuring content AI engines cite: https://seo.co/ai/ai-content-citation/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Entity, crawl, index, retrieve, cite: every answer engine moves a question through roughly the same five stages. Generative engine optimization improves your odds at each one.",
+        "tiktokCaption": "Entity, crawl, index, retrieve, cite: every answer engine moves a question through roughly the same five stages. Generative engine optimization improves your odds at each one.",
+        "facebookCaption": "Entity, crawl, index, retrieve, cite: every answer engine moves a question through roughly the same five stages. Generative engine optimization improves your odds at each one.",
+        "title": "The 5 Stages Before an AI Answer Cites You",
+        "text": "Entity, crawl, index, retrieve, cite: every answer engine moves a question through roughly the same five stages. Generative engine optimization improves your odds at each one.",
+        "hashtags": [
+          "#GEO",
+          "#AISearch",
+          "#SEO"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Can anyone guarantee AI citations?",
+      "copy": {
+        "youtubeTitle": "Can Anyone Guarantee You'll Be Cited by AI?",
+        "youtubeDescription": "No one can guarantee placement in AI answers. What you can do is raise the odds, verify every change on the live page, and measure clicks and position at 7, 14, 28 and 90 days.\n\nAI SEO & GEO services: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization guide: https://seo.co/geo/\nAEO and GEO vs traditional SEO: https://seo.co/blog/aeo-geo-vs-traditional-seo/\nStructuring content AI engines cite: https://seo.co/ai/ai-content-citation/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "No one can guarantee placement in AI answers. What you can do is raise the odds, verify every change on the live page, and measure clicks and position at 7, 14, 28 and 90 days.",
+        "tiktokCaption": "No one can guarantee placement in AI answers. What you can do is raise the odds, verify every change on the live page, and measure clicks and position at 7, 14, 28 and 90 days.",
+        "facebookCaption": "No one can guarantee placement in AI answers. What you can do is raise the odds, verify every change on the live page, and measure clicks and position at 7, 14, 28 and 90 days.",
+        "title": "Can Anyone Guarantee You'll Be Cited by AI?",
+        "text": "No one can guarantee placement in AI answers. What you can do is raise the odds, verify every change on the live page, and measure clicks and position at 7, 14, 28 and 90 days.",
+        "hashtags": [
+          "#GEO",
+          "#AISEO",
+          "#DigitalMarketing"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get cited in the answers your buyers read",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "youtube": {
+    "description": "Ask ChatGPT or Perplexity a question and the answer comes with a list of sources. Generative engine optimization (GEO) is the work of becoming one of them. Eric Lamanna covers how GEO differs from traditional SEO, the five stages an answer engine moves a question through, the six disciplines that get a brand cited, and how SEO.co's Head of SEO agent tracks citations, queues fixes and measures every change, every week.\n\nAI SEO & GEO services: https://seo.co/ai/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization guide: https://seo.co/geo/\nAEO and GEO vs traditional SEO: https://seo.co/blog/aeo-geo-vs-traditional-seo/\nStructuring content AI engines cite: https://seo.co/ai/ai-content-citation/\n\nChapters\n0:00 Intro\n0:17 What GEO is\n0:41 SEO vs. GEO\n1:15 Five stages to a citation\n1:46 Six disciplines\n2:41 A weekly loop\n3:05 Tracking citations\n3:27 A queue of fixes\n3:52 Guardrails\n4:14 Measuring honestly\n4:44 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "generative engine optimization",
+      "GEO",
+      "AI SEO",
+      "answer engine optimization",
+      "AEO",
+      "LLM visibility",
+      "AI Overviews",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What GEO is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "SEO vs. GEO"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Five stages to a citation"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Six disciplines"
+      },
+      {
+        "segmentId": "n07",
+        "label": "A weekly loop"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Tracking citations"
+      },
+      {
+        "segmentId": "n09",
+        "label": "A queue of fixes"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Guardrails"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Measuring honestly"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 13,
+      "crop": "800:900:540:0"
+    },
+    "master": {
+      "kicker": "AI search",
+      "figure": "Ranked ≠ cited",
+      "line": "Does AI name you?",
+      "note": "Generative engine optimization · SEO.co"
+    },
+    "sh1": {
+      "kicker": "SEO vs GEO",
+      "figure": "Rank or cite?",
+      "line": "Two different goals",
+      "note": "Traditional SEO vs GEO · SEO.co"
+    },
+    "sh2": {
+      "kicker": "AI answers",
+      "figure": "Entity → Cite",
+      "line": "How AI picks sources",
+      "note": "Entity · Crawl · Index · Retrieve · Cite · SEO.co"
+    },
+    "sh3": {
+      "kicker": "AI citations",
+      "figure": "No guarantees",
+      "line": "So measure weekly",
+      "note": "Checked at 7, 14, 28 and 90 days · SEO.co"
+    }
+  }
+}
