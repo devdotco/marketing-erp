@@ -1,0 +1,1044 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bRAG\\b",
+        "say": "rag",
+        "display": "RAG"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data",
+    "title": "Private RAG for Enterprises: How to Ground Answers Without Exposing Data",
+    "hash": "devco-private-rag-for-enterprises-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data",
+      "title": "LLM.co, Private RAG for Enterprises: How to Ground Answers Without Exposing Data"
+    }
+  ],
+  "titleOptions": [
+    "Private RAG for Enterprises: Grounded Answers Without Exposing Data",
+    "Private RAG: How to Ground AI Answers Without Leaking Data",
+    "Is Your Enterprise AI a Polite Data Leak?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Ask an enterprise AI assistant a question, and it can answer with total confidence and the accuracy of a sleepy intern on a Monday morning. Retrieval fixes the accuracy. The hard part is grounding those answers in company knowledge without exposing the data. I'm Tim Carter with DEV.co, and here's how private RAG does both.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Retrieval-augmented generation lets a model pull from approved internal sources at the moment someone asks, instead of guessing from its general training. That matters because enterprise knowledge changes constantly. Policies get updated, product details shift, customer commitments evolve. Retrieval keeps the knowledge layer dynamic while the model stays stable. But once internal data enters the picture, the design rules change. You need to know what was retrieved, why, who was allowed to see it, and where it went next.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Start by choosing sources like a skeptic. Many teams index everything that's available, rather than everything that's appropriate. Policy libraries, approved knowledge bases and finalized product documentation are authoritative and stable. Draft legal notes, raw HR files and open internal chats can create more trouble than value. A file doesn't belong in the index just because it's technically reachable. So decide which repositories are eligible, which document types are safe, and which records never enter the retrieval layer at all. The right retrieval layer behaves less like a vacuum cleaner, and more like a meticulous librarian with trust issues.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Then split the content carefully. A sentence pulled away from the section that explains an exception or an approval requirement can turn misleading fast, so chunk by complete ideas, not neat but clueless little cubes. Give every chunk metadata for permissions, freshness and a pointer back to its source. Without it, the system can hand content to someone who shouldn't see it, or quote outdated guidance as if it were current.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Embeddings deserve the same caution. They aren't human-readable, but they're still derived from private content, so treat them as protected data, not harmless math. Security gaps tend to appear at the edges between components. Record which embedding model produced each vector, and never mix models in one index. Then keep the index fresh, with incremental indexing that lands changes within minutes, not months. Nearest is not always best.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "A single vector lookup is a good foundation, but it starves the model of context. Mature stacks layer on top of it. A cascade works like airport security. A fast vector search gathers a broad pool, a reranker re-scores the top hits, exact-match checks protect product names and codes, and metadata filters trim by department, region or security scope. And an agent can rewrite a weak query and try again. In early trials, those rewrites recovered roughly 20% of answers that would otherwise fall flat.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "Now the biggest mistake: treating retrieval as a neutral back-end function. It isn't. If someone couldn't normally open a document, the assistant shouldn't retrieve it for them just because a similarity score looked excited. Otherwise the assistant becomes a very polite data leak. Retrieval has to inherit permissions from the underlying systems, or enforce equivalent policies at query time, and filter candidates before generation. Put the role-based check between storage and inference, so the model never sees text the user couldn't. Relevance without authorization isn't intelligence. It's trespassing with better formatting.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "The prompt needs boundaries too. Pass in only what the answer needs, not every vaguely related paragraph that scored well. Overloaded prompts expose more detail, bloat the logs and produce answers with more internal data than anyone asked for. Tell the model to answer from approved material, and to admit uncertainty when the evidence is thin. Helpful doesn't have to mean chatty.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "No single heroic defense will hold, so stack them. Document classification limits what enters the index. Access controls restrict what can be retrieved. Prompt filters cut unnecessary exposure. Output checks catch protected data, secrets or regulated information in the wrong context. Each layer handles a different failure, because enterprise failures rarely arrive one at a time. Then watch the logs. Record retrieval events, access decisions and source references, but limit or redact the raw content, and set retention rules. Otherwise the logs become a secret second database, and the audit trail becomes the leak.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Test it beyond accuracy scores, with adversarial prompts, ambiguous questions, outdated documents and attempts at unauthorized retrieval. Did it answer with evidence the user could actually access? Then give the system owners, who approve sources, maintain metadata, sync access policies and remove stale content. Tag every returned passage with a hash of its source file and offset, so an auditor can replay exactly which documents produced an answer.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Privacy doesn't make enterprise AI weaker. It forces better structure. You want an assistant that knows what to use, what to ignore, and when to say it doesn't have enough evidence. If you're planning private RAG for your company, talk to DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.29,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center racks",
+          "data center servers lights",
+          "server racks corridor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.29,
+      "to": 0.69,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Retrieval at question time",
+        "nodes": [
+          "Question",
+          "Approved internal sources",
+          "Relevant context",
+          "Grounded answer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.69,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Once internal data is involved, know",
+        "nodes": [
+          "What was retrieved",
+          "Why it was retrieved",
+          "Who was allowed to see it",
+          "Where it went next"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "library bookshelves archive",
+          "archive shelves files",
+          "library books shelves aisle"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.19,
+      "to": 0.63,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Choose sources like a skeptic",
+        "nodes": [
+          "Index — policy libraries · approved knowledge bases · final product docs",
+          "Keep out — draft legal notes · raw HR files · open internal chats"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.63,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Not every source deserves a seat",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative trust scoring · llm.co",
+        "selector": "svg[aria-label=\"Not Every Source Deserves a Seat at the Table\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents paper stack office desk",
+          "sorting documents folders",
+          "paper documents pile"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.25,
+      "to": 0.53,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Chunk by complete ideas, not neat but clueless little cubes.",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.53,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Every chunk carries",
+        "nodes": [
+          "A complete idea, not a fragment",
+          "Permissions",
+          "Freshness",
+          "A pointer back to its source"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.37,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen dark",
+          "programming code monitor close up",
+          "software code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.37,
+      "to": 0.71,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where RAG security gaps appear",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative severity ranking · llm.co",
+        "selector": "svg[aria-label=\"Where RAG Security Gaps Actually Appear\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.71,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Treat the index as protected data",
+        "nodes": [
+          "One embedding model per index",
+          "Record which model made each vector",
+          "Incremental indexing: minutes, not months",
+          "Nearest is not always best"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "airport security checkpoint conveyor",
+          "luggage x-ray conveyor belt",
+          "airport baggage conveyor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.24,
+      "to": 0.71,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A retrieval cascade",
+        "nodes": [
+          "Fast vector search",
+          "Reranker",
+          "Exact-match checks",
+          "Metadata filters",
+          "The model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.71,
+      "to": 0.82,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network connections abstract nodes",
+          "data network visualization",
+          "digital network lines"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of answers that would fall flat, recovered by query rewrites in early trials",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "answers recovered by query rewrites in early trials",
+            "value": 20,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Roughly, in early trials · via LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.338,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.338,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "padlock on laptop keyboard",
+          "digital padlock security screen",
+          "cyber security lock screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The policy gate",
+        "nodes": [
+          "Storage",
+          "Role-based check",
+          "Inference",
+          "Answer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Relevance without authorization isn't intelligence. It's trespassing with better formatting.",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard close up",
+          "hands typing laptop",
+          "keyboard typing close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.33,
+      "to": 0.88,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Prompt boundaries",
+        "nodes": [
+          "Only the context the answer needs",
+          "Answer from approved material",
+          "Admit uncertainty when evidence is thin"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.88,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Helpful doesn't have to mean chatty.",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.47,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Layered guardrails",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data",
+        "queries": [],
+        "text": "",
+        "attribution": "llm.co",
+        "selector": "svg[aria-label=\"Layered Guardrails for Private RAG\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.47,
+      "to": 0.61,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network switch cables blinking lights",
+          "ethernet cables server switch",
+          "network server cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.61,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Logs without the leak",
+        "nodes": [
+          "Record retrieval events and access decisions",
+          "Keep source references",
+          "Limit or redact raw content",
+          "Set retention rules"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software testing code on monitor",
+          "code review screen close up",
+          "programming code monitor dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.12,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test beyond accuracy",
+        "nodes": [
+          "Adversarial prompts",
+          "Ambiguous questions",
+          "Outdated documents",
+          "Unauthorized retrieval attempts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Owners and provenance",
+        "nodes": [
+          "Approve sources",
+          "Maintain metadata",
+          "Sync access policies",
+          "Remove stale content",
+          "Hash every passage to its source"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: LLM.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.71,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.71,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Private RAG, grounded and governed",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Not every file belongs in your AI's index.",
+      "copy": {
+        "youtubeTitle": "What Belongs in a Private RAG Index (and What Doesn't)",
+        "youtubeDescription": "Index what's appropriate, not everything that's available. Policy libraries and finalized documentation are stable sources; draft legal notes, raw HR files and open chats can create more trouble than value.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate RAG for enterprises: https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Index what's appropriate, not everything that's available. Policy libraries and finalized documentation are stable sources; draft legal notes, raw HR files and open chats can create more trouble than value.",
+        "tiktokCaption": "Index what's appropriate, not everything that's available. Policy libraries and finalized documentation are stable sources; draft legal notes, raw HR files and open chats can create more trouble than value.",
+        "facebookCaption": "Index what's appropriate, not everything that's available. Policy libraries and finalized documentation are stable sources; draft legal notes, raw HR files and open chats can create more trouble than value.",
+        "title": "What Belongs in a Private RAG Index (and What Doesn't)",
+        "text": "Index what's appropriate, not everything that's available. Policy libraries and finalized documentation are stable sources; draft legal notes, raw HR files and open chats can create more trouble than value.",
+        "hashtags": [
+          "#RAG",
+          "#EnterpriseAI",
+          "#DataSecurity"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Your AI assistant could be a very polite data leak.",
+      "copy": {
+        "youtubeTitle": "Is Your AI Assistant a Polite Data Leak?",
+        "youtubeDescription": "If someone couldn't open a document, the assistant shouldn't retrieve it for them. Retrieval has to inherit permissions and filter candidates before generation, so the model never sees text the user couldn't.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate RAG for enterprises: https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "If someone couldn't open a document, the assistant shouldn't retrieve it for them. Retrieval has to inherit permissions and filter candidates before generation, so the model never sees text the user couldn't.",
+        "tiktokCaption": "If someone couldn't open a document, the assistant shouldn't retrieve it for them. Retrieval has to inherit permissions and filter candidates before generation, so the model never sees text the user couldn't.",
+        "facebookCaption": "If someone couldn't open a document, the assistant shouldn't retrieve it for them. Retrieval has to inherit permissions and filter candidates before generation, so the model never sees text the user couldn't.",
+        "title": "Is Your AI Assistant a Polite Data Leak?",
+        "text": "If someone couldn't open a document, the assistant shouldn't retrieve it for them. Retrieval has to inherit permissions and filter candidates before generation, so the model never sees text the user couldn't.",
+        "hashtags": [
+          "#RAG",
+          "#AISecurity",
+          "#EnterpriseAI"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "One guardrail isn't enough. Stack four.",
+      "copy": {
+        "youtubeTitle": "Layered Guardrails for Private RAG",
+        "youtubeDescription": "Document classification, access controls, prompt filters and output checks each catch a different failure. And keep logs selective, or the audit trail becomes the leak.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nPrivate RAG for enterprises: https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Document classification, access controls, prompt filters and output checks each catch a different failure. And keep logs selective, or the audit trail becomes the leak.",
+        "tiktokCaption": "Document classification, access controls, prompt filters and output checks each catch a different failure. And keep logs selective, or the audit trail becomes the leak.",
+        "facebookCaption": "Document classification, access controls, prompt filters and output checks each catch a different failure. And keep logs selective, or the audit trail becomes the leak.",
+        "title": "Layered Guardrails for Private RAG",
+        "text": "Document classification, access controls, prompt filters and output checks each catch a different failure. And keep logs selective, or the audit trail becomes the leak.",
+        "hashtags": [
+          "#RAG",
+          "#AIGuardrails",
+          "#DataPrivacy"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Plan your private RAG",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Data leak?",
+  "youtube": {
+    "title": "Private RAG for Enterprises: Grounded Answers Without Exposing Data",
+    "description": "Private RAG lets an enterprise AI assistant answer from approved internal sources instead of guessing, but only if retrieval respects permissions, embeddings stay inside the security model, and layered guardrails catch what one defense would miss. Tim Carter of DEV.co walks through source selection, chunking and metadata, retrieval cascades, permission-aware retrieval, prompt boundaries, logging and governance.\n\nDEV.co: https://dev.co/\nPrivate RAG for enterprises: https://llm.co/blog/private-rag-for-enterprises-grounding-without-exposing-data\n\nChapters\n0:00 Intro\n0:19 Why private RAG\n0:48 Choose sources like a skeptic\n1:26 Chunking and metadata\n1:51 Embeddings and freshness\n2:17 Beyond a single lookup\n2:48 Retrieval follows permissions\n3:23 Prompt boundaries\n3:45 Layered guardrails and logs\n4:22 Testing and ownership\n4:49 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "private RAG",
+      "retrieval-augmented generation",
+      "enterprise AI",
+      "RAG security",
+      "AI data privacy",
+      "LLM guardrails",
+      "permission-aware retrieval",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why private RAG"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Choose sources like a skeptic"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Chunking and metadata"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Embeddings and freshness"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Beyond a single lookup"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Retrieval follows permissions"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Prompt boundaries"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Layered guardrails and logs"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Testing and ownership"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6.0,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Private RAG",
+      "figure": "Data leak?",
+      "line": "When AI skips permissions",
+      "note": "DEV.co · via llm.co"
+    },
+    "sh1": {
+      "kicker": "Private RAG sources",
+      "figure": "Not everything",
+      "line": "belongs in the index",
+      "note": "DEV.co · via llm.co"
+    },
+    "sh2": {
+      "kicker": "Enterprise AI",
+      "figure": "Polite leak",
+      "line": "if retrieval skips permissions",
+      "note": "DEV.co · via llm.co"
+    },
+    "sh3": {
+      "kicker": "Private RAG",
+      "figure": "Stack them",
+      "line": "One guardrail isn't enough",
+      "note": "DEV.co · via llm.co"
+    }
+  }
+}
