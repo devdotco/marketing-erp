@@ -1,0 +1,949 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "hardware\\.co",
+        "say": "hardware dot co",
+        "display": "hardware.co"
+      },
+      {
+        "match": "cstmAI",
+        "say": "custom AI",
+        "display": "cstmAI"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "agency",
+    "lookId": "be2ed4634cb645628cf7c6eb1aa12bb5"
+  },
+  "source": {
+    "url": "https://hardware.co/hardware",
+    "title": "Custom AI Hardware: Vendor-Neutral AI Systems | hardware.co",
+    "hash": "devco-hardware-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://hardware.co/hardware",
+      "title": "hardware.co, Custom AI hardware, specified to your workload (fetched 2026-12-28)"
+    }
+  ],
+  "titleOptions": [
+    "On-Prem AI Hardware: How to Size a System for Your LLMs",
+    "From 1 GPU to a Cluster: Sizing AI Hardware for On-Prem LLMs",
+    "AI Hardware Sized to Your Workload, Not Sold Off a Shelf"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Running large language models on hardware you own starts with two questions most buyers skip: which models will you run, and how many people will use them? I'm Samuel Edwards with DEV.co. Here's how hardware.co sizes on-prem AI systems, from a desk-side workstation to a multi-node cluster, and what happens before one ever reaches your site.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "AI hardware should be sized, not sold off a shelf. Four sizes, and every part chosen for your workload. hardware.co builds four sizes of AI system, called cstmAI Desk, Rack, Cluster and Edge. Each one is sized from the models you'll run and the people who'll use them. The parts are sourced across vendors, the system is burned in, and then it's installed on your site. The ranges you'll see here are typical. The quote names every part, and the reason for it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Start small. The Desk is a workstation-class system with one or two GPUs, for a team or a pilot. Each GPU carries 24 to 96 gigabytes of memory, and it serves roughly one to 25 users. It's the size for proving a use case: one department, one workflow, real documents, before anyone commits to a server room. And because the stack is the same at every size, what you learn on a Desk carries over when you grow.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "When a pilot becomes a production workload, the next step is the Rack: a rack server with four to eight GPUs, and 48 to 192 gigabytes of memory on each one. That range supports roughly 25 to more than 500 users. It's the size for an assistant the whole company uses every day, or a set of workflow agents that can't wait in a queue. Same models, same software, far more people, and room to add capacity as usage grows.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "At the top end, the Cluster is multi-node, with 16 GPUs and up, and 80 to 192 gigabytes on each. It's built for large models and for hundreds to thousands of users. At the other extreme sits the Edge: compact or ruggedized, for offline sites, with an accelerator module or one or two GPUs, and 16 to 64 gigabytes of memory. It serves one site, like a plant floor or a field office, with no connection required.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "There's no catalog, and no lock-in. hardware.co doesn't resell one manufacturer's line. For each system, it compares GPUs, server platforms, networking and storage from several vendors on workload fit, availability, power and support, then writes the reasoning down in a configuration sheet you keep. That matters twice. Once when you buy, because the parts suit the job. And again in three years, because nothing in the system ties your next purchase to one vendor. So the question is never which brand you're buying into. It's which parts suit this workload, and the sheet shows why each one made the cut.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "Hardware is only half delivered when it leaves the factory. That's why four services come with every system, and the first is burn-in and testing. Every system is assembled and run under sustained GPU, memory and storage load on the bench before it ships, with the cstmAI software loaded and your first use case running. That burn-in covers stress runs, thermal checks and imaging, and it ends in an acceptance report. Parts that fail early fail there, on the bench, not in your server room. And the report comes to you, so you can see what was tested before you sign for it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Then comes installation. A site survey comes first, so power and cooling are settled before delivery day. On the day, the system is delivered, racked, cabled and powered, joined to your network and your identity provider for single sign-on, and signed off against an acceptance checklist with your IT team. Survey, racking, network, sign-on, sign-off, in that order. Nobody hands you a crate and a manual.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "After that, the work turns to the long run. Lifecycle planning, and warranty and support coordination, both come with every system. GPU generations move quickly, so expansion and replacement are planned at the start. The system's load is tracked, with capacity reviews that say when adding a node or refreshing GPUs pays off, and when it doesn't. And a system built from several manufacturers' parts should still have one phone number. Warranties are registered, records kept, and repairs and replacements are coordinated with each manufacturer for you.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "So why is there no price list? Because the right configuration depends on your models, your users and your site, and GPU pricing moves month to month. Every system is quoted from a written configuration sheet, so you can see exactly what you're paying for. Already own servers or GPUs? They're assessed in discovery, with a plain answer: they fit the workload, they need additions, or they should be replaced. And every system ships with the cstmAI software installed, because that's what gets tested and supported end to end. If you have a different arrangement in mind, that's a conversation to have up front.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "So bring three things: the models you want to run, how many people will use them, and where the hardware should live. An engineer replies with a first configuration and the questions that decide the quote. I'm Samuel Edwards with DEV.co. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server rack data center blinking lights",
+          "data center server racks aisle",
+          "server room racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Sized, not sold off a shelf",
+        "nodes": [
+          "Your models and users",
+          "Parts sourced across vendors",
+          "Burn-in on the bench",
+          "Installed on your site"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The quote names every part, and the reason for it.",
+        "attribution": "Ranges are typical · hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer workstation desk office monitor",
+          "powerful desktop computer tower",
+          "computer workstation office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "cstmAI Desk",
+        "nodes": [
+          "1–2 GPUs",
+          "24–96 GB of GPU memory each",
+          "Roughly 1–25 users",
+          "For a team or a pilot"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Typical ranges · hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The Desk is for a pilot",
+        "nodes": [
+          "One department",
+          "One workflow",
+          "Real documents",
+          "Same stack at every size"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "rack mounted servers close up",
+          "server rack front blinking lights",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.28,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Four sizes, from Desk to Cluster",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://hardware.co/hardware",
+        "queries": [],
+        "text": "",
+        "attribution": "Typical ranges · hardware.co",
+        "selector": "#lineup .lineup",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cluster and Edge",
+        "nodes": [
+          "Cluster — 16+ GPUs · 80–192 GB each · hundreds to thousands of users",
+          "Edge — module or 1–2 GPUs · 16–64 GB · one offline site"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.45,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server aisle",
+          "server farm hallway",
+          "data center servers aisle lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "factory floor industrial machines",
+          "industrial plant machinery",
+          "manufacturing plant interior"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "ethernet cables network switch",
+          "network switch ports lights",
+          "patch panel cables"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.3,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Compared across vendors",
+        "nodes": [
+          "GPUs",
+          "Server platforms",
+          "Networking",
+          "Storage"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "On workload fit, availability, power and support · hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "No catalog. No lock-in.",
+        "attribution": "The reasoning goes in a configuration sheet you keep"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "circuit board close up macro",
+          "computer motherboard close up",
+          "graphics card hardware close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.25,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Burn-in before it ships",
+        "nodes": [
+          "Sustained GPU, memory and storage load",
+          "Thermal checks",
+          "Imaging, with your first use case",
+          "Acceptance report"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Parts that fail early fail here, not in your server room.",
+        "attribution": "hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room technician",
+          "data center engineer working",
+          "it technician server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "On-site installation",
+        "nodes": [
+          "Site survey: power and cooling",
+          "Delivered, racked, cabled, powered",
+          "Network and single sign-on",
+          "Signed off with your IT team"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.33,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Lifecycle and refresh",
+        "nodes": [
+          "Expansion planned at the start",
+          "Load tracked over time",
+          "Capacity reviews",
+          "Refresh when it pays off"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "One contact for support",
+        "nodes": [
+          "Warranties registered",
+          "Records kept",
+          "Repairs coordinated with each manufacturer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "documents on desk paperwork",
+          "reviewing paper documents desk",
+          "printed documents pen desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why no price list?",
+        "nodes": [
+          "Your models",
+          "Your users",
+          "Your site",
+          "GPU pricing moves month to month"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Hardware you already own",
+        "nodes": [
+          "Assessed in discovery — fits the workload · needs additions · should be replaced",
+          "Every system — ships with the cstmAI software installed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Spec your on-prem AI system",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Parts that fail early should fail on the bench.",
+      "copy": {
+        "youtubeTitle": "Burn-In: Why AI Hardware Is Stress-Tested Before It Ships",
+        "youtubeDescription": "Every system runs under sustained GPU, memory and storage load before it ships, with the software loaded and the first use case running. Parts that fail early fail on the bench, not in your server room.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI hardware for on-prem LLMs: https://hardware.co/hardware\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Every system runs under sustained GPU, memory and storage load before it ships, with the software loaded and the first use case running. Parts that fail early fail on the bench, not in your server room.",
+        "tiktokCaption": "Every system runs under sustained GPU, memory and storage load before it ships, with the software loaded and the first use case running. Parts that fail early fail on the bench, not in your server room.",
+        "facebookCaption": "Every system runs under sustained GPU, memory and storage load before it ships, with the software loaded and the first use case running. Parts that fail early fail on the bench, not in your server room.",
+        "title": "Burn-In: Why AI Hardware Is Stress-Tested Before It Ships",
+        "text": "Every system runs under sustained GPU, memory and storage load before it ships, with the software loaded and the first use case running. Parts that fail early fail on the bench, not in your server room.",
+        "hashtags": [
+          "#AIHardware",
+          "#OnPremAI",
+          "#GPU"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "No catalog. No lock-in.",
+      "copy": {
+        "youtubeTitle": "Vendor-Neutral AI Hardware: No Catalog, No Lock-In",
+        "youtubeDescription": "GPUs, server platforms, networking and storage compared across several vendors on workload fit, availability, power and support, with the reasoning written down in a configuration sheet you keep.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI hardware for on-prem LLMs: https://hardware.co/hardware\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "GPUs, server platforms, networking and storage compared across several vendors on workload fit, availability, power and support, with the reasoning written down in a configuration sheet you keep.",
+        "tiktokCaption": "GPUs, server platforms, networking and storage compared across several vendors on workload fit, availability, power and support, with the reasoning written down in a configuration sheet you keep.",
+        "facebookCaption": "GPUs, server platforms, networking and storage compared across several vendors on workload fit, availability, power and support, with the reasoning written down in a configuration sheet you keep.",
+        "title": "Vendor-Neutral AI Hardware: No Catalog, No Lock-In",
+        "text": "GPUs, server platforms, networking and storage compared across several vendors on workload fit, availability, power and support, with the reasoning written down in a configuration sheet you keep.",
+        "hashtags": [
+          "#AIHardware",
+          "#OnPremAI",
+          "#VendorNeutral"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Why is there no price list for AI hardware?",
+      "copy": {
+        "youtubeTitle": "Why On-Prem AI Hardware Has No Price List",
+        "youtubeDescription": "The right configuration depends on your models, your users and your site, and GPU pricing moves month to month. So every system is quoted from a written configuration sheet that shows exactly what you're paying for.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nAI hardware for on-prem LLMs: https://hardware.co/hardware\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The right configuration depends on your models, your users and your site, and GPU pricing moves month to month. So every system is quoted from a written configuration sheet that shows exactly what you're paying for.",
+        "tiktokCaption": "The right configuration depends on your models, your users and your site, and GPU pricing moves month to month. So every system is quoted from a written configuration sheet that shows exactly what you're paying for.",
+        "facebookCaption": "The right configuration depends on your models, your users and your site, and GPU pricing moves month to month. So every system is quoted from a written configuration sheet that shows exactly what you're paying for.",
+        "title": "Why On-Prem AI Hardware Has No Price List",
+        "text": "The right configuration depends on your models, your users and your site, and GPU pricing moves month to month. So every system is quoted from a written configuration sheet that shows exactly what you're paying for.",
+        "hashtags": [
+          "#AIHardware",
+          "#OnPremAI",
+          "#LLM"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Spec your on-prem AI system",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "On-Prem AI Hardware: How to Size a System for Your LLMs",
+    "description": "On-prem AI hardware should be sized to the models you'll run and the people who'll use them, not sold off a shelf. Samuel Edwards of DEV.co walks through hardware.co's four cstmAI system sizes, from a one- or two-GPU Desk to a multi-node Cluster and a ruggedized Edge, then vendor-neutral sourcing, burn-in, on-site installation, lifecycle planning and why every system is quoted from a written configuration sheet.\n\nDEV.co: https://dev.co/\nAI hardware for on-prem LLMs: https://hardware.co/hardware\n\nChapters\n0:00 Intro\n0:18 Sized, not sold off a shelf\n0:44 Desk: one or two GPUs\n1:08 Rack: four to eight GPUs\n1:34 Cluster and Edge\n2:01 Vendor-neutral sourcing\n2:35 Burn-in and testing\n3:06 On-site installation\n3:29 Lifecycle and support\n3:59 Why no price list\n4:32 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#AIHardware",
+      "#OnPremAI",
+      "#GPUServer",
+      "#AIInfrastructure",
+      "#PrivateAI",
+      "#OnPremLLM",
+      "#DEVco"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Sized, not sold off a shelf"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Desk: one or two GPUs"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Rack: four to eight GPUs"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Cluster and Edge"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Vendor-neutral sourcing"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Burn-in and testing"
+      },
+      {
+        "segmentId": "n08",
+        "label": "On-site installation"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Lifecycle and support"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Why no price list"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 13.0,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "Desk to cluster",
+      "figure": "16+ GPUs",
+      "line": "Which size fits you?",
+      "note": "Typical ranges · hardware.co"
+    },
+    "sh1": {
+      "kicker": "AI hardware burn-in",
+      "figure": "Fail here",
+      "line": "not in your server room",
+      "note": "Tested before it ships · hardware.co"
+    },
+    "sh2": {
+      "kicker": "AI hardware sourcing",
+      "figure": "No lock-in",
+      "line": "No catalog, either",
+      "note": "Vendor-neutral · hardware.co"
+    },
+    "sh3": {
+      "kicker": "On-prem AI hardware",
+      "figure": "No price list?",
+      "line": "Here's why",
+      "note": "Quoted per configuration · hardware.co"
+    }
+  }
+}
