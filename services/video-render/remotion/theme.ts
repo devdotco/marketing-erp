@@ -148,7 +148,35 @@ const lawco: Theme = {
   fontFiles: [{ family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" }],
 };
 
-export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing, lawco };
+/**
+ * VDR.ai, from vdr-ai/src/app/globals.css: white-first, monochrome ink #0b0f19
+ * with one restrained blue (#2563eb), Inter throughout, 14 px card corners. The
+ * mark is Logo.tsx's stacked-file drawing in its light-on-dark colours.
+ */
+const vdrai: Theme = {
+  blue: "#2563EB",
+  blueHi: "#60A5FA",
+  blueLo: "#1D4ED8",
+  blueWash: "#EFF6FF",
+  blueLine: "#BFDBFE",
+  blueRgb: "37, 99, 235",
+  ink: "#0B0F19",
+  ink2: "#111827",
+  grey1: "#4B5563",
+  grey2: "#6B7280",
+  line: "#E5E7EB",
+  surface: "#F7F8FA",
+  paper: "#FFFFFF",
+  ok: "#059669",
+  font: 'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
+  mono: 'ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace',
+  radius: 0.8,
+  mark: { text: "V", bg: "#0B0F19", fg: "#fff", font: "", italic: false, image: "vdrai-mark-white.png" },
+  wordmark: { bold: "VDR", rest: ".ai", font: "" },
+  fontFiles: [{ family: "Inter", file: "inter-latin-var.woff2", weight: "100 900" }],
+};
+
+export const themes: Record<string, Theme> = { erpio, devco, digitalmarketing, lawco, vdrai };
 
 /**
  * The active brand's tokens. Components read `theme.x` while rendering, so the

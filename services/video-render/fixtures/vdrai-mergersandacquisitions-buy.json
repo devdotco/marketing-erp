@@ -1,0 +1,1059 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "MergersandAcquisitions\\.net",
+        "say": "Mergers and Acquisitions dot net",
+        "display": "MergersandAcquisitions.net"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      },
+      {
+        "match": "\\bCRM\\b",
+        "say": "C R M",
+        "display": "CRM"
+      },
+      {
+        "match": "\\bLOIs\\b",
+        "say": "L O eyes",
+        "display": "LOIs"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bEU\\b",
+        "say": "E U",
+        "display": "EU"
+      },
+      {
+        "match": "\\bUSA\\b",
+        "say": "U S A",
+        "display": "USA"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://mergersandacquisitions.net/buy",
+    "title": "Buy-Side M&A Advisory",
+    "hash": "vdrai-mergersandacquisitions-buy-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://mergersandacquisitions.net/buy",
+      "title": "MergersandAcquisitions.net, Buy-Side M&A Advisory"
+    }
+  ],
+  "titleOptions": [
+    "Buy-Side M&A: From Mandate to Close, and How to Work the Data Room",
+    "How a Buy-Side M&A Deal Runs: Six Stages and the Data Room",
+    "Buy-Side Diligence: Who's Reading the Leases?"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Buy-side work is mostly data room work. And the classic failure is simple: three reviewers read the same contract, and nobody reads the leases. I'm Tim Carter with VDR.ai. Here's how a buy-side deal runs, from mandate to closing, and how to work the room once you're in.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Sourcing a business for strategic, inorganic growth, through vertical or horizontal integration, is no easy task. It takes close attention to detail, and it takes time. That's why corporate buyers, private investors and independent sponsors bring in buy-side advisors. The goal might be a specific growth target, entry into a new market, or synergies with the business they already run. A sound process starts with a clear understanding of those objectives, creates a plan to reach them, and then executes all the way to a closed transaction.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "The focus is the private middle market: companies with $10 million or more in revenue and $1 million or more in EBITDA, at enterprise values from $10 million to more than $100 million. Licensed investment bankers serve clients across the USA, and on cross-border transactions with the EU, Asia and Latin America. And the deals can include debt, equity, minority or majority stakes, and full buyouts.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "It's industry agnostic, with extensive experience in software, technology, healthcare, business services and manufacturing. That covers software companies as they scale, acquire or prepare for exit, healthcare innovators, consumer brands and retailers, industrial and manufacturing leaders, property and infrastructure assets, financial institutions and fintech, clean energy, and cross-border opportunities in fast-growing regions.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Here's what sets a strong buy-side search apart: off-market companies. Buying a business that's already for sale usually means bidding against other buyers. A proven method for identifying off-market companies changes that. It opens up accretive opportunities, deals that add value, without competing with other buyers for them. That changes the job. You're not waiting for a sale process to come to you. You find the business first, then make the case for why its owner should want to talk to you. That's also why the target criteria from the mandate matter so much. They tell you which off-market companies are worth the call.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "The process runs in six stages. First, mandate development. That means taking part in discussions on the acquisition thesis and refining the strategy, then testing the assumptions in the projection models and cementing the target criteria. Second, securing financing: evaluating what the deal needs, advising on the right debt and equity capital stack, and then sourcing, negotiating and securing the private capital the acquisition requires.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "Third, pre-market preparation. That means designing materials that message the buyer's value-add to potential sellers, researching and compiling a target prospect list, and setting up a CRM for outreach. Fourth, target outreach: comprehensive outreach to engage prospects in divestiture discussions, introductions between the parties, and regular reports on communications, so progress is tracked from the first contact on.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Due diligence is stage five. It starts with submitting LOIs and negotiating structured deal terms to minimize deal risk. Then a virtual data room is created and populated with due diligence information. Here's the part buyers underestimate. Once access is granted, the acquirer's job is to turn an unfamiliar data room into three things: a thesis, a model and a risk register. Usually under a deadline. And usually with several workstreams reading the same room at once. Each workstream needs different answers from the same set of files, and the clock keeps running.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "So how do you keep those workstreams from tripping over each other? It comes down to knowing who has read what. Three habits. First, index the data room on arrival, so you know what's actually in it before anyone starts reading. Second, map its sections to your diligence plan, so each workstream knows which folders are theirs. Third, track which files each workstream has actually cleared. Not opened. Cleared. That's what prevents the common failure, where three reviewers read the same contract, and nobody reads the leases. The room didn't hide the leases. Nobody was assigned to them.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Sixth, and last, transaction closing. That means coordinating communications across the deal team, including legal and accounting, and handling the distribution of contracts for signature and the transfer of funds for closing. By then, the thesis, the model and the risk register built from the data room have done their work.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "So if you're buying, here's the short version. Start with a clear mandate and target criteria you've tested against the projection models. Line up the capital stack before you approach sellers. Look past the companies that are already for sale. And when the data room opens, index it, map it to your diligence plan, and track what each workstream has cleared, so the leases get read too.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Buy-side work is mostly data room work. I'm Tim Carter with VDR.ai. To keep your diligence documents organized and access controlled, take a look at VDR.ai.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business people meeting documents table",
+          "executives reviewing documents meeting",
+          "business strategy meeting office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why buyers bring in an advisor",
+        "nodes": [
+          "Hit a specific growth target",
+          "Enter a new market",
+          "Build synergies with the existing business"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A sound buy-side process",
+        "nodes": [
+          "Understand the objectives",
+          "Create the plan",
+          "Execute to a closed deal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial charts on monitor",
+          "stock market data screen close up",
+          "financial report charts desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The deal profile",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/buy",
+        "queries": [],
+        "text": "",
+        "attribution": "mergersandacquisitions.net",
+        "selector": "section.bg-paper-2",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deal types covered",
+        "nodes": [
+          "Across the USA, plus cross-border: EU, Asia, Latin America",
+          "Debt or equity",
+          "Minority or majority stakes",
+          "100% buyouts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Industry agnostic, with experience in",
+        "nodes": [
+          "Software and technology",
+          "Healthcare",
+          "Business services",
+          "Manufacturing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Expertise across high-growth markets",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/buy",
+        "queries": [],
+        "text": "",
+        "attribution": "mergersandacquisitions.net",
+        "selector": "div[class=\"border-t border-line pt-8 first:border-0 first:pt-0\"]",
+        "selectorIndex": 7
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "magnifying glass documents desk",
+          "research documents magnifying glass",
+          "map planning desk pins"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the deal comes from",
+        "nodes": [
+          "On the market — compete with other buyers",
+          "Off-market — accretive deals, no bidding war"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Find the business first. Then make the case to its owner.",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Six stages of a buy-side process",
+        "nodes": [
+          "1 · Mandate development",
+          "2 · Secure financing",
+          "3 · Pre-market preparation",
+          "4 · Target outreach",
+          "5 · Due diligence: the data room",
+          "6 · Transaction closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 1: Mandate development",
+        "nodes": [
+          "Refine the acquisition thesis and strategy",
+          "Test projection-model assumptions",
+          "Cement the target criteria"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 2: Secure financing",
+        "nodes": [
+          "Evaluate the financing need",
+          "Advise on the debt and equity capital stack",
+          "Source, negotiate and secure private capital"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop spreadsheet office desk",
+          "business analyst laptop charts",
+          "financial charts laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.2,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 3: Pre-market preparation",
+        "nodes": [
+          "Materials that message the buyer's value-add",
+          "A researched target prospect list",
+          "A CRM set up for outreach"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 4: Target outreach",
+        "nodes": [
+          "Engage prospects in divestiture discussions",
+          "Facilitate introductions",
+          "Report on communications to track progress"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.362,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 5: Due diligence",
+        "nodes": [
+          "Submit LOIs and negotiate structured terms to minimize deal risk",
+          "Create the virtual data room and populate it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.362,
+      "to": 0.685,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.685,
+      "to": 0.84,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Turn an unfamiliar room into",
+        "nodes": [
+          "Data room",
+          "Thesis",
+          "Model",
+          "Risk register"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21b",
+      "segmentId": "n08",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Virtual data rooms in this process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://mergersandacquisitions.net/buy",
+        "queries": [],
+        "text": "",
+        "attribution": "mergersandacquisitions.net",
+        "selector": "div[class=\"border-t border-line pt-8 first:border-0 first:pt-0\"]",
+        "selectorIndex": 8
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office desk paperwork documents",
+          "stack of documents desk office",
+          "paper documents folders desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.17,
+      "to": 0.71,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three habits for the data room",
+        "nodes": [
+          "Index the room on arrival",
+          "Map its sections to the diligence plan",
+          "Track which files each workstream has cleared"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.71,
+      "to": 0.9,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Three reviewers read the same contract. Nobody reads the leases.",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25b",
+      "segmentId": "n09",
+      "from": 0.9,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office filing cabinet folders",
+          "archive shelves binders",
+          "stack of folders desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stage 6: Transaction closing",
+        "nodes": [
+          "Coordinate the deal team, including legal and accounting",
+          "Distribute contracts for signature",
+          "Transfer funds for closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract pen paper",
+          "business contract signature pen",
+          "signing documents desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "If you're buying",
+        "nodes": [
+          "A clear mandate and tested target criteria",
+          "The capital stack lined up first",
+          "Look past companies already for sale",
+          "Index, map and track the data room"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: MergersandAcquisitions.net"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.79,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0.79,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Organized, access-controlled diligence",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Three reviewers. One contract. No one on the leases.",
+      "copy": {
+        "title": "Three Data Room Habits for Buy-Side Diligence",
+        "text": "Index the data room on arrival, map its sections to your diligence plan, and track which files each workstream has actually cleared. That's what stops three reviewers reading the same contract while nobody reads the leases.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#DueDiligence",
+          "#VirtualDataRoom"
+        ],
+        "youtubeTitle": "Three Data Room Habits for Buy-Side Diligence",
+        "youtubeDescription": "Index the data room on arrival, map its sections to your diligence plan, and track which files each workstream has actually cleared. That's what stops three reviewers reading the same contract while nobody reads the leases.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBuy-side M&A advisory: https://mergersandacquisitions.net/buy\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Index the data room on arrival, map its sections to your diligence plan, and track which files each workstream has actually cleared. That's what stops three reviewers reading the same contract while nobody reads the leases.",
+        "tiktokCaption": "Index the data room on arrival, map its sections to your diligence plan, and track which files each workstream has actually cleared. That's what stops three reviewers reading the same contract while nobody reads the leases.",
+        "facebookCaption": "Index the data room on arrival, map its sections to your diligence plan, and track which files each workstream has actually cleared. That's what stops three reviewers reading the same contract while nobody reads the leases."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Buy-side diligence is a data room job.",
+      "copy": {
+        "title": "What a Buyer Has to Build From the Data Room",
+        "text": "Once access is granted, the acquirer has to turn an unfamiliar data room into a thesis, a model and a risk register, usually under a deadline and with several workstreams reading the same room at once.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#DueDiligence",
+          "#BuyABusiness"
+        ],
+        "youtubeTitle": "What a Buyer Has to Build From the Data Room",
+        "youtubeDescription": "Once access is granted, the acquirer has to turn an unfamiliar data room into a thesis, a model and a risk register, usually under a deadline and with several workstreams reading the same room at once.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBuy-side M&A advisory: https://mergersandacquisitions.net/buy\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Once access is granted, the acquirer has to turn an unfamiliar data room into a thesis, a model and a risk register, usually under a deadline and with several workstreams reading the same room at once.",
+        "tiktokCaption": "Once access is granted, the acquirer has to turn an unfamiliar data room into a thesis, a model and a risk register, usually under a deadline and with several workstreams reading the same room at once.",
+        "facebookCaption": "Once access is granted, the acquirer has to turn an unfamiliar data room into a thesis, a model and a risk register, usually under a deadline and with several workstreams reading the same room at once."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "The best deal may not be for sale.",
+      "copy": {
+        "title": "Why Buyers Look for Off-Market Companies",
+        "text": "Buying a business that's already for sale usually means bidding against other buyers. Identifying off-market companies opens accretive opportunities without competing with other buyers for them.",
+        "hashtags": [
+          "#MergersAndAcquisitions",
+          "#Acquisitions",
+          "#BuyABusiness"
+        ],
+        "youtubeTitle": "Why Buyers Look for Off-Market Companies",
+        "youtubeDescription": "Buying a business that's already for sale usually means bidding against other buyers. Identifying off-market companies opens accretive opportunities without competing with other buyers for them.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBuy-side M&A advisory: https://mergersandacquisitions.net/buy\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Buying a business that's already for sale usually means bidding against other buyers. Identifying off-market companies opens accretive opportunities without competing with other buyers for them.",
+        "tiktokCaption": "Buying a business that's already for sale usually means bidding against other buyers. Identifying off-market companies opens accretive opportunities without competing with other buyers for them.",
+        "facebookCaption": "Buying a business that's already for sale usually means bidding against other buyers. Identifying off-market companies opens accretive opportunities without competing with other buyers for them."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Organized, access-controlled diligence",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Who read the leases?",
+  "youtube": {
+    "title": "Buy-Side M&A: From Mandate to Close, and How to Work the Data Room",
+    "description": "Buy-side work is mostly data room work. Tim Carter of VDR.ai walks through a buy-side M&A process in six stages, from mandate development and financing to target outreach, due diligence and closing, and why off-market companies let buyers find accretive deals without competing with other buyers. Then the three data room habits that keep several workstreams from reading the same contract while nobody reads the leases: index the room on arrival, map it to the diligence plan, and track which files each workstream has cleared.\n\nVDR.ai: https://vdr.ai/\nBuy-side M&A advisory: https://mergersandacquisitions.net/buy\n\nChapters\n0:00 Intro\n0:16 Why buyers bring in an advisor\n0:48 The deal profile\n1:14 Industries\n1:41 Off-market companies\n2:15 Mandate and financing\n2:41 Preparation and outreach\n3:06 Due diligence\n3:39 Three data room habits\n4:13 Closing\n4:32 If you're buying\n4:54 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "buy-side M&A",
+      "mergers and acquisitions",
+      "buy a business",
+      "due diligence",
+      "virtual data room",
+      "off-market acquisitions",
+      "acquisition strategy",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why buyers bring in an advisor"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The deal profile"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Industries"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Off-market companies"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Mandate and financing"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Preparation and outreach"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Due diligence"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Three data room habits"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Closing"
+      },
+      {
+        "segmentId": "n11",
+        "label": "If you're buying"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6.0,
+      "crop": "560:620:800:20"
+    },
+    "master": {
+      "kicker": "Buy-side diligence",
+      "figure": "The leases?",
+      "line": "Three reviewers, one contract",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh1": {
+      "kicker": "Buy-side data room",
+      "figure": "Who read it?",
+      "line": "Track what each team cleared",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh2": {
+      "kicker": "Buying a business?",
+      "figure": "Thesis. Model. Risk.",
+      "line": "From one data room",
+      "note": "MergersandAcquisitions.net"
+    },
+    "sh3": {
+      "kicker": "Buy-side search",
+      "figure": "Off-market",
+      "line": "No competing buyers",
+      "note": "MergersandAcquisitions.net"
+    }
+  }
+}
