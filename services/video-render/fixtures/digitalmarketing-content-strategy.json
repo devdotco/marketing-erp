@@ -1,0 +1,956 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bSEO\\b",
+        "say": "S E O",
+        "display": "SEO"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://seo.co/content-strategy/",
+    "title": "Content Strategy Consulting: Scaling Your Website Traffic | SEO.co",
+    "hash": "digitalmarketing-content-strategy-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://seo.co/content-strategy/",
+      "title": "SEO.co, Content Strategy Consulting: Scaling Your Website Traffic (fetched 2026-12-28)"
+    },
+    {
+      "id": "c1",
+      "url": "https://seo.co/content-strategy/",
+      "title": "Chart 'Average Content Length (Words)' by ranking position #1–#10 on seo.co/content-strategy: #1 2,416, every position above 2,000 (#10 2,032)"
+    }
+  ],
+  "titleOptions": [
+    "Content Strategy That Gets Found: On-Site, Off-Site and Relationships",
+    "Why Great Content Gets No Readers (and How to Fix It)",
+    "Content Strategy: How to Stop Publishing in a Vacuum"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "You can publish a brilliant article on a brand-new blog and hear nothing back. No readers, no links, no shares. That's publishing in a vacuum, and it's where a lot of content strategies quietly stall. I'm Tim Carter with Digital.Marketing, and this is how to build a content strategy that gets found, and keeps working.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the problem. Most people online don't go hunting for new content. They rely on connections they already have: news sources, friends, and social media. So with no readership, no following and no links pointing to you, nobody discovers your work, however good it is. Think of the tagline from the movie Alien: in space, no one can hear you scream. You can shout as loud as you like, and publish whatever you want. It only matters once the right people hear it. That's what a real content strategy is for: getting great work in front of the right people, instead of shouting into empty space.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So start at home, with the content on your own website. Your goal there is user experience, and that's not about how cool, simple or beautiful the site looks. It's about how easily a visitor finds whatever they came for. Put the content first. Make it prominent, make it accessible, and make it deliver the information people actually want.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "That means building around intent. Ask what your typical visitor intends to do on your site. If your answer is, click on ads, you're doing it wrong. Think about what someone wants, expects or needs when they arrive from a search engine. A person who searches for discount codes for a domain registrar wants codes they can use, not an essay and not a sales pitch. Your content should be your best guess at how your customer behaves, and every page should answer the question that brought them there.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next, stand out. You've probably got a dozen competitors, maybe a lot more, so a unique style of presentation is how you make an impression. And don't be afraid of length. Long-form content has stood the test of time. People do read it, they convert better with it, and search engines reward it, as long as it's genuinely valuable, smart and high quality. In one ranking study, the pages in every one of the top ten positions averaged more than 2,000 words, and the number one result averaged 2,416. Length alone isn't the goal, though. A long piece has to earn every one of those words with real value.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "And whatever you publish, don't sell. Naked selling turns useful content into an advertisement, and readers can tell. The web has changed a lot. Give away as much value as you can, and people will want to buy from you more naturally. That one rule runs through everything that follows.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Now take the strategy off your own site. Search engines weigh two things: the content on your site, and the content elsewhere that references your site as a reputable resource, usually through backlinks. So the work carries on across the other blogs, websites and communities that serve the same audience you're after.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Start by identifying that audience. Instead of making educated guesses, go where your audience already talks, and listen to what's really on their mind. That's the true value of guest posting. You stop picking topics at random and pitching them to publishers, and you research what will genuinely help. Often enough, you'll hear straight back from the people you want to reach.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Three rules apply off your site, even more strongly than on it. First, never dress up marketing copy as a guest post. It will probably backfire. Second, don't save your mediocre work for other publishers. If you don't consider a piece high quality, don't publish it anywhere. That's how you build authority, credibility and brand recognition. And third, follow up. Join the discussion that follows every piece you place. It shows you're reachable, it puts a real person behind the information, and it makes people more inclined to trust you.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then build relationships, because link building, done properly, is relationship building. Your existing content should be a hook worth linking to, and if it isn't, update your old content first. Then list the key players in your field: the people trying to build traffic, authority and brand in or near your niche. Some of them will be your direct competitors. Make friends with them anyway. Plenty will help, and a natural mention or link from them is worth far more than a paid listing.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Find out where the players in your niche discuss things online, and not just SEO, but the core of your target market. That gives you an edge over anyone who sticks to their own sources, and it introduces you to more people to build relationships with. Above all, keep the focus on one thing: helping others. You get out what you put in, so put in a lot of value.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So, build your own site around intent. Publish only your best work, on your site and off it. And build real relationships. That's a content strategy people actually hear. If you want help with content marketing or link building, visit Digital.Marketing.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty auditorium seats",
+          "empty theater seats",
+          "empty stadium seats"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/content-strategy/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy",
+        "selector": "article img",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.55,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How people find content",
+        "nodes": [
+          "News sources they already follow",
+          "Friends and the people they trust",
+          "Social media feeds",
+          "Not by hunting for new blogs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "starry night sky time lapse",
+          "galaxy stars night sky",
+          "night sky stars milky way"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "scrolling website on laptop",
+          "browsing website laptop screen",
+          "web page scrolling screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "On-site content: put the content first",
+        "nodes": [
+          "Easy to find what they came for",
+          "Prominent",
+          "Accessible",
+          "Delivers the information they want"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing search query laptop",
+          "typing on laptop keyboard close up",
+          "search bar typing computer"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Build every page around intent",
+        "nodes": [
+          "The search",
+          "What they want, expect or need",
+          "The page that answers it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "designer working on layout computer",
+          "graphic designer computer screen",
+          "web designer working"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Long-form, done right",
+        "nodes": [
+          "Readers — Read it and convert better",
+          "Search engines — Reward it when it is valuable, smart and high quality"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/content-strategy/",
+        "queries": [],
+        "text": "",
+        "attribution": "Average content length by ranking position · Source: seo.co/content-strategy",
+        "selector": "article img",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Average words in the #1 result, in one ranking study",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1",
+            "value": 2416,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " words",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.53,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.53,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Give away as much value as you can, and people will want to buy.",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/content-strategy/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy",
+        "selector": "article img",
+        "selectorIndex": 5
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What search engines weigh",
+        "nodes": [
+          "On your site — The content you publish yourself",
+          "Off your site — Content that references you as a reputable resource, usually through backlinks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "brainstorming sticky notes wall",
+          "sticky notes planning board",
+          "team planning sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Guest posting as research",
+        "nodes": [
+          "Go where your audience talks",
+          "Hear what is on their mind",
+          "Write what genuinely helps"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing notes notebook desk",
+          "writing in notebook close up",
+          "hand writing notebook"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.15,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three rules off your site",
+        "nodes": [
+          "Never pass marketing copy off as a guest post",
+          "Not good enough for your site? Don't publish it anywhere",
+          "Follow up and join the discussion"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/content-strategy/",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy",
+        "selector": "article img",
+        "selectorIndex": 6
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Link building is relationship building",
+        "nodes": [
+          "Update old content into a hook",
+          "List the key players in your niche",
+          "Make friends, even with competitors",
+          "Earn natural mentions and links"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "handshake business meeting close up",
+          "business handshake",
+          "shaking hands office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team discussion laptop coworking",
+          "people talking coffee laptop",
+          "coworking space conversation"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "You get out what you put in, so put in a lot of value.",
+        "attribution": "Source: seo.co/content-strategy"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.672,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.672,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build a content strategy people hear",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Why great content gets no readers",
+      "copy": {
+        "youtubeTitle": "Why Great Content Gets Zero Readers",
+        "youtubeDescription": "Most people don't hunt for new content: they follow the news sources, friends and social feeds they already have. With no readers, followers or links, even great content goes unheard. That's the job of a content strategy.\n\nContent strategy: https://seo.co/content-strategy/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nContent marketing services: https://seo.co/content-marketing/\nContent audits: https://seo.co/audit/content/\nContent promotion: https://seo.co/content-promotion/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Most people don't hunt for new content: they follow the news sources, friends and social feeds they already have. With no readers, followers or links, even great content goes unheard. That's the job of a content strategy.",
+        "tiktokCaption": "Most people don't hunt for new content: they follow the news sources, friends and social feeds they already have. With no readers, followers or links, even great content goes unheard. That's the job of a content strategy.",
+        "facebookCaption": "Most people don't hunt for new content: they follow the news sources, friends and social feeds they already have. With no readers, followers or links, even great content goes unheard. That's the job of a content strategy.",
+        "title": "Why Great Content Gets Zero Readers",
+        "text": "Most people don't hunt for new content: they follow the news sources, friends and social feeds they already have. With no readers, followers or links, even great content goes unheard. That's the job of a content strategy.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#ContentMarketing",
+          "#SEO"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Does long-form content still win?",
+      "copy": {
+        "youtubeTitle": "Does Long-Form Content Still Rank?",
+        "youtubeDescription": "In one ranking study, pages in every top-ten position averaged more than 2,000 words, and the #1 result averaged 2,416. Long-form works when it's genuinely valuable, and a unique style is how you stand out.\n\nContent strategy: https://seo.co/content-strategy/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nContent marketing services: https://seo.co/content-marketing/\nContent audits: https://seo.co/audit/content/\nContent promotion: https://seo.co/content-promotion/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In one ranking study, pages in every top-ten position averaged more than 2,000 words, and the #1 result averaged 2,416. Long-form works when it's genuinely valuable, and a unique style is how you stand out.",
+        "tiktokCaption": "In one ranking study, pages in every top-ten position averaged more than 2,000 words, and the #1 result averaged 2,416. Long-form works when it's genuinely valuable, and a unique style is how you stand out.",
+        "facebookCaption": "In one ranking study, pages in every top-ten position averaged more than 2,000 words, and the #1 result averaged 2,416. Long-form works when it's genuinely valuable, and a unique style is how you stand out.",
+        "title": "Does Long-Form Content Still Rank?",
+        "text": "In one ranking study, pages in every top-ten position averaged more than 2,000 words, and the #1 result averaged 2,416. Long-form works when it's genuinely valuable, and a unique style is how you stand out.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#SEO",
+          "#ContentMarketing"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "3 rules for guest posts",
+      "copy": {
+        "youtubeTitle": "3 Rules for Content You Publish Off Your Site",
+        "youtubeDescription": "Never pass marketing copy off as a guest post. If a piece isn't good enough for your own site, don't publish it anywhere. And follow up: join the discussion so people know a real person is behind it.\n\nContent strategy: https://seo.co/content-strategy/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nContent marketing services: https://seo.co/content-marketing/\nContent audits: https://seo.co/audit/content/\nContent promotion: https://seo.co/content-promotion/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Never pass marketing copy off as a guest post. If a piece isn't good enough for your own site, don't publish it anywhere. And follow up: join the discussion so people know a real person is behind it.",
+        "tiktokCaption": "Never pass marketing copy off as a guest post. If a piece isn't good enough for your own site, don't publish it anywhere. And follow up: join the discussion so people know a real person is behind it.",
+        "facebookCaption": "Never pass marketing copy off as a guest post. If a piece isn't good enough for your own site, don't publish it anywhere. And follow up: join the discussion so people know a real person is behind it.",
+        "title": "3 Rules for Content You Publish Off Your Site",
+        "text": "Never pass marketing copy off as a guest post. If a piece isn't good enough for your own site, don't publish it anywhere. And follow up: join the discussion so people know a real person is behind it.",
+        "hashtags": [
+          "#GuestPosting",
+          "#ContentStrategy",
+          "#LinkBuilding"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build a content strategy people hear",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "519369c2e0834cfd98f6350752e76669"
+  },
+  "youtube": {
+    "description": "A brilliant article on a brand-new blog, with no readers, no following and no links, gets heard by no one. Tim Carter covers how to build a content strategy that gets found: an on-site experience built around intent, a unique style, long-form content that earns its length, an off-site strategy that never sells, and the relationships that earn natural links.\n\nContent strategy: https://seo.co/content-strategy/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nContent marketing services: https://seo.co/content-marketing/\nContent audits: https://seo.co/audit/content/\nContent promotion: https://seo.co/content-promotion/\n\nChapters\n0:00 Intro\n0:18 Publishing in a vacuum\n0:52 Start with your own site\n1:12 Build around intent\n1:40 Style and long-form\n2:16 Don't sell\n2:33 Take it off-site\n2:50 Find your audience\n3:11 Three off-site rules\n3:42 Relationships and links\n4:09 Give before you get\n4:30 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "content strategy",
+      "content marketing",
+      "content strategy consulting",
+      "SEO content",
+      "guest posting",
+      "link building",
+      "long-form content",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Publishing in a vacuum"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Start with your own site"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Build around intent"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Style and long-form"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Don't sell"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Take it off-site"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Find your audience"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Three off-site rules"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Relationships and links"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Give before you get"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3
+    },
+    "master": {
+      "kicker": "Content strategy",
+      "figure": "2,416 words",
+      "line": "Is your content long enough?",
+      "note": "Avg. #1 result length in one ranking study · SEO.co"
+    },
+    "sh1": {
+      "kicker": "Content strategy",
+      "figure": "No readers?",
+      "line": "Publishing in a vacuum",
+      "note": "Content strategy · SEO.co"
+    },
+    "sh2": {
+      "kicker": "Long-form",
+      "figure": "2,000+ words",
+      "line": "Every top-10 spot",
+      "note": "Avg. length by ranking position, one study · SEO.co"
+    },
+    "sh3": {
+      "kicker": "Guest posts",
+      "figure": "Never sell",
+      "line": "Rules for off-site content",
+      "note": "Content strategy · SEO.co"
+    }
+  }
+}
