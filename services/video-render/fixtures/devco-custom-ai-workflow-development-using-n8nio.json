@@ -1,0 +1,953 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "\\bn8n\\b",
+        "say": "n-eight-n",
+        "display": "n8n"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "wall",
+    "lookId": "5ed0782079604caab2ca3f65631c7501"
+  },
+  "source": {
+    "url": "https://dev.co/ai/custom-ai-workflow-development-using-n8nio",
+    "title": "Guide to Custom AI Workflow Development Using N8N.io",
+    "hash": "devco-custom-ai-workflow-n8n-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/ai/custom-ai-workflow-development-using-n8nio",
+      "title": "DEV.co, Guide to Custom AI Workflow Development Using N8N.io"
+    }
+  ],
+  "titleOptions": [
+    "Custom AI Workflow Development with n8n: Design, Build, Harden",
+    "Build a Custom AI Workflow in n8n (Without a Microservice)",
+    "From Napkin Spec to Production: AI Workflows in n8n"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "What if you could prototype an AI workflow over coffee and deploy it before lunch? With n8n, you can, without writing a new microservice for every experiment. I'm Nate Nead with DEV.co, and here's how to design, build and harden a custom AI workflow in n8n.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "n8n is an open-source, general-purpose workflow engine. It combines a low-code canvas, a growing library of nodes, and raw JavaScript wherever you need finer control. That matters because AI calls rarely live alone. They need pre-processing, post-processing, branching, retries, logging, and sometimes a human in the loop. n8n captures all of it in one shareable, version-controlled file.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "So why not just write a microservice? Sometimes you should. But scaffolding for every little experiment is expensive, in developer time and in cloud spend. In n8n, AI services snap together like Lego blocks, and you graduate to code only when you need it. It's a sketchpad that becomes a production system once the whiteboard arrows solidify.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Take five minutes to line up the prerequisites. A running n8n instance: local Docker is fine for experiments, and for production, a VPS or Kubernetes pod behind HTTPS. API keys for your AI service, or a self-hosted model. A database if the workflow needs to remember state. And Git, because n8n exports every workflow as a JSON file you can version.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Design starts with a napkin spec: one sentence that captures the goal. Say, summarize new Zendesk tickets and post a one-sentence summary to Slack. Each verb and noun becomes a node: a trigger for the new ticket, an AI call to summarize, and a post to Slack. Then add the glue. Error handling for when the AI service times out. Logging raw and summarized text for audits. Rate limiting to respect API quotas. The glue matters as much as the AI step, so sketch the flow first. It forces you to notice missing branches, like what happens when the summary comes back empty.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "A handful of nodes show up in almost every AI workflow. HTTP Request calls anything with a REST endpoint, including your model. Function nodes run inline JavaScript for pre- and post-processing. IF branches on confidence scores. Merge joins parallel branches. Wait throttles loops to stay under rate limits. And Webhook exposes the whole workflow as an HTTP endpoint.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "Let's build something real: a workflow that grabs the newest item from an RSS feed, summarizes it with a language model, and tweets the short version. Step one, the trigger. An RSS Feed Read node polls every 30 minutes and emits only new items. Step two, a Set node shapes the title and content snippet into a prompt. Step three, an HTTP Request node sends that prompt to your model's endpoint with your API key, and maps the reply to a field called tweet.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Step four, clean up. A Function node with a couple of regex replacements strips stray quotes and hashtags faster than rewording the prompt. Step five, publish with the Twitter node, turn on Continue On Fail, and route failures to a Slack alert. Step six, log the original URL and the generated tweet to a database, for the day marketing asks why you tweeted that. Hit Execute Workflow, watch the nodes turn green, and social promotion runs on about ten minutes of configuration.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Test without hammering the AI endpoint: Execute Node runs only the selected node on sample data. When the flow behaves, flip it to Active, but don't walk away yet. Use the built-in execution logs, and pipe them to Grafana for richer dashboards. Set retry logic on every API call, because model endpoints love throwing 502 errors at 3 a.m. And monitor token usage and latency. A sudden spike usually means a loop gone rogue. Small, habitual check-ins beat post-mortems every time.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Serious workflows eventually touch sensitive text: customer emails, legal documents, source code. Keep keys in n8n's encrypted credentials store. Add a Function node that strips personal data before anything reaches a third-party API. And if compliance balks at external models, point the HTTP Request node at a self-hosted model behind a VPN. A rogue loop can burn through a monthly token quota in hours. So cap iterations, cache outputs like embeddings for duplicate documents, and save the top-tier model for final polishing.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "For production, export the workflow JSON and commit every change. Run a staging instance with lower concurrency to catch edge cases. Fill in each node's description, because future you won't remember why that 250 millisecond delay is there. Keep the old workflow inactive but available, since toggling back beats a hotfix. And turn on user management, so nobody accidentally deletes a production credential.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Shipping dependable software around AI is still good old engineering. Start small, with one automation that saves your team five minutes a day, then build from there. If you want help with custom AI workflows in n8n, talk to DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead \u00b7 DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network nodes connections abstract",
+          "data flow abstract lines",
+          "digital network connections"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What n8n combines",
+        "nodes": [
+          "A low-code canvas",
+          "A growing library of nodes",
+          "Raw JavaScript where you need control"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "AI calls rarely live alone",
+        "nodes": [
+          "Pre-processing",
+          "AI call",
+          "Branching & retries",
+          "Logging",
+          "Human in the loop"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programming code on monitor dark",
+          "developer code screen close up",
+          "software code editor screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Microservice or workflow?",
+        "nodes": [
+          "Microservice \u2014 scaffolding for every experiment \u00b7 developer time \u00b7 cloud spend",
+          "n8n \u2014 snap AI services together \u00b7 graduate to code only when needed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server rack data center",
+          "data center servers",
+          "server room lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five minutes of prerequisites",
+        "nodes": [
+          "A running n8n instance (Docker, VPS or Kubernetes behind HTTPS)",
+          "API keys for your AI service",
+          "A database if it must remember state",
+          "Git for the workflow JSON"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sketching on paper notebook",
+          "drawing diagram notebook pen",
+          "writing notes notebook desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The napkin spec, as nodes",
+        "nodes": [
+          "Trigger: new Zendesk ticket",
+          "AI call: summarize",
+          "Post: send to Slack"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Then add the glue",
+        "nodes": [
+          "Error handling for AI timeouts",
+          "Logging raw and summarized text",
+          "Rate limiting for API quotas",
+          "A branch for an empty summary"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen",
+          "programming code monitor",
+          "javascript code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Core nodes for AI workflows",
+        "nodes": [
+          "HTTP Request \u00b7 call your model",
+          "Function \u00b7 inline JavaScript",
+          "IF \u00b7 confidence checks",
+          "Merge \u00b7 join branches",
+          "Wait \u00b7 respect rate limits",
+          "Webhook \u00b7 expose an endpoint"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.292,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.292,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Build a content summarizer",
+        "nodes": [
+          "1 \u00b7 RSS trigger, every 30 min",
+          "2 \u00b7 Set node shapes the prompt",
+          "3 \u00b7 HTTP Request to the model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard",
+          "hands typing keyboard close up",
+          "laptop typing desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.22,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Finish the workflow",
+        "nodes": [
+          "4 \u00b7 Clean up with regex",
+          "5 \u00b7 Publish, failures to Slack",
+          "6 \u00b7 Log URL and tweet"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of configuration, roughly, to automate social promotion",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "minutes of configuration",
+            "value": 10,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " min",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data visualization animation abstract",
+          "server status lights blinking",
+          "network switch blinking lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Test, monitor, iterate",
+        "nodes": [
+          "Execute Node on sample data",
+          "Execution logs \u2192 Grafana",
+          "Retry logic on every API call",
+          "Watch token usage and latency"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "padlock on laptop keyboard",
+          "digital security lock screen",
+          "cyber security code screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.25,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Protect sensitive text",
+        "nodes": [
+          "Encrypted credentials store",
+          "Strip personal data before third-party APIs",
+          "Self-hosted model behind a VPN"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Keep cost in check",
+        "nodes": [
+          "Cap loop iterations",
+          "Cache outputs, like embeddings",
+          "Top-tier model only for final polish"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developer git commit screen",
+          "code version control screen",
+          "terminal command line screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Ready for production",
+        "nodes": [
+          "Commit the workflow JSON",
+          "A staging instance",
+          "Describe every node",
+          "Keep a rollback workflow",
+          "Turn on user management"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.655,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.655,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Custom AI workflows with n8n",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Plan an AI workflow with one sentence.",
+      "copy": {
+        "youtubeTitle": "The Napkin Spec for AI Workflows in n8n",
+        "youtubeDescription": "Write one sentence that captures the goal, turn every verb and noun into a node, then add the glue: error handling, logging and rate limits.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nCustom AI workflow development using n8n: https://dev.co/ai/custom-ai-workflow-development-using-n8nio\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Write one sentence that captures the goal, turn every verb and noun into a node, then add the glue: error handling, logging and rate limits.",
+        "tiktokCaption": "Write one sentence that captures the goal, turn every verb and noun into a node, then add the glue: error handling, logging and rate limits.",
+        "facebookCaption": "Write one sentence that captures the goal, turn every verb and noun into a node, then add the glue: error handling, logging and rate limits.",
+        "title": "The Napkin Spec for AI Workflows in n8n",
+        "text": "Write one sentence that captures the goal, turn every verb and noun into a node, then add the glue: error handling, logging and rate limits.",
+        "hashtags": [
+          "#n8n",
+          "#AIautomation",
+          "#WorkflowAutomation"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "A rogue loop can burn a monthly token quota in hours.",
+      "copy": {
+        "youtubeTitle": "Security and Cost Guardrails for n8n AI Workflows",
+        "youtubeDescription": "Keep keys in the credentials store, strip personal data before third-party APIs, and cap loops so a rogue one can't burn through your token quota.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nCustom AI workflow development using n8n: https://dev.co/ai/custom-ai-workflow-development-using-n8nio\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Keep keys in the credentials store, strip personal data before third-party APIs, and cap loops so a rogue one can't burn through your token quota.",
+        "tiktokCaption": "Keep keys in the credentials store, strip personal data before third-party APIs, and cap loops so a rogue one can't burn through your token quota.",
+        "facebookCaption": "Keep keys in the credentials store, strip personal data before third-party APIs, and cap loops so a rogue one can't burn through your token quota.",
+        "title": "Security and Cost Guardrails for n8n AI Workflows",
+        "text": "Keep keys in the credentials store, strip personal data before third-party APIs, and cap loops so a rogue one can't burn through your token quota.",
+        "hashtags": [
+          "#n8n",
+          "#AIsecurity",
+          "#LLM"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Model endpoints love throwing errors at 3 a.m.",
+      "copy": {
+        "youtubeTitle": "How to Test and Monitor an n8n AI Workflow",
+        "youtubeDescription": "Run single nodes on sample data, pipe execution logs to Grafana, retry every API call, and watch token usage for loops gone rogue.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nCustom AI workflow development using n8n: https://dev.co/ai/custom-ai-workflow-development-using-n8nio\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Run single nodes on sample data, pipe execution logs to Grafana, retry every API call, and watch token usage for loops gone rogue.",
+        "tiktokCaption": "Run single nodes on sample data, pipe execution logs to Grafana, retry every API call, and watch token usage for loops gone rogue.",
+        "facebookCaption": "Run single nodes on sample data, pipe execution logs to Grafana, retry every API call, and watch token usage for loops gone rogue.",
+        "title": "How to Test and Monitor an n8n AI Workflow",
+        "text": "Run single nodes on sample data, pipe execution logs to Grafana, retry every API call, and watch token usage for loops gone rogue.",
+        "hashtags": [
+          "#n8n",
+          "#AIworkflows",
+          "#DevOps"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build your AI workflow",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "10 min",
+  "youtube": {
+    "title": "Custom AI Workflow Development with n8n: Design, Build, Harden",
+    "description": "n8n turns custom AI workflow development into something you can prototype over coffee and deploy before lunch, without a new microservice for every experiment. Nate Nead of DEV.co walks through designing a workflow from a one-sentence napkin spec, the core nodes, a hands-on content summarizer, and the testing, security, cost and production habits that keep AI workflows dependable.\n\nDEV.co: https://dev.co/\nCustom AI workflow development using n8n: https://dev.co/ai/custom-ai-workflow-development-using-n8nio\n\nChapters\n0:00 Intro\n0:17 Why n8n for AI workflows\n0:45 Why not a microservice?\n1:05 Prerequisites\n1:30 The napkin spec\n2:06 Core nodes\n2:31 Build a content summarizer\n3:00 Clean up, publish, log\n3:30 Testing and monitoring\n4:01 Security and cost\n4:35 Production tips\n5:00 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "n8n",
+      "AI workflow automation",
+      "custom AI workflow",
+      "low-code automation",
+      "LLM integration",
+      "workflow automation",
+      "n8n tutorial",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why n8n for AI workflows"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Why not a microservice?"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Prerequisites"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The napkin spec"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Core nodes"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Build a content summarizer"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Clean up, publish, log"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Testing and monitoring"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Security and cost"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Production tips"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12.5,
+      "crop": "560:620:632:150"
+    },
+    "master": {
+      "kicker": "n8n + AI",
+      "figure": "10 min",
+      "line": "to automate social posts",
+      "note": "DEV.co"
+    },
+    "sh1": {
+      "kicker": "n8n AI workflows",
+      "figure": "Napkin spec",
+      "line": "Design it in one sentence",
+      "note": "DEV.co"
+    },
+    "sh2": {
+      "kicker": "AI workflow cost",
+      "figure": "In hours",
+      "line": "a rogue loop burns your quota",
+      "note": "DEV.co"
+    },
+    "sh3": {
+      "kicker": "AI workflow testing",
+      "figure": "3 a.m.",
+      "line": "when model endpoints fail",
+      "note": "DEV.co"
+    }
+  }
+}
