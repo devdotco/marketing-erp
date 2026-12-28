@@ -1,0 +1,1043 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bPE\\b",
+        "say": "P E",
+        "display": "PE"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "office",
+    "lookId": "34b56e6c34694d738045408fe743a609"
+  },
+  "source": {
+    "url": "https://independentsponsor.io/independent-sponsor-vs-private-equity-fund",
+    "title": "Independent Sponsor vs Private Equity Fund — independentsponsor.io",
+    "hash": "independentsponsor-vs-pe-fund-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://independentsponsor.io/independent-sponsor-vs-private-equity-fund",
+      "title": "Independent sponsor vs traditional private equity fund, independentsponsor.io (retrieved Dec 28, 2026). Figures: LP commitments $10M–$250M+; 3–5 year investment period; 1.5–2.0% management fee; $500M fund × 1.5% = $7.5M a year; closing fees 2–4% of deal value; $1B fund, 15–20 deals, $50M–$70M+ equity per deal; lower middle market $2M–$15M EBITDA; 15–25 vs 1–5 portfolio companies; 20% carry above an 8% preferred return; 20% promote deal by deal; 4–7 year holds; fund question after 3–5 deals; institutional LP capital above $50M equity per deal."
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "Independent Sponsor vs Private Equity Fund: Fees, Carry and Deal Size",
+    "PE Fund or Independent Sponsor? How the Money Really Works",
+    "Committed Capital vs Deal by Deal: Independent Sponsors and PE Funds"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A private equity fund and an independent sponsor both buy private businesses. But one raises its money before it ever sees a deal, and the other raises it one deal at a time. That difference changes the fees, the investors, the deal size and how everyone gets paid. I'm Samuel Edwards with VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Start with the capital. A traditional PE fund raises a fixed pool of committed capital from limited partners before it invests. Each LP often commits $10 million to $250 million or more, and the manager deploys it over a three to five year investment period, into multiple deals. An independent sponsor works the other way around. It raises equity only when a specific deal exists, after investors have evaluated that specific transaction.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "That makes management fees a material structural difference. A PE fund with $500 million under management and a 1.5% management fee earns $7.5 million a year in fee income, before it makes a single investment, creates any value or earns any carry. That income pays for the firm's operations, its analysts' and associates' salaries, and its infrastructure. An independent sponsor earns no management fee on committed capital, because there is no committed capital. It earns only deal-specific fees: a closing fee when the deal closes, typically 2 to 4% of deal value, and an ongoing monitoring fee paid by the portfolio company.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The investor relationship differs too. Fund LPs, such as pension funds, endowments and sovereign wealth funds, commit to a blind pool, based on the manager's track record, strategy and team. Independent sponsor investors evaluate each specific deal before they commit capital. Fund LPs rely on the manager's judgment across a portfolio. Sponsor investors exercise their own judgment on every deal.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Deal size differs by structural necessity. Large funds have to deploy large amounts of capital efficiently. A $1 billion fund investing in 15 to 20 deals needs average equity of $50 million to $70 million or more per deal to avoid fragmenting the portfolio. That's why institutional private equity has steadily moved up-market. Independent sponsors face no minimum deal size from fund economics. That makes the lower middle market, businesses with $2 million to $15 million of EBITDA, both accessible and practical, even though those businesses are too small for most institutional funds.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Portfolio construction differs fundamentally. PE funds build diversified portfolios of 15 to 25 companies across a fund cycle. An independent sponsor may own interests in 1 to 5 portfolio companies at a time. That concentration means each deal is proportionally more important, and each diligence decision carries more weight. It also lets the sponsor focus more attention on each company during the hold.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Then there's overhead. A PE firm at any real scale employs analysts, associates, VPs, principals and partners, plus operating partners, investor relations, finance and compliance staff. That overhead can reach tens of millions of dollars a year, funded by management fees. An independent sponsor is typically a solo practitioner or a small team with minimal overhead, so smaller deals that don't suit a traditional fund can work well.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Carry economics are similar in structure, but different in magnitude and timing. Traditional PE funds typically charge 20% carried interest above an 8% preferred return to LPs, calculated on a whole-fund basis. Independent sponsors earn a promote, typically also 20%, above a preferred return to investors, but it's calculated deal by deal. So a sponsor can receive promote on a successful deal even if other deals in the portfolio underperform. In a whole-fund calculation, early winners can be offset by later losses. Both earn on profits above a hurdle. The basis and the timing are what differ.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Hold periods differ for the same reason. PE funds typically target four to seven year holds, because every investment has to be exited before the fund reaches the end of its life. Independent sponsors have more flexibility to hold longer if results or market conditions warrant it. And with lower middle market sellers, the sponsor model isn't necessarily less credible. A sponsor's deal-by-deal commitment, personal co-investment and operating expertise can be more compelling to an owner-operated business than a fund's institutional brand.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So which model fits? A fund suits sponsors who need institutional LP capital for deals above $50 million in equity. The independent sponsor model suits a lower middle market focus, and it's often the right starting point while building a track record. Many successful sponsors face the fund question after three to five deals. A fund brings management fee income and brand credibility with some LPs. Staying independent brings flexibility, lower overhead and deal-specific investor alignment.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "Both models create value the same way: operational improvement and growth during the hold, then a sale or recapitalization. What differs is how the capital, the fees and the carry are structured. This is general information, not legal, tax or investment advice. Whichever model you run, keep your deal documents organized and access controlled through diligence with VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "glass office building exterior",
+          "financial district skyscrapers",
+          "modern office building facade"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.27,
+      "to": 0.645,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Committed capital, in practice",
+        "nodes": [
+          "LPs often commit $10M to $250M+ each",
+          "Deployed over a 3–5 year investment period",
+          "Into multiple deals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.645,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the equity comes from",
+        "nodes": [
+          "PE fund — Committed capital — raised before investing",
+          "Independent sponsor — Deal by deal — raised when a deal exists"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator financial documents close up",
+          "financial report papers desk",
+          "accounting spreadsheet screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.14,
+      "to": 0.44,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "$7.5M a year",
+        "attribution": "Fee income for a $500M fund at a 1.5% management fee, before a single investment · Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.44,
+      "to": 0.745,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Management fee income",
+        "nodes": [
+          "PE fund — Fee on committed capital — funds the team and infrastructure",
+          "Independent sponsor — No committed capital — no management fee"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.745,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "How a sponsor gets paid",
+        "nodes": [
+          "Closing fee at close: typically 2–4% of deal value",
+          "Ongoing monitoring fee from the portfolio company",
+          "No deal, no fee income"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "classical building columns",
+          "neoclassical building facade columns",
+          "bank building exterior columns"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Who judges each deal",
+        "nodes": [
+          "Fund LPs — Blind pool — rely on the manager's judgment",
+          "Sponsor investors — Deal by deal — judge every transaction"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.165,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "city skyline aerial financial district",
+          "aerial view downtown office towers",
+          "skyscrapers looking up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.165,
+      "to": 0.47,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "The fund math",
+        "nodes": [
+          "$1B fund",
+          "15–20 deals",
+          "$50M–$70M+ equity per deal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.47,
+      "to": 0.575,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Up-market, over time.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.575,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "$2M–$15M EBITDA",
+        "attribution": "The lower middle market: too small for most institutional funds, practical for independent sponsors · Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.355,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.355,
+      "to": 0.815,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Portfolio construction",
+        "nodes": [
+          "PE fund — 15–25 companies — across a fund cycle",
+          "Independent sponsor — 1–5 companies — at a time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.815,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Each diligence decision carries more weight.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty office chairs desks",
+          "empty conference room",
+          "modern empty office interior"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.28,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Cost structure",
+        "nodes": [
+          "PE firm — Full team, IR, finance, compliance — tens of millions a year",
+          "Independent sponsor — Solo or small team — minimal overhead"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Smaller deals can work well.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.13,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business analytics charts magnifying glass",
+          "financial charts paper desk",
+          "business graph paper pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.13,
+      "to": 0.37,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "carried interest, typically, above a preferred return",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Carry or promote",
+            "value": 20
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.37,
+      "to": 0.87,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "How carry is calculated",
+        "nodes": [
+          "PE fund — Whole-fund basis — early winners offset by later losses",
+          "Independent sponsor — Deal by deal — promote on each successful deal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.87,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Same hurdle. Different basis and timing.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hourglass on desk",
+          "sand timer close up",
+          "calendar pages turning"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Hold period",
+        "nodes": [
+          "PE fund — 4–7 years — exit before the fund's end of life",
+          "Independent sponsor — Flexible — hold longer if results warrant"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "workbench tools close up",
+          "hand tools hanging on wall",
+          "machine gears close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What can win over an owner-operator",
+        "nodes": [
+          "Deal-by-deal commitment",
+          "Personal co-investment",
+          "Operating expertise"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "When each model makes sense",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://independentsponsor.io/independent-sponsor-vs-private-equity-fund",
+        "queries": [],
+        "text": "",
+        "attribution": "independentsponsor.io",
+        "selector": "section",
+        "selectorIndex": 4
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The fund question, after 3–5 deals",
+        "nodes": [
+          "Raise a fund — Management fee income — brand with some LPs",
+          "Stay independent — Flexibility, lower overhead — deal-specific alignment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: independentsponsor.io"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The two models in practice",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://independentsponsor.io/independent-sponsor-vs-private-equity-fund",
+        "queries": [],
+        "text": "",
+        "attribution": "independentsponsor.io",
+        "selector": "section",
+        "selectorIndex": 3
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.868,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.868,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Deal documents, organized and controlled",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "$7.5M a year, before any deal",
+      "copy": {
+        "title": "A $500M PE Fund Earns $7.5M a Year Before Its First Deal",
+        "text": "A private equity fund with $500 million under management and a 1.5% management fee earns $7.5 million a year in fee income before it makes a single investment. An independent sponsor has no committed capital, so it earns no management fee: only a closing fee, typically 2 to 4% of deal value, and a monitoring fee from the portfolio company.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#IndependentSponsor",
+          "#DealMaking"
+        ],
+        "youtubeTitle": "A $500M PE Fund Earns $7.5M a Year Before Its First Deal",
+        "youtubeDescription": "A private equity fund with $500 million under management and a 1.5% management fee earns $7.5 million a year in fee income before it makes a single investment. An independent sponsor has no committed capital, so it earns no management fee: only a closing fee, typically 2 to 4% of deal value, and a monitoring fee from the portfolio company.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "$2M–$15M EBITDA: too small for most funds?",
+      "copy": {
+        "title": "Why Big PE Funds Skip $2M–$15M EBITDA Businesses",
+        "text": "A $1 billion fund investing in 15 to 20 deals needs $50 million to $70 million or more of equity per deal, which is why institutional private equity keeps moving up-market. Independent sponsors face no minimum deal size, so the lower middle market, businesses with $2 million to $15 million of EBITDA, is both accessible and practical.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#LowerMiddleMarket",
+          "#IndependentSponsor"
+        ],
+        "youtubeTitle": "Why Big PE Funds Skip $2M–$15M EBITDA Businesses",
+        "youtubeDescription": "A $1 billion fund investing in 15 to 20 deals needs $50 million to $70 million or more of equity per deal, which is why institutional private equity keeps moving up-market. Independent sponsors face no minimum deal size, so the lower middle market, businesses with $2 million to $15 million of EBITDA, is both accessible and practical.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "20% carry, but calculated how?",
+      "copy": {
+        "title": "Fund Carry vs Sponsor Promote: Whole-Fund or Deal by Deal",
+        "text": "PE funds typically charge 20% carried interest above an 8% preferred return, calculated across the whole fund. Independent sponsors earn a promote, typically also 20%, calculated deal by deal, so a successful deal can pay promote even if other deals underperform.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#PrivateEquity",
+          "#CarriedInterest",
+          "#IndependentSponsor"
+        ],
+        "youtubeTitle": "Fund Carry vs Sponsor Promote: Whole-Fund or Deal by Deal",
+        "youtubeDescription": "PE funds typically charge 20% carried interest above an 8% preferred return, calculated across the whole fund. Independent sponsors earn a promote, typically also 20%, calculated deal by deal, so a successful deal can pay promote even if other deals underperform.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Deal documents, organized and controlled",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "Independent Sponsor vs Private Equity Fund: Fees, Carry and Deal Size",
+  "youtube": {
+    "title": "Independent Sponsor vs Private Equity Fund: Fees, Carry and Deal Size",
+    "description": "A private equity fund raises committed capital before it sees a deal; an independent sponsor raises equity one deal at a time. Samuel Edwards of VDR.ai compares the two models: management fees versus deal fees, blind-pool LPs versus deal-by-deal investors, deal size and the lower middle market, portfolio construction, overhead, whole-fund carry versus deal-by-deal promote, and hold periods.\n\nVDR.ai: https://vdr.ai/\nIndependent sponsor vs private equity fund: https://independentsponsor.io/independent-sponsor-vs-private-equity-fund\n\nChapters\n0:00 Intro\n0:17 Committed capital vs deal by deal\n0:42 Management fees\n1:20 Blind pool vs deal-by-deal investors\n1:43 Deal size and the lower middle market\n2:19 Portfolio construction\n2:42 Overhead\n3:07 Carry vs promote\n3:42 Hold periods and sellers\n4:10 Which model fits\n4:38 How both create value\n\nGeneral information only, not legal, tax or investment advice.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "independent sponsor",
+      "private equity fund",
+      "independent sponsor vs private equity",
+      "management fees",
+      "carried interest",
+      "sponsor promote",
+      "lower middle market",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Committed capital vs deal by deal"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Management fees"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Blind pool vs deal-by-deal investors"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Deal size and the lower middle market"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Portfolio construction"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Overhead"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Carry vs promote"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Hold periods and sellers"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Which model fits"
+      },
+      {
+        "segmentId": "n11",
+        "label": "How both create value"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8,
+      "crop": "720:800:540:0"
+    },
+    "master": {
+      "kicker": "PE fund vs independent sponsor",
+      "figure": "$7.5M",
+      "line": "a year, before any deal",
+      "note": "$500M fund at a 1.5% fee · independentsponsor.io"
+    },
+    "sh1": {
+      "kicker": "PE fund fees",
+      "figure": "$7.5M",
+      "line": "a year, before any deal",
+      "note": "$500M fund at a 1.5% fee · independentsponsor.io"
+    },
+    "sh2": {
+      "kicker": "Lower middle market",
+      "figure": "$2M–$15M",
+      "line": "EBITDA: too small for most funds",
+      "note": "independentsponsor.io"
+    },
+    "sh3": {
+      "kicker": "Carry vs promote",
+      "figure": "20%",
+      "line": "Whole fund, or deal by deal?",
+      "note": "Above a preferred return · independentsponsor.io"
+    }
+  },
+  "thumbnailText": "$7.5M"
+}
