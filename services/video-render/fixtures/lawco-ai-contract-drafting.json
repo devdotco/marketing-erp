@@ -1,0 +1,892 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://law.co/ai-contract-drafting",
+    "title": "AI Contract Drafting",
+    "hash": "lawco-ai-contract-drafting-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/ai-contract-drafting",
+      "title": "Law.co, AI contract drafting from your own approved clause library"
+    }
+  ],
+  "titleOptions": [
+    "AI Contract Drafting From Your Own Clause Library",
+    "How AI Contract Drafting Works When It's Built on Your Clauses",
+    "AI Contract Drafting With Attorney Review Built In"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most AI contract tools start from generic boilerplate. Then your attorneys spend their time rewriting it into the firm's own language. There's a better starting point: the clauses your firm has already vetted. I'm Eric Lamanna with Law.co, and this is how AI contract drafting works when it's built on your own approved clause library.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Here's the idea in a sentence. Law.co drafts contracts from the clauses your firm has already approved, shaped to the deal terms you provide. Every clause is traceable to its source in your library. And an attorney reviews the full draft before it ever leaves the firm. So you get a strong first draft, without giving up control of the language.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "If AI is going to draft your contracts, four principles have to hold. First, library-grounded. Drafts are built from your firm's vetted clauses, not generic boilerplate pulled from somewhere else. Second, traceable. Every clause links back to its source in your library, so counsel can confirm it. Third, attorney review first. Nothing leaves the firm until a lawyer has reviewed the full draft. And fourth, confidential. Your clause library and your deal data stay inside your environment, and they're never used to train shared models. Take any one of those away, and you're back to a tool your attorneys have to second-guess.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Start with the language itself. Clause-library drafting means the contract is generated from your approved clause library, so the wording matches your firm's standards from the very first line. That changes what attorneys do with their time. Instead of starting from scratch, or fixing a stranger's template, they spend it refining language they already trust. The draft reads like your firm wrote it, because, clause by clause, your firm did.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next, the deal. A contract isn't just a stack of good clauses. It has to fit the transaction in front of you. So you provide the business terms, and Law.co turns them into a structured draft, selecting the clauses that fit the deal at hand. The library supplies the language. The deal terms decide which language belongs, and where. One library, many deals, and each draft fitted to its own.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Now, the part that matters most to a reviewing attorney. Every clause links to its source in your library. So when counsel reads a draft, they can confirm exactly what was used, and where it came from. There's no guessing whether a provision was invented, paraphrased, or pulled from somewhere unfamiliar. Each one has a trail back to language your firm approved.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Drafts also get checked against themselves. In a long agreement, small things slip: a defined term that doesn't match, a reference that points to the wrong place, a date that conflicts with another date. Consistency checks catch conflicting defined terms, references, and dates across the draft, and flag them for counsel to resolve. The system surfaces the issue. The attorney makes the call.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "So what does the flow look like, from start to finish? Four steps. Step one: build your clause library. Your firm's approved clauses come into Law.co, and they become the source for every draft it generates. Step two: enter the deal terms. You provide the business terms and parameters, and Law.co maps them to the right clauses. Step three: generate the draft. Law.co assembles a complete first draft, with each clause traceable back to your library. And step four: the attorney reviews and finalizes. Counsel reviews, edits, and approves, through a required review gate, before anything is delivered. Deal terms in, a reviewed draft out.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Here's the question every attorney should ask about AI drafting. Can a draft be sent without review? No. Every draft routes to an attorney for review and approval before it's sent or executed. Law.co assists with drafting. It doesn't provide legal advice, and it doesn't replace counsel's judgment. Think of it as a division of labor. The software does the first pass, from language your firm already approved, with every clause traceable and the defined terms, references, and dates checked. The lawyer owns the final pass, edits what needs editing, and approves the draft before it goes out the door.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Then there's confidentiality, which for a law firm isn't a feature. It's the baseline. Your clause library and your deal data are isolated within your own environment, and they're never used to train shared models. The language your firm has refined stays your firm's, and the terms of a client's deal stay where they belong. That's how a firm puts its best language to work, without handing it to anyone else.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "So, the questions attorneys ask. Where does the drafted language come from? From your firm's approved clause library, not generic boilerplate. Will drafts reflect the specific deal? Yes. They're shaped to the business terms you provide, with clauses selected to fit. Is our clause library kept private? Yes. It stays within your secured environment. And can a draft go out without review? Never. An attorney approves it first.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "That's the whole approach: a stronger first draft, built from your own clauses, with attorney review at the center. If you'd like to see library-grounded drafting on your firm's own language, schedule a consultation at Law.co. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract signing pen closeup",
+          "signing documents pen desk",
+          "pen on paper contract"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How it drafts",
+        "nodes": [
+          "Your approved clauses",
+          "Your deal terms",
+          "A traceable first draft",
+          "Attorney review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A strong first draft, without giving up control of the language.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Library-grounded, traceable, reviewed, confidential",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai-contract-drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai-contract-drafting",
+        "selector": ".svc-hero-panel",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four principles",
+        "nodes": [
+          "Library-grounded: your vetted clauses",
+          "Traceable: every clause to its source",
+          "Attorney review first",
+          "Confidential: data stays in your environment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law library books shelf",
+          "legal books shelf closeup",
+          "old books library"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the language comes from",
+        "nodes": [
+          "Generic boilerplate: rewrite it into your style",
+          "Your clause library: your firm's standards from line one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Refining language they already trust, instead of starting from scratch.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract document closeup",
+          "business contract papers desk",
+          "printed document pages closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Strong first drafts in your firm's language",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai-contract-drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai-contract-drafting",
+        "selector": "section.svc-section:not(.svc-process):not(.svc-faq)",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.553,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.553,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Traceable clauses",
+        "nodes": [
+          "Every clause links to its source",
+          "Counsel confirms exactly what was used",
+          "A trail back to approved language"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "highlighter marking document",
+          "proofreading document pen",
+          "reading contract document closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Consistency checks",
+        "nodes": [
+          "Conflicting defined terms",
+          "References",
+          "Dates",
+          "Flagged for counsel to resolve"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From deal terms to reviewed draft",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai-contract-drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai-contract-drafting",
+        "selector": ".svc-process",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard closeup",
+          "keyboard typing hands",
+          "laptop typing desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "A required review gate",
+        "nodes": [
+          "Law.co: assists with the first draft",
+          "The attorney: reviews, edits, approves"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0.35,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "pen signature paper closeup",
+          "stamp document desk",
+          "fountain pen writing paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Law.co assists with drafting. It doesn't replace counsel's judgment.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Confidential by design",
+        "nodes": [
+          "Clause library isolated in your environment",
+          "Deal data stays inside",
+          "Never used to train shared models"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI Contract Drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.7,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Questions attorneys ask",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai-contract-drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai-contract-drafting",
+        "selector": ".svc-faq",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "file folders closeup",
+          "documents folder closeup",
+          "paper files archive"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.69,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.69,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Draft from your own clause library",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Four principles for AI contract drafting",
+      "copy": {
+        "youtubeTitle": "4 Principles for AI Contract Drafting Law Firms Can Trust",
+        "youtubeDescription": "AI contract drafting a firm can trust rests on four principles: drafts built from your vetted clauses, every clause traceable to its source, attorney review before anything leaves the firm, and clause libraries and deal data kept inside your environment.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nAI Contract Drafting: https://law.co/ai-contract-drafting\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI contract drafting a firm can trust rests on four principles: drafts built from your vetted clauses, every clause traceable to its source, attorney review before anything leaves the firm, and clause libraries and deal data kept inside your environment. General information, not legal advice.",
+        "tiktokCaption": "AI contract drafting a firm can trust rests on four principles: drafts built from your vetted clauses, every clause traceable to its source, attorney review before anything leaves the firm, and clause libraries and deal data kept inside your environment. General information, not legal advice.",
+        "facebookCaption": "AI contract drafting a firm can trust rests on four principles: drafts built from your vetted clauses, every clause traceable to its source, attorney review before anything leaves the firm, and clause libraries and deal data kept inside your environment. General information, not legal advice.",
+        "title": "4 Principles for AI Contract Drafting Law Firms Can Trust",
+        "text": "AI contract drafting a firm can trust rests on four principles: drafts built from your vetted clauses, every clause traceable to its source, attorney review before anything leaves the firm, and clause libraries and deal data kept inside your environment.",
+        "hashtags": [
+          "#LegalAI",
+          "#ContractDrafting",
+          "#LegalTech"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "From deal terms to a reviewed draft",
+      "copy": {
+        "youtubeTitle": "How AI Contract Drafting Works, in 4 Steps",
+        "youtubeDescription": "Build your clause library, enter the deal terms, generate a first draft with every clause traceable to your library, then an attorney reviews and finalizes it through a required review gate before delivery.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nAI Contract Drafting: https://law.co/ai-contract-drafting\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Build your clause library, enter the deal terms, generate a first draft with every clause traceable to your library, then an attorney reviews and finalizes it through a required review gate before delivery. General information, not legal advice.",
+        "tiktokCaption": "Build your clause library, enter the deal terms, generate a first draft with every clause traceable to your library, then an attorney reviews and finalizes it through a required review gate before delivery. General information, not legal advice.",
+        "facebookCaption": "Build your clause library, enter the deal terms, generate a first draft with every clause traceable to your library, then an attorney reviews and finalizes it through a required review gate before delivery. General information, not legal advice.",
+        "title": "How AI Contract Drafting Works, in 4 Steps",
+        "text": "Build your clause library, enter the deal terms, generate a first draft with every clause traceable to your library, then an attorney reviews and finalizes it through a required review gate before delivery.",
+        "hashtags": [
+          "#LegalAI",
+          "#ContractDrafting",
+          "#LawFirms"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Can an AI draft go out unreviewed?",
+      "copy": {
+        "youtubeTitle": "Can an AI-Drafted Contract Go Out Without Review?",
+        "youtubeDescription": "No. Every draft routes to an attorney for review and approval before it's sent or executed. The software does the first pass from approved language; the lawyer owns the final one.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nAI Contract Drafting: https://law.co/ai-contract-drafting\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "No. Every draft routes to an attorney for review and approval before it's sent or executed. The software does the first pass from approved language; the lawyer owns the final one. General information, not legal advice.",
+        "tiktokCaption": "No. Every draft routes to an attorney for review and approval before it's sent or executed. The software does the first pass from approved language; the lawyer owns the final one. General information, not legal advice.",
+        "facebookCaption": "No. Every draft routes to an attorney for review and approval before it's sent or executed. The software does the first pass from approved language; the lawyer owns the final one. General information, not legal advice.",
+        "title": "Can an AI-Drafted Contract Go Out Without Review?",
+        "text": "No. Every draft routes to an attorney for review and approval before it's sent or executed. The software does the first pass from approved language; the lawyer owns the final one.",
+        "hashtags": [
+          "#LegalAI",
+          "#ContractDrafting",
+          "#LegalTech"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Draft from your own clause library",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Your clauses",
+  "youtube": {
+    "title": "AI Contract Drafting From Your Own Clause Library",
+    "description": "AI contract drafting works best when it starts from the clauses your firm has already vetted, not generic boilerplate. Law.co shapes a first draft to your deal terms, links every clause back to its source in your library, checks defined terms, references and dates, and routes every draft to an attorney for review before it leaves the firm. Your clause library and deal data stay in your environment and are never used to train shared models.\n\nLaw.co: https://law.co/\nAI Contract Drafting: https://law.co/ai-contract-drafting\n\nChapters\n0:00 Intro\n0:17 The idea in a sentence\n0:36 Four principles\n1:10 Clause-library drafting\n1:34 Deal-term shaping\n1:56 Traceable clauses\n2:16 Consistency checks\n2:38 How it works\n3:15 Review before delivery\n3:48 Confidential by design\n4:09 Questions attorneys ask\n4:33 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "AI contract drafting",
+      "legal AI",
+      "clause library",
+      "contract automation",
+      "law firm AI",
+      "attorney review",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The idea in a sentence"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Four principles"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Clause-library drafting"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Deal-term shaping"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Traceable clauses"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Consistency checks"
+      },
+      {
+        "segmentId": "n08",
+        "label": "How it works"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Review before delivery"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Confidential by design"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Questions attorneys ask"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5.0,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "AI contracts",
+      "figure": "No boilerplate",
+      "line": "Drafts from your clauses",
+      "note": "Law.co · AI contract drafting"
+    },
+    "sh1": {
+      "kicker": "AI drafting",
+      "figure": "Traceable",
+      "line": "Every clause to its source",
+      "note": "Law.co · AI contract drafting"
+    },
+    "sh2": {
+      "kicker": "AI contracts",
+      "figure": "Deal terms in",
+      "line": "A reviewed draft out",
+      "note": "Law.co · 4-step drafting flow"
+    },
+    "sh3": {
+      "kicker": "AI drafting",
+      "figure": "Unreviewed?",
+      "line": "An attorney approves first",
+      "note": "Law.co · required review gate"
+    }
+  }
+}
