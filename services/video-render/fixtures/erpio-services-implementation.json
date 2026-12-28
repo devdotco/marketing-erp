@@ -1,0 +1,1189 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "couch",
+    "lookId": "171050d5b0b5419f9eca2ed6f3b09ac0"
+  },
+  "source": {
+    "url": "https://erp.io/services/implementation",
+    "title": "ERP implementation services — erp.io",
+    "hash": "erpio-services-implementation-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/services/implementation",
+      "title": "ERP implementation services, erp.io (retrieved Dec 28, 2026). Figures: typically 8–12 weeks for a single entity; five overlapping phases (weeks 1–2 design, 3–6 configure, 5–8 data & integrate, 7–10 test & train, 9–12 go live & close); four decisions; roughly half a day a week from the controller during design and mapping plus a testing week; free two-day diagnostic; 'the eight-week project becomes a nine-month one'. The fixed-scope vs time-and-materials chart is illustrative (no data values)."
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "When an ERP implementation fails, it's almost never because the software couldn't do it. It's because a few decisions got put off until they were expensive to change. I'm Nate Nead with ERP.io, and this is how we run an implementation with an end date.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "We implement the system you already bought: NetSuite, Sage Intacct, Acumatica, Dynamics, Odoo or QuickBooks. It's a fixed scope at a published price, with a named lead who's still there at the end. And done has a specific meaning. It doesn't mean the licence is provisioned. It means you've closed a month in the new system, and we were there for it. For a single entity, that typically takes 8 to 12 weeks.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's how those 8 to 12 weeks break down for a single entity. There are five phases. They overlap, and there's a hard stop. Weeks 1 and 2 are design. Weeks 3 to 6, configuration. Weeks 5 to 8, data and integrations. Weeks 7 to 10, testing and training. And weeks 9 to 12, go-live and the first close. Anything longer doesn't get quoted as one open-ended programme. It gets broken into phases, each with its own separate scope. So every piece of the work has an end date.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Design matters most, and it's the phase most projects rush. It sets the chart of accounts, the entity and dimension structure, the approval matrix, and the process decisions that determine what your reporting can do later. Then we configure to that design. Configuration comes first. Customisation happens only where a documented requirement genuinely can't be met any other way, and each one is written down with its upgrade cost.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Next comes the data. We load balances and lists with a reconciliation for every period, and connect the surrounding stack: bank, payments, payroll, CRM and commerce. Then your team runs real transactions in a staged tenant. Training goes by role and by workflow, not a tour of every screen. Cutover happens at period end, and we stay through the first month-end close.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Underneath all of those phases, an implementation comes down to four choices. Everything else is execution. When a deployment fails, it's usually because one of these was deferred until it was expensive to change. The first decision is the chart of accounts. You want fewer accounts than you think, with dimensions doing the work that sub-accounts used to do. Getting this wrong is the most expensive mistake available in an implementation, because everything downstream inherits it. That's why it gets settled in design, in weeks 1 and 2.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The second is the entity and dimension model. What is an entity, a department, a location, a class? Most struggling deployments encoded three of those into one field, because nobody decided. Third, the approval matrix: who approves what, at what threshold, and who covers when they're away. Leave it vague, and people route around the workflow within a quarter. Fourth, the close calendar: what happens on which day, who owns each task, and what the sign-off actually asserts. A close designed during implementation runs. One improvised afterward doesn't.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "We quote a fixed scope, never hourly, because the estimate should be our risk, not yours. With time and materials, cumulative cost can run past the original estimate. With a fixed scope, that gap is ours. The same discipline applies to customisation. Every script written during an implementation is an upgrade blocker later. So our first answer to a gap is to change the process. The second is configuration. The third is a custom module, hosted and versioned by us, so it doesn't become your maintenance problem.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "The fixed price covers the design workshops and a written configuration document you keep, the data load and the integrations in the scope, role-based training with recorded sessions, and our presence through your first month-end close. A change order means a requirement that wasn't in the written scope, like a new entity or an integration nobody mentioned. It's written, priced at the same published rate, and approved before work starts. Our own estimating errors are not change orders.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Here's the part implementations most often understate: your time. Expect roughly half a day a week from your controller during design and mapping, plus a testing week from the wider finance team. Understating it is how implementations slip, so we put it in the scope, in writing. And if you're not ready, the diagnostic will say so. The most common blockers are an undecided entity structure, a chart of accounts nobody owns, and a close that doesn't work today. Start on top of any of those, and the 8-week project becomes a 9-month one. Better to find that out in a two-day diagnostic.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "We're not a reseller. We hold no licence commissions, so no vendor's referral fee shapes the recommendation. At handover you get the configuration document, the data mapping and variance reports, the approval matrix, the close calendar and recorded training. And if you're replacing a failed implementation, that's a different engagement: implementation rescue. Starting fresh on top of a failed project without diagnosing why it stalled usually reproduces it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So start with a free two-day diagnostic. We assess scope, data and readiness, and you get a written scope, a fixed price and a go-live date we commit to. The written assessment is yours either way. Get a fixed scope and a real date: book your diagnostic at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Implementation with an end date",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation",
+        "selector": ".phero",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Implementation with an end date",
+        "nodes": [
+          "Fixed scope, at a published price",
+          "A named lead who's still there at the end",
+          "Done = you've closed a month in it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "8–12 weeks",
+        "attribution": "Typical, for a single entity · Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "wall calendar planning office",
+          "project schedule calendar desk",
+          "planner notebook calendar desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.12,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Five phases, with a hard stop",
+        "nodes": [
+          "1 · Design · weeks 1–2",
+          "2 · Configure · weeks 3–6",
+          "3 · Data & integrate · weeks 5–8",
+          "4 · Test & train · weeks 7–10",
+          "5 · Go live & close · weeks 9–12"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Longer? Separate phases, separate scopes.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing laptop office desk",
+          "typing on laptop keyboard close up",
+          "working on laptop office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weeks 1–2: design",
+        "nodes": [
+          "Chart of accounts",
+          "Entity and dimension structure",
+          "Approval matrix",
+          "Process decisions that shape reporting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Weeks 3–6: configure",
+        "nodes": [
+          "Configuration — first — build to the design",
+          "Customisation — only for a documented requirement — written down with its upgrade cost"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server connection",
+          "server rack cables",
+          "ethernet cables switch"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.18,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Weeks 5–8: data & integrate",
+        "nodes": [
+          "Bank",
+          "Payments",
+          "Payroll",
+          "CRM",
+          "Commerce"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.42,
+      "to": 0.6,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team training laptop meeting room",
+          "office workshop laptop training",
+          "coworkers looking at laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.6,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weeks 7–12",
+        "nodes": [
+          "Real transactions in a staged tenant",
+          "Training by role and by workflow",
+          "Cutover at period end",
+          "We stay through the first close"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n05",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Finished = a month closed in it.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business graph paper pen",
+          "financial charts paper desk",
+          "business analytics charts magnifying glass"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.14,
+      "to": 0.48,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The implementation is these four choices",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation",
+        "selector": "#decisions",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.48,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Chart of accounts",
+        "nodes": [
+          "Fewer accounts — than you think",
+          "Dimensions — do the work sub-accounts used to"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n06",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The most expensive mistake available.",
+        "attribution": "Getting the chart of accounts wrong: everything downstream inherits it · Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "2 · Entity and dimension model",
+        "nodes": [
+          "Entity",
+          "Department",
+          "Location",
+          "Class"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "3 · Approval matrix",
+        "nodes": [
+          "Who approves what",
+          "At what threshold",
+          "Who covers when they're away"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 0.85,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "4 · Close calendar",
+        "nodes": [
+          "What happens on which day",
+          "Who owns each task",
+          "What the sign-off asserts"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n07",
+      "from": 0.85,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Designed, it runs. Improvised, it doesn't.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.415,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n08",
+      "from": 0.415,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The estimate should be our risk",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/services/implementation",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. · erp.io/services/implementation",
+        "selector": "#scope .graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Our answer to a gap, in order",
+        "nodes": [
+          "1 · Change the process",
+          "2 · Configuration",
+          "3 · A custom module, hosted and versioned by us"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the fixed price includes",
+        "nodes": [
+          "Design workshops + a configuration document you keep",
+          "Data load with per-period reconciliation, and the scoped integrations",
+          "Role-based training and recorded sessions",
+          "Presence through your first month-end close"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing contract document pen close up",
+          "hands signing paperwork desk",
+          "pen on contract papers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What triggers a change order",
+        "nodes": [
+          "Change order — a requirement not in the written scope — priced at the same rate, approved first",
+          "Not a change order — our own estimating errors — that's the point of fixed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator and spreadsheet on desk",
+          "laptop finance charts desk",
+          "office desk laptop coffee paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.14,
+      "to": 0.42,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "½ day a week",
+        "attribution": "From your controller during design and mapping, plus a testing week from the finance team · Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n10",
+      "from": 0.42,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The most common blockers",
+        "nodes": [
+          "An undecided entity structure",
+          "A chart of accounts nobody owns",
+          "A close that doesn't work today"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "8 weeks → 9 months",
+        "attribution": "When an implementation starts on top of those blockers · Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not a reseller",
+        "nodes": [
+          "Licence commissions — none",
+          "Vendor referral fees — none shape the recommendation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.25,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What you get at handover",
+        "nodes": [
+          "Configuration document",
+          "Data mapping and variance reports",
+          "Approval matrix and close calendar",
+          "Recorded training"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n11",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Replacing a failed one? Diagnose first.",
+        "attribution": "That's an implementation rescue: erp.io/services/implementation-rescue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.31,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Free two-day diagnostic",
+        "nodes": [
+          "Scope, data and readiness",
+          "A written scope and a fixed price",
+          "A go-live date we commit to"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: erp.io/services/implementation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n12",
+      "from": 0.31,
+      "to": 0.875,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n12",
+      "from": 0.875,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Book a free two-day diagnostic",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "ERP Implementation With an End Date: Fixed Scope, 8–12 Weeks, First Close",
+    "How a Fixed-Scope ERP Implementation Works: 5 Phases, 4 Decisions",
+    "ERP Implementation: Done Means You've Closed a Month"
+  ],
+  "title": "ERP Implementation With an End Date: Fixed Scope, 8–12 Weeks, First Close",
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "8–12 weeks, with a hard stop",
+      "copy": {
+        "title": "An ERP Implementation in 8–12 Weeks: The Five Phases",
+        "text": "For a single entity, an ERP implementation typically takes 8 to 12 weeks, in five overlapping phases with a hard stop: design in weeks 1–2, configuration in weeks 3–6, data and integrations in weeks 5–8, testing and training in weeks 7–10, and go-live and the first close in weeks 9–12. Anything longer is broken into phases, each with its own scope.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#Finance"
+        ],
+        "youtubeTitle": "An ERP Implementation in 8–12 Weeks: The Five Phases",
+        "youtubeDescription": "For a single entity, an ERP implementation typically takes 8 to 12 weeks, in five overlapping phases with a hard stop: design in weeks 1–2, configuration in weeks 3–6, data and integrations in weeks 5–8, testing and training in weeks 7–10, and go-live and the first close in weeks 9–12. Anything longer is broken into phases, each with its own scope.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "The most expensive ERP mistake",
+      "copy": {
+        "title": "The Most Expensive Mistake in an ERP Implementation",
+        "text": "An implementation comes down to four choices, and the first is the chart of accounts: fewer accounts than you think, with dimensions doing the work sub-accounts used to do. Getting it wrong is the most expensive mistake available in an implementation, because everything downstream inherits it. That's why it gets settled in design, in weeks 1 and 2.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ChartOfAccounts",
+          "#Accounting"
+        ],
+        "youtubeTitle": "The Most Expensive Mistake in an ERP Implementation",
+        "youtubeDescription": "An implementation comes down to four choices, and the first is the chart of accounts: fewer accounts than you think, with dimensions doing the work sub-accounts used to do. Getting it wrong is the most expensive mistake available in an implementation, because everything downstream inherits it. That's why it gets settled in design, in weeks 1 and 2.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "How 8 weeks becomes 9 months",
+      "copy": {
+        "title": "How an 8-Week ERP Project Becomes a 9-Month One",
+        "text": "Expect roughly half a day a week from your controller during design and mapping, plus a testing week from the wider finance team. The most common blockers are an undecided entity structure, a chart of accounts nobody owns, and a close that doesn't work today. Start on top of any of those, and the 8-week project becomes a 9-month one.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#Controller"
+        ],
+        "youtubeTitle": "How an 8-Week ERP Project Becomes a 9-Month One",
+        "youtubeDescription": "Expect roughly half a day a week from your controller during design and mapping, plus a testing week from the wider finance team. The most common blockers are an undecided entity structure, a chart of accounts nobody owns, and a close that doesn't work today. Start on top of any of those, and the 8-week project becomes a 9-month one.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Book a free two-day diagnostic",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "ERP Implementation With an End Date: Fixed Scope, 8–12 Weeks, First Close",
+    "description": "When an ERP deployment fails, it's almost never because the software couldn't do it: it's because a few decisions were deferred until they were expensive to change. Nate Nead of ERP.io walks through how a fixed-scope implementation runs: five overlapping phases in 8 to 12 weeks for a single entity, the four decisions that shape everything downstream, what the fixed price includes and what triggers a change order, and why done means you've closed a month in the new system.\n\nERP.io: https://erp.io/\nERP implementation services: https://erp.io/services/implementation\n\nChapters\n0:00 Intro\n0:14 Implementation with an end date\n0:39 Five phases in 8–12 weeks\n1:10 Design, then configure\n1:35 Data, testing and go-live\n1:59 Decision 1: chart of accounts\n2:30 Entities, approvals, close calendar\n3:05 Why fixed scope\n3:37 What the price includes\n4:05 Your time, and readiness\n4:39 Not a reseller; handover; rescue\n5:07 Free two-day diagnostic\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP implementation",
+      "fixed scope ERP implementation",
+      "ERP implementation timeline",
+      "chart of accounts",
+      "NetSuite implementation",
+      "Sage Intacct implementation",
+      "month-end close",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Implementation with an end date"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Five phases in 8–12 weeks"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Design, then configure"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Data, testing and go-live"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Decision 1: chart of accounts"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Entities, approvals, close calendar"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Why fixed scope"
+      },
+      {
+        "segmentId": "n09",
+        "label": "What the price includes"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Your time, and readiness"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Not a reseller; handover; rescue"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Free two-day diagnostic"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3
+    },
+    "master": {
+      "kicker": "ERP implementation",
+      "figure": "8–12 weeks",
+      "line": "Live isn't done",
+      "note": "Typical, single entity · erp.io/services/implementation"
+    },
+    "sh1": {
+      "kicker": "ERP implementation",
+      "figure": "8–12 weeks",
+      "line": "Five phases, hard stop",
+      "note": "Typical, single entity · erp.io/services/implementation"
+    },
+    "sh2": {
+      "kicker": "ERP design",
+      "figure": "Costliest mistake?",
+      "line": "It's your chart of accounts",
+      "note": "erp.io/services/implementation"
+    },
+    "sh3": {
+      "kicker": "ERP projects",
+      "from": "8 weeks",
+      "figure": "9 months",
+      "line": "if you start unready",
+      "note": "erp.io/services/implementation"
+    }
+  },
+  "thumbnailText": "8–12 weeks"
+}
