@@ -1,0 +1,914 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "kitchen",
+    "lookId": "f31d768fed9246bbadbd821345e4ca63"
+  },
+  "source": {
+    "url": "https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs",
+    "title": "Mitigating Hallucinations in Fact-Sensitive Legal AI Output",
+    "hash": "lawco-preventing-hallucinations-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs",
+      "title": "Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+    }
+  ],
+  "titleOptions": [
+    "Preventing AI Hallucinations in Legal Citations and Outputs",
+    "How Law Firms Keep AI Hallucinations Out of Their Filings",
+    "Fake Case Law From AI: Grounding, Citations and Review"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "text": "A brief cites a case. The quote is clean, the reasoning is sharp, and the case doesn't exist. That's an AI hallucination, and in legal work it isn't a typo. It's a liability. Here's how firms keep hallucinations out of their citations and outputs."
+    },
+    {
+      "id": "n02",
+      "text": "In AI, a hallucination is a false output that comes across as polished truth. A model might produce a precedent that doesn't exist, invent a regulation, or restate a statute incorrectly. That's fabricated case law in its purest form. The worry isn't sloppy typos. It's flawless prose that is confidently wrong. And hallucinations don't wave red flags. They slide by unnoticed until someone checks the source."
+    },
+    {
+      "id": "n03",
+      "text": "Legal language is exact and unforgiving. A misplaced comma can matter. A statute can read differently depending on the jurisdiction, or the year it was enacted. Models trained on oceans of text lean on patterns rather than context. If an AI describes a fitness gadget wrong, the stakes are low. If it invents a Supreme Court ruling, the stakes couldn't be higher."
+    },
+    {
+      "id": "n04",
+      "text": "Hallucinations don't show up evenly across legal work, either. Law.co estimates the share of AI-drafted outputs that need correction before filing or delivery. Contract summaries sit at about 9%. Statutory analysis, about 18%. Case law citations and quotes, about 27%: roughly three times the rate for a summary. The more a task leans on dense, fact-specific sourcing, the more room a model has to fabricate. Knowing where the risk concentrates tells a firm where to spend its effort. Grounding and review should go to the citations first, then the statutes."
+    },
+    {
+      "id": "n05",
+      "text": "So how do you keep AI honest? First, ground it in real sources. Tie every response to verified legal databases and trusted repositories, so each statement is anchored to a source a person can pull up and check. Think of it as telling an overeager assistant: don't guess, read the law book. Second, show the receipts. Every answer comes with references and links that can be double-checked, the way a lawyer would show their work. No claim earns a place in a filing until its source has been located and confirmed. When AI is grounded in reliable sources, its room for invention shrinks dramatically."
+    },
+    {
+      "id": "n06",
+      "text": "Here's why that matters. When the AI has to show its work, you can spot errors before they snowball into briefs or memos, and you know exactly which source to pull up. In an illustrative comparison, unverified output gets about 58% of citations right. Grounded and reviewed output gets about 98%. Grounding narrows what the model can make up. Review catches what's left."
+    },
+    {
+      "id": "n07",
+      "text": "Third, keep humans in charge. Even the sharpest AI shouldn't get the last word. Picture a fast but inexperienced intern: great at assembling drafts, but you'd never let them mail something to the judge without your approval. Fourth, update constantly. The law changes, and court rulings appear weekly. A model frozen in old data is a liability, so keep both the model and the tools it pulls from current."
+    },
+    {
+      "id": "n08",
+      "text": "Then always cross-check. Trusting AI alone is like asking a single witness to tell the whole story. Double-check with established legal research tools, reliable databases or a manual review. Treat the check as formal output validation, not a casual glance, and watch what each layer adds. Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft. An automated cross-check lifts that to 81%. Human attorney review brings it to 99%. Each stage catches what the one before it missed. It's a quick safety net that can prevent embarrassing errors later."
+    },
+    {
+      "id": "n09",
+      "text": "Use AI for the right jobs. Let it produce first drafts and condense large amounts of text, but don't treat it as the authority on what the law says. It's a power tool, not a judge. And ask better questions. Vague prompts invite the model to improvise. Instead of \"Tell me about contract law,\" ask for recent contract law developments in New York, with citations from the past five years. Jurisdiction, time window, exact task."
+    },
+    {
+      "id": "n10",
+      "text": "Train the team, too. People who know where AI stumbles don't trust it blindly, and a team that knows when to be skeptical catches hallucinations faster. That instinct is a lawyer's real edge. If an AI insists the Constitution has a section on pizza toppings, a lawyer's eyebrows go up. Years of training still make the best line of defense."
+    },
+    {
+      "id": "n11",
+      "text": "None of this is optional. AI doesn't absolve lawyers of their ethical duties. Accuracy and candor sit at the core of professional responsibility, and \"the AI told me so\" won't cut it in front of a judge or a disciplinary board. A flawless, hallucination-free AI isn't realistic. The practical goal is an environment where AI errors are rare, obvious and easy to correct."
+    },
+    {
+      "id": "n12",
+      "text": "So ground it, cite it, check it, and keep a lawyer in charge. Treat AI as a tool, not a truth-teller, and you keep the speed without losing the precision. Learn more at Law.co."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.252,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "law books library shelf",
+          "legal books shelf closeup",
+          "old books library"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.252,
+      "to": 0.689,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What a hallucination looks like",
+        "nodes": [
+          "A precedent that doesn't exist",
+          "An invented regulation",
+          "A statute restated incorrectly"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.689,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Flawless prose that is confidently wrong.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.643,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "legal document closeup",
+          "contract paper text closeup",
+          "law book pages closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.643,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Why the stakes differ",
+        "nodes": [
+          "Consumer copy: a wrong gadget description, low stakes",
+          "Legal writing: an invented Supreme Court ruling, the highest stakes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.264,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "file folders closeup",
+          "documents folder closeup",
+          "paper files archive"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.264,
+      "to": 0.76,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Hallucination frequency by legal document type",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs",
+        "queries": [],
+        "text": "",
+        "attribution": "Estimated · Law.co",
+        "selector": "article figure",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "gavel courtroom",
+          "judge gavel wood",
+          "court gavel closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.128,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen code closeup",
+          "computer screen text scrolling",
+          "database server screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.128,
+      "to": 0.491,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Ground it in real sources",
+        "nodes": [
+          "Question",
+          "Verified legal databases",
+          "Answer anchored to a source",
+          "A person checks it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.491,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Show the receipts",
+        "nodes": [
+          "Every answer comes with references",
+          "Every link can be double-checked",
+          "No claim in a filing until its source is confirmed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.382,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.382,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Citation accuracy: unverified vs. grounded AI output",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative · Law.co",
+        "selector": "article figure",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.514,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Keep humans in charge",
+        "nodes": [
+          "AI assembles the draft",
+          "A lawyer reviews, edits and verifies",
+          "Nothing goes to the judge without approval"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.514,
+      "to": 0.746,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "desk calendar closeup",
+          "calendar pages",
+          "newspaper stack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.746,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.441,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "checking document checklist pen",
+          "pen ticking checklist",
+          "checklist paper closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.441,
+      "to": 0.896,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Fact-check pass rates by review stage",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs",
+        "queries": [],
+        "text": "",
+        "attribution": "Law.co",
+        "selector": "article figure",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.896,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "magnifying glass papers",
+          "documents review desk closeup",
+          "reading glasses on documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Drafts, not decisions",
+        "nodes": [
+          "AI: first drafts and summaries",
+          "Lawyer: what the law says"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.5,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard closeup",
+          "keyboard typing hands",
+          "laptop typing desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ask better questions",
+        "nodes": [
+          "Vague: \"Tell me about contract law\"",
+          "Specific: New York contract law developments, with citations from the past five years"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four practices for smarter AI use",
+        "nodes": [
+          "Drafts, not decisions",
+          "Ask narrow, specific questions",
+          "Always cross-check",
+          "Train the team"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Mitigating Hallucinations in Fact-Sensitive Legal AI Output"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "That instinct, honed through years of training, is still the best line of defense.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "courthouse columns",
+          "court building exterior",
+          "courthouse steps"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The goal is not perfection. It is creating an environment where AI errors are rare, obvious, and easy to correct.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.788,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.788,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Legal AI with sources you can check",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "Where legal AI errors pile up",
+      "copy": {
+        "youtubeTitle": "Where Legal AI Hallucinations Concentrate",
+        "youtubeDescription": "By Law.co's estimates, about 9% of AI-drafted contract summaries need correction before delivery, against about 18% of statutory analysis and about 27% of case law citations and quotes. The more a task leans on fact-specific sourcing, the more review it needs.\n\nLaw.co: https://law.co/\nMitigating Hallucinations in Fact-Sensitive Legal AI Output: https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "By Law.co's estimates, about 9% of AI-drafted contract summaries need correction before delivery, against about 18% of statutory analysis and about 27% of case law citations and quotes. The more a task leans on fact-specific sourcing, the more review it needs. General information, not legal advice.",
+        "tiktokCaption": "By Law.co's estimates, about 9% of AI-drafted contract summaries need correction before delivery, against about 18% of statutory analysis and about 27% of case law citations and quotes. The more a task leans on fact-specific sourcing, the more review it needs. General information, not legal advice.",
+        "facebookCaption": "By Law.co's estimates, about 9% of AI-drafted contract summaries need correction before delivery, against about 18% of statutory analysis and about 27% of case law citations and quotes. The more a task leans on fact-specific sourcing, the more review it needs. General information, not legal advice.",
+        "title": "Where Legal AI Hallucinations Concentrate",
+        "text": "By Law.co's estimates, about 9% of AI-drafted contract summaries need correction before delivery, against about 18% of statutory analysis and about 27% of case law citations and quotes. The more a task leans on fact-specific sourcing, the more review it needs.",
+        "hashtags": [
+          "#LegalAI",
+          "#LegalTech",
+          "#AIHallucinations"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "What each review layer adds",
+      "copy": {
+        "youtubeTitle": "How Each Review Stage Catches AI Citation Errors",
+        "youtubeDescription": "Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft, 81% after an automated cross-check and 99% after human attorney review. Each stage catches what the one before it missed.\n\nLaw.co: https://law.co/\nMitigating Hallucinations in Fact-Sensitive Legal AI Output: https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft, 81% after an automated cross-check and 99% after human attorney review. Each stage catches what the one before it missed. General information, not legal advice.",
+        "tiktokCaption": "Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft, 81% after an automated cross-check and 99% after human attorney review. Each stage catches what the one before it missed. General information, not legal advice.",
+        "facebookCaption": "Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft, 81% after an automated cross-check and 99% after human attorney review. Each stage catches what the one before it missed. General information, not legal advice.",
+        "title": "How Each Review Stage Catches AI Citation Errors",
+        "text": "Law.co puts the share of AI-generated legal citations confirmed accurate at 52% for an unreviewed draft, 81% after an automated cross-check and 99% after human attorney review. Each stage catches what the one before it missed.",
+        "hashtags": [
+          "#LegalAI",
+          "#LegalTech",
+          "#LawFirm"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Don't guess. Read the law book.",
+      "copy": {
+        "youtubeTitle": "Ground Legal AI in Real Sources and Show the Receipts",
+        "youtubeDescription": "Tie every AI response to verified legal databases, so each statement points to a source a person can check. Every answer comes with references, and no claim goes into a filing until its source is confirmed.\n\nLaw.co: https://law.co/\nMitigating Hallucinations in Fact-Sensitive Legal AI Output: https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Tie every AI response to verified legal databases, so each statement points to a source a person can check. Every answer comes with references, and no claim goes into a filing until its source is confirmed. General information, not legal advice.",
+        "tiktokCaption": "Tie every AI response to verified legal databases, so each statement points to a source a person can check. Every answer comes with references, and no claim goes into a filing until its source is confirmed. General information, not legal advice.",
+        "facebookCaption": "Tie every AI response to verified legal databases, so each statement points to a source a person can check. Every answer comes with references, and no claim goes into a filing until its source is confirmed. General information, not legal advice.",
+        "title": "Ground Legal AI in Real Sources and Show the Receipts",
+        "text": "Tie every AI response to verified legal databases, so each statement points to a source a person can check. Every answer comes with references, and no claim goes into a filing until its source is confirmed.",
+        "hashtags": [
+          "#LegalAI",
+          "#LegalTech",
+          "#LegalResearch"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Legal AI with sources you can check",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Fake cases?",
+  "youtube": {
+    "title": "Preventing AI Hallucinations in Legal Citations and Outputs",
+    "description": "AI hallucinations in legal work are flawless, confident prose about cases, rules and statutes that don't exist, and they slide by until someone checks the source. This video covers where the risk concentrates, how grounding in real sources and showing the receipts keep AI honest, why lawyers stay in charge, and what each layer of cross-checking adds.\n\nLaw.co: https://law.co/\nMitigating Hallucinations in Fact-Sensitive Legal AI Output: https://law.co/blog/preventing-hallucinations-in-legal-ai-citations-and-outputs\n\nChapters\n0:00 Intro\n0:15 What a hallucination is\n0:42 Why legal AI is tricky\n1:03 Where the risk concentrates\n1:39 Ground it and show the receipts\n2:39 Humans in charge, constant updates\n3:03 Always cross-check\n3:42 Drafts, not decisions\n4:08 Train the team\n4:29 Ethics and what's realistic\n4:53 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "legal AI",
+      "AI hallucinations",
+      "legal citations",
+      "citation verification",
+      "fact-grounding",
+      "law firm AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What a hallucination is"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Why legal AI is tricky"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where the risk concentrates"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Ground it and show the receipts"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Humans in charge, constant updates"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Always cross-check"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Drafts, not decisions"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Train the team"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Ethics and what's realistic"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5.2,
+      "crop": "500:556:770:40"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Fake cases?",
+      "line": "Check before you file",
+      "note": "Law.co · Legal AI hallucinations"
+    },
+    "sh1": {
+      "kicker": "Legal AI risk",
+      "figure": "Citations",
+      "line": "Where errors pile up",
+      "note": "Law.co · estimates"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Cross-check",
+      "line": "Then a lawyer reviews",
+      "note": "Law.co · review stages"
+    },
+    "sh3": {
+      "kicker": "Legal AI",
+      "figure": "Show receipts",
+      "line": "No source, no filing",
+      "note": "Law.co · grounding"
+    }
+  }
+}
