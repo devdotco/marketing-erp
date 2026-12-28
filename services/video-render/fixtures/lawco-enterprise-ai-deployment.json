@@ -1,0 +1,847 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "source": {
+    "url": "https://law.co/enterprise-ai-deployment",
+    "title": "Enterprise AI Deployment for Law Firms",
+    "hash": "lawco-enterprise-ai-deployment-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/enterprise-ai-deployment",
+      "title": "Law.co, Enterprise AI Deployment for Law Firms"
+    }
+  ],
+  "titleOptions": [
+    "Enterprise AI Deployment for Law Firms: From Pilots to Production",
+    "How Law Firms Deploy AI Firm-Wide Without Losing Control",
+    "The System Around the Model: Enterprise Legal AI Deployment"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Running an AI experiment in one practice group is one thing. Taking AI across the whole firm, without losing control of your data, your workflows or your review process, is something else. I'm Samuel Edwards with Law.co, and this is what enterprise AI deployment for a law firm really involves.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Enterprise AI deployment is the process of taking AI out of isolated experiments and into production systems used across your legal workflows, teams, documents, firm knowledge, integrations and governance structures. And it isn't just about picking a model. It takes infrastructure, workflows, governance, integrations, user adoption, cybersecurity, and operational accountability.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So how is that different from buying a legal AI tool? Buying a tool usually gives you a fixed set of features. Enterprise deployment focuses on everything around those features: the architecture, the integrations, governance, workflow design, data control, user adoption, and secure operational use across the whole firm. The tool is one part. The deployment is the system that lets the firm use it safely.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Different firms need different AI architectures, depending on risk tolerance, data sensitivity, budget, existing systems and goals. There are three main models. Private cloud puts legal AI in a controlled environment, with permissions, logging and governance controls. Hybrid blends selected AI providers with private data layers and firm repositories. And for the most sensitive use cases, high-control environments are isolated, with stricter retention, access and exposure policies.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Here's the key idea. The system around the model matters more than the model alone. Think of it as five layers. On top, the user experience layer, for attorneys, staff, operations and admins. Then workflow orchestration: routing, approvals, triggers and task automation. Then the model and agent layer, where LLMs and specialized agents generate outputs. Below that, retrieval and knowledge, over firm documents, precedents, templates and policies. And at the base, security and governance: access controls, logging, retention, data boundaries and human review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Notice where security and governance sit. Not bolted on at the end, but at the base, under everything else. Three layers do the heavy lifting. The knowledge layer makes firm documents, precedents and matter context usable inside secure workflows. The workflow layer routes tasks, manages approvals and generates outputs inside real processes. And the governance layer keeps permissions, retention, audit logs, review gates and access controls central.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Deployment also means connecting AI to the systems where legal work happens. Document management, for repositories, templates, contracts and matter files. Practice management, so outputs land in matters, tasks and calendars. CRM and intake, to qualify leads, route consultations and hand matters to the right team. And identity systems, so AI access lines up with user roles and matter-level permissions. Connected AI is more useful, but every integration needs careful access, data and workflow design.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Enterprise AI needs an operating model, not just implementation tickets. That means a plan for who can use AI, where it's allowed to operate, how outputs are reviewed, and how the system expands. Two habits matter most. Controlled rollout: start with high-value workflows, and expand based on performance, risk and adoption. And audit visibility: track workflows, prompts, outputs, retrieval, approvals and system activity.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Getting from strategy to production takes four steps. One, discovery and assessment: workflows, users, data sources, systems and security requirements. Two, architecture and governance design: the deployment model, model access, retrieval, permissions, retention, logging and review procedures. Three, workflow and integration buildout, around intake, review, drafting and approvals. And four, testing, rollout and adoption: test outputs, validate controls, train users, stage the rollout, and refine the system as adoption grows.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "The biggest implementation risks usually aren't the AI model itself. They come from workflow fit, governance, adoption, integrations and data control. That's why the starting point matters. Most firms should begin with high-friction, repeatable workflows, where risk can be controlled and value is clear. Document review. Intake. Knowledge retrieval. Drafting support. Internal summaries. Matter coordination. Start there. Then expand based on performance, risk and adoption, with every workflow, prompt, output and approval tracked along the way.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "And yes, an enterprise deployment can include private LLMs. Private LLM infrastructure, hybrid deployment, secure retrieval systems and controlled model access can all be part of it, depending on the firm's requirements. The goal is to move from AI experimentation to firm-wide AI infrastructure: secure, governed and customized.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So start with the system around the model, not just the model. That's how you deploy legal AI across your firm without losing control. Learn more at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From pilots to production",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-mission-control",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "modern office building glass exterior",
+          "corporate office building facade",
+          "city office towers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop keyboard closeup",
+          "hands typing keyboard closeup",
+          "laptop keyboard typing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Tool vs. deployment",
+        "nodes": [
+          "Buying a tool: a fixed set of features",
+          "Enterprise deployment: architecture, integrations, governance, adoption"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Enterprise AI Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The tool is one part. The deployment is the system around it.",
+        "attribution": "Law.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Three deployment models",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three deployment models",
+        "nodes": [
+          "Private cloud: controlled, logged, governed",
+          "Hybrid: selected providers plus private data layers",
+          "High-control: isolated, stricter retention and access"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Enterprise AI Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Five layers around the model",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-stack-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network switch cables closeup",
+          "ethernet cables server rack",
+          "server rack cables closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2957,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.2957,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Knowledge, workflow, governance",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-dark-feature-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "document folders on shelf",
+          "filing cabinet documents",
+          "paper files archive"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Connected to where legal work happens",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-integration-matrix",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "An operating model",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-op-board",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Two habits that matter",
+        "nodes": [
+          "Controlled rollout: start with high-value workflows",
+          "Expand on performance, risk and adoption",
+          "Audit visibility: prompts, outputs, retrieval, approvals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Enterprise AI Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From strategy to production",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-process-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n09",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sticky notes planning board",
+          "whiteboard planning notes",
+          "project planning sticky notes wall"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server closeup",
+          "code on computer screen closeup",
+          "circuit board closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n10",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Deploy these first",
+        "nodes": [
+          "Document review",
+          "Intake",
+          "Knowledge retrieval",
+          "Drafting support",
+          "Internal summaries",
+          "Matter coordination"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Enterprise AI Deployment"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Private LLMs included",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/enterprise-ai-deployment",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ead-faq-list",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center lights",
+          "data center aisle servers",
+          "server rack blinking lights"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.731,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n12",
+      "from": 0.731,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Deploy legal AI without losing control",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "The system around the model matters more",
+      "copy": {
+        "youtubeTitle": "Enterprise Legal AI Is Five Layers, Not One Model",
+        "youtubeDescription": "In enterprise legal AI, the system around the model matters more than the model alone: a user experience layer, workflow orchestration, models and agents, retrieval and knowledge, and security and governance at the base.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nEnterprise AI Deployment: https://law.co/enterprise-ai-deployment\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In enterprise legal AI, the system around the model matters more than the model alone: a user experience layer, workflow orchestration, models and agents, retrieval and knowledge, and security and governance at the base. General information, not legal advice.",
+        "tiktokCaption": "In enterprise legal AI, the system around the model matters more than the model alone: a user experience layer, workflow orchestration, models and agents, retrieval and knowledge, and security and governance at the base. General information, not legal advice.",
+        "facebookCaption": "In enterprise legal AI, the system around the model matters more than the model alone: a user experience layer, workflow orchestration, models and agents, retrieval and knowledge, and security and governance at the base. General information, not legal advice.",
+        "title": "Enterprise Legal AI Is Five Layers, Not One Model",
+        "text": "In enterprise legal AI, the system around the model matters more than the model alone: a user experience layer, workflow orchestration, models and agents, retrieval and knowledge, and security and governance at the base.",
+        "hashtags": [
+          "#LegalAI",
+          "#LawFirms",
+          "#LegalTech"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "From AI strategy to production",
+      "copy": {
+        "youtubeTitle": "How Law Firms Take AI From Strategy to Production",
+        "youtubeDescription": "Enterprise AI deployment for a law firm runs in four steps: discovery and assessment, architecture and governance design, workflow and integration buildout, then testing, rollout and adoption.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nEnterprise AI Deployment: https://law.co/enterprise-ai-deployment\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Enterprise AI deployment for a law firm runs in four steps: discovery and assessment, architecture and governance design, workflow and integration buildout, then testing, rollout and adoption. General information, not legal advice.",
+        "tiktokCaption": "Enterprise AI deployment for a law firm runs in four steps: discovery and assessment, architecture and governance design, workflow and integration buildout, then testing, rollout and adoption. General information, not legal advice.",
+        "facebookCaption": "Enterprise AI deployment for a law firm runs in four steps: discovery and assessment, architecture and governance design, workflow and integration buildout, then testing, rollout and adoption. General information, not legal advice.",
+        "title": "How Law Firms Take AI From Strategy to Production",
+        "text": "Enterprise AI deployment for a law firm runs in four steps: discovery and assessment, architecture and governance design, workflow and integration buildout, then testing, rollout and adoption.",
+        "hashtags": [
+          "#LegalAI",
+          "#AIDeployment",
+          "#LegalTech"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Which AI workflow should a firm deploy first?",
+      "copy": {
+        "youtubeTitle": "Which Legal AI Workflows Should a Firm Deploy First?",
+        "youtubeDescription": "The biggest AI implementation risks usually come from workflow fit, governance, adoption, integrations and data control, not the model. Start with high-friction, repeatable workflows where risk can be controlled and value is clear, then expand.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nEnterprise AI Deployment: https://law.co/enterprise-ai-deployment\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The biggest AI implementation risks usually come from workflow fit, governance, adoption, integrations and data control, not the model. Start with high-friction, repeatable workflows where risk can be controlled and value is clear, then expand. General information, not legal advice.",
+        "tiktokCaption": "The biggest AI implementation risks usually come from workflow fit, governance, adoption, integrations and data control, not the model. Start with high-friction, repeatable workflows where risk can be controlled and value is clear, then expand. General information, not legal advice.",
+        "facebookCaption": "The biggest AI implementation risks usually come from workflow fit, governance, adoption, integrations and data control, not the model. Start with high-friction, repeatable workflows where risk can be controlled and value is clear, then expand. General information, not legal advice.",
+        "title": "Which Legal AI Workflows Should a Firm Deploy First?",
+        "text": "The biggest AI implementation risks usually come from workflow fit, governance, adoption, integrations and data control, not the model. Start with high-friction, repeatable workflows where risk can be controlled and value is clear, then expand.",
+        "hashtags": [
+          "#LegalAI",
+          "#LawFirms",
+          "#LegalOps"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Deploy legal AI without losing control",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Past the pilot",
+  "youtube": {
+    "title": "Enterprise AI Deployment for Law Firms: From Pilots to Production",
+    "description": "Enterprise AI deployment takes legal AI out of isolated experiments and into production systems used across a firm's workflows, teams, documents, knowledge and governance. It covers the deployment model (private cloud, hybrid or high-control), a layered architecture with security and governance at the base, integrations with the systems where legal work happens, an operating model for controlled rollout and audit visibility, and a four-step path from strategy to production.\n\nLaw.co: https://law.co/\nEnterprise AI Deployment: https://law.co/enterprise-ai-deployment\n\nChapters\n0:00 Intro\n0:16 From pilots to production\n0:39 Tool vs. deployment\n1:02 Three deployment models\n1:31 Five-layer architecture\n2:05 Knowledge, workflow, governance\n2:32 Integrations\n3:02 Operating model\n3:27 Four-step process\n4:02 What to deploy first\n4:34 Private LLMs\n4:54 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "enterprise AI deployment",
+      "legal AI",
+      "law firm AI",
+      "private LLM",
+      "AI governance",
+      "legal tech",
+      "AI implementation",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "From pilots to production"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Tool vs. deployment"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Three deployment models"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Five-layer architecture"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Knowledge, workflow, governance"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Integrations"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Operating model"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Four-step process"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What to deploy first"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Private LLMs"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 2.0,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Legal AI",
+      "figure": "Past the pilot",
+      "line": "Firm-wide, still in control",
+      "note": "Law.co · Enterprise AI deployment"
+    },
+    "sh1": {
+      "kicker": "Legal AI",
+      "figure": "Not the model",
+      "line": "The system around it matters",
+      "note": "Law.co · 5-layer architecture"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "Pilot → production",
+      "line": "Strategy to rollout, 4 steps",
+      "note": "Law.co · implementation process"
+    },
+    "sh3": {
+      "kicker": "Legal AI",
+      "figure": "Start here?",
+      "line": "Which workflow goes first",
+      "note": "Law.co · what to deploy first"
+    }
+  }
+}
