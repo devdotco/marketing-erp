@@ -1,0 +1,986 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bQofE\\b",
+        "say": "Q of E",
+        "display": "QofE"
+      },
+      {
+        "match": "\\bERP\\b",
+        "say": "E R P",
+        "display": "ERP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "studio",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "source": {
+    "url": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+    "title": "AI Quality of Earnings (QofE) Analysis | VDR.ai",
+    "hash": "vdrai-ai-quality-of-earnings-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+      "title": "VDR.ai, AI Quality of Earnings (QofE) Analysis (retrieved Dec 28, 2026). Figures (illustrative): reported EBITDA $4.10M; owner compensation +$0.32M; legal settlement (03/2025) +$0.18M; one-time ERP implementation +$0.11M; related-party rent −$0.14M; revenue cut-off −$0.21M; deferred maintenance −$0.09M; adjusted EBITDA (draft) $4.27M; Q3 FY2025 proof of cash: bank $9.84M (3 accounts), GL $9.84M, invoice register $9.79M, variance $52K from two deposits; monthly EBITDA reported $305K–$428K vs adjusted $322K–$379K; September reported $428K vs adjusted $359K ($69K)."
+    },
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/",
+      "title": "VDR.ai homepage"
+    }
+  ],
+  "titleOptions": [
+    "AI Quality of Earnings: Building the EBITDA Bridge With the Evidence Attached",
+    "Quality of Earnings With AI: Add-Backs, Proof of Cash and Cut-Off Testing",
+    "Why QofE Is the Longest Pole in Diligence, and How AI Shortens It"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Adjusted EBITDA is the number a purchase price is built on, and you almost never read it straight off a financial statement. It's a reported figure plus a stack of normalizations, each one a claim that has to be tested. I'm Nate Nead with VDR.ai, and here's how AI builds a quality of earnings working file with the evidence attached.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "That testing is why quality of earnings is the longest pole in diligence. Each add-back has to be checked against something else: payroll records, a settlement agreement, a lease, a shipping log, a bank statement. That evidence is scattered across file types that were never designed to reconcile. And whoever does the work has to hold the whole adjustment stack in their head while chasing one item at a time.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "The same problems show up again and again. Add-backs are asserted in a management model with no supporting schedule attached. Reported revenue is never tied back to cash actually collected, so cut-off issues go unseen. Related-party and owner items are disclosed in one document and left out of another. And monthly volatility gets smoothed away in an annual figure. Meanwhile, the seller's model extrapolates a run rate off exactly the months whose earnings quality is weakest, and nobody finds out until late, when the leverage has already shifted.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "VDR.ai reads the financial statements, general ledger detail, payroll registers, bank statements, invoice registers, leases, settlement agreements and the management model together. Then it builds the adjustment stack as a set of proposed, cited normalizations. Each one names the document, the section and the figure it rests on, and each stays marked draft until a reviewer accepts, edits or rejects it.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Take an illustrative deal. Reported EBITDA is $4.1 million. Owner compensation adds $320,000, backed by the payroll register and the employment agreement. A legal settlement from March 2025 adds $180,000 as non-recurring. A one-time ERP implementation adds $110,000. Then the adjustments that cut the other way: related-party rent $140,000 below market, $210,000 of revenue invoiced before shipment, and $90,000 a year of deferred maintenance. The draft adjusted EBITDA lands at $4.27 million.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "And here's the rule that matters most. Where the evidence is missing, the item is reported as an open question. An add-back with no traceable support gets flagged, not quietly folded into the total.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Proof of cash tests reported revenue against money that actually arrived. That's where premature recognition, unrecorded discounts and misapplied collections tend to show up. In the third quarter of this example, bank deposits across three accounts total $9.84 million, and general ledger cash receipts match at $9.84 million. Collections applied in the invoice register come to $9.79 million. That leaves a $52,000 variance: two deposits with no matching invoice and no customer remittance. It's reported as an open variance for advisor follow-up, not reconciled away.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Cut-off testing works the same way. Invoice dates are compared with shipping, delivery or service records around each period end, to surface revenue recognized early. That's the pattern that most often inflates the months a run rate is built on. Whether a given item is actually a recognition error is an accounting judgment for qualified professionals, not something the software decides.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "A monthly view exposes what an annual number hides. Earnings are rebuilt month by month, so seasonality and one-time spikes stay visible. In this example, reported EBITDA swings between $305,000 and $428,000 a month, while the adjusted figure runs a smoother $322,000 to $379,000. September is the outlier: reported at $428,000, that's $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end. Take out that cut-off effect, and the growth trend the management model extrapolates flattens.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Two more pieces round out the file. Compensation, rent, management fees and expenses involving owners or affiliates are compared against the agreements and market reference points in the room. And a multi-period net working capital view, plus the debt-like items that belong in a purchase price adjustment, means the peg conversation starts from documented figures.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "This is just as useful for sellers. Running the analysis before launching a process surfaces the findings a buyer's quality of earnings provider would raise anyway, but on the seller's timeline, with enough runway to fix what can be fixed and explain what can't.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "To be clear, VDR.ai isn't an accounting firm, and this isn't a quality of earnings report. It's a source-cited working file for your finance lead and outside advisors to review, test and conclude on, before any adjusted number reaches a purchase price or a committee memo. Start the QofE with the evidence already attached at VDR.ai.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial documents on desk",
+          "spreadsheet on computer screen",
+          "calculator and paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Each add-back, tested against",
+        "nodes": [
+          "Payroll records",
+          "Settlement agreement",
+          "Lease",
+          "Shipping log",
+          "Bank statement"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of paper documents close up",
+          "paperwork pile on desk",
+          "folders and documents on table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.16,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where earnings quality hides",
+        "nodes": [
+          "Add-backs with no supporting schedule",
+          "Revenue never tied to cash collected",
+          "Related-party items in one document, not another",
+          "Monthly volatility smoothed into an annual figure"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Run rates built on the weakest months.",
+        "attribution": "Found late, after the leverage has shifted"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on laptop screen close up",
+          "typing on laptop spreadsheet",
+          "accounting software computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Each normalization, cited",
+        "nodes": [
+          "Source documents in the room",
+          "Proposed normalization: document, section, figure",
+          "Reviewer accepts, edits or rejects"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.135,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quality-of-earnings bridge · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Quality of Earnings",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09b",
+      "segmentId": "n05",
+      "from": 0.135,
+      "to": 0.555,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quality-of-earnings bridge · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Quality of Earnings",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09c",
+      "segmentId": "n05",
+      "from": 0.555,
+      "to": 0.885,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Quality-of-earnings bridge · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Quality of Earnings",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.885,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Draft EBITDA bridge",
+        "nodes": [
+          "Reported EBITDA — $4.10M — Reviewed FS FY2025",
+          "Adjusted EBITDA (draft) — $4.27M — Six proposed, cited normalizations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures · Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.72,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Flagged, not folded into the total.",
+        "attribution": "Add-backs with no traceable support"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "bank statement close up",
+          "accounting ledger book",
+          "financial report paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0.18,
+      "to": 0.78,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Proof of cash · Q3 FY2025 · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Quality of Earnings",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Q3 proof of cash",
+        "nodes": [
+          "Bank deposits — $9.84M — 3 accounts",
+          "Unreconciled variance — $52K — Two deposits, no invoice",
+          "Invoice register — $9.79M — Collections applied"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures · Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "warehouse shipping boxes",
+          "cardboard boxes conveyor",
+          "packages warehouse shelves"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Revenue cut-off testing",
+        "nodes": [
+          "Invoice dates — Around each period end",
+          "Shipping, delivery, service records — Compared item by item — Revenue recognized early is flagged"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A judgment for qualified professionals, not the software.",
+        "attribution": "Whether an item is a recognition error"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Monthly EBITDA, reported vs. adjusted · illustrative",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/ai-diligence/ai-quality-of-earnings",
+        "queries": [],
+        "text": "",
+        "attribution": "VDR.ai, AI Quality of Earnings",
+        "selector": "div[class^=\"overflow-hidden rounded-[var(--radius-card)]\"]",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "September EBITDA",
+        "nodes": [
+          "Reported — $428K — Revenue invoiced before shipment",
+          "Adjusted (draft) — $359K — Cut-off effect removed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustrative figures · Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract papers desk",
+          "signing contract close up pen",
+          "documents and pen on table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0.24,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Also in the working file",
+        "nodes": [
+          "Owner and affiliate pay, rent, fees",
+          "Compared with agreements and market references",
+          "Multi-period net working capital",
+          "Debt-like items for the price adjustment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting conference room",
+          "team reviewing documents meeting",
+          "office meeting table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Sell-side preparation",
+        "nodes": [
+          "Buyer's QofE provider — Raises the findings — On the buyer's timeline",
+          "Seller runs it first — Same findings — Runway to fix or explain"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.44,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A working file, not a QofE report",
+        "nodes": [
+          "Not an accounting firm",
+          "No audit, review or attest work",
+          "Finance lead and advisors conclude",
+          "Draft until a person signs off"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai, AI Quality of Earnings"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n12",
+      "from": 0.44,
+      "to": 0.86,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Start the QofE with the evidence attached",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "$4.1M reported. What's real?",
+      "copy": {
+        "title": "From $4.1M Reported to $4.27M Adjusted EBITDA: Each Add-Back Cited",
+        "text": "Take an illustrative deal: reported EBITDA of $4.1 million, three add-backs and three adjustments that cut the other way, landing at a draft adjusted EBITDA of $4.27 million. Each normalization names the document it rests on.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#QualityOfEarnings",
+          "#DueDiligence",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "From $4.1M Reported to $4.27M Adjusted EBITDA: Each Add-Back Cited",
+        "youtubeDescription": "Take an illustrative deal: reported EBITDA of $4.1 million, three add-backs and three adjustments that cut the other way, landing at a draft adjusted EBITDA of $4.27 million. Each normalization names the document it rests on.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Take an illustrative deal: reported EBITDA of $4.1 million, three add-backs and three adjustments that cut the other way, landing at a draft adjusted EBITDA of $4.27 million. Each normalization names the document it rests on.",
+        "tiktokCaption": "Take an illustrative deal: reported EBITDA of $4.1 million, three add-backs and three adjustments that cut the other way, landing at a draft adjusted EBITDA of $4.27 million. Each normalization names the document it rests on.",
+        "facebookCaption": "Take an illustrative deal: reported EBITDA of $4.1 million, three add-backs and three adjustments that cut the other way, landing at a draft adjusted EBITDA of $4.27 million. Each normalization names the document it rests on."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Does revenue tie to cash?",
+      "copy": {
+        "title": "Proof of Cash: The $52K Variance an Annual Tie-Out Would Bury",
+        "text": "Proof of cash tests reported revenue against money that actually arrived. In this illustrative Q3, bank deposits and ledger receipts match at $9.84 million, but two deposits have no matching invoice: a $52,000 variance, reported as open rather than reconciled away.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#QualityOfEarnings",
+          "#ProofOfCash",
+          "#DueDiligence"
+        ],
+        "youtubeTitle": "Proof of Cash: The $52K Variance an Annual Tie-Out Would Bury",
+        "youtubeDescription": "Proof of cash tests reported revenue against money that actually arrived. In this illustrative Q3, bank deposits and ledger receipts match at $9.84 million, but two deposits have no matching invoice: a $52,000 variance, reported as open rather than reconciled away.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Proof of cash tests reported revenue against money that actually arrived. In this illustrative Q3, bank deposits and ledger receipts match at $9.84 million, but two deposits have no matching invoice: a $52,000 variance, reported as open rather than reconciled away.",
+        "tiktokCaption": "Proof of cash tests reported revenue against money that actually arrived. In this illustrative Q3, bank deposits and ledger receipts match at $9.84 million, but two deposits have no matching invoice: a $52,000 variance, reported as open rather than reconciled away.",
+        "facebookCaption": "Proof of cash tests reported revenue against money that actually arrived. In this illustrative Q3, bank deposits and ledger receipts match at $9.84 million, but two deposits have no matching invoice: a $52,000 variance, reported as open rather than reconciled away."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "The spike that wasn't earnings",
+      "copy": {
+        "title": "September's EBITDA Spike Was Revenue Invoiced Before It Shipped",
+        "text": "Rebuild earnings month by month and the annual figure stops hiding things. In this illustrative example, September's reported EBITDA of $428,000 sits $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#QualityOfEarnings",
+          "#EBITDA",
+          "#MergersAndAcquisitions"
+        ],
+        "youtubeTitle": "September's EBITDA Spike Was Revenue Invoiced Before It Shipped",
+        "youtubeDescription": "Rebuild earnings month by month and the annual figure stops hiding things. In this illustrative example, September's reported EBITDA of $428,000 sits $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end.\n\nFull video on the VDR.ai channel.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Rebuild earnings month by month and the annual figure stops hiding things. In this illustrative example, September's reported EBITDA of $428,000 sits $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end.",
+        "tiktokCaption": "Rebuild earnings month by month and the annual figure stops hiding things. In this illustrative example, September's reported EBITDA of $428,000 sits $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end.",
+        "facebookCaption": "Rebuild earnings month by month and the annual figure stops hiding things. In this illustrative example, September's reported EBITDA of $428,000 sits $69,000 above adjusted, driven by revenue invoiced before shipment at quarter end."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Start the QofE with the evidence attached",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "title": "AI Quality of Earnings: Building the EBITDA Bridge With the Evidence Attached",
+  "youtube": {
+    "title": "AI Quality of Earnings: Building the EBITDA Bridge With the Evidence Attached",
+    "description": "Adjusted EBITDA is the number a purchase price is built on, and each add-back in it has to be tested. Nate Nead shows how VDR.ai builds a source-cited quality-of-earnings working file from the data room: an EBITDA normalization stack where each adjustment names its document, a proof-of-cash tie-out, revenue cut-off testing and a monthly earnings view, all kept in draft until a reviewer signs off.\n\nVDR.ai: https://vdr.ai/\nAI quality of earnings (QofE) analysis: https://vdr.ai/ai-diligence/ai-quality-of-earnings\n\nChapters\n0:00 Intro\n0:19 The longest pole in diligence\n0:42 Where earnings quality hides\n1:14 Normalizations with evidence\n1:40 An illustrative EBITDA bridge\n2:20 Unsupported add-backs\n2:32 Proof of cash\n3:10 Revenue cut-off testing\n3:32 The monthly view\n4:12 Related parties and working capital\n4:33 Sell-side preparation\n4:48 A working file, not a report\n\nVDR.ai is not an accounting firm and does not perform audit, review or attest engagements; the QofE working file is for review by qualified professionals and is not a quality-of-earnings report. AI-generated summaries, risk flags and reconciliations may be incomplete or inaccurate; review them against the source documents. The deal figures shown are illustrative.\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "quality of earnings",
+      "QofE",
+      "AI quality of earnings",
+      "EBITDA normalization",
+      "proof of cash",
+      "revenue cut-off testing",
+      "financial due diligence",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The longest pole in diligence"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where earnings quality hides"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Normalizations with evidence"
+      },
+      {
+        "segmentId": "n05",
+        "label": "An illustrative EBITDA bridge"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Unsupported add-backs"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Proof of cash"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Revenue cut-off testing"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The monthly view"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Related parties and working capital"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Sell-side preparation"
+      },
+      {
+        "segmentId": "n12",
+        "label": "A working file, not a report"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 8,
+      "crop": "760:840:550:0"
+    },
+    "master": {
+      "kicker": "AI quality of earnings",
+      "from": "$4.10M",
+      "figure": "$4.27M",
+      "line": "Which add-backs hold up?",
+      "note": "Illustrative EBITDA bridge, draft"
+    },
+    "sh1": {
+      "kicker": "Reported vs. adjusted EBITDA",
+      "from": "$4.10M",
+      "figure": "$4.27M",
+      "line": "Each add-back, cited",
+      "note": "Illustrative deal, draft"
+    },
+    "sh2": {
+      "kicker": "Proof of cash, Q3",
+      "figure": "$52K",
+      "line": "Deposits with no invoice",
+      "note": "Illustrative example"
+    },
+    "sh3": {
+      "kicker": "September EBITDA",
+      "from": "$428K",
+      "figure": "$359K",
+      "line": "Invoiced before it shipped",
+      "note": "Illustrative, reported vs. adjusted"
+    }
+  },
+  "thumbnailText": "$4.27M"
+}
