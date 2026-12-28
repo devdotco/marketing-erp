@@ -1,0 +1,1113 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "podcast",
+    "lookId": "4cc6350429d44d568d46176e3bde4b37"
+  },
+  "source": {
+    "url": "https://erp.io/compare/quickbooks-vs-netsuite",
+    "title": "QuickBooks vs NetSuite — scored comparison, erp.io",
+    "hash": "erpio-compare-quickbooks-vs-netsuite-2026-12-28"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/compare/quickbooks-vs-netsuite",
+      "title": "QuickBooks vs NetSuite, scored comparison, erp.io (updated August 2026, retrieved Dec 28, 2026). 'fifty-fold jump in cost and complexity'; 'Neither is our product'; weights: functional fit 30%, TCO 20%, time to value 15%, implementation risk 15%, extensibility 10%, support & ecosystem 10%; winners per criterion (NetSuite: functional fit, extensibility; QuickBooks: TCO, time to value, implementation risk, support); at a glance: annual cost $1,000–$5,000 vs $40,000–$200,000+ including implementation, same day vs 6–12 months, multi-entity, inventory, manufacturing (none vs real MRP), global (US-centric vs 190+ currencies), controls, implementation (none vs partner-led, commonly 1–2x licence), reversibility; stay/move lists ($25M, $100M, five or more entities); the middle (Sage Intacct, Acumatica, Business Central, integration layers; directory scores fourteen products); verdict; FAQ (licence plus modules plus per seat, nothing published; going back: practically no)."
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "QuickBooks versus NetSuite isn't really a comparison. It's a decision about whether to make a fifty-fold jump in cost and complexity. I'm Eric Lamanna with ERP.io. Neither one is our product, so here's the straight version, and the question most buyers skip: does anything belong in between?",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Start with the obvious. These two products aren't really competitors. They serve different companies. QuickBooks runs about $1,000 to $5,000 a year, and you can be up and running the same day. NetSuite runs $40,000 to $200,000 or more a year, including implementation, and getting it running takes six to twelve months. That's the gap, stated plainly, and almost everything else follows from it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "So how do you score two products that far apart? On published weights, fixed across every product in a category, and set before scoring begins. Functional fit counts for thirty percent: does it do the job for your business type and size. Total cost of ownership, twenty percent: licence, implementation, integration and internal time over three years. Time to value, fifteen percent: realistic weeks to a first clean close, not the sales estimate. Implementation risk, fifteen percent. Extensibility, ten percent. And support and ecosystem, ten percent.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Run both through that, and the split is telling. NetSuite wins functional fit and extensibility. QuickBooks wins total cost of ownership, time to value, implementation risk, and support and ecosystem. In other words, NetSuite does more, while QuickBooks costs less, starts faster, and is less likely to go wrong. Which of those matters more depends entirely on what you're actually trying to fix.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Here's where the capability gap is real. Multi-entity: QuickBooks is one file per entity, with consolidation in Excel. NetSuite has mature, continuous consolidation. Inventory is basic in QuickBooks, better in Enterprise, while NetSuite offers full warehouse management. Manufacturing: QuickBooks has none, and NetSuite has real material requirements planning. Globally, QuickBooks is US-centric, and NetSuite handles more than 190 currencies and local statutory reporting. And on controls, QuickBooks is minimal, where NetSuite has mature approvals and segregation of duties.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Then there's the part that's easy to leave out. QuickBooks needs no implementation. NetSuite is partner-led, and implementation commonly costs one to two times the licence. Nothing is published: you pay licence, plus modules, plus per seat, with implementation quoted separately. And leaving is lopsided. QuickBooks is trivial to leave. NetSuite is a significant investment to unwind. Can you go back if it doesn't work? Practically, no. That asymmetry is why this decision deserves more evaluation than it usually gets.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "So when should you stay on QuickBooks? When you have one or two entities. The consolidation problem that drives most upgrades doesn't exist yet. When your complaint is reporting. That's a dimensional data problem, and replacing a working ledger to solve it is the most expensive answer available. When you're under about $25 million in revenue. NetSuite at that size is usually a decision about ambition rather than requirement, and the implementation will consume a year. And when you haven't tried QuickBooks Advanced: custom fields, workflow approvals and better reporting, for a fraction of the jump.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "And when should you move to NetSuite? When you manufacture or run warehouses. QuickBooks can't do that at any tier, and add-ons don't close the gap. When you operate in multiple countries with filing obligations. Local statutory compliance is exactly what NetSuite's two decades bought. When you're above roughly $100 million. At that scale, the controls, the ecosystem and the talent pool are worth the cost and the year. Or when you have five or more entities with real intercompany, where Excel consolidation is a genuine risk, not an inconvenience.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now, the middle almost nobody considers. Between $1,000 and $200,000 a year, there's a large space: Sage Intacct, Acumatica, Dynamics 365 Business Central, and integration layers over your existing ledger. Most companies making this decision evaluate exactly two options, because those are the two they've heard of. Our ERP directory scores fourteen products on published criteria, and the right answer is frequently in the middle.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So, the verdict. For most companies asking this question, the answer is neither, yet. The problems that trigger the search, dimensional reporting, multi-entity consolidation and manual accounts payable work, can be addressed without a NetSuite implementation, for a fraction of the cost of one. NetSuite becomes the right answer when you need operational breadth QuickBooks can't approach at any tier: manufacturing, warehouse management, or genuine multi-country statutory compliance. Those aren't reporting problems, and no integration layer solves them.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "The pattern worth avoiding is the fifty-fold jump made to fix a reporting complaint. It works, in the sense that the reporting improves. It's also the most expensive route to that outcome. Fifty times the cost is a large step. So tell us what you're trying to fix, and look at the middle of the market first. Get a free assessment at ERP.io.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "QuickBooks vs NetSuite",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accountant laptop spreadsheet close up",
+          "laptop spreadsheet numbers screen",
+          "calculator invoices desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "The gap, stated plainly",
+        "nodes": [
+          "QuickBooks — $1,000–$5,000 a year, running the same day",
+          "NetSuite — $40,000–$200,000+ a year incl. implementation, 6–12 months to running"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, QuickBooks vs NetSuite"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "balance scale weights close up",
+          "measuring tape ruler desk",
+          "checklist clipboard pen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.12,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "",
+        "title": "Scored on published weights",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Functional fit",
+            "value": 30,
+            "citationId": "c0"
+          },
+          {
+            "label": "Total cost",
+            "value": 20,
+            "citationId": "c0"
+          },
+          {
+            "label": "Time to value",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Impl. risk",
+            "value": 15,
+            "citationId": "c0"
+          },
+          {
+            "label": "Extensibility",
+            "value": 10,
+            "citationId": "c0"
+          },
+          {
+            "label": "Support",
+            "value": 10,
+            "citationId": "c0"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io scoring weights"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".weights",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".h2h",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.55,
+      "to": 0.86,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where each one earns its points",
+        "nodes": [
+          "NetSuite wins — functional fit, extensibility",
+          "QuickBooks wins — total cost, time to value, implementation risk, support & ecosystem"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.86,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "office desk laptop notepad pen top view",
+          "business documents desk laptop top view",
+          "financial report papers desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".ctable",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.3,
+      "to": 0.55,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "warehouse shelves inventory boxes",
+          "warehouse forklift aisle",
+          "factory machine production line"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.55,
+      "to": 0.72,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "world map globe close up",
+          "globe rotating world map",
+          "currency banknotes different countries"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the gap is real",
+        "nodes": [
+          "Multi-entity: Excel consolidation vs. continuous",
+          "Inventory: basic vs. full warehouse management",
+          "Manufacturing: none vs. real MRP",
+          "Global: US-centric vs. 190+ currencies",
+          "Controls: minimal vs. segregation of duties"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.36,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Getting in, and getting out",
+        "nodes": [
+          "QuickBooks — no implementation needed, trivial to leave",
+          "NetSuite — partner-led, commonly 1–2× licence; significant investment to unwind"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Can we go back if it doesn't work?",
+        "attribution": "Practically, no."
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".prose > ul",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.46,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "financial charts monitor close up",
+          "stock chart computer screen close up",
+          "data dashboard screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.46,
+      "to": 0.74,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Under about $25M?",
+        "attribution": "NetSuite is usually ambition, not requirement"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Stay on QuickBooks if",
+        "nodes": [
+          "One or two entities",
+          "Your complaint is reporting",
+          "Under about $25M in revenue",
+          "You haven't tried QuickBooks Advanced"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cnc machine metal cutting close up",
+          "robotic arm factory automation",
+          "industrial machine close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.24,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "world map globe close up",
+          "airport departures board",
+          "globe world map rotating"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 0.68,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Above roughly $100M?",
+        "attribution": "Controls, ecosystem and talent pool are worth the cost and the year"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n08",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".prose > ul",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.42,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/compare/quickbooks-vs-netsuite",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".note",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.42,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Between $1,000 and $200,000 a year",
+        "nodes": [
+          "Sage Intacct",
+          "Acumatica",
+          "Dynamics 365 Business Central",
+          "Integration layers over your existing ledger"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The right answer is frequently in the middle.",
+        "attribution": "Fourteen products scored on published criteria"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "For most companies: neither, yet.",
+        "attribution": "The verdict"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.22,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Addressable without NetSuite",
+        "nodes": [
+          "Dimensional reporting",
+          "Multi-entity consolidation",
+          "Manual accounts payable work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 0.78,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "factory production line machines",
+          "warehouse robots conveyor",
+          "manufacturing machinery close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n10",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When NetSuite is the right answer",
+        "nodes": [
+          "Manufacturing",
+          "Warehouse management",
+          "Multi-country statutory compliance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A fifty-fold jump to fix a reporting complaint",
+        "attribution": "The most expensive route to that outcome"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.4,
+      "to": 0.9,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n11",
+      "from": 0.9,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get a free assessment",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "QuickBooks vs NetSuite: Is the 50x Jump Worth It?",
+    "QuickBooks vs NetSuite: When to Stay, When to Move",
+    "QuickBooks or NetSuite? For Most Companies, Neither Yet"
+  ],
+  "title": "QuickBooks vs NetSuite: Is the 50x Jump Worth It?",
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Should you stay on QuickBooks?",
+      "copy": {
+        "title": "Stay on QuickBooks If This Is You",
+        "text": "Stay on QuickBooks if you have one or two entities, if your complaint is reporting (a dimensional data problem), if you're under about $25M in revenue, or if you haven't tried QuickBooks Advanced yet.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#QuickBooks",
+          "#Accounting",
+          "#ERP"
+        ],
+        "youtubeTitle": "Stay on QuickBooks If This Is You",
+        "youtubeDescription": "Stay on QuickBooks if you have one or two entities, if your complaint is reporting (a dimensional data problem), if you're under about $25M in revenue, or if you haven't tried QuickBooks Advanced yet.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Stay on QuickBooks if you have one or two entities, if your complaint is reporting (a dimensional data problem), if you're under about $25M in revenue, or if you haven't tried QuickBooks Advanced yet.",
+        "tiktokCaption": "Stay on QuickBooks if you have one or two entities, if your complaint is reporting (a dimensional data problem), if you're under about $25M in revenue, or if you haven't tried QuickBooks Advanced yet.",
+        "facebookCaption": "Stay on QuickBooks if you have one or two entities, if your complaint is reporting (a dimensional data problem), if you're under about $25M in revenue, or if you haven't tried QuickBooks Advanced yet."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "When NetSuite is worth it",
+      "copy": {
+        "title": "When Moving to NetSuite Is Worth It",
+        "text": "Move to NetSuite if you manufacture or run warehouses, operate in multiple countries with filing obligations, are above roughly $100M, or have five or more entities with real intercompany.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#NetSuite",
+          "#ERP",
+          "#Finance"
+        ],
+        "youtubeTitle": "When Moving to NetSuite Is Worth It",
+        "youtubeDescription": "Move to NetSuite if you manufacture or run warehouses, operate in multiple countries with filing obligations, are above roughly $100M, or have five or more entities with real intercompany.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Move to NetSuite if you manufacture or run warehouses, operate in multiple countries with filing obligations, are above roughly $100M, or have five or more entities with real intercompany.",
+        "tiktokCaption": "Move to NetSuite if you manufacture or run warehouses, operate in multiple countries with filing obligations, are above roughly $100M, or have five or more entities with real intercompany.",
+        "facebookCaption": "Move to NetSuite if you manufacture or run warehouses, operate in multiple countries with filing obligations, are above roughly $100M, or have five or more entities with real intercompany."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "QuickBooks or NetSuite? Maybe neither",
+      "copy": {
+        "title": "QuickBooks or NetSuite? For Most, Neither (Yet)",
+        "text": "For most companies weighing QuickBooks against NetSuite, the answer is neither yet: dimensional reporting, multi-entity consolidation and manual AP work can be addressed without a NetSuite implementation. NetSuite is right when you need manufacturing, warehouse management or multi-country statutory compliance.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#QuickBooks",
+          "#NetSuite"
+        ],
+        "youtubeTitle": "QuickBooks or NetSuite? For Most, Neither (Yet)",
+        "youtubeDescription": "For most companies weighing QuickBooks against NetSuite, the answer is neither yet: dimensional reporting, multi-entity consolidation and manual AP work can be addressed without a NetSuite implementation. NetSuite is right when you need manufacturing, warehouse management or multi-country statutory compliance.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "For most companies weighing QuickBooks against NetSuite, the answer is neither yet: dimensional reporting, multi-entity consolidation and manual AP work can be addressed without a NetSuite implementation. NetSuite is right when you need manufacturing, warehouse management or multi-country statutory compliance.",
+        "tiktokCaption": "For most companies weighing QuickBooks against NetSuite, the answer is neither yet: dimensional reporting, multi-entity consolidation and manual AP work can be addressed without a NetSuite implementation. NetSuite is right when you need manufacturing, warehouse management or multi-country statutory compliance.",
+        "facebookCaption": "For most companies weighing QuickBooks against NetSuite, the answer is neither yet: dimensional reporting, multi-entity consolidation and manual AP work can be addressed without a NetSuite implementation. NetSuite is right when you need manufacturing, warehouse management or multi-country statutory compliance."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get a free assessment",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "QuickBooks vs NetSuite: Is the 50x Jump Worth It?",
+    "description": "QuickBooks runs about $1,000 to $5,000 a year; NetSuite runs $40,000 to $200,000 or more including implementation, and takes six to twelve months to get running. Eric Lamanna of ERP.io scores both on published weights, shows where the capability gap is real, when to stay and when to move, and the middle options most buyers never evaluate.\n\nERP.io: https://erp.io/\nQuickBooks vs NetSuite, scored: https://erp.io/compare/quickbooks-vs-netsuite\n\nChapters\n0:00 Intro\n0:15 The gap, stated plainly\n0:38 Scored on published weights\n1:11 Where each one wins\n1:32 Where the capability gap is real\n2:06 Implementation and leaving\n2:36 Stay on QuickBooks if\n3:07 Move to NetSuite if\n3:38 The middle almost nobody considers\n4:04 The verdict\n4:35 Avoid the fifty-fold jump\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "QuickBooks vs NetSuite",
+      "NetSuite",
+      "QuickBooks",
+      "outgrowing QuickBooks",
+      "ERP selection",
+      "NetSuite cost",
+      "mid-market ERP",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The gap, stated plainly"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Scored on published weights"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Where each one wins"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Where the capability gap is real"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Implementation and leaving"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Stay on QuickBooks if"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Move to NetSuite if"
+      },
+      {
+        "segmentId": "n09",
+        "label": "The middle almost nobody considers"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The verdict"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Avoid the fifty-fold jump"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3,
+      "crop": "800:900:540:0"
+    },
+    "master": {
+      "kicker": "QuickBooks vs NetSuite",
+      "figure": "50x the cost",
+      "line": "Is NetSuite worth it?",
+      "note": "erp.io/compare/quickbooks-vs-netsuite"
+    },
+    "sh1": {
+      "kicker": "QuickBooks vs NetSuite",
+      "figure": "Under $25M?",
+      "line": "Stay on QuickBooks",
+      "note": "erp.io/compare/quickbooks-vs-netsuite"
+    },
+    "sh2": {
+      "kicker": "QuickBooks vs NetSuite",
+      "figure": "$100M+",
+      "line": "Worth NetSuite?",
+      "note": "erp.io/compare/quickbooks-vs-netsuite"
+    },
+    "sh3": {
+      "kicker": "QuickBooks vs NetSuite",
+      "figure": "Neither?",
+      "line": "For most, not yet",
+      "note": "erp.io/compare/quickbooks-vs-netsuite"
+    }
+  },
+  "thumbnailText": "50x the cost"
+}
