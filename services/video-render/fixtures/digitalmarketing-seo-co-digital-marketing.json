@@ -1,0 +1,1474 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bCMO\\b",
+        "say": "C M O",
+        "display": "CMO"
+      },
+      {
+        "match": "\\bB2B\\b",
+        "say": "B to B",
+        "display": "B2B"
+      },
+      {
+        "match": "LocaliQ",
+        "say": "Local I Q",
+        "display": "LocaliQ"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "source": {
+    "url": "https://seo.co/digital-marketing/",
+    "title": "Digital Marketing Services: A Comprehensive Guide for 2027",
+    "hash": "seo-co-digital-marketing-2026-12-29"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://seo.co/digital-marketing/",
+      "title": "SEO.co, Digital Marketing Services: A Comprehensive Guide for 2027 (Dec 29, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+      "title": "Google, I/O 2026 keynote: AI Overviews over 2.5 billion monthly users, AI Mode over 1 billion (via SEO.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/",
+      "title": "Alphabet Q2 2025: AI Mode over 100 million monthly users in the U.S. and India (via SEO.co)"
+    },
+    {
+      "id": "c4",
+      "url": "https://www.advancedwebranking.com/seo/organic-ctr",
+      "title": "Advanced Web Ranking, organic CTR study, U.S. desktop, July 2026 (via SEO.co)"
+    },
+    {
+      "id": "c18",
+      "url": "https://www.advancedwebranking.com/blog/ctr-google-2026-q3",
+      "title": "Advanced Web Ranking, Q3 2026 CTR report (via SEO.co)"
+    },
+    {
+      "id": "c5",
+      "url": "https://seo.co/statistics/ai-search-statistics/",
+      "title": "SISTRIX studies of German sites: 46% click loss with an AI Overview (4,550 sites); ChatGPT ~2.2 visits per 100 from Google (via SEO.co)"
+    },
+    {
+      "id": "c6",
+      "url": "https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Topline_Report-2026.pdf",
+      "title": "The CMO Survey, Topline Report 2026 (via SEO.co)"
+    },
+    {
+      "id": "c7",
+      "url": "https://blog.hubspot.com/marketing/inbound-marketing-data",
+      "title": "HubSpot, 2026 State of Marketing (via SEO.co)"
+    },
+    {
+      "id": "c8",
+      "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+      "title": "WordStream, 2026 Google Ads benchmarks (via SEO.co)"
+    },
+    {
+      "id": "c9",
+      "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+      "title": "LocaliQ, search advertising benchmarks 2026 (via SEO.co)"
+    },
+    {
+      "id": "c10",
+      "url": "https://portent.com/blog/analytics/research-site-speed-hurting-everyones-revenue.htm",
+      "title": "Portent, site speed and conversion rates, 2022 (via SEO.co)"
+    },
+    {
+      "id": "c11",
+      "url": "https://almanac.httparchive.org/en/2025/seo",
+      "title": "HTTP Archive Web Almanac 2025, SEO chapter (via SEO.co)"
+    },
+    {
+      "id": "c12",
+      "url": "https://www.brightlocal.com/research/consumer-search-behavior-channels/",
+      "title": "BrightLocal, consumer search channels 2026 (via SEO.co)"
+    },
+    {
+      "id": "c13",
+      "url": "https://www.sistrix.com/blog/citation-worthiness-study/",
+      "title": "SISTRIX, AI citation study, 96,418 URLs, DACH, Q2 2026 (via SEO.co)"
+    },
+    {
+      "id": "c14",
+      "url": "https://www.searchenginejournal.com/the-state-of-seo-2026-how-to-survive/555368/",
+      "title": "Search Engine Journal, State of SEO (via SEO.co)"
+    },
+    {
+      "id": "c15",
+      "url": "https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/",
+      "title": "Pew Research Center, Americans' social media use 2025 (via SEO.co)"
+    },
+    {
+      "id": "c16",
+      "url": "https://contentmarketinginstitute.com/b2b-research/b2b-content-marketing-trends-research-2025",
+      "title": "Content Marketing Institute, B2B research 2025 (via SEO.co)"
+    },
+    {
+      "id": "c17",
+      "url": "https://www.omnisend.com/resources/reports/2026ecommercemarketingreport/",
+      "title": "Omnisend, 2026 ecommerce marketing report (via SEO.co)"
+    }
+  ],
+  "titleOptions": [
+    "Digital Marketing in 2027: What Changed and What to Build First",
+    "The 2027 Digital Marketing Plan: AI Search, Budgets and Click Costs",
+    "Build Your Marketing in This Order for 2027"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Google's AI Mode went from about 100 million monthly users to more than a billion in 10 months. AI answers now sit on top of search, and that changes how people find you. I'm Samuel Edwards with Digital.Marketing. Here's what changed for 2027, and the order to build your marketing in.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Google says AI Overviews reach more than 2.5 billion people a month, and AI Mode passed 1 billion monthly users in May 2026. In July 2025, AI Mode had just over 100 million, but it was only live in the U.S. and India then, so part of that jump is rollout, not just growth.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "And when an AI answer shows up, rankings bring fewer clicks. A SISTRIX study of 4,550 German sites found that a page loses 46% of its clicks when an AI Overview appears for its keyword. In the U.S., Advanced Web Ranking saw the same pattern in its report for the third quarter of 2026. On desktop, the top three results captured 19.49% of potential organic traffic when an AI Overview was on the page, against 31.88% without one. Ranking still matters. It just buys less on its own.",
+      "citationIds": [
+        "c5",
+        "c18"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The money is moving too. In the 2026 CMO Survey, U.S. marketing leaders expected to raise digital spending by an average of 10.4% over the next 12 months, and to cut traditional advertising by 1.5%.",
+      "citationIds": [
+        "c6"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So where is it going? In 2026, HubSpot's survey put AI chatbots at the top of the channels where marketers plan to spend more, at 37.7%. Paid social, video, content and SEO are all close behind. Marketers are funding all of it, so the order you build in matters.",
+      "citationIds": [
+        "c7"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Paid search changed as well. The average search ad click rose to $5.42 in 2026, in WordStream and LocaliQ benchmarks. But those clicks convert better: the average conversion rate rose from 7.52% to 8.18%.",
+      "citationIds": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "So what do you build first? Here's the order: website, SEO, AI search, content, social, email, and paid search last. The first four are your foundation. Email amplifies it, and paid search accelerates it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Start with the website, because every channel sends people there. In 2022, Portent found that lead generation sites loading in one second converted three times better than sites loading in five. Only 48% of mobile sites pass all three Core Web Vitals, and slow loading is what holds them back. And 73% of U.S. consumers started their latest local business search on a phone.",
+      "citationIds": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Then SEO, because position matters more than most people expect. In July 2026, the top result on U.S. desktop searches got 20.02% of clicks, and every position from sixth down got less than 1%. When an AI Overview was on the page, the top result's share fell to 9.69%.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Next, AI search, or generative engine optimization: getting named and cited in answers from ChatGPT, Gemini, Perplexity and Google's AI Mode. SISTRIX compared 96,418 URLs in German-speaking markets and found that pages combining many on-page basics were cited by AI search 2.1 times as often as other pages on the same domain. Pages with the current year in the title were cited 2.7 times as often. These are correlations, not guarantees, so use them as a checklist: answer the question first, use clear headings, tables and article schema, and only change the year when you've really updated the content.",
+      "citationIds": [
+        "c13"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Keep it in proportion. In that same German market, ChatGPT sends a typical website about 2.2 visits for every 100 that come from Google. AI search adds to SEO. It doesn't replace it. Then content. In a Search Engine Journal survey of 371 SEO professionals, 66.3% named original content as the biggest positive impact on their results, well ahead of content updates and technical SEO.",
+      "citationIds": [
+        "c5",
+        "c14"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "explain",
+      "text": "Social works best after that foundation, on one platform done well. For U.S. consumers, YouTube reaches 84% of adults, and Facebook 71%. For business buyers, start with LinkedIn. In a survey in 2024 by the Content Marketing Institute, 85% of B2B marketers said it delivers the best value of any social platform.",
+      "citationIds": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "explain",
+      "text": "Email isn't splashy, so a lot of brands push it to the back burner. That's a mistake, and automation is the reason. Across 150,000 ecommerce brands in 2025, an automated email, like a welcome message or an abandoned-cart reminder, earned $2.87 per send. A scheduled campaign earned 18 cents. That's about 16 times as much. Automations were just 2% of sends, but they drove 30% of email revenue. And nearly one in three clicks on an automated email led to a purchase.",
+      "citationIds": [
+        "c17"
+      ]
+    },
+    {
+      "id": "n14",
+      "role": "apply",
+      "text": "Paid search comes last. Start with high-intent campaigns, and match each landing page to the ad. Then check your own industry before you set a budget. Law firms pay an average of $9.87 a click, about six times the $1.63 that arts and entertainment businesses pay.",
+      "citationIds": [
+        "c9"
+      ]
+    },
+    {
+      "id": "n15",
+      "role": "cta",
+      "text": "Website, SEO, AI search, content, social, email, then paid. Pick one thing, apply it right away, and add the next as you build momentum. I'm Samuel Edwards with Digital.Marketing. Let's get you found.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0.0,
+      "to": 1.0,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0.0,
+      "to": 0.2394,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "woman using smartphone browsing",
+          "hands scrolling smartphone",
+          "smartphone browsing internet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2394,
+      "to": 0.8258,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI Mode: 100M to 1B monthly users",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 1 · seo.co/digital-marketing",
+        "selector": "#dg-google-ai-users"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.8258,
+      "to": 1.0,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen search results",
+          "browsing website laptop screen",
+          "scrolling laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.0,
+      "to": 0.1137,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hands typing laptop search",
+          "typing on laptop keyboard",
+          "person using laptop at desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.1137,
+      "to": 0.3896,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of a page's clicks lost when an AI Overview appears for its keyword",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of a page's clicks lost when an AI Overview appears for its keyword",
+            "value": 46,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SISTRIX, 4,550 German sites, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.3896,
+      "to": 0.5674,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen graph declining",
+          "computer screen line chart",
+          "monitor screen statistics"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.5674,
+      "to": 0.8935,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Top-3 desktop results' share of potential organic traffic, Q3 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "No AI Overview",
+            "value": 31.88,
+            "citationId": "c18"
+          },
+          {
+            "label": "With AI Overview",
+            "value": 19.49,
+            "citationId": "c18"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking, Q3 2026, U.S. desktop, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n03",
+      "from": 0.8935,
+      "to": 1.0,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer screen code scrolling",
+          "monitor screen data",
+          "laptop keyboard typing close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.0,
+      "to": 0.3892,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business budget planning documents",
+          "calculator paperwork desk",
+          "financial planning paperwork"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.3892,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Planned change in spending, next 12 months",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 2 · seo.co/digital-marketing",
+        "selector": "#dg-expected-change"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.0,
+      "to": 0.5284,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of marketers plan to spend more on AI chatbots, the top channel",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of marketers plan to spend more on AI chatbots, the top channel",
+            "value": 37.7,
+            "citationId": "c7"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: HubSpot State of Marketing 2026, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.5284,
+      "to": 0.7934,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where marketers plan to spend more",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 3 · seo.co/digital-marketing",
+        "selector": "#dg-spend-more"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.7934,
+      "to": 1.0,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team planning whiteboard sticky notes",
+          "strategy planning sticky notes",
+          "whiteboard planning office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.0,
+      "to": 0.1184,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online advertising laptop",
+          "digital marketing laptop screen",
+          "laptop graphs screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.1184,
+      "to": 0.5613,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average search ad cost per click, 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 4 · seo.co/digital-marketing",
+        "selector": "#dg-stat-cpc"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.5613,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average search ad conversion rate, 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 5 · seo.co/digital-marketing",
+        "selector": "#dg-stat-cvr"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.0,
+      "to": 0.6105,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.6105,
+      "to": 1.0,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "The order to build in",
+        "nodes": [
+          "1 · Website",
+          "2 · SEO",
+          "3 · AI search",
+          "4 · Content",
+          "5 · Social",
+          "6 · Email",
+          "7 · Paid search"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.0,
+      "to": 0.1352,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "website design laptop",
+          "web designer laptop website",
+          "website on laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.1352,
+      "to": 0.4807,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "conversion rate for lead-gen sites loading in 1 second vs. 5 seconds",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "conversion rate for lead-gen sites loading in 1 second vs. 5 seconds",
+            "value": 3,
+            "citationId": "c10"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Portent, 2022, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.4807,
+      "to": 0.7664,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Core Web Vitals pass rates",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 7 · seo.co/digital-marketing",
+        "selector": "#dg-cwv-metrics"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.7664,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Where local searches start",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 8 · seo.co/digital-marketing",
+        "selector": "#dg-device"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.0,
+      "to": 0.2069,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing search engine laptop",
+          "search bar typing computer",
+          "keyboard typing close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.2069,
+      "to": 0.6918,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Organic CTR by position, U.S. desktop",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 9 · seo.co/digital-marketing",
+        "selector": "#dg-ctr-curve"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.6918,
+      "to": 1.0,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "#1 result's desktop CTR with an AI Overview, July 2026",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "#1 result's desktop CTR with an AI Overview, July 2026",
+            "value": 9.69,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Advanced Web Ranking, U.S. desktop, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.0,
+      "to": 0.2487,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "chatgpt on laptop",
+          "ai chatbot laptop",
+          "artificial intelligence chat laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.2487,
+      "to": 0.5804,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI citation factors (correlations, DACH)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 10 · seo.co/digital-marketing",
+        "selector": "#dg-citation-factors"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.5804,
+      "to": 0.7003,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "as often cited: pages with the current year in the title (DACH, correlation)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "as often cited: pages with the current year in the title (DACH, correlation)",
+            "value": 2.7,
+            "citationId": "c13"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SISTRIX, 96,418 URLs, German-speaking markets, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.7003,
+      "to": 1.0,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A checklist, not a guarantee",
+        "nodes": [
+          "Answer the question first",
+          "Clear headings, tables, article schema",
+          "Change the year only after a real update"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.0,
+      "to": 0.3329,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "ChatGPT visits per 100 from Google, typical German website",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "ChatGPT visits per 100 from Google, typical German website",
+            "value": 2.2,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SISTRIX, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.3329,
+      "to": 0.4856,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "writing notebook laptop desk",
+          "writer typing laptop",
+          "writing notes desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.4856,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What had the biggest positive SEO impact",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 11 · seo.co/digital-marketing",
+        "selector": "#dg-impact"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0.0,
+      "to": 0.1865,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "social media apps phone",
+          "phone social media icons",
+          "smartphone apps home screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.1865,
+      "to": 0.4462,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Platforms U.S. adults use",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 12 · seo.co/digital-marketing",
+        "selector": "#dg-platforms"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.4462,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Best-value social platform for B2B",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 13 · seo.co/digital-marketing",
+        "selector": "#dg-b2b-value"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n13",
+      "from": 0.0,
+      "to": 0.201,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "email inbox laptop",
+          "email on laptop screen",
+          "computer inbox email"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n13",
+      "from": 0.201,
+      "to": 0.5426,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Email revenue per send",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 14 · seo.co/digital-marketing",
+        "selector": "#dg-revenue-per-send"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s39",
+      "segmentId": "n13",
+      "from": 0.5426,
+      "to": 0.6939,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "revenue per send: automated vs. scheduled ecommerce email, 2025",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "revenue per send: automated vs. scheduled ecommerce email, 2025",
+            "value": 16,
+            "citationId": "c17"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Omnisend, 150,000 brands, via SEO.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s40",
+      "segmentId": "n13",
+      "from": 0.6939,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Share of email revenue from automations",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 15 · seo.co/digital-marketing",
+        "selector": "#dg-stat-automation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s41",
+      "segmentId": "n14",
+      "from": 0.0,
+      "to": 0.3325,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Paid search, done in order",
+        "nodes": [
+          "Start with high-intent campaigns",
+          "Match the landing page to the ad"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s42",
+      "segmentId": "n14",
+      "from": 0.3325,
+      "to": 0.6972,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average cost per click by industry, 2026 (top)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 16 · seo.co/digital-marketing",
+        "selector": "#dg-cpc-by-industry"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s43",
+      "segmentId": "n14",
+      "from": 0.6972,
+      "to": 1.0,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Average cost per click by industry, 2026 (bottom)",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://seo.co/digital-marketing/",
+        "queries": [],
+        "text": "",
+        "attribution": "Fig. 16 · seo.co/digital-marketing",
+        "selector": "#dg-cpc-by-industry"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s44",
+      "segmentId": "n15",
+      "from": 0.0,
+      "to": 0.9292,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s45",
+      "segmentId": "n15",
+      "from": 0.9292,
+      "to": 1.0,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build it in order",
+        "attribution": "Website · SEO · AI search · Content · Social · Email · Paid"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "What AI search cites more often",
+      "copy": {
+        "youtubeTitle": "What Gets a Page Cited by AI Search? 96,418 URLs Compared",
+        "youtubeDescription": "SISTRIX compared 96,418 URLs in German-speaking markets: pages combining many on-page basics were cited by AI search 2.1 times as often as other pages on the same domain, and pages with the current year in the title 2.7 times as often. Correlations, not guarantees.\n\nFull guide and sources: https://seo.co/digital-marketing/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nCost per click trends: https://ppc.co/statistics/cost-per-click-trends\nPPC statistics and benchmarks: https://ppc.co/statistics/ppc-statistics-and-benchmarks\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "SISTRIX compared 96,418 URLs in German-speaking markets: pages combining many on-page basics were cited by AI search 2.1 times as often as other pages on the same domain, and pages with the current year in the title 2.7 times as often. Correlations, not guarantees.",
+        "tiktokCaption": "SISTRIX compared 96,418 URLs in German-speaking markets: pages combining many on-page basics were cited by AI search 2.1 times as often as other pages on the same domain, and pages with the current year in the title 2.7 times as often. Correlations, not guarantees.",
+        "facebookCaption": "SISTRIX compared 96,418 URLs in German-speaking markets: pages combining many on-page basics were cited by AI search 2.1 times as often as other pages on the same domain, and pages with the current year in the title 2.7 times as often. Correlations, not guarantees.",
+        "hashtags": [
+          "#AISearch",
+          "#GEO",
+          "#SEO"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n13"
+      ],
+      "hook": "Automated emails: about 16x per send",
+      "copy": {
+        "youtubeTitle": "Automated Emails Earn About 16x More Per Send",
+        "youtubeDescription": "Across 150,000 ecommerce brands in 2025 (Omnisend), an automated email earned $2.87 per send against $0.18 for a scheduled campaign. Automations were 2% of sends and drove 30% of email revenue.\n\nFull guide and sources: https://seo.co/digital-marketing/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nCost per click trends: https://ppc.co/statistics/cost-per-click-trends\nPPC statistics and benchmarks: https://ppc.co/statistics/ppc-statistics-and-benchmarks\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Across 150,000 ecommerce brands in 2025 (Omnisend), an automated email earned $2.87 per send against $0.18 for a scheduled campaign. Automations were 2% of sends and drove 30% of email revenue.",
+        "tiktokCaption": "Across 150,000 ecommerce brands in 2025 (Omnisend), an automated email earned $2.87 per send against $0.18 for a scheduled campaign. Automations were 2% of sends and drove 30% of email revenue.",
+        "facebookCaption": "Across 150,000 ecommerce brands in 2025 (Omnisend), an automated email earned $2.87 per send against $0.18 for a scheduled campaign. Automations were 2% of sends and drove 30% of email revenue.",
+        "hashtags": [
+          "#EmailMarketing",
+          "#MarketingAutomation",
+          "#Ecommerce"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "AI Overviews cut clicks 46% (German study)",
+      "copy": {
+        "youtubeTitle": "AI Overviews Cost a Page 46% of Its Clicks (German Study)",
+        "youtubeDescription": "A SISTRIX study of 4,550 German sites found a page loses 46% of its clicks when an AI Overview appears for its keyword. In the U.S., the top three desktop results captured 19.49% of potential organic traffic with an AI Overview vs. 31.88% without one (Advanced Web Ranking, Q3 2026).\n\nFull guide and sources: https://seo.co/digital-marketing/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nCost per click trends: https://ppc.co/statistics/cost-per-click-trends\nPPC statistics and benchmarks: https://ppc.co/statistics/ppc-statistics-and-benchmarks\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A SISTRIX study of 4,550 German sites found a page loses 46% of its clicks when an AI Overview appears for its keyword. In the U.S., the top three desktop results captured 19.49% of potential organic traffic with an AI Overview vs. 31.88% without one (Advanced Web Ranking, Q3 2026).",
+        "tiktokCaption": "A SISTRIX study of 4,550 German sites found a page loses 46% of its clicks when an AI Overview appears for its keyword. In the U.S., the top three desktop results captured 19.49% of potential organic traffic with an AI Overview vs. 31.88% without one (Advanced Web Ranking, Q3 2026).",
+        "facebookCaption": "A SISTRIX study of 4,550 German sites found a page loses 46% of its clicks when an AI Overview appears for its keyword. In the U.S., the top three desktop results captured 19.49% of potential organic traffic with an AI Overview vs. 31.88% without one (Advanced Web Ranking, Q3 2026).",
+        "hashtags": [
+          "#SEO",
+          "#AIOverviews",
+          "#GoogleSearch"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Build it in order",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "What changed for 2027",
+  "youtube": {
+    "description": "AI answers now sit on top of search, digital budgets keep growing faster than marketing overall, and paid search clicks cost more but convert better. Samuel Edwards covers what changed for 2027, then the order to build your marketing in: website, SEO, AI search, content, social, email, and paid search last.\n\nThe click-loss and AI-citation figures come from SISTRIX studies of German and German-speaking markets, and the citation factors are correlations, not guarantees.\n\nFull guide and sources: https://seo.co/digital-marketing/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nGenerative engine optimization (GEO): https://seo.co/geo/\nCost per click trends: https://ppc.co/statistics/cost-per-click-trends\nPPC statistics and benchmarks: https://ppc.co/statistics/ppc-statistics-and-benchmarks\n\nChapters\n0:00 Intro\n0:15 AI answers on top of search\n0:33 Fewer clicks per ranking\n1:06 Digital budgets keep growing\n1:37 Paid clicks cost more\n1:53 The order to build in\n2:07 1. Website\n2:29 2. SEO\n2:48 3. AI search\n3:26 4. Content\n3:51 5. Social\n4:11 6. Email\n4:42 7. Paid search\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#DigitalMarketing",
+      "#MarketingStrategy",
+      "#SEO",
+      "#AISearch",
+      "#GEO",
+      "#AIOverviews",
+      "#PPC"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "AI answers on top of search"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Fewer clicks per ranking"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Digital budgets keep growing"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Paid clicks cost more"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The order to build in"
+      },
+      {
+        "segmentId": "n08",
+        "label": "1. Website"
+      },
+      {
+        "segmentId": "n09",
+        "label": "2. SEO"
+      },
+      {
+        "segmentId": "n10",
+        "label": "3. AI search"
+      },
+      {
+        "segmentId": "n11",
+        "label": "4. Content"
+      },
+      {
+        "segmentId": "n12",
+        "label": "5. Social"
+      },
+      {
+        "segmentId": "n13",
+        "label": "6. Email"
+      },
+      {
+        "segmentId": "n14",
+        "label": "7. Paid search"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 5.0,
+      "crop": "760:840:580:0"
+    },
+    "master": {
+      "kicker": "AI Mode users",
+      "from": "100M",
+      "figure": "1B+",
+      "line": "Search changed for 2027",
+      "note": "Monthly users, Jul 2025 (U.S. & India) vs. May 2026 · Google"
+    },
+    "sh1": {
+      "kicker": "Cited by AI search",
+      "figure": "2.1×",
+      "line": "What gets you cited?",
+      "note": "Pages with many on-page basics · 96,418 URLs, DACH · SISTRIX (correlation)"
+    },
+    "sh2": {
+      "kicker": "Automated email",
+      "figure": "16×",
+      "line": "revenue per send",
+      "note": "$2.87 vs. $0.18 · 150,000 ecommerce brands, 2025 · Omnisend"
+    },
+    "sh3": {
+      "kicker": "When an AI Overview shows",
+      "figure": "−46%",
+      "line": "clicks on your page",
+      "note": "4,550 German sites · SISTRIX"
+    }
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "agency",
+    "lookId": "be2ed4634cb645628cf7c6eb1aa12bb5"
+  }
+}
