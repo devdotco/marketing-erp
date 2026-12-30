@@ -338,7 +338,7 @@ const SourceImage: React.FC<{ placed: Placed; vertical: boolean }> = ({ placed, 
   const zoom = interpolate(frame, [0, placed.frames], [1, 1.045]);
   const v = placed.scene.visual;
   return (
-    <AbsoluteFill style={{ padding: vertical ? "210px 50px 560px" : "70px 120px 150px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20 }}>
+    <AbsoluteFill style={{ padding: vertical ? "210px 50px 560px" : "112px 120px 150px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 20 }}>
       <Img
         src={staticFile(`img-${placed.scene.id}-${vertical ? "tall" : "wide"}.png`)}
         style={{ maxWidth: "100%", maxHeight: "100%", minHeight: 0, objectFit: "contain", opacity: o, transform: `scale(${zoom})`, borderRadius: r(18), boxShadow: `0 24px 60px rgba(${theme.blueRgb}, 0.12), 0 2px 8px rgba(8,9,11,0.08)` }}

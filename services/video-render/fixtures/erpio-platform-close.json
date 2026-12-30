@@ -1,0 +1,1137 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "6f6de147824b45cd9617257032065b5f"
+  },
+  "source": {
+    "url": "https://erp.io/platform/close",
+    "title": "Month-end close management, erp.io",
+    "hash": "erpio-platform-close-2026-12-30"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/platform/close",
+      "title": "Month-end close management, erp.io (retrieved Dec 30, 2026). 'Close in six days, and know why it was six'; duration degrades quietly (eight days to eleven over four quarters); six parts (calendar, subledger tie-outs as gates, agents do the mechanical parts, flux analysis with commentary, one human sign-off, evidence attached); where the days go (waiting: bank feed, accrual approval, variance question, last three bills; second largest: rework; day four); what the agents take (Level 1 by default; the chasing); why sign-off stays human (audit, bank covenant, board; absent from the permission model, same as releasing funds); FAQ (QuickBooks: partly; named roles sign off; day five: period does not advance; multi-entity; two to three cycles, third month); worth: six days instead of thirteen = a week of capacity a month; sixth rather than twentieth = three extra weeks."
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Nobody notices the month their close went from eight days to eleven. It happens quietly, over four quarters. I'm Nate Nead with ERP.io. Here's how to close in six days, know exactly why it was six, and why the final sign-off should never belong to software.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Close duration is the metric that degrades quietly. No single month looks broken. A task slips here, an approval waits there, and a year later the team closes in eleven days and calls it normal. A structured close, with agents doing the mechanical work, changes that. The duration becomes a number you manage, rather than a thing that happens to you.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "A close that works has six parts. First, a calendar, not a spreadsheet. Every task has an owner, a due day, a dependency, and a state. The list is the same every month, which is what makes it improvable rather than heroic. Second, subledger tie-outs as gates. Receivables and payables must agree with their control accounts before the period can advance. A break blocks progression, instead of producing a note nobody reads. Third, agents do the mechanical parts. Reconciliation, accrual schedules, depreciation, revenue recognition runs, and intercompany elimination are prepared automatically and held for review.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Fourth, flux analysis with commentary. Period-over-period movement is explained by the transactions that caused it, with a draft narrative you edit rather than write. Fifth, one human sign-off. Closing a period is an assertion by a person, and it is never delegated to an agent. And sixth, evidence attached. Every task carries its supporting records, so the close file an auditor asks for already exists, instead of being assembled in March.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "So where do the days actually go? Most finance teams assume the close is slow because of the volume of work. In the closes we've instrumented, it's nearly always waiting. Waiting for a bank feed to populate. Waiting for a manager to approve an accrual. Waiting for someone to answer a question about a variance, or for the last three bills to arrive.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "That distinction matters, because it changes the fix. More people don't shorten a close dominated by waiting. Removing the dependency does. Bank feeds reconciled continuously, rather than on day one. Payables cut-off enforced by policy, rather than by chasing. And accrual schedules prepared before the period ends, rather than after.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The second largest category is rework. Something didn't tie, and the investigation eats a day. When subledger tie-outs run continuously, the break surfaces on the day it happens, while the transaction is recent and someone remembers it, not on day four of the close, when nobody does. A slow close is usually not a volume problem. It's a queue of things waiting on somebody, and adding people to a queue doesn't shorten it.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's what the agents take: bank reconciliation, accrual and prepaid schedules, depreciation runs, revenue recognition, intercompany elimination, and the chasing. All of it is prepared and held for review, at Level 1 by default, so your controller spends the close reviewing judgements rather than doing arithmetic. The chasing deserves its own mention. It's the least glamorous piece, and the most effective. The close agent knows which task is blocking which, who owns it, and how long it's been sitting, and it follows up, without anyone having to feel awkward about following up.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Now, why does sign-off stay human? Closing a period asserts that the numbers are right, and that assertion has a person behind it: for an audit, for a bank covenant, for a board. Delegating it to software would make the assertion meaningless. So sign-off is absent from the agent permission model entirely. It's not a default an administrator can lower. There's no configuration that produces it, the same treatment given to releasing funds. Named roles sign off, typically the controller or the CFO, and in some companies both.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "A few questions controllers ask. What happens if something doesn't tie on day five? The period doesn't advance. The break is itemised to the transaction, assigned to an owner, and tracked by the close agent. A close that runs a day long beats one that closes over an unexplained variance. Multi-entity? Yes: per-entity checklists roll into a consolidated close, with intercompany elimination as a gated task before consolidation. Still on QuickBooks? Partly. The checklist, the chasing and the reconciliations work on top of your existing books. Hard gates need the ledger, because a gate that can't block a posting is a reminder, not a control.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "So what is a faster close actually worth? Six days instead of thirteen is a week of finance capacity back every month. That's the visible benefit. The bigger one is decision timing. Numbers landing on the sixth, rather than the twentieth, means three extra weeks each month of decisions made on actuals instead of instinct. And how long until your close gets shorter? Usually two to three cycles. The first close on a new checklist isn't faster. It's the one that shows you where the waiting is. Most customers see the duration move meaningfully by the third month.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Make close duration a number you manage. Send your close checklist and your last three close dates, and we'll show you which tasks are waiting and which are rework. Start at ERP.io.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".phero-split > div",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.36,
+      "to": 0.62,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "desk calendar close up",
+          "calendar date marker circle",
+          "wall calendar office close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A number you manage, not a thing that happens to you.",
+        "attribution": "Close duration, made visible"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".grid-3",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.2,
+      "to": 0.42,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "planner checklist pen desk close up",
+          "to do list notebook pen close up",
+          "checklist clipboard pen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.42,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Subledger tie-outs as gates",
+        "nodes": [
+          "AR and AP subledgers",
+          "Agree with control accounts",
+          "Period advances"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, Month-end close"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Prepared automatically, held for review",
+        "nodes": [
+          "Reconciliation",
+          "Accrual schedules",
+          "Depreciation",
+          "Rev rec runs",
+          "Intercompany elimination"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "accounting spreadsheet computer screen",
+          "spreadsheet financial data laptop close up",
+          "financial report printout desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.36,
+      "to": 0.66,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Closing a period is an assertion by a person.",
+        "attribution": "Never delegated to an agent"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of documents desk close up",
+          "binders on shelf",
+          "paper folders stack close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "hourglass sand timer close up",
+          "sand timer hourglass table",
+          "clock ticking close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.28,
+      "to": 0.5,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "It's nearly always waiting.",
+        "attribution": "Not the volume of work"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where the days go: waiting for",
+        "nodes": [
+          "A bank feed to populate",
+          "A manager to approve an accrual",
+          "An answer about a variance",
+          "The last three bills to arrive"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.41,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.41,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Remove the dependency",
+        "nodes": [
+          "Bank feeds — reconciled continuously, not on day one",
+          "AP cut-off — enforced by policy, not by chasing",
+          "Accruals — prepared before period end, not after"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, Month-end close"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator receipts close up",
+          "spreadsheet numbers screen close up",
+          "accountant calculator documents hands"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.28,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Tie-outs that run continuously",
+        "nodes": [
+          "A break occurs",
+          "Flagged the same day",
+          "Fixed while someone remembers"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".pullquote",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What the agents take",
+        "nodes": [
+          "Bank reconciliation",
+          "Accrual & prepaid schedules",
+          "Depreciation runs",
+          "Revenue recognition",
+          "Intercompany elimination",
+          "The chasing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.3,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".graph-wrap",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop email typing close up",
+          "keyboard typing close up hands",
+          "sending email laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen close up",
+          "pen signature paper close up",
+          "fountain pen signing paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.3,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A person stands behind it",
+        "nodes": [
+          "For an audit",
+          "For a bank covenant",
+          "For a board"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 0.8,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Sign-off is absent from the agent permission model.",
+        "attribution": "No configuration produces it"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "empty boardroom conference table",
+          "conference room table chairs",
+          "office meeting room empty"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".faq",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.14,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Doesn't tie on day five?",
+        "nodes": [
+          "Period doesn't advance",
+          "Break itemised to the transaction",
+          "Assigned to an owner",
+          "Tracked by the close agent"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.45,
+      "to": 0.67,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Multi-entity close",
+        "nodes": [
+          "Per-entity checklists",
+          "Intercompany elimination, gated",
+          "Consolidated close"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.67,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Still on QuickBooks?",
+        "nodes": [
+          "Works on your books — checklist, chasing, reconciliations",
+          "Needs the ledger — tie-outs as hard gates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, Month-end close"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "instead of 13: a week of finance capacity back every month",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Close duration",
+            "value": 6,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " days",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.2,
+      "to": 0.36,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/platform/close",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".note",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.36,
+      "to": 0.56,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Decision timing",
+        "nodes": [
+          "Numbers on the 20th — decisions on instinct",
+          "Numbers on the 6th — three extra weeks on actuals"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, Month-end close"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.56,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "How long until it's shorter?",
+        "nodes": [
+          "1 · First close: shows where the waiting is",
+          "2 · Second cycle",
+          "3 · Third month: duration moves meaningfully"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.805,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.805,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Assess your close",
+        "attribution": "Send your checklist and last three close dates"
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "Month-End Close in 6 Days: Where the Days Really Go",
+    "Close in Six Days, and Know Why It Was Six",
+    "Why Your Month-End Close Is Slow (It's Not Volume)"
+  ],
+  "title": "Month-End Close in 6 Days: Where the Days Really Go",
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05",
+        "n06"
+      ],
+      "hook": "Why is your close slow?",
+      "copy": {
+        "title": "Your Close Isn't Slow. It's Waiting.",
+        "text": "A slow month-end close is nearly always waiting, not volume: bank feeds, accrual approvals, variance questions, late bills. More people don't fix it. Removing the dependency does.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MonthEndClose",
+          "#Accounting",
+          "#Finance"
+        ],
+        "youtubeTitle": "Your Close Isn't Slow. It's Waiting.",
+        "youtubeDescription": "A slow month-end close is nearly always waiting, not volume: bank feeds, accrual approvals, variance questions, late bills. More people don't fix it. Removing the dependency does.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A slow month-end close is nearly always waiting, not volume: bank feeds, accrual approvals, variance questions, late bills. More people don't fix it. Removing the dependency does.",
+        "tiktokCaption": "A slow month-end close is nearly always waiting, not volume: bank feeds, accrual approvals, variance questions, late bills. More people don't fix it. Removing the dependency does.",
+        "facebookCaption": "A slow month-end close is nearly always waiting, not volume: bank feeds, accrual approvals, variance questions, late bills. More people don't fix it. Removing the dependency does."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Should software sign off your close?",
+      "copy": {
+        "title": "Why Close Sign-Off Stays Human",
+        "text": "Closing a period asserts the numbers are right, for an audit, a bank covenant or a board. So sign-off is absent from the agent permission model entirely: no configuration produces it.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MonthEndClose",
+          "#AI",
+          "#Controller"
+        ],
+        "youtubeTitle": "Why Close Sign-Off Stays Human",
+        "youtubeDescription": "Closing a period asserts the numbers are right, for an audit, a bank covenant or a board. So sign-off is absent from the agent permission model entirely: no configuration produces it.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Closing a period asserts the numbers are right, for an audit, a bank covenant or a board. So sign-off is absent from the agent permission model entirely: no configuration produces it.",
+        "tiktokCaption": "Closing a period asserts the numbers are right, for an audit, a bank covenant or a board. So sign-off is absent from the agent permission model entirely: no configuration produces it.",
+        "facebookCaption": "Closing a period asserts the numbers are right, for an audit, a bank covenant or a board. So sign-off is absent from the agent permission model entirely: no configuration produces it."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "6 days instead of 13",
+      "copy": {
+        "title": "What a 6-Day Close Is Worth",
+        "text": "Six days instead of thirteen is a week of finance capacity back every month, and numbers on the sixth rather than the twentieth: three extra weeks of decisions on actuals.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#MonthEndClose",
+          "#CFO",
+          "#Finance"
+        ],
+        "youtubeTitle": "What a 6-Day Close Is Worth",
+        "youtubeDescription": "Six days instead of thirteen is a week of finance capacity back every month, and numbers on the sixth rather than the twentieth: three extra weeks of decisions on actuals.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Six days instead of thirteen is a week of finance capacity back every month, and numbers on the sixth rather than the twentieth: three extra weeks of decisions on actuals.",
+        "tiktokCaption": "Six days instead of thirteen is a week of finance capacity back every month, and numbers on the sixth rather than the twentieth: three extra weeks of decisions on actuals.",
+        "facebookCaption": "Six days instead of thirteen is a week of finance capacity back every month, and numbers on the sixth rather than the twentieth: three extra weeks of decisions on actuals."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Assess your close",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Month-End Close in 6 Days: Where the Days Really Go",
+    "description": "Close duration degrades quietly: nobody notices the month it went from eight days to eleven. Nate Nead of ERP.io walks through the six parts of a close that works, where the days actually go (waiting and rework, not volume), what the close agents take, and why sign-off always stays with a person. Six days instead of thirteen is a week of finance capacity back every month.\n\nERP.io: https://erp.io/\nMonth-end close: https://erp.io/platform/close\n\nChapters\n0:00 Intro\n0:16 The metric that degrades quietly\n0:38 Six parts of a close that works\n1:45 Where the days actually go\n2:04 Remove the dependency\n2:25 Rework\n2:51 What the agents take\n3:25 Why sign-off stays human\n3:56 What controllers ask\n4:35 What a faster close is worth\n5:07 Assess your close\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "month-end close",
+      "close management",
+      "financial close",
+      "close automation",
+      "controller",
+      "AI agents accounting",
+      "subledger reconciliation",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "The metric that degrades quietly"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Six parts of a close that works"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Where the days actually go"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Remove the dependency"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Rework"
+      },
+      {
+        "segmentId": "n08",
+        "label": "What the agents take"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Why sign-off stays human"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What controllers ask"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What a faster close is worth"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Assess your close"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 4
+    },
+    "master": {
+      "kicker": "Month-end close",
+      "from": "13 days",
+      "figure": "6 days",
+      "line": "Where do the days go?",
+      "note": "erp.io/platform/close"
+    },
+    "sh1": {
+      "kicker": "Month-end close",
+      "figure": "Waiting",
+      "line": "is what slows your close",
+      "note": "erp.io/platform/close"
+    },
+    "sh2": {
+      "kicker": "Month-end close",
+      "figure": "Human",
+      "line": "Close sign-off, always",
+      "note": "erp.io/platform/close"
+    },
+    "sh3": {
+      "kicker": "Month-end close",
+      "from": "13 days",
+      "figure": "6 days",
+      "line": "A week back, every month",
+      "note": "erp.io/platform/close"
+    }
+  },
+  "thumbnailText": "6 days"
+}
