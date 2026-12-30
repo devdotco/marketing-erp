@@ -1,0 +1,1181 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bEBITDA\\b",
+        "say": "ee-bit-dah",
+        "display": "EBITDA"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bNPV\\b",
+        "say": "N P V",
+        "display": "NPV"
+      },
+      {
+        "match": "\\bAPV\\b",
+        "say": "A P V",
+        "display": "APV"
+      },
+      {
+        "match": "\\bIRS\\b",
+        "say": "I R S",
+        "display": "IRS"
+      },
+      {
+        "match": "\\bESOPs\\b",
+        "say": "ee-sops",
+        "display": "ESOPs"
+      },
+      {
+        "match": "\\bGAAP\\b",
+        "say": "gap",
+        "display": "GAAP"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "source": {
+    "url": "https://investmentbank.com/business-valuations",
+    "title": "Business Valuations",
+    "hash": "vdrai-business-valuations-2026-12-30"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://investmentbank.com/business-valuations",
+      "title": "InvestmentBank.com, Business Valuations"
+    }
+  ],
+  "titleOptions": [
+    "How a Business Valuation Works: Methods, Reports and the Data Room",
+    "Business Valuation Methods Explained: Book Value, NPV, APV, Comparables",
+    "What Is Your Business Worth? How Valuations Really Work"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "What is your company actually worth? There's no silver bullet for answering that. Acquirers, lenders and managers each value a business their own way. I'm Samuel Edwards with VDR.ai. Here's how a business valuation works, the methods behind it, and why it gives you a head start on the data room.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A business valuation does two jobs. It gives management, investors and equity holders an internal understanding of what the business is worth. And it's how viable businesses are assessed for strategic merger and acquisition opportunities. A well-produced valuation gives you a 30,000 foot view of how the business operates, plus a granular look at its financial standing. It also sets proper expectations for shareholders, before anyone liquidates assets or starts an M&A process. That's why it's a foundational step for a sale, for attracting investors, for issuing equity, or simply for planning ahead.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "So how does a valuation work? It starts with discovery and information gathering: the company's historical financial data, its operating structure, its intellectual property, industry trends and its strategic positioning. Next, the valuation professionals apply the methods that fit the business, its industry and the purpose of the valuation, working closely with management to keep the work accurate and relevant. Finally, everything is documented in a comprehensive report: the methods used, the rationale behind each assumption, and the final estimated value. That report is what stakeholders use to make decisions with confidence.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Now the methods. The adjusted book value method recalculates the asset values on the balance sheet, adjusting for depreciation, market conditions and any off-balance-sheet liabilities. It shows what the tangible assets would be worth in a liquidation, so it's especially useful for asset-heavy companies. The net present value method, or NPV, discounts the expected future cash flows to their present value, using a discount rate that reflects how risky those cash flows are. It fits companies with predictable earnings and long-term growth.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "The adjusted present value method, or APV, works like NPV, but it separates the impact of financing decisions from the core value of the business. That matters in leveraged transactions, because it accounts for the tax shields from interest payments. Comparable company analysis is the market view. It benchmarks the business against similar public or recently sold companies in the same industry, using metrics like EBITDA multiples, revenue growth and profitability, to derive a valuation range. And the venture capital method, used for early-stage and high-growth startups, estimates post-money valuation from target returns and projected exit values.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "Here's the key point. Each method shows value from an entirely different perspective, so no single number tells the whole story. A thorough valuation looks through as many as six different methods, along with rules of thumb and benchmarks, so shareholders get a more holistic view. The methods are chosen by the company's lifecycle stage, its industry and the purpose of the valuation. Then the results are reconciled into one balanced, credible value.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "The report itself comes in different forms, too. A business valuation report is used in non-litigation situations, such as setting a selling price between a buyer and a seller. A business appraisal report is used for the IRS and for litigation, and it details how the value was determined. An individual appraisal report goes further, with forecasts, ratio analysis and working capital. And an updated report refreshes the value with the latest data, every several years. So the first question is always what the valuation is for: a sale, the IRS, a dispute in court, or a regular check-up on value.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "And there are plenty of reasons to get one. Financing is a big one. Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent, risk-mitigating gut check. Before a merger, acquisition or sale, a fair market valuation helps buyers and sellers understand what the business and its assets are really worth. It supports negotiations, highlights value drivers, and can justify goodwill or premium pricing. Buyers may ask for their own independent valuation, so they don't overpay. And if you're planning an exit, regular valuations help you time the sale and set realistic expectations.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Then there are the obligations. In litigation over economic damages, courts often rely on third-party valuations. Buy-sell agreements need a fair share value when ownership changes, and they guide the life insurance that funds stock repurchases. For gift and estate tax, the IRS requires a third-party valuation of the business portion of the estate. Employee stock ownership plans, or ESOPs, need independent valuations for tax and financial reporting compliance. Converting from a C corporation to an S corporation needs a value at the time of conversion. And divorces, estate settlements, foreclosures and liquidations all depend on a fair value too.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Intangible assets need special care. Patents, trademarks and digital assets often draw their value from innovation and market position. So they're valued with approaches like relief from royalty, the real options method, market comparables, historical cost and replication cost. Accounting rules push the same way. GAAP has evolved to require more precise fair value reporting, especially in acquisitions. Under purchase accounting, intangible assets must be separately identified and valued, in five general categories. And goodwill isn't amortized. It's tested for impairment regularly, which means valuing the company's reporting units.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "Here's the practical part. A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Those are the files the valuation team gathers in discovery, and the files a buyer's diligence team will want to see. So assemble that document set to data room quality while the valuation is under way: organized, clearly labeled and easy to find. Then, when a transaction comes, much of the diligence preparation is already done. The valuation and the data room are built from the same files. Do the work once.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Every valuation starts with the documents. I'm Samuel Edwards with VDR.ai. To keep those files organized and ready for diligence, take a look at VDR.ai.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator and financial charts",
+          "bar chart printed paper close up",
+          "pen pointing at chart paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.22,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Two jobs of a valuation",
+        "nodes": [
+          "Internal: what the business is worth to management, investors and equity holders",
+          "External: assessing businesses for strategic M&A"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 0.72,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A 30,000 foot view of how the business operates, and a granular look at its financial standing.",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A foundational step for",
+        "nodes": [
+          "Preparing for a sale",
+          "Attracting investors",
+          "Issuing equity",
+          "Planning for the future"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop financial spreadsheet charts",
+          "financial charts on monitor",
+          "spreadsheet data analysis screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "1 · Discovery and information gathering",
+        "nodes": [
+          "Historical financial data",
+          "Operating structure",
+          "Intellectual property",
+          "Industry trends and strategic positioning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.5,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "How a business valuation works",
+        "nodes": [
+          "Discovery",
+          "Apply the methods",
+          "Document the report"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n03",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The report sets out",
+        "nodes": [
+          "The methods used",
+          "The rationale behind each assumption",
+          "The final estimated value"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "balance sheet documents pen",
+          "accounting ledger close up",
+          "financial documents calculator pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.16,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Adjusted book value method",
+        "nodes": [
+          "Recalculates balance-sheet asset values",
+          "Adjusts for depreciation, market conditions, off-balance-sheet liabilities",
+          "Liquidation view: useful for asset-heavy companies"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n04",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Net present value (NPV)",
+        "nodes": [
+          "Discounts expected future cash flows to present value",
+          "Discount rate reflects the risk of those cash flows",
+          "Fits predictable earnings and long-term growth"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Adjusted present value (APV)",
+        "nodes": [
+          "Separates financing decisions from core business value",
+          "Counts the tax shields from interest payments",
+          "Useful in leveraged transactions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.32,
+      "to": 0.7,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Comparable company analysis",
+        "nodes": [
+          "Similar public or recently sold companies",
+          "EBITDA multiples, revenue growth, profitability",
+          "Derives a benchmark valuation range"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n05",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Venture capital method",
+        "nodes": [
+          "Early-stage and high-growth startups",
+          "Post-money valuation from target returns",
+          "Built on projected exit values"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.184,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Each method, a different lens",
+        "nodes": [
+          "Adjusted book value",
+          "Net present value",
+          "Adjusted present value",
+          "Comparable companies",
+          "Venture capital"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.184,
+      "to": 0.596,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.596,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "From many methods to one value",
+        "nodes": [
+          "Choose by lifecycle stage, industry, purpose",
+          "Apply several methods",
+          "Reconcile into one credible value"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.12,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "printed report pages desk",
+          "binder report documents table",
+          "document folder desk office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.12,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four kinds of valuation report",
+        "nodes": [
+          "Valuation report: non-litigation, such as a sale",
+          "Appraisal report: IRS and litigation",
+          "Individual appraisal: adds forecasts, ratios, working capital",
+          "Updated report: latest data, every several years"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Which report?",
+        "nodes": [
+          "Valuation report: non-litigation, buyer and seller",
+          "Appraisal report: IRS and litigation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "bank building exterior",
+          "calculator loan documents desk",
+          "financial documents signing pen desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.15,
+      "to": 0.42,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Lenders are becoming more cautious. A third-party valuation is an independent gut check.",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.42,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before a merger, acquisition or sale",
+        "nodes": [
+          "Supports negotiations",
+          "Highlights value drivers",
+          "Can justify goodwill or premium pricing",
+          "Helps buyers avoid overpaying"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n08",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Exit planning",
+        "nodes": [
+          "Time the sale",
+          "Set realistic expectations",
+          "Be ready for market"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "gavel law books desk",
+          "courtroom gavel close up",
+          "legal documents desk pen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "When a valuation is required",
+        "nodes": [
+          "Litigation over economic damages",
+          "Buy-sell agreements and the insurance behind them",
+          "Gift and estate tax",
+          "ESOP compliance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "And more",
+        "nodes": [
+          "C corporation to S corporation conversions",
+          "Divorce and estate settlements",
+          "Foreclosures and liquidations",
+          "Insurance underwriting"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "light bulb on desk",
+          "circuit board macro",
+          "technology abstract blue"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.18,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Valuing intangible assets",
+        "nodes": [
+          "Relief from royalty",
+          "Real options method",
+          "Market comparables",
+          "Historical and replication cost"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Under GAAP purchase accounting",
+        "nodes": [
+          "Intangibles separately identified and valued",
+          "Five general categories",
+          "Goodwill not amortized: tested for impairment"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Virtual data rooms in this process",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://investmentbank.com/business-valuations",
+        "queries": [],
+        "text": "",
+        "attribution": "investmentbank.com",
+        "selector": "section",
+        "selectorIndex": 11
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 0.65,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Same documents, two uses",
+        "nodes": [
+          "Financial statements, contracts, leases, compensation",
+          "Valuation",
+          "Data room for the deal"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n11",
+      "from": 0.65,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build the valuation and the data room from the same files. Do the work once.",
+        "attribution": "Source: InvestmentBank.com"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.78,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diligence-ready documents",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Why lenders want a third-party valuation",
+      "copy": {
+        "title": "Why Get a Business Valuation Before a Loan or a Sale",
+        "text": "Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent gut check. Before a sale, it supports negotiations, highlights value drivers and helps buyers avoid overpaying.",
+        "hashtags": [
+          "#BusinessValuation",
+          "#MergersAndAcquisitions",
+          "#ExitPlanning"
+        ],
+        "youtubeTitle": "Why Get a Business Valuation Before a Loan or a Sale",
+        "youtubeDescription": "Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent gut check. Before a sale, it supports negotiations, highlights value drivers and helps buyers avoid overpaying.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBusiness valuations: https://investmentbank.com/business-valuations\n\nGeneral information, not valuation, legal or tax advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent gut check. Before a sale, it supports negotiations, highlights value drivers and helps buyers avoid overpaying.",
+        "tiktokCaption": "Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent gut check. Before a sale, it supports negotiations, highlights value drivers and helps buyers avoid overpaying.",
+        "facebookCaption": "Lenders are becoming more cautious with privately held businesses, and a third-party valuation gives them an independent gut check. Before a sale, it supports negotiations, highlights value drivers and helps buyers avoid overpaying."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n11"
+      ],
+      "hook": "Your valuation files are your data room",
+      "copy": {
+        "title": "Your Business Valuation Is a Head Start on the Data Room",
+        "text": "A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Assemble them to data room quality during the valuation, and much of the diligence preparation is already done.",
+        "hashtags": [
+          "#BusinessValuation",
+          "#VirtualDataRoom",
+          "#DueDiligence"
+        ],
+        "youtubeTitle": "Your Business Valuation Is a Head Start on the Data Room",
+        "youtubeDescription": "A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Assemble them to data room quality during the valuation, and much of the diligence preparation is already done.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBusiness valuations: https://investmentbank.com/business-valuations\n\nGeneral information, not valuation, legal or tax advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Assemble them to data room quality during the valuation, and much of the diligence preparation is already done.",
+        "tiktokCaption": "A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Assemble them to data room quality during the valuation, and much of the diligence preparation is already done.",
+        "facebookCaption": "A valuation draws on the same documents a virtual data room holds: financial statements, customer contracts, leases and compensation detail. Assemble them to data room quality during the valuation, and much of the diligence preparation is already done."
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Not every valuation report is the same",
+      "copy": {
+        "title": "Which Business Valuation Report Do You Need?",
+        "text": "A valuation report is for non-litigation situations like a sale. An appraisal report is for the IRS and litigation. An individual appraisal adds forecasts, ratio analysis and working capital, and an updated report refreshes the value every several years.",
+        "hashtags": [
+          "#BusinessValuation",
+          "#SmallBusiness",
+          "#ExitPlanning"
+        ],
+        "youtubeTitle": "Which Business Valuation Report Do You Need?",
+        "youtubeDescription": "A valuation report is for non-litigation situations like a sale. An appraisal report is for the IRS and litigation. An individual appraisal adds forecasts, ratio analysis and working capital, and an updated report refreshes the value every several years.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nBusiness valuations: https://investmentbank.com/business-valuations\n\nGeneral information, not valuation, legal or tax advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A valuation report is for non-litigation situations like a sale. An appraisal report is for the IRS and litigation. An individual appraisal adds forecasts, ratio analysis and working capital, and an updated report refreshes the value every several years.",
+        "tiktokCaption": "A valuation report is for non-litigation situations like a sale. An appraisal report is for the IRS and litigation. An individual appraisal adds forecasts, ratio analysis and working capital, and an updated report refreshes the value every several years.",
+        "facebookCaption": "A valuation report is for non-litigation situations like a sale. An appraisal report is for the IRS and litigation. An individual appraisal adds forecasts, ratio analysis and working capital, and an updated report refreshes the value every several years."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Diligence-ready documents",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "What's it worth?",
+  "youtube": {
+    "title": "How a Business Valuation Works: Methods, Reports and the Data Room",
+    "description": "What is your business actually worth? Samuel Edwards of VDR.ai walks through how a business valuation works, from discovery to the final report, and the methods behind it: adjusted book value, net present value, adjusted present value, comparable company analysis and the venture capital method. Then the four kinds of valuation report, the reasons owners, lenders and buyers need one, how intangible assets and goodwill are handled, and why the documents you gather for a valuation are a head start on your data room.\n\nVDR.ai: https://vdr.ai/\nBusiness valuations: https://investmentbank.com/business-valuations\n\nChapters\n0:00 Intro\n0:16 What a valuation does\n0:49 How it works\n1:23 Book value and NPV\n1:53 APV, comparables, VC method\n2:29 Reconciling the methods\n2:53 Four kinds of report\n3:26 Financing, M&A and exit\n4:00 When it's required\n4:38 Intangibles and GAAP\n5:14 The data room head start\n5:46 Wrap-up\n\nGeneral information, not valuation, legal or tax advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "business valuation",
+      "company valuation",
+      "valuation methods",
+      "NPV",
+      "comparable company analysis",
+      "business appraisal",
+      "virtual data room",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "What a valuation does"
+      },
+      {
+        "segmentId": "n03",
+        "label": "How it works"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Book value and NPV"
+      },
+      {
+        "segmentId": "n05",
+        "label": "APV, comparables, VC method"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Reconciling the methods"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Four kinds of report"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Financing, M&A and exit"
+      },
+      {
+        "segmentId": "n09",
+        "label": "When it's required"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Intangibles and GAAP"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The data room head start"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 12.0,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "Business valuation",
+      "figure": "What's it worth?",
+      "line": "One method won't tell you",
+      "note": "InvestmentBank.com"
+    },
+    "sh1": {
+      "kicker": "Getting a loan?",
+      "figure": "Gut check",
+      "line": "What cautious lenders want",
+      "note": "InvestmentBank.com"
+    },
+    "sh2": {
+      "kicker": "Business valuation",
+      "figure": "Do it once",
+      "line": "Same files as your data room",
+      "note": "InvestmentBank.com"
+    },
+    "sh3": {
+      "kicker": "Valuation reports",
+      "figure": "Which report?",
+      "line": "Depends what it's for",
+      "note": "InvestmentBank.com"
+    }
+  }
+}
