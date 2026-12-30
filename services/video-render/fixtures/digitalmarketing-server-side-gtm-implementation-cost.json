@@ -385,9 +385,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "business meeting whiteboard planning",
-          "team planning sticky notes",
-          "workshop whiteboard office"
+          "sticky notes wall planning",
+          "flowchart notebook pen",
+          "hands writing notes notebook"
         ],
         "text": "",
         "attribution": ""
@@ -524,9 +524,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "analytics dashboard computer screen",
-          "data charts monitor",
-          "website analytics laptop screen"
+          "website analytics dashboard laptop",
+          "analytics graphs laptop screen",
+          "data dashboard monitor"
         ],
         "text": "",
         "attribution": ""
@@ -548,9 +548,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "cookie consent website laptop",
-          "privacy settings laptop screen",
-          "typing laptop keyboard close up"
+          "laptop screen settings toggle",
+          "typing on laptop keyboard closeup",
+          "laptop screen privacy"
         ],
         "text": "",
         "attribution": ""
@@ -839,9 +839,9 @@
         "unit": "",
         "imageUrl": "",
         "queries": [
-          "data analytics screen dark",
-          "charts on monitor office",
-          "laptop graphs analytics"
+          "line graph growth screen",
+          "laptop graphs analytics",
+          "analytics charts screen"
         ],
         "text": "",
         "attribution": ""
@@ -955,7 +955,7 @@
   "syntheticMedia": true,
   "thumbnailText": "$2K–$40K",
   "youtube": {
-    "description": "",
+    "description": "A server-side Google Tag Manager setup can cost $2,000 or $40,000 in its first year. The gap comes down to hosting tier, implementation hours and QA depth, then request volume after launch. Here is what each line item costs, how to keep scope tight, and what the money buys in measurement.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMeta CAPI vs. server-side GTM costs: https://ppc.co/blog/meta-capi-vs-server-side-gtm-costs-data-quality\nGA4 to BigQuery attribution costs: https://ppc.co/blog/ga4-bigquery-attribution-costs-architecture\nGoogle Ads conversion tracking audit cost: https://ppc.co/blog/google-ads-conversion-tracking-audit-cost\n\nFull breakdown: https://ppc.co/blog/server-side-gtm-implementation-cost\n\nChapters:\n0:00 Intro\n0:17 Why quotes range from $2K to $40K\n1:19 Hosting: Google Cloud, Cloudflare, Stape\n1:52 Implementation labor\n2:58 QA, cookies and consent\n3:50 Monthly operations\n4:21 What the money buys\n5:07 Budgeting for 2027\n\nCost figures are typical market ranges, not Digital.Marketing's prices.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
     "tags": [
       "server-side GTM",
       "server-side Google Tag Manager cost",
@@ -1003,6 +1003,38 @@
   },
   "presenter": {
     "person": "nate",
-    "setting": "studio"
+    "setting": "studio",
+    "lookId": "c6c0fb2fc6b64d58870e320ef273e0fa"
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 6.5,
+      "crop": "760:840:550:0"
+    },
+    "master": {
+      "kicker": "Server-side GTM, year one",
+      "figure": "$2K–$40K",
+      "line": "Why a 20x gap?",
+      "note": "Typical year-one spend, hosting + labor + QA"
+    },
+    "sh1": {
+      "kicker": "Tracking prevention",
+      "figure": "8.6%",
+      "line": "of tracking requests filtered",
+      "note": "Plus 3.4% by ad blockers · seoplus+, 2024 test"
+    },
+    "sh2": {
+      "kicker": "Server-side GTM specialist",
+      "figure": "$150–$250",
+      "line": "an hour. For how long?",
+      "note": "Independent specialists · 15–30 hrs for a mid-sized build"
+    },
+    "sh3": {
+      "kicker": "First-party cookie life",
+      "figure": "400 days",
+      "line": "Skip one step, lose it",
+      "note": "Up to 400 days with a first-party subdomain"
+    }
   }
 }
