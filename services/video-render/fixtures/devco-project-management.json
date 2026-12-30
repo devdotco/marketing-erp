@@ -1,0 +1,1054 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://dev.co/project-management",
+    "title": "Software Development Project Management Services | DEV.co",
+    "hash": "devco-project-management-2026-12-30"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://dev.co/project-management",
+      "title": "DEV.co, Software development project management services (fetched 2026-12-30)"
+    }
+  ],
+  "titleOptions": [
+    "Software Project Management You Can Audit: Every Two Weeks",
+    "Scrum, Kanban, SAFe or Waterfall? Picking a Methodology That Fits",
+    "Why Software Projects Slip, and the Cadence That Catches It"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Software projects rarely fail loudly. They fail in the gap between a status report and reality, and that gap opens quietly over weeks. I'm Eric Lamanna with DEV.co. Here's project management as a deliverable rather than a meeting: what you should see every two weeks, which methodology fits, and the five ways projects actually go wrong.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "body",
+      "text": "Start with what you're actually buying. First, a scope somebody signed. That means written acceptance criteria for each increment, agreed before work starts. Not a feature list, but a definition of what finished means. Second, a build you can click. Every two weeks there's working software on a preview URL. You review the product, not a deck about the product. It's the only progress report that can't be optimistic.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "body",
+      "text": "Third, a visible critical path: which decisions block which work, and who owns each one. Most slipped timelines trace back to a decision nobody knew they were holding. Fourth, a risk list that's actually maintained. Risks written down, owned and reviewed, not a slide produced at kickoff. A risk register that hasn't changed in a month is a risk register nobody is reading. That's how DEV.co has delivered more than 390 projects since 2013, with zero status decks.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "body",
+      "text": "So which methodology should your project run? It's mostly settled by two things: how much of the scope is genuinely knowable up front, and how often the people paying for it want to change their minds. Agile is an umbrella, not a process. It fits scope that's allowed to move, but it needs a decisive product owner or it drifts. Scrum runs fixed sprints with defined roles and a backlog. It fits when priorities can hold still for two weeks. Kanban is continuous flow with work-in-progress limits, built for interrupt-driven work, with no natural cadence to review against.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "body",
+      "text": "SAFe coordinates Scrum across many teams, and it fits 50 or more engineers shipping one product. Waterfall runs sequential phases with sign-off gates. It fits scope fixed by a contract or a regulator, but it can convert a wrong guess into a finished product. Hybrid puts gates outside and sprints inside, for compliance plus a real build. DEV.co's default is Scrum in shape, without the ceremony that doesn't earn its hour: two-week increments, written acceptance criteria, and a working build at the end of each.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "body",
+      "text": "Scrum or Kanban? Ask whether your priorities can hold still for two weeks. Scrum batches work into a sprint and protects the team from mid-sprint change. Kanban lets work flow continuously and caps how much is in progress. If your priorities can't hold still, because you're running support or maintenance, pick Kanban. A support queue run as Scrum just produces sprints abandoned by day three, which is worse than no sprint at all. And SAFe? It exists to synchronise many Scrum teams shipping one product, and its ceremonies cost real engineering hours. Below roughly 50 engineers, that buys coordination you don't need yet. Three well-run Scrum teams and one shared release calendar usually serve you better.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "body",
+      "text": "Waterfall isn't obsolete. It's specialised. Where scope is fixed by a contract, a regulator or a hardware date, sequential phases with sign-off are the honest structure. Where scope is a hypothesis, Waterfall spends the whole budget turning a wrong guess into a finished product. Do you need a dedicated project manager? Below about four engineers on one workstream, usually not; a technical lead with authority can carry it. Above that, coordination is a real job. The failure mode is a PM with responsibility and no authority to say no.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "body",
+      "text": "Almost every recovery engagement DEV.co takes on traces to one of five failure modes, and none of them is a technology problem. One: nobody owns the decision. Work stalls quietly, because the blocked task still looks in progress on the board. The fix: every blocked item names a person and a date, read aloud every week until the list is empty. Two: done was never defined. A feature is delivered, rejected, reworked and rejected again, because acceptance was a shared assumption rather than a written sentence.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "body",
+      "text": "Three more ways software projects fail. Progress gets measured in effort: story points burn down, hours are logged, and nothing is demonstrably working. If a metric has never once produced bad news, it isn't measuring anything. Scope grows by a hundred small yeses. No single request is unreasonable, and the cumulative effect is a project a third over budget. Scope creep isn't caused by clients asking. It's caused by nobody holding a ledger of what's been added and what it cost. And the estimate was a negotiation: a number agreed because it had to be, not because anyone believed it. Everything downstream inherits the fiction, and the reckoning arrives right when it's most expensive.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "body",
+      "text": "A status report is a claim. A deployed build is evidence. So the cadence keeps you no more than 14 days from evidence. On day one, the increment's scope is agreed, with written acceptance criteria signed off before any code is written. Every day, the board reflects reality: blocked means blocked, with an owner and a date. On day seven comes a mid-increment check. Slips surfaced there cost a conversation; slips surfaced at the end cost trust. On day 14, you click a working build on a preview URL, and acceptance criteria are walked through against the running software. Anything not met goes back with a reason, and every open risk is reviewed.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "body",
+      "text": "A typical engagement is laid out as 12 weeks you can audit: discovery, design, a build in two-week increments, hardening, launch, then ongoing operation. Project management arrives in three shapes. It's inside every DEV.co build, because a build isn't auditable without it. It can be an embedded delivery lead inside your team and your tools, for a launch, a migration or a recovery. Or it's a two- to three-week delivery audit: an independent read on a slipping project, yours to act on, with or without us. Either way, the board and the risk register are yours.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "close",
+      "text": "Is your project slipping, or does it just feel like it? Thirty minutes with a DEV.co delivery lead tells you where the critical path actually runs, whether you hire us or not. Request a delivery review at DEV.co.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.17,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "sticky notes planning board hands",
+          "whiteboard planning sticky notes",
+          "project planning board"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.17,
+      "to": 0.6,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "What you are buying",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "selector": ".dcx-grid-hair",
+        "selectorIndex": 1
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "You review the product, not a deck about the product.",
+        "attribution": "A working build every two weeks · DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "A visible critical path",
+        "nodes": [
+          "A decision",
+          "Who owns it",
+          "The work it blocks"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.32,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "A risk list that is maintained",
+        "nodes": [
+          "Written down",
+          "Owned",
+          "Reviewed",
+          "Not a kickoff slide"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Delivery you can audit",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "selector": ".dcx-grid-hair",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Question one — How knowable is the scope?",
+          "Question two — How often will priorities change?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.32,
+      "to": 0.76,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Which methodology fits",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "selector": "#methodology table",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "software developers office monitors code",
+          "programmer typing code screen",
+          "code on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.67,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "SAFe — 50+ engineers — shipping one product",
+          "Waterfall — Fixed scope — by contract or regulator",
+          "Hybrid — Gates outside — sprints inside"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.67,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "DEV.co's default",
+        "nodes": [
+          "Scrum in shape, minus the ceremony",
+          "Two-week increments",
+          "Written acceptance criteria",
+          "A working build at the end of each"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.32,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Scrum — Fixed sprints — priorities hold still two weeks",
+          "Kanban — Continuous flow — support and interrupt-driven work"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.32,
+      "to": 0.59,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "kanban board sticky notes",
+          "sticky notes on glass wall",
+          "task board sticky notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.59,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "engineers shipping one product, before SAFe earns its overhead",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "engineers",
+            "value": 50
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.329,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.329,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Scope is fixed — Waterfall — contract, regulator or hardware date",
+          "Scope is a hypothesis — Iterate — or spend the budget on a wrong guess"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.52,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Under ~4 engineers — Tech lead — with authority",
+          "Bigger than that — Dedicated PM — with authority to say no"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "whiteboard task board office",
+          "project task board office wall",
+          "sticky notes wall office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.25,
+      "to": 0.66,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Five failure modes",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "selector": ".dcx-grid-hair",
+        "selectorIndex": 2
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Done was never defined",
+        "nodes": [
+          "Delivered",
+          "Rejected",
+          "Reworked",
+          "Rejected again"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Progress measured in effort",
+        "nodes": [
+          "Story points burn down",
+          "Hours are logged",
+          "Nothing demonstrably working"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.33,
+      "to": 0.53,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A hundred small yeses: a project a third over budget.",
+        "attribution": "Scope creep · DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.53,
+      "to": 0.7,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on laptop screen",
+          "calculator spreadsheet desk hands",
+          "financial spreadsheet computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The estimate was a negotiation.",
+        "attribution": "Agreed because it had to be, not because anyone believed it · DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.19,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A status report is a claim. A deployed build is evidence.",
+        "attribution": "DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.19,
+      "to": 0.8,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Every two weeks",
+        "nodes": [
+          "1 · Day 1: scope agreed, criteria signed",
+          "↻ · Daily: the board reflects reality",
+          "7 · Day 7: mid-increment check",
+          "14 · Day 14: working build, risks reviewed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop web app screen dashboard",
+          "person clicking laptop website",
+          "laptop screen browsing"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "12 weeks you can audit",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://dev.co/project-management",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co",
+        "selector": "svg[aria-label^='Twelve-week']",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.28,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Inside a build — Every build — not a line item",
+          "Embedded PM — In your team — launch, migration, recovery",
+          "Delivery audit — 2–3 weeks — an independent read"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: DEV.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "team meeting laptop table hands",
+          "business meeting table laptops",
+          "office meeting laptops"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.763,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.763,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Request a delivery review",
+        "attribution": "Thirty minutes with a delivery lead"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "A hundred small yeses. A third over budget.",
+      "copy": {
+        "youtubeTitle": "Scope Creep: How a Hundred Small Yeses Break a Budget",
+        "youtubeDescription": "No single request is unreasonable, and the cumulative effect is a project a third over budget. Three ways software projects fail: progress measured in effort, scope that grows by small yeses, and an estimate that was a negotiation.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nSoftware project management: https://dev.co/project-management\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "No single request is unreasonable, and the cumulative effect is a project a third over budget. Three ways software projects fail: progress measured in effort, scope that grows by small yeses, and an estimate that was a negotiation.",
+        "tiktokCaption": "No single request is unreasonable, and the cumulative effect is a project a third over budget. Three ways software projects fail: progress measured in effort, scope that grows by small yeses, and an estimate that was a negotiation.",
+        "facebookCaption": "No single request is unreasonable, and the cumulative effect is a project a third over budget. Three ways software projects fail: progress measured in effort, scope that grows by small yeses, and an estimate that was a negotiation.",
+        "title": "Scope Creep: How a Hundred Small Yeses Break a Budget",
+        "text": "No single request is unreasonable, and the cumulative effect is a project a third over budget. Three ways software projects fail: progress measured in effort, scope that grows by small yeses, and an estimate that was a negotiation.",
+        "hashtags": [
+          "#ProjectManagement",
+          "#ScopeCreep",
+          "#SoftwareDevelopment"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Never more than 14 days from evidence.",
+      "copy": {
+        "youtubeTitle": "A Status Report Is a Claim. A Working Build Is Evidence.",
+        "youtubeDescription": "A two-week cadence that keeps you no more than 14 days from evidence: scope and acceptance criteria on day one, a board that reflects reality, a mid-increment check on day seven, and a working build you click on day 14.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nSoftware project management: https://dev.co/project-management\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A two-week cadence that keeps you no more than 14 days from evidence: scope and acceptance criteria on day one, a board that reflects reality, a mid-increment check on day seven, and a working build you click on day 14.",
+        "tiktokCaption": "A two-week cadence that keeps you no more than 14 days from evidence: scope and acceptance criteria on day one, a board that reflects reality, a mid-increment check on day seven, and a working build you click on day 14.",
+        "facebookCaption": "A two-week cadence that keeps you no more than 14 days from evidence: scope and acceptance criteria on day one, a board that reflects reality, a mid-increment check on day seven, and a working build you click on day 14.",
+        "title": "A Status Report Is a Claim. A Working Build Is Evidence.",
+        "text": "A two-week cadence that keeps you no more than 14 days from evidence: scope and acceptance criteria on day one, a board that reflects reality, a mid-increment check on day seven, and a working build you click on day 14.",
+        "hashtags": [
+          "#ProjectManagement",
+          "#Agile",
+          "#SoftwareDelivery"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Scrum or Kanban? One question decides.",
+      "copy": {
+        "youtubeTitle": "Scrum or Kanban? Ask This One Question",
+        "youtubeDescription": "Can your priorities hold still for two weeks? If yes, Scrum. If you run support or maintenance, Kanban. And below roughly 50 engineers, three well-run Scrum teams usually beat SAFe.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nSoftware project management: https://dev.co/project-management\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Can your priorities hold still for two weeks? If yes, Scrum. If you run support or maintenance, Kanban. And below roughly 50 engineers, three well-run Scrum teams usually beat SAFe.",
+        "tiktokCaption": "Can your priorities hold still for two weeks? If yes, Scrum. If you run support or maintenance, Kanban. And below roughly 50 engineers, three well-run Scrum teams usually beat SAFe.",
+        "facebookCaption": "Can your priorities hold still for two weeks? If yes, Scrum. If you run support or maintenance, Kanban. And below roughly 50 engineers, three well-run Scrum teams usually beat SAFe.",
+        "title": "Scrum or Kanban? Ask This One Question",
+        "text": "Can your priorities hold still for two weeks? If yes, Scrum. If you run support or maintenance, Kanban. And below roughly 50 engineers, three well-run Scrum teams usually beat SAFe.",
+        "hashtags": [
+          "#Scrum",
+          "#Kanban",
+          "#ProjectManagement"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Request a delivery review",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "Software Project Management You Can Audit: Every Two Weeks",
+    "description": "Project management should be a deliverable, not a meeting: written acceptance criteria before work starts, a build you can click every two weeks, and a risk list somebody actually owns. Eric Lamanna of DEV.co covers what you should see every two weeks, how to choose between Agile, Scrum, Kanban, SAFe, Waterfall and Hybrid, the five failure modes behind almost every project recovery, and the three ways project management is bought.\n\nDEV.co: https://dev.co/\nSoftware project management: https://dev.co/project-management\n\nChapters\n0:00 Intro\n0:19 A signed scope and a build you can click\n0:42 Critical path and risk list\n1:09 Which methodology fits\n1:41 SAFe, Waterfall and Hybrid\n2:10 Scrum vs Kanban vs SAFe\n2:49 Waterfall and dedicated PMs\n3:20 Five failure modes\n3:51 Effort, scope creep, estimates\n4:29 The two-week cadence\n5:06 Three ways to buy it\n5:39 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "#ProjectManagement",
+      "#SoftwareDevelopment",
+      "#Scrum",
+      "#Kanban",
+      "#Agile",
+      "#SoftwareDelivery",
+      "#DEVco"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "A signed scope and a build you can click"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Critical path and risk list"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Which methodology fits"
+      },
+      {
+        "segmentId": "n05",
+        "label": "SAFe, Waterfall and Hybrid"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Scrum vs Kanban vs SAFe"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Waterfall and dedicated PMs"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Five failure modes"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Effort, scope creep, estimates"
+      },
+      {
+        "segmentId": "n10",
+        "label": "The two-week cadence"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Three ways to buy it"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.0,
+      "crop": "760:840:580:10"
+    },
+    "master": {
+      "kicker": "Project management",
+      "figure": "14 days",
+      "line": "to spot a slipping project",
+      "note": "Two-week increments · DEV.co"
+    },
+    "sh1": {
+      "kicker": "Scope creep",
+      "figure": "1/3 over budget",
+      "line": "from small yeses",
+      "note": "Failure modes · DEV.co"
+    },
+    "sh2": {
+      "kicker": "Project status",
+      "figure": "14 days",
+      "line": "to a working build",
+      "note": "Two-week cadence · DEV.co"
+    },
+    "sh3": {
+      "kicker": "Scrum vs SAFe",
+      "figure": "50+ engineers",
+      "line": "before SAFe pays off",
+      "note": "Methodology · DEV.co"
+    }
+  }
+}
