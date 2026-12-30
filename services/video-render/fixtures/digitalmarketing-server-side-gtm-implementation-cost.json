@@ -1,0 +1,1009 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "data\\.yoursite\\.com",
+        "say": "data dot your site dot com",
+        "display": "data.yoursite.com"
+      },
+      {
+        "match": "appspot\\.com",
+        "say": "app spot dot com",
+        "display": "appspot.com"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false,
+    "moneyNote": "forbidMoney is off because the topic is market cost ranges from the page; no Digital.Marketing service prices appear anywhere."
+  },
+  "source": {
+    "url": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+    "title": "What a Server-Side Google Tag Manager Setup Actually Costs",
+    "hash": "digitalmarketing-server-side-gtm-implementation-cost-2026-12-30"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+      "title": "PPC.co, What a Server-Side Google Tag Manager Setup Actually Costs (Samuel Edwards, Nov 14, 2026)"
+    },
+    {
+      "id": "c2",
+      "url": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+      "title": "seoplus+, 2024: share of tracking requests filtered by ad blockers (3.4%) and browser tracking prevention (8.6%) in a 4.5-month, 200,000-request A/B test (chart via ppc.co)"
+    },
+    {
+      "id": "c3",
+      "url": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+      "title": "Google: every 0.1 s faster mobile load lifts retail average order value by roughly 10% (via ppc.co)"
+    }
+  ],
+  "titleOptions": [
+    "What Server-Side Google Tag Manager Really Costs ($2K to $40K)",
+    "Server-Side GTM Cost: Why Quotes Range From $2K to $40K",
+    "Server-Side Tagging Costs in 2027: Hosting, Labor, QA and Ops"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "A server-side Google Tag Manager build can cost $2,000 in its first year. Or $40,000. That's a twentyfold gap for the same tool. I'm Nate Nead with Digital.Marketing, and the gap is almost never vendor margin. It comes down to a few line items, so let's price each one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Server-side tagging runs your tags in a server container instead of your visitor's browser. A competent build lands between $2,000 and $40,000 in year-one spend, and the spread tracks three things: the hosting tier, the implementation hours, and how deep the QA goes. Hosting sets the monthly floor. Labor and QA drive the one-time cost. And request volume decides where the bill goes from there.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Scope moves the quote most. Forwarding one GA4 stream and one Google Ads conversion is not the same project as wiring GA4, Google Ads, Meta's Conversions API, TikTok, LinkedIn and a CRM webhook through transformations and consent gating. At the $2,000 end, a specialist installs the container, points DNS to a first-party subdomain, fires a handful of test events, and calls it done. A $40,000 engagement adds event-schema design, server-side consent plumbing, load testing, and a parallel-tracking window that checks the new pipeline against the old one.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Hosting comes in three flavors. Self-hosted Google Cloud needs a minimum number of servers so you don't lose data during restarts, which puts the floor in the low three figures per month, before egress and logging. Cloudflare Workers is cheaper to start, with the lowest edge latency, but its GTM template coverage is still catching up. Stape, the managed middle option, bundles hosting with server-side tooling, but your event data touches a third party. For regulated industries, that matters. For most mid-market advertisers, the convenience is worth the premium.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "But the biggest line item in most statements of work is labor, not hosting. Independent server-side specialists charge $150 to $250 an hour, and a competent mid-sized build takes 15 to 30 hours of technical time. That's a one-time fee of $2,000 to $5,000. Agency quotes stretch higher, because the scope widens: discovery workshops, event documentation, conversion mapping, deduplication logic, consent integration and cross-domain cookies. Add a managed-service retainer, and year one clears $20,000 before anyone wires up a Meta destination.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "The most common way these projects go wrong is scope bloat. So define your event taxonomy in-house, before any vendor sees the spec. If an analyst on your team can document the 10 to 15 events that actually tie to pipeline, the vendor stops billing for discovery you could have done yourself. On payment, a fixed fee with a defined event list and a scoped parallel-tracking period beats open-ended hourly work for most mid-market builds.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "The invisible cost is validation. Point the server container at a first-party subdomain, like data.yoursite.com, rather than the default appspot.com address. That step is required to preserve first-party cookies, and it extends their life up to 400 days. Skip it, and you erode the attribution benefit the build was supposed to deliver. Then expect five to ten hours reconciling client-side and server-side events, for at least two weeks, across Google Ads, GA4 DebugView and Meta Events Manager.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Consent is another hidden cost. A server container has to receive and respect granular consent signals for ad storage, analytics storage and ad user data. Wiring that up without accidentally dropping conversions from cookieless users takes real engineering time, and it shouldn't be an afterthought on launch day.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "After launch, ongoing cost tracks request volume, not how complex the install was. A site with 100,000 monthly sessions typically sits at the hosting floor. One with 10 million sessions, sending conversions to five destinations, needs more autoscaling headroom, more egress and more logging. Add tag maintenance, consent updates and quarterly reconciliation, and a realistic retained-support band runs $500 to $2,500 a month, depending on volume and how often things change.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "So what does the money buy? Measurement, first. In a four-and-a-half-month A-B test of 200,000 tracking requests, ad blockers filtered 3.4% of them, and browser tracking prevention filtered another 8.6%. Those two filters are independent, so they barely overlap. A client-side setup lost both sets of requests, and the server-side container recovered them. If your conversion numbers look thin, that gap is one place to look. It's the measurement benefit most quotes undersell.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Speed pays part of the bill too. Google has noted that every tenth of a second cut from mobile load time lifts average order value by roughly 10% on retail sites, and moving third-party tags off the page is one of the fastest routes to that gain.",
+      "citationIds": [
+        "c1",
+        "c3"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "apply",
+      "text": "Going into 2027, budget for consent. Rules on valid consent signals are tightening in the EU and several US states. A build that works in November 2026 may need server-side consent reprocessing by mid-2027, adding 10 to 20 engineering hours. And Smart Bidding feeds on first-party conversion data, so accounts with clean server-side pipelines will pull further ahead.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "cta",
+      "text": "So the number on the statement of work matters less than whether the pipeline it buys is still measuring the right events twelve months from now. For more on measurement and paid media, visit Digital.Marketing. Thanks for watching.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server rack data center lights",
+          "server room blinking lights",
+          "data center servers"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.28,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Year-one spend on a server-side GTM build",
+        "nodes": [
+          "Low end — $2,000 — year one",
+          "High end — $40,000 — year one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What moves the price",
+        "nodes": [
+          "Hosting tier: the monthly floor",
+          "Implementation hours: one-time cost",
+          "QA depth: one-time cost",
+          "Request volume: where the bill goes next"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programming code on screen",
+          "code editor computer screen",
+          "coding laptop screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Same tool, different projects",
+        "nodes": [
+          "$2,000 build — Install + DNS — a handful of test events, then done",
+          "$40,000 engagement — Full pipeline — event schema, consent plumbing, load testing, parallel tracking"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cloud computing server network",
+          "network cables server",
+          "data center corridor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.22,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Hosting options",
+        "nodes": [
+          "Google Cloud — Self-hosted — low three figures a month, before egress and logging",
+          "Cloudflare Workers — Cheaper start — lowest edge latency; GTM templates still catching up",
+          "Stape — Managed — tooling bundled; event data touches a third party"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Independent specialist build",
+        "nodes": [
+          "Hourly rate — $150–$250 — independent specialists",
+          "Technical time — 15–30 hrs — mid-sized build",
+          "One-time fee — $2,000–$5,000 — competent build"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.5,
+      "to": 0.75,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business meeting whiteboard planning",
+          "team planning sticky notes",
+          "workshop whiteboard office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Year one",
+        "nodes": [
+          "Specialist build — $2,000–$5,000 — one-time",
+          "Agency + retainer — $20,000+ — year one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.31,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.31,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Keep the scope tight",
+        "nodes": [
+          "Define the event taxonomy in-house",
+          "Document the 10–15 events tied to pipeline",
+          "Fixed fee with a defined event list",
+          "A scoped parallel-tracking period"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Cookies on your own subdomain",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+        "queries": [],
+        "text": "",
+        "attribution": "Illustration · ppc.co/blog/server-side-gtm-implementation-cost",
+        "selector": "img[src*=\"server-side-gtm-implementation-cost-inline\"]"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.3,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "First-party cookie life, up to, with your own subdomain",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "First-party cookie life, up to, with your own subdomain",
+            "value": 400,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " days",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "analytics dashboard computer screen",
+          "data charts monitor",
+          "website analytics laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "cookie consent website laptop",
+          "privacy settings laptop screen",
+          "typing laptop keyboard close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Consent signals the container must respect",
+        "nodes": [
+          "ad_storage",
+          "analytics_storage",
+          "ad_user_data"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network traffic data visualization",
+          "digital data flow abstract",
+          "server lights data"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n09",
+      "from": 0.22,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Monthly cost tracks request volume",
+        "nodes": [
+          "100,000 sessions a month — Hosting floor — typical",
+          "10 million sessions — More headroom — five destinations, more egress and logging"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Ongoing support",
+        "nodes": [
+          "Retained support — $500–$2,500 — per month, by volume and change velocity"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop browser screen scrolling",
+          "web browser computer screen",
+          "computer screen website loading"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0.2,
+      "to": 0.62,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Client-side tracking losses server-side GTM recovered",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://ppc.co/blog/server-side-gtm-implementation-cost",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seoplus+, 2024, via ppc.co · 4.5-month, 200,000-request A/B test",
+        "selector": "figure.onsite-chart"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Tracking requests filtered client-side",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Tracking prevention",
+            "value": 8.6,
+            "citationId": "c2"
+          },
+          {
+            "label": "Ad blockers",
+            "value": 3.4,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: seoplus+, 2024, via ppc.co · 4.5-month, 200,000-request A/B test"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "Average order value lift per 0.1 s faster mobile load (retail, roughly)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Average order value lift per 0.1 s faster mobile load (retail, roughly)",
+            "value": 10,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Google, via ppc.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "online shopping smartphone hands",
+          "shopping app phone hands",
+          "mobile checkout phone"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar planning desk laptop",
+          "business planning documents desk",
+          "financial planning laptop desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.2,
+      "to": 0.82,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "What to budget going into 2027",
+        "nodes": [
+          "Consent rules — Tightening — EU and several US states",
+          "By mid-2027 — +10–20 hrs — server-side consent reprocessing",
+          "Smart Bidding — First-party data — clean pipelines pull ahead"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: ppc.co, What a Server-Side Google Tag Manager Setup Actually Costs"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n12",
+      "from": 0.82,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data analytics screen dark",
+          "charts on monitor office",
+          "laptop graphs analytics"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.58,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n13",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Measure what your ads really earn",
+        "attribution": "More: digital.marketing"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n10"
+      ],
+      "hook": "Client-side tags miss 8.6% + 3.4%",
+      "copy": {
+        "youtubeTitle": "Ad Blockers and Tracking Prevention Filter Your Tracking Requests",
+        "youtubeDescription": "In a 4.5-month, 200,000-request A/B test, ad blockers filtered 3.4% of tracking requests and browser tracking prevention filtered 8.6%. Server-side GTM recovered both (seoplus+, 2024).\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMeta CAPI vs. server-side GTM costs: https://ppc.co/blog/meta-capi-vs-server-side-gtm-costs-data-quality\nGA4 to BigQuery attribution costs: https://ppc.co/blog/ga4-bigquery-attribution-costs-architecture\nGoogle Ads conversion tracking audit cost: https://ppc.co/blog/google-ads-conversion-tracking-audit-cost\n\nFull breakdown: https://ppc.co/blog/server-side-gtm-implementation-cost\n\nCost figures are typical market ranges, not Digital.Marketing's prices.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In a 4.5-month, 200,000-request A/B test, ad blockers filtered 3.4% of tracking requests and browser tracking prevention filtered 8.6%. Server-side GTM recovered both (seoplus+, 2024).",
+        "tiktokCaption": "In a 4.5-month, 200,000-request A/B test, ad blockers filtered 3.4% of tracking requests and browser tracking prevention filtered 8.6%. Server-side GTM recovered both (seoplus+, 2024).",
+        "facebookCaption": "In a 4.5-month, 200,000-request A/B test, ad blockers filtered 3.4% of tracking requests and browser tracking prevention filtered 8.6%. Server-side GTM recovered both (seoplus+, 2024).",
+        "hashtags": [
+          "#ServerSideTracking",
+          "#GoogleTagManager",
+          "#PPC"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "Where the money in a server-side GTM build goes",
+      "copy": {
+        "youtubeTitle": "What a Server-Side GTM Specialist Really Costs",
+        "youtubeDescription": "Independent server-side GTM specialists charge $150 to $250 an hour, and a mid-sized build takes 15 to 30 hours: $2,000 to $5,000 one-time. Agency scope plus a retainer can clear $20,000 in year one.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMeta CAPI vs. server-side GTM costs: https://ppc.co/blog/meta-capi-vs-server-side-gtm-costs-data-quality\nGA4 to BigQuery attribution costs: https://ppc.co/blog/ga4-bigquery-attribution-costs-architecture\nGoogle Ads conversion tracking audit cost: https://ppc.co/blog/google-ads-conversion-tracking-audit-cost\n\nFull breakdown: https://ppc.co/blog/server-side-gtm-implementation-cost\n\nCost figures are typical market ranges, not Digital.Marketing's prices.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Independent server-side GTM specialists charge $150 to $250 an hour, and a mid-sized build takes 15 to 30 hours: $2,000 to $5,000 one-time. Agency scope plus a retainer can clear $20,000 in year one.",
+        "tiktokCaption": "Independent server-side GTM specialists charge $150 to $250 an hour, and a mid-sized build takes 15 to 30 hours: $2,000 to $5,000 one-time. Agency scope plus a retainer can clear $20,000 in year one.",
+        "facebookCaption": "Independent server-side GTM specialists charge $150 to $250 an hour, and a mid-sized build takes 15 to 30 hours: $2,000 to $5,000 one-time. Agency scope plus a retainer can clear $20,000 in year one.",
+        "hashtags": [
+          "#GoogleTagManager",
+          "#PPC",
+          "#MarketingOps"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Skip this step and lose your first-party cookies",
+      "copy": {
+        "youtubeTitle": "The Server-Side GTM Step That Keeps Cookies for 400 Days",
+        "youtubeDescription": "Point your server container at a first-party subdomain, not the default appspot.com address. It preserves first-party cookies and extends their life up to 400 days. Then budget 5 to 10 hours of validation over at least two weeks.\n\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nMeta CAPI vs. server-side GTM costs: https://ppc.co/blog/meta-capi-vs-server-side-gtm-costs-data-quality\nGA4 to BigQuery attribution costs: https://ppc.co/blog/ga4-bigquery-attribution-costs-architecture\nGoogle Ads conversion tracking audit cost: https://ppc.co/blog/google-ads-conversion-tracking-audit-cost\n\nFull breakdown: https://ppc.co/blog/server-side-gtm-implementation-cost\n\nCost figures are typical market ranges, not Digital.Marketing's prices.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Point your server container at a first-party subdomain, not the default appspot.com address. It preserves first-party cookies and extends their life up to 400 days. Then budget 5 to 10 hours of validation over at least two weeks.",
+        "tiktokCaption": "Point your server container at a first-party subdomain, not the default appspot.com address. It preserves first-party cookies and extends their life up to 400 days. Then budget 5 to 10 hours of validation over at least two weeks.",
+        "facebookCaption": "Point your server container at a first-party subdomain, not the default appspot.com address. It preserves first-party cookies and extends their life up to 400 days. Then budget 5 to 10 hours of validation over at least two weeks.",
+        "hashtags": [
+          "#GoogleTagManager",
+          "#Cookies",
+          "#PPC"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Measure what your ads really earn",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "$2K–$40K",
+  "youtube": {
+    "description": "",
+    "tags": [
+      "server-side GTM",
+      "server-side Google Tag Manager cost",
+      "server-side tagging",
+      "Google Tag Manager",
+      "conversion tracking",
+      "Meta Conversions API",
+      "PPC",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why quotes range from $2K to $40K"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Hosting: Google Cloud, Cloudflare, Stape"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Implementation labor"
+      },
+      {
+        "segmentId": "n07",
+        "label": "QA, cookies and consent"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Monthly operations"
+      },
+      {
+        "segmentId": "n10",
+        "label": "What the money buys"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Budgeting for 2027"
+      }
+    ]
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "suit",
+    "lookId": "0253e001d06a44d19e50d718e01f8e16"
+  }
+}
