@@ -1,0 +1,1054 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "office",
+    "lookId": "519369c2e0834cfd98f6350752e76669"
+  },
+  "source": {
+    "url": "https://law.co/docs/estate-planning",
+    "title": "Estate planning and the client portal",
+    "hash": "lawco-docs-estate-planning-2026-12-30"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/docs/estate-planning",
+      "title": "Law.co Docs, Estate planning and the client portal"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/docs/getting-started",
+      "title": "Law.co Docs, Getting started"
+    },
+    {
+      "id": "c2",
+      "url": "https://law.co/docs/security-and-billing",
+      "title": "Law.co Docs, Security, data and billing"
+    },
+    {
+      "id": "c3",
+      "url": "https://law.co/blog/ai-estate-planning",
+      "title": "Law.co blog, How Can AI Assist With Estate Planning Document Drafting?"
+    },
+    {
+      "id": "c4",
+      "url": "https://law.co/blog/automation-and-ai-for-estate-planning",
+      "title": "Law.co blog, Automation and AI for Estate Planning: 7 Rules for Effective Use (1 in 6 benchmarking queries, per one study it cites)"
+    }
+  ],
+  "titleOptions": [
+    "AI Estate Planning Documents: From Client Interview to Attorney Review",
+    "The Law.co Estate Planner: AI Drafts, Attorneys Decide",
+    "How AI Drafts Wills and Trusts, and Why an Attorney Still Reviews Every One"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Wills, trusts, powers of attorney. For an estate planning practice, that's a lot of drafting, and much of it repeats from client to client. I'm Tim Carter with Law.co. Today: how the Law.co Estate Planner goes from a client interview to draft documents, and why every one of them still goes to an attorney before it's final.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with why this work suits AI at all. Estate planning runs on a familiar set of documents: wills and trusts, powers of attorney, healthcare powers of attorney, beneficiary designations, letters of intent and guardianship designations. Even with good templates and good delegation, producing them is tedious and time consuming, and handing the work to qualified staff is expensive. Rushing it isn't the answer either, because a rushed document is where critical mistakes creep in. So the goal isn't to skip the work. It's to reach a solid first draft faster, and spend the time you save on review and on your clients.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "Here's what the Estate Planner does, in one line. It runs a client through an interview, drafts the estate documents from the answers and the state's statutes, and routes them through the firm's review. In practice, that's three steps. You add a client. You run the interview. Then you generate the documents, wills, trusts and related documents, from those answers, drawing on the state's statutes. And here's the part that matters most. Generated documents go to the firm's review queue before they are final. A generated document isn't finished just because the software produced it. An attorney sees it first.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Two tools sit behind the interview, and firm admins control both. The form builder edits the interview's questions, so the firm shapes what every client is asked. Law Updates keeps the state statutes the documents rely on current. That matters, because the drafts draw on those statutes. If the law behind a document is out of date, so is the draft. Keeping it current is a firm admin's job, and it lives right next to the planner itself, in the same part of the app.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Then there's the review queue, and it's the center of the whole design. The review queue lists generated documents waiting for an attorney. Every document the planner generates lands there before it's final. So the workflow isn't interview, generate, send. It's interview, generate, review, and only then final. The software handles the first draft. The attorney does what only an attorney can do: checks every detail against this client and this state's law, and decides when the document is ready.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "evidence",
+      "text": "Why insist on that review? Because AI isn't perfect. Generative AI works by recognizing patterns and reproducing them, and sometimes it produces hallucinations: fabricated facts presented as real. According to one study, legal AI models hallucinate in at least 1 out of every 6 benchmarking queries. AI can also struggle with technical details. It doesn't truly understand complex law, and it can't give legal advice. In estate planning, mistakes have devastating consequences. So every document generated with AI should finish the same way: reviewed by a competent human professional, before it's final.",
+      "citationIds": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Estate work is personal, and clients like to follow along. The client portal is a place for the firm's clients to register and follow their matter. Clients the firm invites register for the portal, follow their matter, and keep their profile up to date. Access starts with an invitation, so the firm decides who's in, and the portal sits in the same Law.co app as the planner.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Where does all of this live? The Estate Planner is part of the Law.co app, alongside case-law search, AI Counsel, Citation Check, statutes and Law.co Draft. One Law.co account opens both the app and the Firm workspace, with the same sign-in. Two-factor sign-in with an authenticator app can be turned on from your profile. And seats follow roles. A firm admin runs the firm's settings, members work the matters, and on a walled matter, a viewer can read but not change it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Estate files hold some of the most sensitive information a client has, so data handling matters. Each firm's data is reachable only by that firm. Every page, search, export, download and AI answer is scoped to the firm of the person asking. Another firm's matter answers not found, the same as one that doesn't exist. When Law.co drafts, it sends the relevant pages to the AI model to read, and the model provider doesn't train on them. One caution. Law.co doesn't yet hold medical records under HIPAA. Until it does, don't upload protected health information.",
+      "citationIds": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "A few rules keep AI on the right side of an estate practice. First, remember that you're the lawyer. You're accountable for the work, so treat the AI as an assistant, never as a peer. Second, guard client privacy, and know how every tool you use handles client data. Third, be transparent. If you produce documents with AI, tell your clients which tools you use and how. And fourth, check and finalize every detail yourself. That last rule is exactly what the review queue is built for.",
+      "citationIds": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "cta",
+      "text": "So that's the Estate Planner. The interview gathers the answers, the drafts draw on the state's statutes, and every generated document waits in the review queue for an attorney. The first draft gets faster. The judgment stays with you. To see it for your firm, start at Law.co.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2181,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen desk",
+          "documents paperwork desk closeup",
+          "paper documents folders desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2181,
+      "to": 0.5513,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The estate planning document set",
+        "nodes": [
+          "Wills and trusts",
+          "Powers of attorney",
+          "Healthcare powers of attorney",
+          "Beneficiary designations",
+          "Letters of intent",
+          "Guardianship designations"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5513,
+      "to": 0.7993,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Drafting them by hand is",
+        "nodes": [
+          "Tedious: the same documents, over and over",
+          "Time consuming, even for experts",
+          "Expensive to delegate to qualified staff"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.7993,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "typing on laptop office desk",
+          "laptop keyboard hands closeup",
+          "working on laptop documents"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.2954,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Estate planning and the client portal",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/estate-planning",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/estate-planning",
+        "selector": "header.docs-head",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.2954,
+      "to": 0.7091,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Three steps",
+        "nodes": [
+          "Add a client",
+          "Run the interview",
+          "Generate the documents"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Estate planning"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n03",
+      "from": 0.7091,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Estate Planner",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/estate-planning",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/estate-planning",
+        "selector": "section#estate-planner",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2024,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "checklist form clipboard pen",
+          "filling out form paper pen",
+          "questionnaire form closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.2024,
+      "to": 0.6152,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Form builder, law updates and review queue",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/estate-planning",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/estate-planning",
+        "selector": "section#forms-builder",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.6152,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Behind the interview",
+        "nodes": [
+          "Form builder: edits the interview's questions",
+          "Law Updates: keeps the state statutes current"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Estate planning"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3024,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "stack of files on desk office",
+          "document review desk papers",
+          "paper files folders office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.3024,
+      "to": 0.6784,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Not this, but this",
+        "nodes": [
+          "Not: interview → generate → send",
+          "But: interview → generate → review → final"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Estate planning"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.6784,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The review queue",
+        "nodes": [
+          "Lists generated documents waiting for an attorney",
+          "Every generated document lands there first",
+          "The attorney decides when it's final"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Estate planning"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.2985,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer code screen closeup",
+          "data on computer screen",
+          "abstract technology screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.2985,
+      "to": 0.5543,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "legal AI benchmarking queries with a hallucination, in one study (at least)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Hallucination rate",
+            "value": 1,
+            "citationId": "c4"
+          }
+        ],
+        "unit": " in 6",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Cited in: Law.co blog, Automation and AI for Estate Planning"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.5543,
+      "to": 0.8044,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where AI falls short",
+        "nodes": [
+          "Hallucinations: fabricated facts presented as real",
+          "Technical details",
+          "It doesn't truly understand complex law",
+          "It can't give legal advice"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.8044,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Finish with a pair of competent human eyes.",
+        "attribution": "Law.co blog, 7 Rules for Effective Use"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.2987,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "family at home living room",
+          "home kitchen table papers",
+          "house keys home"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.2987,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Client portal",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/estate-planning",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/estate-planning",
+        "selector": "section#client-portal",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.354,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.354,
+      "to": 0.6177,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "The law.co app",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/getting-started",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/getting-started",
+        "selector": "figure.docs-shot",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.6177,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Roles and seats",
+        "nodes": [
+          "Firm admin: the firm's settings and budget",
+          "Member: works matters and drafts",
+          "Viewer: reads a walled matter, can't change it"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Getting started"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.202,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network server rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.202,
+      "to": 0.5043,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Firm isolation",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/security-and-billing",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/security-and-billing",
+        "selector": "section#isolation",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.5043,
+      "to": 0.7508,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "AI and your documents",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/security-and-billing",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/security-and-billing",
+        "selector": "section#ai-and-data",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.7508,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "One caution",
+        "nodes": [
+          "Law.co doesn't yet hold medical records under HIPAA",
+          "Until it does: no protected health information"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co Docs, Security, data and billing"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.202,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer desk law books",
+          "law books shelf",
+          "gavel and books desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0.202,
+      "to": 0.8554,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Rules for AI in an estate practice",
+        "nodes": [
+          "You're the lawyer: the AI is an assistant",
+          "Guard client privacy",
+          "Tell clients which AI tools you use, and how",
+          "Check and finalize every detail"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.8554,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen desk closeup",
+          "pen on paper signature",
+          "writing with pen paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.578,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0.578,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Law.co Estate Planner",
+        "attribution": "Learn more: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n03"
+      ],
+      "hook": "Interview in. Drafts out. Attorney first.",
+      "copy": {
+        "youtubeTitle": "AI Estate Planning in Three Steps",
+        "youtubeDescription": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final.\n\nLaw.co: https://law.co/\nEstate planning and the client portal: https://law.co/docs/estate-planning\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final. General information, not legal advice.",
+        "tiktokCaption": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final. General information, not legal advice.",
+        "facebookCaption": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final. General information, not legal advice.",
+        "title": "AI Estate Planning in Three Steps",
+        "text": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final.",
+        "hashtags": [
+          "#EstatePlanning",
+          "#LegalAI",
+          "#LegalTech"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Why every AI draft needs a lawyer's review",
+      "copy": {
+        "youtubeTitle": "Why Every AI Estate Document Needs a Lawyer's Review",
+        "youtubeDescription": "Generative AI can produce hallucinations: fabricated facts presented as real. One study found them in at least 1 out of every 6 legal AI benchmarking queries. That's why every AI-generated estate document should be reviewed by a competent professional before it's final.\n\nLaw.co: https://law.co/\nEstate planning and the client portal: https://law.co/docs/estate-planning\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Generative AI can produce hallucinations: fabricated facts presented as real. One study found them in at least 1 out of every 6 legal AI benchmarking queries. That's why every AI-generated estate document should be reviewed by a competent professional before it's final. General information, not legal advice.",
+        "tiktokCaption": "Generative AI can produce hallucinations: fabricated facts presented as real. One study found them in at least 1 out of every 6 legal AI benchmarking queries. That's why every AI-generated estate document should be reviewed by a competent professional before it's final. General information, not legal advice.",
+        "facebookCaption": "Generative AI can produce hallucinations: fabricated facts presented as real. One study found them in at least 1 out of every 6 legal AI benchmarking queries. That's why every AI-generated estate document should be reviewed by a competent professional before it's final. General information, not legal advice.",
+        "title": "Why Every AI Estate Document Needs a Lawyer's Review",
+        "text": "Generative AI can produce hallucinations: fabricated facts presented as real. One study found them in at least 1 out of every 6 legal AI benchmarking queries. That's why every AI-generated estate document should be reviewed by a competent professional before it's final.",
+        "hashtags": [
+          "#EstatePlanning",
+          "#LegalAI",
+          "#LawFirm"
+        ]
+      }
+    },
+    {
+      "id": "sh3",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Estate files are sensitive. Where does the data go?",
+      "copy": {
+        "youtubeTitle": "Estate Files and Legal AI: Where Does the Data Go?",
+        "youtubeDescription": "Each firm's data in Law.co is reachable only by that firm. Documents are read to answer you and never used to train models. One caution: Law.co doesn't yet hold medical records under HIPAA, so don't upload protected health information.\n\nLaw.co: https://law.co/\nEstate planning and the client portal: https://law.co/docs/estate-planning\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Each firm's data in Law.co is reachable only by that firm. Documents are read to answer you and never used to train models. One caution: Law.co doesn't yet hold medical records under HIPAA, so don't upload protected health information. General information, not legal advice.",
+        "tiktokCaption": "Each firm's data in Law.co is reachable only by that firm. Documents are read to answer you and never used to train models. One caution: Law.co doesn't yet hold medical records under HIPAA, so don't upload protected health information. General information, not legal advice.",
+        "facebookCaption": "Each firm's data in Law.co is reachable only by that firm. Documents are read to answer you and never used to train models. One caution: Law.co doesn't yet hold medical records under HIPAA, so don't upload protected health information. General information, not legal advice.",
+        "title": "Estate Files and Legal AI: Where Does the Data Go?",
+        "text": "Each firm's data in Law.co is reachable only by that firm. Documents are read to answer you and never used to train models. One caution: Law.co doesn't yet hold medical records under HIPAA, so don't upload protected health information.",
+        "hashtags": [
+          "#EstatePlanning",
+          "#LegalTech",
+          "#DataPrivacy"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Law.co Estate Planner",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "1 in 6",
+  "youtube": {
+    "title": "AI Estate Planning Documents: From Client Interview to Attorney Review",
+    "description": "The Law.co Estate Planner runs a client through an interview, drafts wills, trusts and related documents from the answers and the state's statutes, and sends every generated document to the firm's review queue before it's final. This video covers why estate work suits AI, the form builder and Law Updates, the review queue, the client portal, how client data is handled, and the rules that keep an attorney in charge of every draft.\n\nLaw.co: https://law.co/\nEstate planning and the client portal: https://law.co/docs/estate-planning\nGetting started: https://law.co/docs/getting-started\nSecurity, data and billing: https://law.co/docs/security-and-billing\nHow AI can assist with estate planning drafting: https://law.co/blog/ai-estate-planning\nAutomation and AI for estate planning, 7 rules: https://law.co/blog/automation-and-ai-for-estate-planning\n\nChapters\n0:00 Intro\n0:19 Why estate work suits AI\n0:55 What the Estate Planner does\n1:29 Form builder and Law Updates\n1:56 The review queue\n2:25 Why every draft gets reviewed\n3:02 The client portal\n3:23 Where it lives, and who can do what\n3:52 Client data\n4:28 Rules for using AI well\n4:58 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "estate planning",
+      "AI estate planning",
+      "legal AI",
+      "estate planning software",
+      "wills and trusts",
+      "law firm AI",
+      "legal tech",
+      "Law.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why estate work suits AI"
+      },
+      {
+        "segmentId": "n03",
+        "label": "What the Estate Planner does"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Form builder and Law Updates"
+      },
+      {
+        "segmentId": "n05",
+        "label": "The review queue"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Why every draft gets reviewed"
+      },
+      {
+        "segmentId": "n07",
+        "label": "The client portal"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Where it lives, and who can do what"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Client data"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Rules for using AI well"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 7.5
+    },
+    "master": {
+      "kicker": "Estate planning AI",
+      "figure": "1 in 6",
+      "line": "legal AI test queries hallucinated",
+      "note": "Law.co · Estate planning · per one study"
+    },
+    "sh1": {
+      "kicker": "Estate planning",
+      "figure": "Attorney first",
+      "line": "AI drafts. You decide.",
+      "note": "Law.co · Estate Planner"
+    },
+    "sh2": {
+      "kicker": "Legal AI",
+      "figure": "1 in 6",
+      "line": "test queries hallucinated",
+      "note": "Law.co · per one study"
+    },
+    "sh3": {
+      "kicker": "Estate files",
+      "figure": "No training",
+      "line": "on your clients' documents",
+      "note": "Law.co · Security"
+    }
+  }
+}
