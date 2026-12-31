@@ -1,0 +1,1198 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "VDR.ai",
+    "theme": "vdrai",
+    "speak": [
+      {
+        "match": "VDR\\.ai",
+        "say": "V D R dot A I",
+        "display": "VDR.ai"
+      },
+      {
+        "match": "\\bM&A\\b",
+        "say": "M and A",
+        "display": "M&A"
+      },
+      {
+        "match": "\\bUCC\\b",
+        "say": "U C C",
+        "display": "UCC"
+      },
+      {
+        "match": "\\bALTA\\b",
+        "say": "Alta",
+        "display": "ALTA"
+      },
+      {
+        "match": "\\bCAM\\b",
+        "say": "cam",
+        "display": "CAM"
+      },
+      {
+        "match": "\\bADA\\b",
+        "say": "A D A",
+        "display": "ADA"
+      },
+      {
+        "match": "\\bPhase II\\b",
+        "say": "Phase two",
+        "display": "Phase II"
+      },
+      {
+        "match": "\\bPhase I\\b",
+        "say": "Phase one",
+        "display": "Phase I"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "tim",
+    "setting": "plant",
+    "lookId": "a2f7f9cbd1e44ce096f5892949aa5685"
+  },
+  "source": {
+    "url": "https://vdr.ai/resources/real-estate-diligence-checklist",
+    "title": "Real Estate Acquisition Diligence Checklist: Title, Survey, and Property Condition",
+    "hash": "vdrai-real-estate-diligence-checklist-2026-12-31"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://vdr.ai/resources/real-estate-diligence-checklist",
+      "title": "VDR.ai, Real Estate Acquisition Diligence Checklist: Title, Survey, and Property Condition"
+    }
+  ],
+  "titleOptions": [
+    "Real Estate Due Diligence Checklist: Title, Survey, Leases and Zoning",
+    "How to Do Due Diligence on a Commercial Property Acquisition",
+    "Buying Commercial Real Estate? The Diligence Checklist"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Buying a commercial property means doing diligence on three things at once: a physical building, a legal title, and, if it earns rent, an income stream tied to leases. Each one has its own checklist. I'm Tim Carter with VDR.ai. Here's how to work through title, survey, leases, condition, zoning and the lender.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Corporate M&A diligence is mostly about verifying financial statements, contracts and an operating business. Real estate carries those same questions, then adds two categories with no direct corporate-deal analogue: legal title to a specific parcel of land, and the physical condition of the structure sitting on it. Title and survey run on their own track, through a title company and a surveyor. Environmental and condition reviews usually go to licensed engineering and environmental firms.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Title review starts with the title commitment from a title insurance company. It lists the exceptions: easements, liens, covenants and other encumbrances the eventual title policy won't cover unless they're removed or affirmatively insured over. Check every Schedule B exception against the underlying recorded document, not just its one-line description. Then run the searches: UCC fixture filings against the property, judgments and liens against the seller entity, and mechanic's liens and pending litigation.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Next, cross-check an ALTA survey against the title commitment. Easements, encroachments, setbacks and access points on the survey should match the title exceptions. Discrepancies are common. Resolve them before closing; don't treat them as immaterial. Encroachments deserve particular attention. A structure crossing a property line, even by a small margin, can affect insurability, resale and future development rights. Find out whether it's covered by an existing easement, needs a new easement or license agreement, or is a genuine defect to negotiate with the seller or the neighbor.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "For income-producing property, the rent roll is the starting point, but never rely on it alone. Abstract each material lease: rent, escalations, term, renewal options, expansion or contraction rights, exclusive-use provisions, and any tenant improvement or landlord obligations. Then compare each abstract line by line against the rent roll, looking for discrepancies.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "Tenant estoppel certificates get each tenant to independently confirm what the seller has represented: current rent, the security deposit held, any landlord defaults, and any side letters or amendments that weren't disclosed. Collecting signed estoppels, especially from anchor tenants, is frequently the slowest step in the whole timeline, and often a closing condition. So send the requests early, as soon as lease abstracting is underway. And review at least two to three years of CAM reconciliations. Unreconciled common area maintenance is a common source of disputes between a new landlord and existing tenants.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own rather than rely on the seller's. Lender and buyer liability protection generally depends on the assessment being done within the buyer's own diligence period. A Phase I reviews historical use, regulatory database listings and site conditions, without physical sampling. If it identifies a recognized environmental condition, a Phase II is typically triggered: actual soil or groundwater sampling. So build time into the diligence period for a Phase II. Don't assume a clean Phase I going in.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Then the building itself. A property condition report covers the physical systems: roof, structure, heating and cooling, electrical, plumbing, life safety and ADA compliance. It typically estimates near-term and long-term capital needs, and lenders frequently require it. Review it against the seller's own maintenance and capital expenditure records, three to five years of them, along with the deferred maintenance list.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Next, zoning. Confirm the current use is legally permitted: outright, subject to conditions, or grandfathered as a legal non-conforming use. Get it in writing, with a zoning confirmation letter. If the property relies on a variance, a special use permit or non-conforming status, ask what happens if the improvements are damaged beyond a threshold, or the use stops for a while. Many jurisdictions terminate non-conforming rights under those conditions. And match the certificate of occupancy to the building's actual use. A mismatch, even one that predates the seller, can become your problem after closing.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "The financial review focuses on operating statements, tax assessments and expense pass-throughs. Review trailing three-year operating statements alongside the rent roll and the CAM reconciliations, to confirm that reported net operating income is supportable, not inflated by one-time items or deferred expenses. With acquisition financing, the lender runs a parallel diligence process: often its own appraisal, its own environmental and condition reports or reliance letters on yours, and its own title and survey review.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "Diligence periods commonly run 30 to 60 days for commercial acquisitions, depending on asset complexity, tenant count, and whether a Phase II or lender-required reports are needed. Larger assets, or deals that need rezoning confirmation, often run longer. So coordinate with the lender early, and watch the financing contingency deadline, so your diligence period doesn't close before underwriting is complete.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "point",
+      "text": "All of it lands in one data room: leases, title documents, surveys and inspection reports. AI-assisted review can route each one into the right folder and flag likely lease abstract fields for a reviewer to confirm. It doesn't replace review of title exceptions, survey conditions or lease terms by qualified counsel and consultants.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n13",
+      "role": "close",
+      "text": "So: title and survey, leases, environment and condition, zoning, then the numbers and the lender. Start the slow items early, and resolve discrepancies before closing. I'm Tim Carter with VDR.ai. Thanks for watching.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Tim Carter · VDR.ai",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "commercial office building exterior",
+          "modern commercial building facade",
+          "office building aerial"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Corporate M&A vs real estate",
+        "nodes": [
+          "Corporate M&A: financial statements, contracts, an operating business",
+          "Real estate: the same, plus legal title and physical condition"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Who does the work",
+        "nodes": [
+          "Title and survey: title company and surveyor",
+          "Environmental and condition: licensed engineering and environmental firms"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing property documents desk",
+          "real estate contract signing pen",
+          "documents folder desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.18,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The title commitment",
+        "nodes": [
+          "Lists exceptions: easements, liens, covenants, encumbrances",
+          "Not covered unless removed or affirmatively insured over",
+          "Review each Schedule B exception against the recorded document"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Title searches",
+        "nodes": [
+          "UCC fixture filings against the property",
+          "Judgments and liens against the seller entity",
+          "Mechanic's liens and pending litigation"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "land surveyor equipment",
+          "surveying instrument field",
+          "land survey tripod"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.16,
+      "to": 0.45,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Survey-to-title cross-check",
+        "nodes": [
+          "ALTA/NSPS survey",
+          "Title commitment exceptions",
+          "Resolve discrepancies before closing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.45,
+      "to": 0.66,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A structure crossing a property line, even by a small margin, can affect insurability, resale and future development rights.",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where an encroachment exists",
+        "nodes": [
+          "Covered by an existing easement?",
+          "Needs a new easement or license agreement?",
+          "A genuine defect to negotiate?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.25,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on laptop screen",
+          "financial spreadsheet monitor",
+          "data table on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.25,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Abstract each material lease",
+        "nodes": [
+          "Rent, escalations and term",
+          "Renewal, expansion and contraction rights",
+          "Exclusive-use provisions",
+          "Tenant improvement and landlord obligations",
+          "Compared line by line against the rent roll"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.16,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "signing document pen close up",
+          "hand signing paper",
+          "pen signature paper"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.16,
+      "to": 0.48,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Tenant estoppels confirm",
+        "nodes": [
+          "Current rent",
+          "Security deposit held",
+          "Any landlord defaults",
+          "Side letters or amendments not disclosed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.48,
+      "to": 0.72,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Collecting signed estoppels is frequently the slowest step in the timeline. Request them early.",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "CAM reconciliations",
+        "nodes": [
+          "Review at least 2–3 years",
+          "Pass-throughs billed and reconciled per the lease",
+          "Unreconciled CAM: a common source of disputes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "industrial site aerial",
+          "old factory building exterior",
+          "industrial land aerial view"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0.15,
+      "to": 0.42,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Phase I Environmental Site Assessment",
+        "nodes": [
+          "Standard on nearly every commercial acquisition",
+          "Commissioned by the buyer, not relied on from the seller",
+          "Historical use, regulatory databases, site conditions"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.42,
+      "to": 0.78,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Phase I vs Phase II",
+        "nodes": [
+          "Phase I: records and site-condition review, no sampling",
+          "Phase II: soil or groundwater sampling, triggered by Phase I findings"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n07",
+      "from": 0.78,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Build time into the diligence period for a Phase II. Don't assume a clean Phase I going in.",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.29,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Property condition report",
+        "nodes": [
+          "Roof and structure",
+          "HVAC, electrical and plumbing",
+          "Life safety and ADA compliance",
+          "Near-term and long-term capital needs"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.29,
+      "to": 0.7,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n08",
+      "from": 0.7,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Check it against",
+        "nodes": [
+          "Seller's maintenance records",
+          "Capital expenditure history, 3–5 years",
+          "Deferred maintenance list and cost estimates"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "city street buildings aerial",
+          "city planning map",
+          "urban buildings aerial"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n09",
+      "from": 0.14,
+      "to": 0.4,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Is the current use permitted?",
+        "nodes": [
+          "Outright, or subject to conditions",
+          "Grandfathered: legal non-conforming use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n09",
+      "from": 0.4,
+      "to": 0.75,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Relying on a variance or non-conforming status?",
+        "nodes": [
+          "What if the improvements are damaged beyond a threshold?",
+          "What if the use stops for a period of time?",
+          "Many jurisdictions terminate non-conforming rights"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n09",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Zoning documents",
+        "nodes": [
+          "Zoning confirmation letter",
+          "Certificate of occupancy, matched to actual use"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.15,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calculator financial documents desk",
+          "accounting documents calculator",
+          "financial report paper desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n10",
+      "from": 0.15,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Is reported NOI supportable?",
+        "nodes": [
+          "Trailing 3-year operating statements",
+          "Rent roll and CAM reconciliations",
+          "Not inflated by one-time items or deferred expenses"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n10",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "The lender's parallel diligence",
+        "nodes": [
+          "Its own appraisal",
+          "Environmental and condition reports, or reliance letters",
+          "Its own title and survey review"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.45,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diligence periods commonly run 30 to 60 days for commercial acquisitions.",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n11",
+      "from": 0.45,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Coordinate the timeline",
+        "nodes": [
+          "Lender diligence and underwriting",
+          "Financing contingency deadline and extensions",
+          "Longer for complex assets or rezoning"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s34",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Real estate diligence checklist",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://vdr.ai/resources/real-estate-diligence-checklist",
+        "queries": [],
+        "text": "",
+        "attribution": "vdr.ai",
+        "selector": ".max-w-3xl",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s35",
+      "segmentId": "n12",
+      "from": 0.22,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "Into one data room",
+        "nodes": [
+          "Leases, title documents, surveys, inspection reports",
+          "AI-assisted routing to folders",
+          "Lease abstract fields flagged for a reviewer"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s36",
+      "segmentId": "n12",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI-assisted review doesn't replace review by qualified counsel and consultants.",
+        "attribution": "Source: VDR.ai"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s37",
+      "segmentId": "n13",
+      "from": 0,
+      "to": 0.75,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s38",
+      "segmentId": "n13",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Diligence-ready data rooms",
+        "attribution": ""
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "Often the slowest step in real estate diligence",
+      "copy": {
+        "title": "Tenant Estoppels: Why You Request Them Early",
+        "text": "Tenant estoppel certificates get each tenant to confirm current rent, the security deposit, landlord defaults and any undisclosed side letters. Collecting them, especially from anchor tenants, is frequently the slowest step in real estate diligence and often a closing condition, so request them early.",
+        "hashtags": [
+          "#RealEstate",
+          "#DueDiligence",
+          "#CommercialRealEstate"
+        ],
+        "youtubeTitle": "Tenant Estoppels: Why You Request Them Early",
+        "youtubeDescription": "Tenant estoppel certificates get each tenant to confirm current rent, the security deposit, landlord defaults and any undisclosed side letters. Collecting them, especially from anchor tenants, is frequently the slowest step in real estate diligence and often a closing condition, so request them early.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nReal estate diligence checklist: https://vdr.ai/resources/real-estate-diligence-checklist\n\nGeneral information, not legal, tax or investment advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Tenant estoppel certificates get each tenant to confirm current rent, the security deposit, landlord defaults and any undisclosed side letters. Collecting them, especially from anchor tenants, is frequently the slowest step in real estate diligence and often a closing condition, so request them early.",
+        "tiktokCaption": "Tenant estoppel certificates get each tenant to confirm current rent, the security deposit, landlord defaults and any undisclosed side letters. Collecting them, especially from anchor tenants, is frequently the slowest step in real estate diligence and often a closing condition, so request them early.",
+        "facebookCaption": "Tenant estoppel certificates get each tenant to confirm current rent, the security deposit, landlord defaults and any undisclosed side letters. Collecting them, especially from anchor tenants, is frequently the slowest step in real estate diligence and often a closing condition, so request them early."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n07"
+      ],
+      "hook": "Phase I or Phase II?",
+      "copy": {
+        "title": "Phase I vs Phase II Environmental Assessment",
+        "text": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own. If it identifies a recognized environmental condition, a Phase II with soil or groundwater sampling is typically triggered, so build time for it into the diligence period.",
+        "hashtags": [
+          "#RealEstate",
+          "#DueDiligence",
+          "#EnvironmentalSiteAssessment"
+        ],
+        "youtubeTitle": "Phase I vs Phase II Environmental Assessment",
+        "youtubeDescription": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own. If it identifies a recognized environmental condition, a Phase II with soil or groundwater sampling is typically triggered, so build time for it into the diligence period.\n\nWatch the full video on our channel.\n\nVDR.ai: https://vdr.ai/\nReal estate diligence checklist: https://vdr.ai/resources/real-estate-diligence-checklist\n\nGeneral information, not legal, tax or investment advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own. If it identifies a recognized environmental condition, a Phase II with soil or groundwater sampling is typically triggered, so build time for it into the diligence period.",
+        "tiktokCaption": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own. If it identifies a recognized environmental condition, a Phase II with soil or groundwater sampling is typically triggered, so build time for it into the diligence period.",
+        "facebookCaption": "A Phase I Environmental Site Assessment is standard on nearly every commercial acquisition, and the buyer should commission its own. If it identifies a recognized environmental condition, a Phase II with soil or groundwater sampling is typically triggered, so build time for it into the diligence period."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Diligence-ready data rooms",
+    "url": "https://vdr.ai/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "30–60 days",
+  "youtube": {
+    "title": "Real Estate Due Diligence Checklist: Title, Survey, Leases and Zoning",
+    "description": "Buying a commercial property means diligence on three things at once: the building, the legal title and, for income-producing property, the leases behind the rent. Tim Carter of VDR.ai walks through the real estate acquisition checklist: title commitments and Schedule B exceptions, the ALTA survey cross-check and encroachments, rent rolls, lease abstracts, tenant estoppels and CAM reconciliations, Phase I and Phase II environmental assessments, property condition reports, zoning and certificates of occupancy, and coordinating with your lender within a diligence period that commonly runs 30 to 60 days.\n\nVDR.ai: https://vdr.ai/\nReal estate diligence checklist: https://vdr.ai/resources/real-estate-diligence-checklist\n\nChapters\n0:00 Intro\n0:20 How it differs from M&A\n0:48 Title commitment\n1:17 Survey and encroachments\n1:51 Rent roll and lease abstracts\n2:14 Estoppels and CAM\n2:49 Phase I and Phase II\n3:25 Property condition\n3:49 Zoning and permitted use\n4:25 Financials and the lender\n4:55 The diligence timeline\n5:18 The data room\n5:40 Wrap-up\n\nGeneral information, not legal, tax or investment advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "real estate due diligence",
+      "commercial real estate",
+      "due diligence checklist",
+      "title and survey",
+      "tenant estoppel",
+      "Phase I environmental site assessment",
+      "virtual data room",
+      "VDR.ai"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "How it differs from M&A"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Title commitment"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Survey and encroachments"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Rent roll and lease abstracts"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Estoppels and CAM"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Phase I and Phase II"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Property condition"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Zoning and permitted use"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Financials and the lender"
+      },
+      {
+        "segmentId": "n11",
+        "label": "The diligence timeline"
+      },
+      {
+        "segmentId": "n12",
+        "label": "The data room"
+      },
+      {
+        "segmentId": "n13",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.0,
+      "crop": "760:840:700:0"
+    },
+    "master": {
+      "kicker": "Real estate diligence",
+      "figure": "30–60 days",
+      "line": "Is that enough time?",
+      "note": "Typical commercial diligence period"
+    },
+    "sh1": {
+      "kicker": "Tenant estoppels",
+      "figure": "Ask early",
+      "line": "Often the slowest step",
+      "note": "Real estate diligence"
+    },
+    "sh2": {
+      "kicker": "Environmental",
+      "figure": "Phase I or II?",
+      "line": "Don't assume it's clean",
+      "note": "Real estate diligence"
+    }
+  }
+}
