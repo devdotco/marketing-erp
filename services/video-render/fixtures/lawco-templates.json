@@ -1,0 +1,1041 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Law.co",
+    "theme": "lawco",
+    "speak": [
+      {
+        "match": "Law\\.co|LAW\\.co",
+        "say": "Law dot co",
+        "display": "Law.co"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "studio",
+    "lookId": "413f3aaff15c4f72bf4c80f35de74a43"
+  },
+  "source": {
+    "url": "https://law.co/templates",
+    "title": "Free legal agreements, contracts & templates",
+    "hash": "lawco-templates-2026-12-31"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://law.co/templates",
+      "title": "Law.co, Free legal agreements, contracts & templates"
+    },
+    {
+      "id": "c1",
+      "url": "https://law.co/docs/drafting",
+      "title": "Law.co Docs, Drafting"
+    },
+    {
+      "id": "c2",
+      "url": "https://law.co/docs/getting-started",
+      "title": "Law.co Docs, Getting started"
+    },
+    {
+      "id": "c3",
+      "url": "https://law.co/ai-contract-drafting",
+      "title": "Law.co, AI contract drafting from your own approved clause library"
+    },
+    {
+      "id": "c4",
+      "url": "https://law.co/blog/ai-for-ndas-employment-contracts-and-contractor-agreements",
+      "title": "Law.co blog, Can You Use AI to Draft NDAs, Employment Contracts, and Contractor Agreements?"
+    },
+    {
+      "id": "c5",
+      "url": "https://law.co/blog/are-ai-generated-contracts-legally-valid",
+      "title": "Law.co blog, Are AI Generated Contracts Legally Valid?"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "An NDA. An engagement letter. An operating agreement. Most of what a practice drafts starts from a familiar shape. I'm Eric Lamanna with Law.co. Today: Law.co's free legal templates, how you turn one into a draft for your matter, and why a licensed attorney still reviews every document before it's used.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with why templates matter at all. NDAs, employment contracts and contractor agreements are often derived from templates, and they follow a boilerplate formula. Even when you add or change clauses, most of them share the same skeletal framework and a lot of very familiar language. Going over them with a fine-toothed comb is time consuming and repetitive, and drafting new ones from scratch isn't the best use of an attorney's day. But boilerplate has a catch. Language that's fine in general may not fit your client's needs or your jurisdiction. So a template is where the work begins, not where it ends.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "That's the idea behind Law.co's template library. It's a growing set of professional starting points: agreements, clauses, letters and checklists. Each one is built to be customized inside Law.co and reviewed by a licensed attorney before use. Three words sum it up. Free: the library costs nothing, and creating a Law.co account to customize and manage the templates is free to get started. Editable: they're drafting starting points you work on inside Law.co. And reviewable: they're built to be tailored and approved by an attorney.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "Who are they for? Licensed attorneys and legal professionals who'll exercise independent judgment in adapting and approving them. They're not meant for consumers looking for legal advice, and they aren't legal advice themselves. Law.co isn't a law firm. The library covers common practice areas. Business and commercial: NDAs, service agreements, vendor contracts, master service agreements and letters of intent. Corporate and transactional: operating agreements, bylaws, resolutions and equity documents. Employment and HR: offer letters, employment and contractor agreements, and policies. Then estate planning, privacy and compliance, and litigation and practice, from engagement letters to demand letters and checklists.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Using one takes four steps. First, choose. Pick a template that fits your matter and your jurisdiction. Second, customize. Tailor the terms, the parties and the clauses inside Law.co, with AI-assisted drafting, so the draft fits the deal in front of you. Third, review. A licensed attorney reviews, edits and approves the document. And fourth, reuse. Save your firm's version as a precedent for future matters, so the next one starts from language you've already approved. That's the whole loop: from a template to a document that's ready to file, with review built in, and nothing that skips the attorney.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Customizing happens in Law.co Draft, the drafting editor in the Law.co app. You start from a template or a blank page, draft with AI suggestions, and export to Word. Community templates shared by other Law.co users are a starting point too. In the Firm workspace you can edit by instruction. Select a passage and say what to change, like make this firmer. The edit comes back as a suggestion, struck and inserted, with its reason and its checks. You accept it or reject it. Nothing is applied silently.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Now, the reuse step is where a firm's own work comes in. Firm templates let you upload your own Word template with fields, fill it from a matter's parties, dates and amounts, and export it with the formatting untouched. The firm library holds your clauses and standard paragraphs, scoped by practice area and jurisdiction, and shared across the firm. Both open from the same sign-in as the Law.co app. And every seat follows the firm's roles, from the firm admin to members and viewers.",
+      "citationIds": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "When the job is a full contract, Law.co can draft it from your own approved clause library instead of generic boilerplate. You enter the deal terms, and Law.co maps them to the right clauses and assembles a complete first draft. Every clause links back to its source in your library, so counsel can confirm exactly what was used. Consistency checks catch conflicting defined terms, references and dates for counsel to resolve. And every draft routes to an attorney for review and approval before it's sent or executed.",
+      "citationIds": [
+        "c3"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "evidence",
+      "text": "Why insist on review, even with a good template? Because AI drafting has real limits. It can hallucinate, presenting something as fact when it isn't, and even the people who build these tools aren't sure exactly why it happens. It can include clauses that aren't binding, or aren't legal. It can drift from your instructions and add terms nobody asked for. It leans on boilerplate that may be wrong for your jurisdiction. And it can lag behind new laws and regulations by weeks or months. None of that means don't use it. It means treat every output as a first draft that needs review, by an attorney, before anyone relies on it.",
+      "citationIds": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "context",
+      "text": "Clients will ask whether an AI-drafted contract even holds up. In the United States, as a general matter, a contract's validity turns on things like mutual voluntarism, a reasonable exchange, contractual authority and lawful subject matter, not on who or what wrote the first draft. For now, AI-generated contracts appear to be held to the same standards as human-drafted ones. That makes the drafting choices yours. Keep a human expert in charge, read every line, be transparent about the use of AI, and check how a tool handles client privacy.",
+      "citationIds": [
+        "c5"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "Which brings it back to judgment. Templates are a starting point, not a substitute for it. In the Firm workspace, nothing goes out until an attorney approves it. An approved document can be sent for e-signature without leaving Law.co, and the signed PDF comes back to the matter. Law.co is AI software for lawyers and legal teams, with attorney review at the center of every workflow.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "So start with a template, and finish with confidence. Create a free Law.co account, pick a starting point for your matter, and make it your own. Then review it the way you'd review anything with your name on it.",
+      "citationIds": [
+        "c0"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna \u00b7 Law.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.2715,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract documents desk closeup",
+          "paper documents folders desk",
+          "stack of documents office desk"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.2715,
+      "to": 0.7034,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why these documents suit templates",
+        "nodes": [
+          "Often derived from templates",
+          "A boilerplate formula",
+          "The same skeletal framework",
+          "Repetitive to check line by line"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.7034,
+      "to": 0.8926,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract paper closeup",
+          "printed document pages closeup",
+          "paper document desk closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n02",
+      "from": 0.8926,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "A template is where the work begins, not where it ends.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.463,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Free legal agreements, contracts & templates",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/templates",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/templates",
+        "selector": "section.svc-hero"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.463,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three words",
+        "nodes": [
+          "Free: the library, and a Law.co account to get started",
+          "Editable: drafting starting points inside Law.co",
+          "Reviewable: tailored and approved by an attorney"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Free legal templates"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.3138,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "About these templates",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/templates",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/templates",
+        "selector": "section.svc-faq"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.3138,
+      "to": 0.686,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Starting points across common practice areas",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/templates",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/templates",
+        "selector": "section.svc-section"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.686,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Six practice areas",
+        "nodes": [
+          "Business & commercial",
+          "Corporate & transactional",
+          "Employment & HR",
+          "Estate planning",
+          "Privacy & compliance",
+          "Litigation & practice"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Free legal templates"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.4521,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From template to filed-ready",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/templates",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/templates",
+        "selector": "section.svc-process"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0.4521,
+      "to": 0.5927,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "lawyer reviewing documents desk",
+          "reviewing contract documents office",
+          "signing documents desk closeup"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.5927,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Then reuse it",
+        "nodes": [
+          "Save the firm's version as a precedent",
+          "The next matter starts from approved language",
+          "Review built in, every time"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, Free legal templates"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.4896,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Law.co Draft",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/drafting",
+        "selector": "section#draft-classic"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.4896,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Edit by instruction, as tracked changes",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/drafting",
+        "selector": "section#suggestions"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.4418,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.4418,
+      "to": 0.7011,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Firm library",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/drafting",
+        "selector": "section#library"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n07",
+      "from": 0.7011,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Roles and seats",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/getting-started",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/getting-started",
+        "selector": "section#roles"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.2402,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract signing pen closeup",
+          "business contract document closeup",
+          "documents on desk office"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.2402,
+      "to": 0.6258,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "From deal terms to reviewed draft",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/ai-contract-drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/ai-contract-drafting",
+        "selector": "section.svc-process"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0.6258,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before it leaves the firm",
+        "nodes": [
+          "Consistency checks: defined terms, references, dates",
+          "Every draft routes to an attorney",
+          "Approved before it's sent or executed"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Law.co, AI contract drafting"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.1527,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen text closeup",
+          "typing text document laptop screen",
+          "computer screen text scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.1527,
+      "to": 0.7673,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Where AI drafting falls short",
+        "nodes": [
+          "Hallucinations: presented as fact, but not",
+          "Clauses that aren't binding, or aren't legal",
+          "Drift from your instructions",
+          "Boilerplate wrong for your jurisdiction",
+          "A lag behind new laws: weeks or months"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.7673,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Treat every output as a first draft that needs review.",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.1199,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "fountain pen on paper",
+          "pen lying on document",
+          "contract document on table"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.1199,
+      "to": 0.5228,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What makes a contract valid (US, generally)",
+        "nodes": [
+          "Mutual voluntarism",
+          "A reasonable exchange",
+          "Contractual authority",
+          "Lawful subject matter"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog \u00b7 General information, not legal advice"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.5228,
+      "to": 0.7007,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "AI-generated contracts are held to the same standards as human-generated ones: no more, and no less.",
+        "attribution": "Law.co blog, Are AI Generated Contracts Legally Valid?"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n10",
+      "from": 0.7007,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Good practice with AI drafts",
+        "nodes": [
+          "Keep a human expert in charge",
+          "Read every line",
+          "Be transparent about the use of AI",
+          "Check how a tool handles client privacy"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Background: Law.co blog"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3809,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Drafting",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/drafting",
+        "selector": "header.docs-head"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.3809,
+      "to": 0.6856,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "E-signature",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://law.co/docs/drafting",
+        "queries": [],
+        "text": "",
+        "attribution": "law.co/docs/drafting",
+        "selector": "section#signature"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n11",
+      "from": 0.6856,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.7424,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s33",
+      "segmentId": "n12",
+      "from": 0.7424,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Start with a template",
+        "attribution": "Create a free account: law.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n05"
+      ],
+      "hook": "A legal template in four steps",
+      "copy": {
+        "youtubeTitle": "Legal Templates in Four Steps: Choose, Customize, Review, Reuse",
+        "youtubeDescription": "Law.co's free legal templates work in four steps: choose a template that fits your matter and jurisdiction, customize it inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nFree legal templates: https://law.co/templates\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Law.co's free legal templates work in four steps: choose a template that fits your matter and jurisdiction, customize it inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent. General information, not legal advice.",
+        "tiktokCaption": "Law.co's free legal templates work in four steps: choose a template that fits your matter and jurisdiction, customize it inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent. General information, not legal advice.",
+        "facebookCaption": "Law.co's free legal templates work in four steps: choose a template that fits your matter and jurisdiction, customize it inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent. General information, not legal advice.",
+        "title": "Legal Templates in Four Steps: Choose, Customize, Review, Reuse",
+        "text": "Law.co's free legal templates work in four steps: choose a template that fits your matter and jurisdiction, customize it inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent.",
+        "hashtags": [
+          "#LegalTemplates",
+          "#LegalTech",
+          "#Lawyers"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n09"
+      ],
+      "hook": "Why every AI draft needs an attorney's review",
+      "copy": {
+        "youtubeTitle": "Why AI-Drafted Contracts Still Need an Attorney's Review",
+        "youtubeDescription": "AI drafting has real limits: it can hallucinate, include clauses that aren't binding or aren't legal, drift from your instructions, lean on boilerplate that's wrong for your jurisdiction, and lag behind new laws. Treat every output as a first draft that an attorney reviews.\n\nFull video on the Law.co channel.\n\nLaw.co: https://law.co/\nFree legal templates: https://law.co/templates\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "AI drafting has real limits: it can hallucinate, include clauses that aren't binding or aren't legal, drift from your instructions, lean on boilerplate that's wrong for your jurisdiction, and lag behind new laws. Treat every output as a first draft that an attorney reviews. General information, not legal advice.",
+        "tiktokCaption": "AI drafting has real limits: it can hallucinate, include clauses that aren't binding or aren't legal, drift from your instructions, lean on boilerplate that's wrong for your jurisdiction, and lag behind new laws. Treat every output as a first draft that an attorney reviews. General information, not legal advice.",
+        "facebookCaption": "AI drafting has real limits: it can hallucinate, include clauses that aren't binding or aren't legal, drift from your instructions, lean on boilerplate that's wrong for your jurisdiction, and lag behind new laws. Treat every output as a first draft that an attorney reviews. General information, not legal advice.",
+        "title": "Why AI-Drafted Contracts Still Need an Attorney's Review",
+        "text": "AI drafting has real limits: it can hallucinate, include clauses that aren't binding or aren't legal, drift from your instructions, lean on boilerplate that's wrong for your jurisdiction, and lag behind new laws. Treat every output as a first draft that an attorney reviews.",
+        "hashtags": [
+          "#LegalAI",
+          "#ContractDrafting",
+          "#LegalTech"
+        ]
+      }
+    }
+  ],
+  "titleOptions": [
+    "Free Legal Templates for Attorneys: From Starting Point to Attorney-Reviewed Draft",
+    "Legal Templates in Law.co: Choose, Customize, Review, Reuse",
+    "Free Contract Templates for Law Firms, and Why Attorney Review Still Comes First"
+  ],
+  "youtube": {
+    "title": "Free Legal Templates for Attorneys: From Starting Point to Attorney-Reviewed Draft",
+    "description": "Law.co's free legal templates are professional starting points (agreements, clauses, letters and checklists) for attorneys and legal professionals. You customize one inside Law.co with AI-assisted drafting, have a licensed attorney review and approve it, and save the firm's version as a precedent for future matters. This video covers the four steps, Law.co Draft and tracked-change edits, firm templates and clause libraries, where AI drafting falls short, and why attorney review stays central.\n\nLaw.co: https://law.co/\nFree legal templates: https://law.co/templates\nDrafting in Law.co: https://law.co/docs/drafting\nGetting started: https://law.co/docs/getting-started\nAI contract drafting: https://law.co/ai-contract-drafting\nCan you use AI to draft NDAs, employment contracts and contractor agreements?: https://law.co/blog/ai-for-ndas-employment-contracts-and-contractor-agreements\nAre AI-generated contracts legally valid?: https://law.co/blog/are-ai-generated-contracts-legally-valid\n\nChapters\n0:00 Intro\n0:17 Why templates matter\n0:50 The template library\n1:21 Who it's for, and practice areas\n2:03 Four steps: choose, customize, review, reuse\n2:38 Customizing in Law.co Draft\n3:07 Firm templates and the firm library\n3:35 Drafting from your clause library\n4:04 Where AI drafting falls short\n4:38 Do AI-drafted contracts hold up?\n5:10 Attorney review stays central\n5:31 Wrap-up\n\nGeneral information, not legal advice.\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "LegalTemplates",
+      "FreeLegalTemplates",
+      "ContractTemplates",
+      "AIContractDrafting",
+      "LegalAI",
+      "LawFirm",
+      "LegalTech",
+      "Lawco"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why templates matter"
+      },
+      {
+        "segmentId": "n03",
+        "label": "The template library"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Who it's for, and practice areas"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Four steps: choose, customize, review, reuse"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Customizing in Law.co Draft"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Firm templates and the firm library"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Drafting from your clause library"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Where AI drafting falls short"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Do AI-drafted contracts hold up?"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Attorney review stays central"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "cta": {
+    "text": "Start with a template",
+    "url": "https://law.co/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Free",
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 11.0,
+      "crop": "900:1000:470:0"
+    },
+    "master": {
+      "kicker": "Legal templates",
+      "figure": "Free",
+      "line": "Not final until reviewed",
+      "note": "Law.co \u00b7 Free legal templates"
+    },
+    "sh1": {
+      "kicker": "Legal templates",
+      "figure": "Review built in",
+      "line": "Template in, approved draft out",
+      "note": "Law.co \u00b7 Free legal templates"
+    },
+    "sh2": {
+      "kicker": "AI drafting",
+      "figure": "Not binding?",
+      "line": "Why AI drafts need review",
+      "note": "Law.co \u00b7 General information"
+    }
+  }
+}
