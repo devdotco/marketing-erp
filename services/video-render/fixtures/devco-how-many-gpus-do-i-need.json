@@ -1,0 +1,1050 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "DEV.co",
+    "theme": "devco",
+    "speak": [
+      {
+        "match": "DEV\\.co",
+        "say": "Dev dot co",
+        "display": "DEV.co"
+      },
+      {
+        "match": "KV cache",
+        "say": "K V cache",
+        "display": "KV cache"
+      },
+      {
+        "match": "FP16",
+        "say": "F P sixteen",
+        "display": "FP16"
+      },
+      {
+        "match": "FP8",
+        "say": "F P eight",
+        "display": "FP8"
+      },
+      {
+        "match": "INT4",
+        "say": "int four",
+        "display": "INT4"
+      },
+      {
+        "match": "H100",
+        "say": "H one hundred",
+        "display": "H100"
+      },
+      {
+        "match": "A100",
+        "say": "A one hundred",
+        "display": "A100"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "presenter": {
+    "person": "nate",
+    "setting": "plant",
+    "lookId": "73b40d0eb5654fc3baf1e62580d0eae1"
+  },
+  "source": {
+    "url": "https://hardware.co/blog/how-many-gpus-do-i-need",
+    "title": "How Many GPUs Will I Need for Custom AI | hardware.co",
+    "hash": "devco-how-many-gpus-do-i-need-2026-12-31"
+  },
+  "citations": [
+    {
+      "id": "c1",
+      "url": "https://hardware.co/blog/how-many-gpus-do-i-need",
+      "title": "hardware.co, How Many GPUs Will I Need for Custom AI (fetched 2026-12-31)"
+    }
+  ],
+  "titleOptions": [
+    "How Many GPUs Do You Need for AI? The Sizing Math to Run First",
+    "Four GPUs, Not Eight: Sizing On-Prem LLM Hardware",
+    "GPU Sizing for LLMs: Weights, Context, Concurrency"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Sizing GPUs from a vendor's reference architecture is the first mistake. You sign for eight GPUs when four would carry the workload for the next two years. I'm Nate Nead with DEV.co. Here's the short sizing math to run before you talk to anyone.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "A reference architecture is built around the biggest model you might ever run, at the longest context length that fits on a slide, with headroom for a batch size you'll never hit. It's four numbers you already know: the model you want to serve, how many people use it at once, how long the prompts and answers are, and how fast the first token has to come back. Everything else comes from those.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "point",
+      "text": "Start with model weights, not model names. A good working rule for serving in half precision is about 2 gigabytes of GPU memory per billion parameters. So a 70 billion parameter model lands near 140 gigabytes in FP16. That's two A100 cards with 80 gigabytes each, just for inference. And weights are the floor, not the ceiling. You also need room for the KV cache, one to two gigabytes of framework overhead, and a safety margin. Plan weights at 60 to 70 percent of a card's memory, not 95.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "point",
+      "text": "Quantization is the first lever to pull. Take a 70 billion parameter model. In FP16, its weights need about 140 gigabytes. Drop to FP8, and they halve to around 70. Go to INT4, and they're around 40 gigabytes, small enough for a single 80 gigabyte card, with room for everything else. Moving from FP16 to FP8 costs a little quality on most tasks, and doubles the largest batch that fits on the same hardware at the same latency budget. That one decision often turns a four-GPU answer into a two-GPU answer.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "point",
+      "text": "Context length is the hidden multiplier. The KV cache grows in line with context length, and in line with the number of requests running at once. At long context, it can outgrow the weights themselves. One 128,000-token request on a 70 billion parameter model takes about 40 gigabytes of KV cache on its own. Put several users at that length, and the cache can outweigh the model itself.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "point",
+      "text": "Three things cut that down before you buy more GPUs. First, pick models with grouped-query attention. It cuts the cache per token by roughly eight times compared with standard multi-head attention, at the same quality. Second, cap your real context length. Most production prompts run 2,000 to 8,000 tokens, not the model's maximum. Third, use continuous batching and paged attention. Those belong to the serving stack, not the hardware. The gain is large, and the hardware cost is zero.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "point",
+      "text": "So far, that's memory. Memory gets the model loaded. Throughput and latency decide how many GPUs you need to serve it. Throughput is the total tokens per second across every user. Latency is how long one person waits for the first token, and for each one after it. Single-user benchmarks give you a floor. On a 7 billion parameter model in FP8, one H100 delivers around 165 tokens per second for one user, with a median time to first token near 31 milliseconds. With continuous batching, total throughput is much higher, because the GPU spends most of its time waiting on memory reads, not math.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "point",
+      "text": "Here's the method. Pick the per-user speed you need: 20 to 40 tokens per second feels fluid in a chat window, and agents and batch jobs tolerate less. Multiply by your peak concurrent users. Divide by the measured throughput per GPU for your model, quantization and context length. Round up, then add one GPU of headroom for cache spikes. Example: a 70 billion parameter chat model in FP8, with 30 users at 25 tokens per second each. That's about 750 tokens per second. A four-GPU H100 node with continuous batching gets you there. Eight GPUs is a 100 percent markup.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "point",
+      "text": "Then match the GPU to the job, not the brochure. Inference is limited by memory bandwidth, not raw compute. One H100 version ships with 80 gigabytes at 3.35 terabytes per second, and draws up to 700 watts. The 94 gigabyte version offers nearly 4,000 gigabytes per second at 400 watts. For most on-prem workloads, those extra 14 gigabytes matter more than the headline compute number. Training is different: Meta pushed Llama 3 training past 16,000 H100s for its 405 billion parameter model. Fine-tuning open models is mostly inference sizing, plus a job that borrows the same hardware overnight.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "point",
+      "text": "Size the system you'll actually run. A reference architecture assumes your worst day is every day. Buy for the second-worst hour of a normal month, and let the serving stack queue through the one bad hour, instead of paying for hardware that sits idle the other 719. Before you commit, run a week of representative prompts through the candidate model at the candidate quantization, and measure median and 95th percentile latency. If the 95th percentile is within budget, your sizing is right.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "point",
+      "text": "Then write down five numbers: the model and its quantization, input and output length at the 95th percentile, peak concurrent users, the per-user token rate, and the time to first token you'll accept. Multiply through. If the result fits in one box of two to eight GPUs, that's a single-node build. If it spills past one node, the network becomes part of the sizing.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Either way, the answer is almost always smaller than the first configuration a vendor sends you, and you can defend it on paper. I'm Nate Nead with DEV.co. Bring your own number to the conversation.",
+      "citationIds": [
+        "c1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Nate Nead · DEV.co",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server racks aisle",
+          "server rack blinking lights",
+          "server room racks"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.35,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Four numbers you already know",
+        "nodes": [
+          "The model you want to serve",
+          "How many people use it at once",
+          "How long the prompts and answers are",
+          "How fast the first token must come back"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.33,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of GPU memory per billion parameters, serving in half precision",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "GB per billion parameters",
+            "value": 2,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " GB",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Working rule · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.33,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "70B model in FP16 — ~140 GB — of weights alone",
+          "Two A100 cards — 2 × 80 GB — just for inference"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Weights are the floor, not the ceiling",
+        "nodes": [
+          "Model weights",
+          "KV cache",
+          "1–2 GB framework overhead",
+          "A safety margin",
+          "Plan weights at 60–70% of a card, not 95%"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "computer chip circuit board macro",
+          "server motherboard close up",
+          "processor chip macro"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.18,
+      "to": 0.72,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Weights of a 70B model, by precision",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "FP16",
+            "value": 140,
+            "citationId": "c1"
+          },
+          {
+            "label": "FP8",
+            "value": 70,
+            "citationId": "c1"
+          },
+          {
+            "label": "INT4",
+            "value": 40,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " GB",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Approximate · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "One decision often turns a four-GPU answer into a two-GPU answer.",
+        "attribution": "FP16 → FP8 · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.4,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "Context piles memory on top of the weights",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://hardware.co/blog/how-many-gpus-do-i-need",
+        "queries": [],
+        "text": "",
+        "attribution": "hardware.co/blog/how-many-gpus-do-i-need",
+        "selector": "figure:not(.onsite-chart) img"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.4,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of KV cache for one 128K-token request on a 70B model",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "GB of KV cache",
+            "value": 40,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " GB",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Approximate · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.76,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Cut the cache before you buy GPUs",
+        "nodes": [
+          "Grouped-query attention: ~8x less cache per token",
+          "Cap context: most prompts are 2K–8K tokens",
+          "Continuous batching + paged attention: zero hardware cost"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "programming code on computer screen",
+          "code scrolling monitor",
+          "software code screen dark"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n07",
+      "from": 0.27,
+      "to": 0.52,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "Throughput — tokens per second — across every user",
+          "Latency — time to first token — and each token after"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0.52,
+      "to": 0.84,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "tokens per second for one user · 7B model, FP8, one H100 SXM · median first token ~31 ms",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "tokens per second",
+            "value": 165,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Single-user benchmark · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.84,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center servers cables",
+          "server room network cables",
+          "data center corridor"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "",
+        "nodes": [
+          "Per-user speed: 20–40 tokens/s",
+          "× peak concurrent users",
+          "÷ measured tokens/s per GPU",
+          "Round up, +1 GPU for cache spikes"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.55,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "tokens per second for 30 users at 25 each · 70B chat model, FP8",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "tokens per second",
+            "value": 750,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Worked example · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "4 × H100 — one node — gets you there",
+          "8 GPUs — 100% markup — for margin you didn't ask for"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.18,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center server rack lights",
+          "rack servers close up",
+          "server racks in data center"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.18,
+      "to": 0.58,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Memory bandwidth, not compute",
+        "nodes": [
+          "H100 SXM — 80 GB at 3.35 TB/s — up to 700 W",
+          "H100 NVL — 94 GB at ~4,000 GB/s — 400 W"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n09",
+      "from": 0.58,
+      "to": 0.76,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more memory on the H100 NVL: what matters most on-prem",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "GB",
+            "value": 14,
+            "citationId": "c1"
+          }
+        ],
+        "unit": " GB",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0.76,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "H100 GPUs Meta used to train Llama 3 405B",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "H100s",
+            "value": 16000,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "+",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data center hallway servers",
+          "server racks blinking leds",
+          "cloud server room"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0.28,
+      "to": 0.58,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Buy for the second-worst hour of a normal month.",
+        "attribution": "Let the serving stack queue through the bad hour · Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.58,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Before you commit",
+        "nodes": [
+          "Run a week of representative prompts",
+          "Candidate model, candidate quantization",
+          "Measure median and 95th percentile latency",
+          "95th percentile in budget? The sizing is right"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five numbers before a quote",
+        "nodes": [
+          "Model and quantization",
+          "Input and output length (95th percentile)",
+          "Peak concurrent users",
+          "Per-user token rate",
+          "Acceptable time to first token"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "",
+        "nodes": [
+          "2–8 GPUs — single node — one box",
+          "Past one node — cluster — the network joins the sizing"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: hardware.co"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.83,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0.83,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Size your AI workload before you buy",
+        "attribution": "DEV.co · dev.co"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "30 users, 750 tokens/s: four GPUs, not eight",
+      "copy": {
+        "youtubeTitle": "How Many GPUs for 30 Chat Users? Four, Not Eight",
+        "youtubeDescription": "Size GPUs from throughput: pick a per-user speed, multiply by peak users, divide by measured tokens per second per GPU, then add one GPU of headroom. A 70B chat model in FP8 for 30 users at 25 tokens per second needs about 750 tokens per second: a four-GPU H100 node with continuous batching.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nFull guide: https://hardware.co/blog/how-many-gpus-do-i-need\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Size GPUs from throughput: pick a per-user speed, multiply by peak users, divide by measured tokens per second per GPU, then add one GPU of headroom. A 70B chat model in FP8 for 30 users at 25 tokens per second needs about 750 tokens per second: a four-GPU H100 node with continuous batching.",
+        "tiktokCaption": "Size GPUs from throughput: pick a per-user speed, multiply by peak users, divide by measured tokens per second per GPU, then add one GPU of headroom. A 70B chat model in FP8 for 30 users at 25 tokens per second needs about 750 tokens per second: a four-GPU H100 node with continuous batching.",
+        "facebookCaption": "Size GPUs from throughput: pick a per-user speed, multiply by peak users, divide by measured tokens per second per GPU, then add one GPU of headroom. A 70B chat model in FP8 for 30 users at 25 tokens per second needs about 750 tokens per second: a four-GPU H100 node with continuous batching.",
+        "title": "How Many GPUs for 30 Chat Users? Four, Not Eight",
+        "text": "Size GPUs from throughput: pick a per-user speed, multiply by peak users, divide by measured tokens per second per GPU, then add one GPU of headroom. A 70B chat model in FP8 for 30 users at 25 tokens per second needs about 750 tokens per second: a four-GPU H100 node with continuous batching.",
+        "hashtags": [
+          "#GPU",
+          "#LLM",
+          "#AIInfrastructure"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n04"
+      ],
+      "hook": "FP16 to FP8 halves a 70B model's memory",
+      "copy": {
+        "youtubeTitle": "FP16 vs FP8 vs INT4: How Quantization Cuts Your GPU Count",
+        "youtubeDescription": "A 70B model's weights need about 140 GB in FP16, around 70 GB in FP8 and around 40 GB in INT4. Moving from FP16 to FP8 costs a little quality on most tasks, doubles the batch that fits, and often turns a four-GPU answer into a two-GPU answer.\n\nWatch the full video on our channel.\n\nDEV.co: https://dev.co/\nFull guide: https://hardware.co/blog/how-many-gpus-do-i-need\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A 70B model's weights need about 140 GB in FP16, around 70 GB in FP8 and around 40 GB in INT4. Moving from FP16 to FP8 costs a little quality on most tasks, doubles the batch that fits, and often turns a four-GPU answer into a two-GPU answer.",
+        "tiktokCaption": "A 70B model's weights need about 140 GB in FP16, around 70 GB in FP8 and around 40 GB in INT4. Moving from FP16 to FP8 costs a little quality on most tasks, doubles the batch that fits, and often turns a four-GPU answer into a two-GPU answer.",
+        "facebookCaption": "A 70B model's weights need about 140 GB in FP16, around 70 GB in FP8 and around 40 GB in INT4. Moving from FP16 to FP8 costs a little quality on most tasks, doubles the batch that fits, and often turns a four-GPU answer into a two-GPU answer.",
+        "title": "FP16 vs FP8 vs INT4: How Quantization Cuts Your GPU Count",
+        "text": "A 70B model's weights need about 140 GB in FP16, around 70 GB in FP8 and around 40 GB in INT4. Moving from FP16 to FP8 costs a little quality on most tasks, doubles the batch that fits, and often turns a four-GPU answer into a two-GPU answer.",
+        "hashtags": [
+          "#Quantization",
+          "#LLM",
+          "#GPU"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Size your AI workload before you buy",
+    "url": "https://dev.co/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "How Many GPUs Do You Need for AI? The Sizing Math to Run First",
+    "description": "How many GPUs does your AI workload actually need? Usually fewer than the first configuration a vendor sends. Nate Nead of DEV.co walks through the sizing math: model weights at each precision (about 140 GB for a 70B model in FP16, 70 GB in FP8, 40 GB in INT4), how context length and concurrency grow the KV cache, and how per-user speed and peak users turn into a GPU count, with a worked example of 30 users on a four-GPU H100 node.\n\nDEV.co: https://dev.co/\nFull guide: https://hardware.co/blog/how-many-gpus-do-i-need\n\nChapters\n0:00 Intro\n0:14 Four numbers you already know\n0:36 Start with model weights\n1:09 Quantization: FP16, FP8, INT4\n1:44 Context length and the KV cache\n2:09 Three ways to cut the cache\n2:40 Throughput and latency\n3:19 The GPU count, worked through\n3:59 Match the GPU to the job\n4:41 Size for the hours you run\n5:11 Five numbers before a quote\n5:34 Wrap-up\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "how many GPUs do I need",
+      "GPU sizing",
+      "LLM inference",
+      "on-prem AI",
+      "quantization",
+      "AI hardware",
+      "DEV.co"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Four numbers you already know"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Start with model weights"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Quantization: FP16, FP8, INT4"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Context length and the KV cache"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Three ways to cut the cache"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Throughput and latency"
+      },
+      {
+        "segmentId": "n08",
+        "label": "The GPU count, worked through"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Match the GPU to the job"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Size for the hours you run"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Five numbers before a quote"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Wrap-up"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3
+    },
+    "master": {
+      "kicker": "70B model, 30 users",
+      "from": "8 GPUs",
+      "figure": "4 GPUs",
+      "line": "Are you overbuying?",
+      "note": "750 tokens/s · FP8 · H100 · hardware.co"
+    },
+    "sh1": {
+      "kicker": "30 chat users",
+      "figure": "750 tok/s",
+      "line": "4 GPUs, not 8",
+      "note": "70B model, FP8, 25 tokens/s each · hardware.co"
+    },
+    "sh2": {
+      "kicker": "70B model weights",
+      "from": "140 GB",
+      "figure": "70 GB",
+      "line": "FP16 → FP8",
+      "note": "INT4: ~40 GB · hardware.co"
+    }
+  }
+}
