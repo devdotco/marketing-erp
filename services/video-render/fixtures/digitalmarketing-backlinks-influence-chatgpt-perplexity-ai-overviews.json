@@ -1,0 +1,1003 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "Digital.Marketing",
+    "theme": "digitalmarketing",
+    "speak": [
+      {
+        "match": "Digital\\.Marketing",
+        "say": "Digital dot Marketing",
+        "display": "Digital.Marketing"
+      },
+      {
+        "match": "\\bSE Ranking",
+        "say": "S E Ranking",
+        "display": "SE Ranking"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": true
+  },
+  "source": {
+    "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+    "title": "Do Backlinks Influence ChatGPT, Perplexity and Google AI Overviews",
+    "hash": "digitalmarketing-backlinks-influence-chatgpt-perplexity-ai-overviews-2026-12-31"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Link.Build, Do Backlinks Influence ChatGPT, Perplexity and Google AI Overviews (Timothy Carter, Oct 14, 2026)"
+    },
+    {
+      "id": "c1",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Seer Interactive, 500+ SearchGPT citations vs. Bing and Google top results (via Link.Build)"
+    },
+    {
+      "id": "c2",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "SE Ranking, 129,000 domains, 216,524 pages, 20 niches: referring domains and ChatGPT citations (via Link.Build)"
+    },
+    {
+      "id": "c3",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Greenflag, page-level regression on finance sources (via Link.Build)"
+    },
+    {
+      "id": "c4",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Analysis of 35,000 Perplexity URL citations (via Link.Build)"
+    },
+    {
+      "id": "c5",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Ahrefs, 75,000 brands, signals correlated with AI Overview presence (via Link.Build)"
+    },
+    {
+      "id": "c6",
+      "url": "https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews",
+      "title": "Salt Agency and others, mentions on highly linked pages vs. AI Overview citation (via Link.Build)"
+    }
+  ],
+  "titleOptions": [
+    "Do Backlinks Still Matter for ChatGPT, Perplexity and AI Overviews?",
+    "Mentions vs. Backlinks in AI Search: What the Studies Measured",
+    "Backlinks and AI Citations: ChatGPT, Perplexity, Google AI Overviews"
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Most AI search advice in 2026 boils down to one line: mentions beat links. That's partly true, mostly for one engine, and misleading for the other two. I'm Samuel Edwards with Digital.Marketing. Let's look at what the studies actually measured about backlinks in ChatGPT, Perplexity and Google AI Overviews.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "context",
+      "text": "Start with where each engine gets its sources, because that decides where links can matter. ChatGPT search runs on the Bing index. Perplexity runs a hybrid of its own crawler and Bing. And Google AI Overviews run on Google's own index and Knowledge Graph, with Gemini reading the retrieved passages and choosing what to cite. Three different stacks, so three different answers about links.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "ChatGPT first. Seer Interactive compared more than 500 SearchGPT citations against Bing and Google. 87 percent of the citations matched Bing's top results, against 56 percent for Google. Later replications on different query sets came in lower, but the direction holds. If a page isn't in Bing's index, ChatGPT rarely sees it.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "The biggest study here is SE Ranking's analysis of 129,000 domains, across 216,524 pages in 20 niches. Referring domains were the single strongest predictor of how often a site got cited. Sites with up to 2,500 referring domains averaged 1.6 to 1.8 citations. Sites with more than 350,000 averaged 8.4. And the researchers flagged a threshold around 32,000 referring domains. Above it, citation rates roughly doubled.",
+      "citationIds": [
+        "c2"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "But that's a site-level correlation, not a page-level one. When Greenflag ran a page-level regression on finance sources, a tenfold increase in followed backlinks went with only about 10 percent more ChatGPT citations. And inside the top 500, Domain Rating had no detectable effect. Read together, the pattern looks like this. Links go with getting into the Bing results that ChatGPT draws from. Once a page is in that pool, they do little to move it up. What tends to separate the cited pages is content that's easy to extract, the brand showing up in the retrieved passages, and freshness.",
+      "citationIds": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "Perplexity is where the idea that links don't matter comes closest to true. It pulls from its own crawler of roughly five billion URLs, with the Bing index as a long-tail fallback, then re-ranks candidates for freshness and relevance. One analysis of 35,000 Perplexity citations found that 85 percent of the cited URLs had fewer than 50 backlinks. Only 1.17 percent had between 500 and 1,000. So a page with a modest link profile can still get cited there, and a big-authority page that's gone stale can get skipped.",
+      "citationIds": [
+        "c4"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Freshness, clear structure and topical corroboration carry far more weight there than raw link counts. A page updated last week, with a tight, bottom-line-up-front structure and a few authoritative outbound citations, will often beat an older, more heavily linked rival. Links still help in two indirect ways. They lift pages into the Bing fallback results, and they help Perplexity recognize a brand as a legitimate authority in its topic. So on Perplexity, link spend is hygiene, not a growth lever. Content format and topical depth are the lever.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "For Google AI Overviews, the finding behind most of the commentary in 2026 is Ahrefs' study of 75,000 brands, and the signals that correlate with showing up in AI Overviews. Branded web mentions came in at a Spearman correlation of 0.664. Backlinks came in at 0.218. That's roughly three to one. But Ahrefs is explicit that correlation is not causation, and every factor it measured landed between moderate and weak. Square even the top correlation, and it explains only about 0.44 of the variance.",
+      "citationIds": [
+        "c5"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "There's a second caution. The mentions a brand collects mostly sit on pages that earned their own authority through links. Salt Agency and others report that mentions on highly linked pages correlate with AI Overview citations at roughly 0.70. So mentions beat links doesn't mean stop building links. On AI Overviews, the two travel together. The linked page carries the mention, and the mention is the sentence the model reads about the brand.",
+      "citationIds": [
+        "c6"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "apply",
+      "text": "So how do you split the spend? If ChatGPT is your main surface, prioritize referring-domain diversity on sources Bing can index, and check indexation in Bing Webmaster Tools before you measure anything. The goal is index coverage, not citations per link. If it's Perplexity, cut link spend to maintenance and move the difference into content refreshes, bottom-line-up-front formatting, and placements on the domains Perplexity already favors. If it's AI Overviews, keep building links and layer brand mentions on top. Ideally, the same editorial placement earns both.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "apply",
+      "text": "Across all three, no engine rewards low-quality or paid links. They inherit the spam filters of the index underneath, and a de-indexed source means total invisibility in the answer, not just a lower ranking. So measure what you can actually see. Track share of answer, to know if you're retrieved at all. Track your canonical-URL citation rate, to know if the right page gets chosen. And track refresh-to-citation latency, how fast an updated page replaces the old one in the answer. If none of those move inside a quarter, the brief or the execution was wrong.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Backlinks still shape what each engine cites. They just do it through a longer chain, and a different one on each surface. So spend accordingly. Every study we covered is linked below. And if you want your brand cited in AI answers, that's what we do at Digital.Marketing.",
+      "citationIds": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Samuel Edwards · Digital.Marketing",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.28,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "chatbot conversation computer screen",
+          "ai assistant screen",
+          "artificial intelligence interface screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.28,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where each engine gets its sources",
+        "nodes": [
+          "ChatGPT — Bing index — SearchGPT retrieves, the LLM picks citations",
+          "Perplexity — Own crawler + Bing — Re-ranked for freshness and relevance",
+          "AI Overviews — Google index — Knowledge Graph, then Gemini reads and cites"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "SearchGPT citations that matched each engine's top results",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Bing",
+            "value": 87,
+            "citationId": "c1"
+          },
+          {
+            "label": "Google",
+            "value": 56,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Seer Interactive, 500+ SearchGPT citations, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "server room data center",
+          "data center servers lights",
+          "network servers rack"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.2,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data analytics dashboard screen",
+          "analytics graph laptop screen",
+          "website analytics dashboard laptop"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n04",
+      "from": 0.2,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Average citations by referring domains",
+        "nodes": [
+          "Up to 2,500 referring domains — 1.6–1.8 — average citations per site",
+          "More than 350,000 referring domains — 8.4 — average citations per site"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "referring domains: above this threshold, citation rates roughly doubled",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "referring domains: above this threshold, citation rates roughly doubled",
+            "value": 32000,
+            "citationId": "c2"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: SE Ranking, 129,000 domains, 216,524 pages, 20 niches, via Link.Build (correlation)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.3464,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "more ChatGPT citations with 10× the followed backlinks (page level, finance sources)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "more ChatGPT citations with 10× the followed backlinks (page level, finance sources)",
+            "value": 10,
+            "citationId": "c3"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Greenflag page-level regression, via Link.Build (correlation)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09b",
+      "segmentId": "n05",
+      "from": 0.3464,
+      "to": 0.4723,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "data analytics screen dark",
+          "spreadsheet data computer screen",
+          "statistics on computer screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n05",
+      "from": 0.4723,
+      "to": 0.7541,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n05",
+      "from": 0.7541,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What tends to separate cited pages",
+        "nodes": [
+          "Content that's easy to extract",
+          "Brand named in the retrieved passages",
+          "Freshness"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.24,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "smartphone screen scrolling close up",
+          "scrolling phone screen",
+          "phone screen browsing internet"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n06",
+      "from": 0.24,
+      "to": 0.58,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of cited Perplexity URLs had fewer than 50 backlinks",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of cited Perplexity URLs had fewer than 50 backlinks",
+            "value": 85,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: analysis of 35,000 Perplexity URL citations, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n06",
+      "from": 0.58,
+      "to": 0.75,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "had between 500 and 1,000 backlinks",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "had between 500 and 1,000 backlinks",
+            "value": 1.17,
+            "citationId": "c4"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: analysis of 35,000 Perplexity URL citations, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0.75,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "reading article on tablet",
+          "scrolling website laptop screen",
+          "laptop screen website scrolling"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "What Perplexity weights more than link counts",
+        "nodes": [
+          "Freshness",
+          "Clear structure",
+          "Topical corroboration"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n07",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Links on Perplexity",
+        "nodes": [
+          "Link spend — Hygiene — Bing fallback and brand authority, both indirect",
+          "Format and topical depth — Growth lever — what to invest in instead"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "laptop screen search results",
+          "web browser laptop screen",
+          "browsing internet laptop screen"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n08",
+      "from": 0.14,
+      "to": 0.62,
+      "visual": {
+        "type": "chart",
+        "template": "bar",
+        "title": "Correlation with AI Overview presence (Spearman)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Mentions",
+            "value": 0.664,
+            "citationId": "c5"
+          },
+          {
+            "label": "Backlinks",
+            "value": 0.218,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ahrefs, 75,000 brands, Spearman correlations, via Link.Build. Correlation, not causation"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n08",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of the variance explained by even the top correlation (0.664 squared)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "of the variance explained by even the top correlation (0.664 squared)",
+            "value": 0.44,
+            "citationId": "c5"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Ahrefs, 75,000 brands, Spearman correlations, via Link.Build"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.5,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "correlation of mentions on highly linked pages with AI Overview citations (roughly)",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "correlation of mentions on highly linked pages with AI Overview citations (roughly)",
+            "value": 0.7,
+            "citationId": "c6"
+          }
+        ],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Source: Salt Agency and others, via Link.Build (correlation)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n09",
+      "from": 0.5,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "flow",
+        "title": "",
+        "nodes": [
+          "Highly linked page",
+          "Carries the brand mention",
+          "Read by the AI model"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.14,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "marketing team planning whiteboard",
+          "team meeting laptop planning",
+          "business planning laptop notes"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n10",
+      "from": 0.14,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where to put link spend",
+        "nodes": [
+          "ChatGPT — Referring domains — on Bing-indexable sources; track index coverage",
+          "Perplexity — Maintenance — shift spend to refreshes and formatting",
+          "AI Overviews — Links + mentions — one editorial placement earns both"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "code on computer screen dark",
+          "computer monitor code scrolling",
+          "programming code screen close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n11",
+      "from": 0.3,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Measure what you can see",
+        "nodes": [
+          "Share of answer → retrieved at all?",
+          "Canonical-URL citation rate → right page chosen?",
+          "Refresh-to-citation latency → how fast updates land"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.6462,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n12",
+      "from": 0.6462,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Get your brand cited in AI answers",
+        "attribution": "Every study: link.build/blog"
+      },
+      "caption": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n08"
+      ],
+      "hook": "Mentions vs. backlinks in AI Overviews",
+      "copy": {
+        "youtubeTitle": "Brand Mentions vs. Backlinks in Google AI Overviews",
+        "youtubeDescription": "In Ahrefs' study of 75,000 brands, branded web mentions correlated with AI Overview presence at 0.664 (Spearman), backlinks at 0.218. Roughly three to one, but correlation, not causation: even the top signal explains only about 0.44 of the variance.\n\nFull research and sources: https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews\nLink.Build: https://link.build/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building services: https://seo.co/link-building/\nGenerative engine optimization (GEO): https://seo.co/geo/\nLLM SEO: https://seo.co/llm/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "In Ahrefs' study of 75,000 brands, branded web mentions correlated with AI Overview presence at 0.664 (Spearman), backlinks at 0.218. Roughly three to one, but correlation, not causation: even the top signal explains only about 0.44 of the variance.",
+        "tiktokCaption": "In Ahrefs' study of 75,000 brands, branded web mentions correlated with AI Overview presence at 0.664 (Spearman), backlinks at 0.218. Roughly three to one, but correlation, not causation: even the top signal explains only about 0.44 of the variance.",
+        "facebookCaption": "In Ahrefs' study of 75,000 brands, branded web mentions correlated with AI Overview presence at 0.664 (Spearman), backlinks at 0.218. Roughly three to one, but correlation, not causation: even the top signal explains only about 0.44 of the variance.",
+        "hashtags": [
+          "#AIOverviews",
+          "#SEO",
+          "#Backlinks"
+        ]
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "85% of cited Perplexity URLs had under 50 backlinks",
+      "copy": {
+        "youtubeTitle": "85% of Pages Perplexity Cites Had Under 50 Backlinks",
+        "youtubeDescription": "One analysis of 35,000 Perplexity URL citations found 85% of the cited URLs had fewer than 50 backlinks, and only 1.17% had between 500 and 1,000. Perplexity re-ranks for freshness and relevance, so links are a weak direct signal there.\n\nFull research and sources: https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews\nLink.Build: https://link.build/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building services: https://seo.co/link-building/\nGenerative engine optimization (GEO): https://seo.co/geo/\nLLM SEO: https://seo.co/llm/\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "One analysis of 35,000 Perplexity URL citations found 85% of the cited URLs had fewer than 50 backlinks, and only 1.17% had between 500 and 1,000. Perplexity re-ranks for freshness and relevance, so links are a weak direct signal there.",
+        "tiktokCaption": "One analysis of 35,000 Perplexity URL citations found 85% of the cited URLs had fewer than 50 backlinks, and only 1.17% had between 500 and 1,000. Perplexity re-ranks for freshness and relevance, so links are a weak direct signal there.",
+        "facebookCaption": "One analysis of 35,000 Perplexity URL citations found 85% of the cited URLs had fewer than 50 backlinks, and only 1.17% had between 500 and 1,000. Perplexity re-ranks for freshness and relevance, so links are a weak direct signal there.",
+        "hashtags": [
+          "#Perplexity",
+          "#AISearch",
+          "#LinkBuilding"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "text": "Get your brand cited in AI answers",
+    "url": "https://digital.marketing/"
+  },
+  "syntheticMedia": true,
+  "thumbnailText": "Do links still matter?",
+  "presenter": {
+    "person": "samuel",
+    "setting": "plant",
+    "lookId": "30b5d644900e4e18b01f2b9d11de5ba9"
+  },
+  "youtube": {
+    "description": "Most AI search advice says mentions beat links. The studies say it depends on the engine: ChatGPT search runs on the Bing index, Perplexity leans on freshness more than link counts, and Google AI Overviews correlate with brand mentions that usually sit on well-linked pages. Samuel Edwards walks through the Seer Interactive, SE Ranking, Greenflag, Ahrefs and Salt Agency findings, and where link spend still pays on each surface.\n\nThe link and mention findings are correlations, not proof of cause.\n\nFull research and sources: https://link.build/blog/backlinks-influence-chatgpt-perplexity-ai-overviews\nLink.Build: https://link.build/\nDigital.Marketing: https://digital.marketing/\n\nMore from our network:\nSEO.co: https://seo.co/\nPPC.co: https://ppc.co/\nLink building services: https://seo.co/link-building/\nGenerative engine optimization (GEO): https://seo.co/geo/\nLLM SEO: https://seo.co/llm/\n\nChapters\n0:00 Intro\n0:17 How each engine finds sources\n0:38 ChatGPT and the Bing index\n0:59 Referring domains (SE Ranking)\n1:29 Site level vs. page level\n2:02 Perplexity\n3:05 AI Overviews (Ahrefs)\n3:37 Mentions and links travel together\n4:01 Where to put link spend\n4:33 What to measure\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "backlinks",
+      "AI search",
+      "ChatGPT citations",
+      "Perplexity",
+      "Google AI Overviews",
+      "link building",
+      "generative engine optimization",
+      "Digital.Marketing"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "How each engine finds sources"
+      },
+      {
+        "segmentId": "n03",
+        "label": "ChatGPT and the Bing index"
+      },
+      {
+        "segmentId": "n04",
+        "label": "Referring domains (SE Ranking)"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Site level vs. page level"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Perplexity"
+      },
+      {
+        "segmentId": "n08",
+        "label": "AI Overviews (Ahrefs)"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Mentions and links travel together"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Where to put link spend"
+      },
+      {
+        "segmentId": "n11",
+        "label": "What to measure"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.0,
+      "crop": "760:840:660:0"
+    },
+    "master": {
+      "kicker": "ChatGPT citations matching Bing",
+      "figure": "87%",
+      "line": "Do backlinks still count?",
+      "note": "vs. 56% for Google · Seer Interactive, 500+ SearchGPT citations"
+    },
+    "sh1": {
+      "kicker": "Mentions vs. backlinks",
+      "figure": "3:1",
+      "line": "in AI Overviews",
+      "note": "Spearman 0.664 vs. 0.218 · Ahrefs, 75,000 brands · correlation"
+    },
+    "sh2": {
+      "kicker": "Cited by Perplexity",
+      "figure": "85%",
+      "line": "had under 50 backlinks",
+      "note": "35,000 Perplexity URL citations"
+    }
+  }
+}
