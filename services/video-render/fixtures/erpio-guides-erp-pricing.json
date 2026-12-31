@@ -1,0 +1,1053 @@
+{
+  "version": 2,
+  "format": "AVATAR_HYBRID",
+  "brand": {
+    "name": "ERP.io",
+    "theme": "erpio",
+    "speak": [
+      {
+        "match": "ERP\\.io",
+        "say": "ERP dot I O",
+        "display": "ERP.io"
+      },
+      {
+        "match": "Dynamics 365",
+        "say": "Dynamics three sixty-five",
+        "display": "Dynamics 365"
+      }
+    ],
+    "assets": {},
+    "forbidMoney": false
+  },
+  "presenter": {
+    "person": "eric",
+    "setting": "grey",
+    "lookId": "9d48c923d80942188a5435a62394b946"
+  },
+  "source": {
+    "url": "https://erp.io/guides/erp-pricing",
+    "title": "ERP pricing guide — what these systems actually cost, erp.io",
+    "hash": "erpio-guides-erp-pricing-2026-12-31"
+  },
+  "citations": [
+    {
+      "id": "c0",
+      "url": "https://erp.io/guides/erp-pricing",
+      "title": "ERP pricing guide, erp.io (retrieved Dec 31, 2026). No major mid-market vendor publishes list pricing; built from 63 real quotes; five lines (licence ~20% variance after discounting; implementation median 1.4x first-year licence, >2x variance same scope; integration in about half of quotes, scoped for two systems when buyer runs eight, surfaces month four; own team's time 400–1,200 hours, in no vendor proposal, only eleven of sixty-three tracked it; year three commonly 30–50% above year one); three questions; quarter-end timing; five red flags; we publish our pricing, we do less (no partner margin, narrower product, integration first); sample biased upward, treat medians as upper-middle estimate; 2.1x variance for comparable scope. Internal-time dollar range omitted: guide ($40K–$150K) and study ($40K–$120K at $100/hr) disagree."
+    },
+    {
+      "id": "c1",
+      "url": "https://erp.io/research/erp-pricing-study",
+      "title": "ERP pricing study, erp.io research (updated August 2026, retrieved Dec 31, 2026). 1.4x median implementation multiple; 38% of three-year cost not licence; 63 quotes from prospects and customers 2024–2026; 2.1x spread lowest to highest for comparable scope; vendors NetSuite, Sage Intacct, Acumatica, Dynamics 365 Business Central, Odoo, SAP Business One and erp.io; US mid-market ~$10M–$150M revenue; median change-order variance +27%; internal time from eleven of sixty-three; sample self-selecting, biased upward."
+    },
+    {
+      "id": "c2",
+      "url": "https://erp.io/pricing",
+      "title": "erp.io pricing (retrieved Dec 31, 2026): Starter $20/user/month; every plan starts with 30 days free and no card."
+    },
+    {
+      "id": "c3",
+      "url": "https://erp.io/",
+      "title": "ERP.io homepage"
+    }
+  ],
+  "segments": [
+    {
+      "id": "n01",
+      "role": "hook",
+      "text": "Not one major mid-market ERP vendor publishes list pricing. So most buyers negotiate without knowing where their quote sits. I'm Eric Lamanna with ERP.io. Here's what ERP actually costs, from 63 real quotes that buyers shared with us, and why most people negotiate the wrong line.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n02",
+      "role": "explain",
+      "text": "Why does no vendor publish a price? Because unpublished pricing lets a vendor charge different customers different amounts for the same configuration. That's rational for the vendor, and expensive for the buyer who doesn't know where they sit. And most buyers only ever see their own two quotes. Across those 63 quotes, the spread between the lowest and the highest quote for comparable scope was 2.1 times. The same configuration, quoted to two similar companies, differed by more than two to one. Nothing about the requirements explains that gap. It comes from negotiating position, timing, and information. So knowing where your quote sits is worth real money.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n03",
+      "role": "explain",
+      "text": "First, where the numbers come from. Prospects and customers shared these quotes with us between 2024 and 2026. They cover NetSuite, Sage Intacct, Acumatica, Dynamics 365 Business Central, Odoo, SAP Business One, and our own, for US mid-market companies with roughly $10 million to $150 million in revenue. One honest caveat: most of them came from buyers who felt the number was high. So the sample leans high. Treat the medians as an upper-middle estimate, not the middle of the market.",
+      "citationIds": [
+        "c1"
+      ]
+    },
+    {
+      "id": "n04",
+      "role": "explain",
+      "text": "A real ERP budget has five lines. Vendor proposals typically show two of them, and the other three are where budgets get missed. Line one is the license or subscription, the line everyone negotiates. After discounting, it varies by perhaps 20% between comparable quotes, and vendors rarely move beyond a standard discount band. Line two is implementation. The median is 1.4 times first-year license, and for the same scope it varies by more than two to one. That is where the money and the risk actually are.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n05",
+      "role": "explain",
+      "text": "Line three is integration. It appears in only about half the quotes, and where it does appear, it's usually scoped for two systems when the buyer runs eight. That gap surfaces in month four. So count your systems yourself, and check that the number in the proposal matches. Add it all up, and 38% of three-year cost is something other than the license.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n06",
+      "role": "explain",
+      "text": "In most mid-market implementations, the largest cost is the one nobody will quote you: your own team's time. A mid-market ERP implementation consumes 400 to 1,200 hours of your own people. Four hundred is a light, single-entity project with clean data. Twelve hundred is multi-entity, with data problems. It appears in no vendor proposal, because a vendor can't invoice for it, and including it makes their number look worse. So every proposal compares license to license, and the largest cost on both sides stays invisible. It's the weakest number we have, since only 11 of the 63 companies tracked it. It's still better than leaving it out. And those hours come from the same people who still have to close the books each month.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n07",
+      "role": "explain",
+      "text": "Line five is years two and three. Quotes are built around year one. But seat growth, module additions, and the annual uplift mean year three commonly runs 30 to 50% above year one, for the same business. So ask for a three-year total at your expected headcount, in writing. The quote that looks cheapest in year one is not always the cheapest over three years, and the three-year total is the number worth comparing.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n08",
+      "role": "explain",
+      "text": "Here's where most buyers get it backwards. They spend their effort on the license, the line vendors are least willing to move. Implementation is quoted by a partner with far more discretion and considerably more variance, and it's the larger number. License varies by about 20% between comparable quotes. Implementation for the same scope varies by more than two to one. So negotiate implementation hardest. And plan for change orders: across the sample, the median implementation came in 27% above its original quote.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n09",
+      "role": "explain",
+      "text": "Three questions move an implementation quote. What was your median variance to original quote last year? What happens if we exceed the estimated hours? And will you name the specific people assigned? Partners who answer all three tend to be the ones worth working with, and the answers themselves change the price. Timing matters too. The same configuration, quoted in month one of a quarter and in week twelve, differs materially. That's well known, and still under-used by mid-market buyers, because internal approval cycles are rarely planned around it.",
+      "citationIds": [
+        "c0",
+        "c1"
+      ]
+    },
+    {
+      "id": "n10",
+      "role": "explain",
+      "text": "Five things in a quote should worry you. One, a fixed implementation price given before anyone has examined your data. That's an opening position in a change-order negotiation, not a fixed price. Two, no exclusions section. The exclusions are the part worth reading. A proposal without them has deferred the disagreement, rather than avoided it. Three, integration scoped for fewer systems than you run. Four, year-one pricing with no year-three projection. And five, a refusal to state historical variance. Every project is different usually means they don't measure it, or the number is bad.",
+      "citationIds": [
+        "c0"
+      ]
+    },
+    {
+      "id": "n11",
+      "role": "explain",
+      "text": "So where does ERP.io sit? We publish our prices, which is unusual in this category. Plans start at $20 per user per month, and every plan starts with 30 days free. Our implementation is lighter too, and the honest reason is that we do less: no partner margin, a narrower product, and integration first rather than migration first. A NetSuite implementation covers more ground than ours does. The number worth comparing is three-year total cost against what you actually need.",
+      "citationIds": [
+        "c0",
+        "c2"
+      ]
+    },
+    {
+      "id": "n12",
+      "role": "cta",
+      "text": "Have a quote on your desk? Send it to us with your requirements. We'll tell you where it sits against comparable deals, and which lines have room in them. Start at ERP.io.",
+      "citationIds": [
+        "c0",
+        "c3"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "segmentId": "n01",
+      "from": 0,
+      "to": 1,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Eric Lamanna · ERP.io",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "segmentId": "n02",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "contract papers desk close up",
+          "signing contract pen close up",
+          "invoice documents desk close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "segmentId": "n02",
+      "from": 0.3,
+      "to": 0.66,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "spread between the lowest and highest quote for comparable scope",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Quote spread",
+            "value": 2.1,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing study (63 quotes)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "segmentId": "n02",
+      "from": 0.66,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "The same configuration, quoted to two similar companies, differed by more than two to one.",
+        "attribution": "erp.io, ERP pricing study"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s05",
+      "segmentId": "n03",
+      "from": 0,
+      "to": 0.3,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/research/erp-pricing-study",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": "section.sec-tight.shell",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s06",
+      "segmentId": "n03",
+      "from": 0.3,
+      "to": 0.62,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "63 quotes, 2024 to 2026",
+        "nodes": [
+          "NetSuite",
+          "Sage Intacct",
+          "Acumatica",
+          "Dynamics 365 Business Central",
+          "Odoo",
+          "SAP Business One",
+          "ERP.io"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "US mid-market, roughly $10M to $150M revenue"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s07",
+      "segmentId": "n03",
+      "from": 0.62,
+      "to": 1,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/guides/erp-pricing",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".note",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s08",
+      "segmentId": "n04",
+      "from": 0,
+      "to": 0.27,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five lines in a real ERP budget",
+        "nodes": [
+          "License or subscription",
+          "Implementation",
+          "Integration",
+          "Your own team's time",
+          "Years two and three"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s09",
+      "segmentId": "n04",
+      "from": 0.27,
+      "to": 0.52,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "business documents calculator desk",
+          "calculator paperwork close up",
+          "budget spreadsheet laptop close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s10",
+      "segmentId": "n04",
+      "from": 0.52,
+      "to": 0.8,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "median implementation cost, as a multiple of first-year license",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Implementation",
+            "value": 1.4,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "×",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing study (63 quotes)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s11",
+      "segmentId": "n04",
+      "from": 0.8,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Where the variance is",
+        "nodes": [
+          "License — about 20% between comparable quotes",
+          "Implementation — more than 2× for the same scope"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing study (63 quotes)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s12",
+      "segmentId": "n05",
+      "from": 0,
+      "to": 0.35,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "network cables server rack close up",
+          "ethernet cables patch panel",
+          "data center cables close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s13",
+      "segmentId": "n05",
+      "from": 0.35,
+      "to": 0.68,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Integration, as quoted",
+        "nodes": [
+          "Scoped for — 2 systems",
+          "Buyer runs — 8 systems"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "In about half of quotes · erp.io pricing study"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s14",
+      "segmentId": "n05",
+      "from": 0.68,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "of three-year cost that is not license",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Not license",
+            "value": 38,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing study (63 quotes)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s15",
+      "segmentId": "n06",
+      "from": 0,
+      "to": 0.22,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "spreadsheet on laptop screen close up",
+          "typing on laptop keyboard close up",
+          "office wall clock close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s16",
+      "segmentId": "n06",
+      "from": 0.22,
+      "to": 0.46,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "hours of your own team's time, at the top end. In no vendor proposal.",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Internal hours",
+            "value": 1200,
+            "citationId": "c0"
+          }
+        ],
+        "unit": " hrs",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Range 400–1,200 hours · erp.io pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s17",
+      "segmentId": "n06",
+      "from": 0.46,
+      "to": 0.74,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Your own team's time",
+        "nodes": [
+          "400 hours — light, single entity, clean data",
+          "1,200 hours — multi-entity, data problems"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "Only 11 of 63 companies tracked it"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s18",
+      "segmentId": "n06",
+      "from": 0.74,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Every proposal compares license to license. The largest cost stays invisible.",
+        "attribution": "Your own team's time"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s19",
+      "segmentId": "n07",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "timeline",
+        "title": "Year one is not representative",
+        "nodes": [
+          "1 · Year one: what the quote is built around",
+          "2 · Year two: seat growth, module additions, uplift",
+          "3 · Year three: commonly 30–50% above year one"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s20",
+      "segmentId": "n07",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "calendar on desk with pen",
+          "monthly planner calendar close up",
+          "flipping calendar pages"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s21",
+      "segmentId": "n08",
+      "from": 0,
+      "to": 0.455,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s22",
+      "segmentId": "n08",
+      "from": 0.455,
+      "to": 0.72,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "License varies by 20%. Implementation for the same scope varies by more than 2×.",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s23",
+      "segmentId": "n08",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "chart",
+        "template": "stat",
+        "title": "median change-order variance, above the original implementation quote",
+        "nodes": [],
+        "edges": [],
+        "series": [
+          {
+            "label": "Variance",
+            "value": 27,
+            "citationId": "c1"
+          }
+        ],
+        "unit": "%",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing study (63 quotes)"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s24",
+      "segmentId": "n09",
+      "from": 0,
+      "to": 0.55,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Three questions that move an implementation quote",
+        "nodes": [
+          "Median variance to original quote last year?",
+          "What if we exceed the estimated hours?",
+          "Will you name the people assigned?"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s25",
+      "segmentId": "n09",
+      "from": 0.55,
+      "to": 1,
+      "visual": {
+        "type": "diagram",
+        "template": "comparison",
+        "title": "Same configuration, different timing",
+        "nodes": [
+          "Month one of the quarter — one price",
+          "Week twelve — differs materially"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s26",
+      "segmentId": "n10",
+      "from": 0,
+      "to": 0.6,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Five red flags in a quote",
+        "nodes": [
+          "Fixed price before anyone saw your data",
+          "No exclusions section",
+          "Integration scoped for fewer systems",
+          "No year-three projection",
+          "Won't state historical variance"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s27",
+      "segmentId": "n10",
+      "from": 0.6,
+      "to": 1,
+      "visual": {
+        "type": "broll",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [
+          "highlighting text on paper close up",
+          "reviewing contract document pen",
+          "reading printed document close up"
+        ],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s28",
+      "segmentId": "n11",
+      "from": 0,
+      "to": 0.36,
+      "visual": {
+        "type": "source_image",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "https://erp.io/pricing",
+        "queries": [],
+        "text": "",
+        "attribution": "",
+        "selector": ".tiers",
+        "selectorIndex": 0
+      },
+      "caption": ""
+    },
+    {
+      "id": "s29",
+      "segmentId": "n11",
+      "from": 0.36,
+      "to": 0.72,
+      "visual": {
+        "type": "diagram",
+        "template": "checklist",
+        "title": "Why our implementation is lighter",
+        "nodes": [
+          "No partner margin",
+          "A narrower product",
+          "Integration first, migration later"
+        ],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": "erp.io, ERP pricing guide"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s30",
+      "segmentId": "n11",
+      "from": 0.72,
+      "to": 1,
+      "visual": {
+        "type": "quote",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Compare three-year total cost against what you actually need.",
+        "attribution": "ERP pricing, the honest comparison"
+      },
+      "caption": ""
+    },
+    {
+      "id": "s31",
+      "segmentId": "n12",
+      "from": 0,
+      "to": 0.765,
+      "visual": {
+        "type": "avatar",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "",
+        "attribution": ""
+      },
+      "caption": ""
+    },
+    {
+      "id": "s32",
+      "segmentId": "n12",
+      "from": 0.765,
+      "to": 1,
+      "visual": {
+        "type": "cta",
+        "template": "",
+        "title": "",
+        "nodes": [],
+        "edges": [],
+        "series": [],
+        "unit": "",
+        "imageUrl": "",
+        "queries": [],
+        "text": "Benchmark your quote",
+        "attribution": "Send it with your requirements · erp.io"
+      },
+      "caption": ""
+    }
+  ],
+  "titleOptions": [
+    "What ERP Actually Costs: 63 Real Quotes",
+    "ERP Pricing: The Line You're Negotiating Wrong",
+    "ERP Quotes Differ 2.1× for the Same Scope. Here's Why."
+  ],
+  "title": "What ERP Actually Costs: 63 Real Quotes",
+  "shorts": [
+    {
+      "id": "sh1",
+      "segmentIds": [
+        "n06"
+      ],
+      "hook": "400 to 1,200 hours no quote shows",
+      "copy": {
+        "title": "The ERP Cost No Vendor Will Quote You",
+        "text": "A mid-market ERP implementation takes 400 to 1,200 hours of your own team's time, from 63 quotes buyers shared with us. It appears in no vendor proposal, so every quote compares license to license.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP pricing guide: https://erp.io/guides/erp-pricing\nERP pricing study: https://erp.io/research/erp-pricing-study\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPImplementation",
+          "#CFO"
+        ],
+        "youtubeTitle": "The ERP Cost No Vendor Will Quote You",
+        "youtubeDescription": "A mid-market ERP implementation takes 400 to 1,200 hours of your own team's time, from 63 quotes buyers shared with us. It appears in no vendor proposal, so every quote compares license to license.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP pricing guide: https://erp.io/guides/erp-pricing\nERP pricing study: https://erp.io/research/erp-pricing-study\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "A mid-market ERP implementation takes 400 to 1,200 hours of your own team's time, from 63 quotes buyers shared with us. It appears in no vendor proposal, so every quote compares license to license.",
+        "tiktokCaption": "A mid-market ERP implementation takes 400 to 1,200 hours of your own team's time, from 63 quotes buyers shared with us. It appears in no vendor proposal, so every quote compares license to license.",
+        "facebookCaption": "A mid-market ERP implementation takes 400 to 1,200 hours of your own team's time, from 63 quotes buyers shared with us. It appears in no vendor proposal, so every quote compares license to license."
+      }
+    },
+    {
+      "id": "sh2",
+      "segmentIds": [
+        "n02"
+      ],
+      "hook": "Same scope. Quotes 2.1× apart.",
+      "copy": {
+        "title": "Why ERP Quotes Differ 2.1× for the Same Scope",
+        "text": "Across 63 ERP quotes buyers shared with us, the highest quote for comparable scope was 2.1 times the lowest. The requirements don't explain the gap: negotiating position, timing and information do.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP pricing guide: https://erp.io/guides/erp-pricing\nERP pricing study: https://erp.io/research/erp-pricing-study\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "hashtags": [
+          "#ERP",
+          "#ERPPricing",
+          "#Finance"
+        ],
+        "youtubeTitle": "Why ERP Quotes Differ 2.1× for the Same Scope",
+        "youtubeDescription": "Across 63 ERP quotes buyers shared with us, the highest quote for comparable scope was 2.1 times the lowest. The requirements don't explain the gap: negotiating position, timing and information do.\n\nFull video on the ERP.io channel.\n\nERP.io: https://erp.io/\nERP pricing guide: https://erp.io/guides/erp-pricing\nERP pricing study: https://erp.io/research/erp-pricing-study\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+        "instagramCaption": "Across 63 ERP quotes buyers shared with us, the highest quote for comparable scope was 2.1 times the lowest. The requirements don't explain the gap: negotiating position, timing and information do.",
+        "tiktokCaption": "Across 63 ERP quotes buyers shared with us, the highest quote for comparable scope was 2.1 times the lowest. The requirements don't explain the gap: negotiating position, timing and information do.",
+        "facebookCaption": "Across 63 ERP quotes buyers shared with us, the highest quote for comparable scope was 2.1 times the lowest. The requirements don't explain the gap: negotiating position, timing and information do."
+      }
+    }
+  ],
+  "cta": {
+    "text": "Benchmark your quote",
+    "url": "https://erp.io/"
+  },
+  "syntheticMedia": true,
+  "youtube": {
+    "title": "What ERP Actually Costs: 63 Real Quotes",
+    "description": "No major mid-market ERP vendor publishes list pricing, so most buyers negotiate without knowing where their quote sits. Eric Lamanna of ERP.io breaks down what ERP actually costs, from 63 real quotes buyers shared (a sample that leans high): the five lines in a real budget, why implementation, not license, is the line to negotiate, the 400 to 1,200 hours of your own team's time no proposal shows, and five red flags in a quote.\n\nERP.io: https://erp.io/\nERP pricing guide: https://erp.io/guides/erp-pricing\nERP pricing study: https://erp.io/research/erp-pricing-study\n\nChapters\n0:00 Intro\n0:17 Why nobody publishes pricing\n0:54 Where the numbers come from\n1:25 License and implementation\n1:55 Integration\n2:15 Your own team's time\n2:56 Years two and three\n3:19 Negotiate the right line\n3:48 Three questions and timing\n4:16 Five red flags in a quote\n4:50 Where ERP.io sits\n5:18 Benchmark your quote\n\nThis video uses an AI avatar and an AI-generated version of the presenter's own voice.",
+    "tags": [
+      "ERP pricing",
+      "ERP cost",
+      "ERP implementation cost",
+      "ERP quote",
+      "NetSuite pricing",
+      "mid-market ERP",
+      "total cost of ownership",
+      "ERP.io"
+    ],
+    "chapters": [
+      {
+        "segmentId": "n01",
+        "label": "Intro"
+      },
+      {
+        "segmentId": "n02",
+        "label": "Why nobody publishes pricing"
+      },
+      {
+        "segmentId": "n03",
+        "label": "Where the numbers come from"
+      },
+      {
+        "segmentId": "n04",
+        "label": "License and implementation"
+      },
+      {
+        "segmentId": "n05",
+        "label": "Integration"
+      },
+      {
+        "segmentId": "n06",
+        "label": "Your own team's time"
+      },
+      {
+        "segmentId": "n07",
+        "label": "Years two and three"
+      },
+      {
+        "segmentId": "n08",
+        "label": "Negotiate the right line"
+      },
+      {
+        "segmentId": "n09",
+        "label": "Three questions and timing"
+      },
+      {
+        "segmentId": "n10",
+        "label": "Five red flags in a quote"
+      },
+      {
+        "segmentId": "n11",
+        "label": "Where ERP.io sits"
+      },
+      {
+        "segmentId": "n12",
+        "label": "Benchmark your quote"
+      }
+    ]
+  },
+  "thumbnails": {
+    "face": {
+      "scene": "s01",
+      "atSec": 3.0,
+      "crop": "760:840:580:10"
+    },
+    "master": {
+      "kicker": "ERP pricing",
+      "figure": "2.1×",
+      "line": "Same scope. Why?",
+      "note": "63 real quotes · ERP.io"
+    },
+    "sh1": {
+      "kicker": "ERP cost",
+      "figure": "1,200 hrs",
+      "line": "that no quote shows",
+      "note": "Your team's time · ERP.io"
+    },
+    "sh2": {
+      "kicker": "ERP quotes",
+      "figure": "2.1×",
+      "line": "apart, same scope",
+      "note": "63 real quotes · ERP.io"
+    }
+  },
+  "thumbnailText": "2.1×"
+}
